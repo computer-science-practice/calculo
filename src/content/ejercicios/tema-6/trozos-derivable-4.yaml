@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- funcion-derivable
+enunciado:
+  es: Halla $a$ y $b$ para que sea derivable en $1$ la función $f(x) = \begin{cases} ax + b & \text{si
+    } x \leq 1 \\ \ln x & \text{si } x > 1 \end{cases}$
+  en: Find $a$ and $b$ that make the function $f(x) = \begin{cases} ax + b & \text{if } x \leq 1 \\ \ln
+    x & \text{if } x > 1 \end{cases}$ differentiable at $1$.
+respuesta:
+  punto:
+  - '1'
+  - '-1'
+etiqueta:
+  es: $(a, b) =$
+  en: $(a, b) =$
+pistas:
+- es: 'Hacen falta dos ecuaciones: continuidad y derivadas iguales.'
+  en: 'Two equations are needed: continuity and equal derivatives.'
+explicacion:
+  es: 'Continuidad: $a + b = 0$. Derivadas laterales iguales: $a = 1$. Sale $a = 1$ y $b = -1$ ([[funcion-derivable|función
+    derivable]]).'
+  en: 'Continuity: $a + b = 0$. Equal one-sided derivatives: $a = 1$. This gives $a = 1$ and $b = -1$
+    ([[funcion-derivable|differentiable function]]).'

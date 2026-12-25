@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- recta-tangente
+enunciado:
+  es: ¿Qué pendiente tiene la recta normal a $y = x^3$ en $x = 2$?
+  en: What is the slope of the normal line to $y = x^3$ at $x = 2$?
+respuesta:
+  valor: -1/12
+pistas:
+- es: Es perpendicular a la tangente.
+  en: It is perpendicular to the tangent.
+explicacion:
+  es: La tangente tiene pendiente $3 \cdot 2^2 = 12$, y la perpendicular, $-\dfrac{1}{12}$ ([[recta-tangente|recta
+    normal]]).
+  en: The tangent has slope $3 \cdot 2^2 = 12$, and the perpendicular, $-\dfrac{1}{12}$ ([[recta-tangente|normal
+    line]]).

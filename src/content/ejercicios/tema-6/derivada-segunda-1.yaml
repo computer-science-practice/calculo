@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- derivadas-sucesivas
+enunciado:
+  es: Calcula la derivada segunda de $f(x) = x^5 - x^2$.
+  en: Find the second derivative of $f(x) = x^5 - x^2$.
+respuesta:
+  valor: 20x^3 - 2
+etiqueta:
+  es: $f''(x) =$
+  en: $f''(x) =$
+variables:
+- x
+pistas:
+- es: Deriva dos veces.
+  en: Differentiate twice.
+explicacion:
+  es: $f'(x) = 5x^4 - 2x$ y, al derivar otra vez, $f''(x) = 20x^3 - 2$ ([[derivadas-sucesivas|derivadas
+    sucesivas]]).
+  en: $f'(x) = 5x^4 - 2x$ and, differentiating again, $f''(x) = 20x^3 - 2$ ([[derivadas-sucesivas|higher-order
+    derivatives]]).

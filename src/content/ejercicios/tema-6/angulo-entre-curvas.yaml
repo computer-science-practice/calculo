@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- recta-tangente
+enunciado:
+  es: Las curvas $y = x^2$ e $y = \dfrac{1}{x}$ se cortan en $(1, 1)$. ¿Cuánto vale el producto de las
+    pendientes de sus tangentes ahí, y se cortan en ángulo recto?
+  en: The curves $y = x^2$ and $y = \dfrac{1}{x}$ meet at $(1, 1)$. What is the product of the slopes
+    of their tangents there, and do they meet at a right angle?
+opciones:
+- texto:
+    es: 'Vale $-1$: se cortan en ángulo recto'
+    en: 'It is $-1$: they meet at a right angle'
+  porque:
+    es: Las pendientes son $2$ y $-1$, con producto $-2$.
+    en: The slopes are $2$ and $-1$, with product $-2$.
+- texto:
+    es: 'Vale $-2$: no se cortan en ángulo recto'
+    en: 'It is $-2$: they do not meet at a right angle'
+  correcta: true
+  porque:
+    es: Las pendientes son $2$ y $-1$.
+    en: The slopes are $2$ and $-1$.
+- texto:
+    es: 'Vale $2$: se cortan en ángulo recto'
+    en: 'It is $2$: they meet at a right angle'
+  porque:
+    es: 'La hipérbola decrece: su pendiente es negativa.'
+    en: 'The hyperbola decreases: its slope is negative.'
+- texto:
+    es: 'Vale $1$: no se cortan en ángulo recto'
+    en: 'It is $1$: they do not meet at a right angle'
+  porque:
+    es: Ese es el producto de los valores, no de las pendientes.
+    en: That is the product of the values, not of the slopes.
+pistas:
+- es: Dos rectas son perpendiculares si el producto de sus pendientes es $-1$.
+  en: Two lines are perpendicular if the product of their slopes is $-1$.
+explicacion:
+  es: Las derivadas son $2x$ y $-\dfrac{1}{x^2}$; en $1$ valen $2$ y $-1$, con producto $-2 \neq -1$ ([[recta-tangente|recta
+    tangente]]).
+  en: The derivatives are $2x$ and $-\dfrac{1}{x^2}$; at $1$ they are $2$ and $-1$, with product $-2 \neq
+    -1$ ([[recta-tangente|tangent line]]).

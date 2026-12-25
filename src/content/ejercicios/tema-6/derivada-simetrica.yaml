@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- derivada
+enunciado:
+  es: Si $f'(a) = 6$, ¿cuánto vale $\displaystyle\lim_{h \to 0} \frac{f(a + h) - f(a - h)}{h}$?
+  en: If $f'(a) = 6$, what is $\displaystyle\lim_{h \to 0} \frac{f(a + h) - f(a - h)}{h}$?
+respuesta:
+  limite: '12'
+pistas:
+- es: Suma y resta $f(a)$ arriba.
+  en: Add and subtract $f(a)$ on top.
+explicacion:
+  es: 'Es $\dfrac{f(a + h) - f(a)}{h} + \dfrac{f(a - h) - f(a)}{-h}$, y cada parte tiende a $f''(a)$:
+    el límite es $2f''(a) = 12$ ([[derivada|derivada]]).'
+  en: 'It is $\dfrac{f(a + h) - f(a)}{h} + \dfrac{f(a - h) - f(a)}{-h}$, and each part tends to $f''(a)$:
+    the limit is $2f''(a) = 12$ ([[derivada|derivative]]).'

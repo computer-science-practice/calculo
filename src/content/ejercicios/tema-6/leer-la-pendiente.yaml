@@ -1,0 +1,40 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- recta-tangente
+enunciado:
+  es: La recta discontinua es la tangente a la curva en $x = 2$. ¿Cuánto vale $f'(2)$?
+  en: The dashed line is the tangent to the curve at $x = 2$. What is $f'(2)$?
+figura:
+  grafica:
+    descripcion:
+      es: Una curva y su tangente en el punto (2, 3), una recta que pasa por (0, −1) y (2, 3).
+      en: A curve and its tangent at the point (2, 3), a line through (0, −1) and (2, 3).
+    x:
+    - -3
+    - 6
+    y:
+    - -3
+    - 8
+    curvas:
+    - f: x^2/2 + 1
+      color: 0
+    - f: 2x - 1
+      color: 1
+      discontinua: true
+    puntos:
+    - x: 2
+      y: 3
+respuesta:
+  valor: '2'
+etiqueta:
+  es: $f'(2) =$
+  en: $f'(2) =$
+pistas:
+- es: Lee cuánto sube la recta por cada unidad que avanza.
+  en: Read how much the line rises for each unit it advances.
+explicacion:
+  es: 'La tangente pasa por $(0, -1)$ y $(2, 3)$: sube $4$ en $2$ unidades, así que su pendiente es $2$,
+    y esa es la derivada ([[recta-tangente|recta tangente]]).'
+  en: 'The tangent passes through $(0, -1)$ and $(2, 3)$: it rises $4$ in $2$ units, so its slope is $2$,
+    and that is the derivative ([[recta-tangente|tangent line]]).'

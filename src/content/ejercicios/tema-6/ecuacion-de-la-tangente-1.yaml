@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- recta-tangente
+enunciado:
+  es: Halla la recta tangente a $f(x) = x^2 - 3x$ en $x = 2$.
+  en: Find the tangent line to $f(x) = x^2 - 3x$ at $x = 2$.
+respuesta:
+  valor: x - 4
+etiqueta:
+  es: $y =$
+  en: $y =$
+variables:
+- x
+pistas:
+- es: Necesitas el punto y la pendiente.
+  en: You need the point and the slope.
+explicacion:
+  es: $f(2) = -2$ y $f'(2) = 1$. La [[recta-tangente|tangente]] es $y = -2 + 1(x - 2)$, es decir, $y =
+    x - 4$.
+  en: $f(2) = -2$ and $f'(2) = 1$. The [[recta-tangente|tangent]] is $y = -2 + 1(x - 2)$, that is, $y
+    = x - 4$.

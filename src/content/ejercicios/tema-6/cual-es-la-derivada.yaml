@@ -1,0 +1,57 @@
+tipo: test
+dificultad: media
+conceptos:
+- derivada
+enunciado:
+  es: La figura es la gráfica de $f$. ¿Qué se puede decir de $f'$?
+  en: The figure is the graph of $f$. What can be said about $f'$?
+figura:
+  grafica:
+    descripcion:
+      es: Una parábola abierta hacia arriba con el vértice en (1, −2).
+      en: A parabola opening upwards with vertex at (1, −2).
+    x:
+    - -4
+    - 6
+    y:
+    - -4
+    - 7
+    curvas:
+    - f: (x - 1)^2/2 - 2
+    puntos:
+    - x: 1
+      y: -2
+opciones:
+- texto:
+    es: Es negativa antes de $1$, cero en $1$ y positiva después
+    en: It is negative before $1$, zero at $1$ and positive after
+  correcta: true
+  porque:
+    es: El signo de la pendiente es el de $f'$.
+    en: The sign of the slope is that of $f'$.
+- texto:
+    es: Es negativa donde $f$ es negativa y positiva donde es positiva
+    en: It is negative where $f$ is negative and positive where it is positive
+  porque:
+    es: Eso es el signo de $f$, no el de su pendiente.
+    en: That is the sign of $f$, not of its slope.
+- texto:
+    es: Es positiva en todos los puntos, porque se abre hacia arriba
+    en: It is positive at every point, because it opens upwards
+  porque:
+    es: A la izquierda del vértice la pendiente es negativa.
+    en: To the left of the vertex the slope is negative.
+- texto:
+    es: Es positiva antes de $1$, cero en $1$ y negativa después
+    en: It is positive before $1$, zero at $1$ and negative after
+  porque:
+    es: 'Al revés: antes de $1$ la curva baja.'
+    en: 'The opposite: before $1$ the curve falls.'
+pistas:
+- es: Mira si la curva sube o baja en cada tramo.
+  en: Check whether the curve rises or falls on each stretch.
+explicacion:
+  es: 'La [[derivada|derivada]] es la pendiente: la curva baja hasta el vértice, ahí la tangente es horizontal
+    y después sube.'
+  en: 'The [[derivada|derivative]] is the slope: the curve falls until the vertex, where the tangent is
+    horizontal, and then rises.'

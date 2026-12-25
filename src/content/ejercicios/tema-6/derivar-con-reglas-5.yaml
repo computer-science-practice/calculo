@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- reglas-de-derivacion
+enunciado:
+  es: Deriva $f(x) = \dfrac{\operatorname{sen} x}{1 + \cos x}$.
+  en: Differentiate $f(x) = \dfrac{\operatorname{sen} x}{1 + \cos x}$.
+respuesta:
+  valor: 1/(1 + cos(x))
+etiqueta:
+  es: $f'(x) =$
+  en: $f'(x) =$
+variables:
+- x
+pistas:
+- es: 'Es un cociente: $f''g - fg''$ entre $g^2$.'
+  en: 'It is a quotient: $f''g - fg''$ over $g^2$.'
+explicacion:
+  es: Por la [[reglas-de-derivacion|regla del cociente]], $f'(x) = \dfrac{\cos x \cdot (1 + \cos x) +
+    \operatorname{sen}^2 x}{(1 + \cos x)^2} = \dfrac{1}{1 + \cos x}$.
+  en: By the [[reglas-de-derivacion|quotient rule]], $f'(x) = \dfrac{\cos x \cdot (1 + \cos x) + \operatorname{sen}^2
+    x}{(1 + \cos x)^2} = \dfrac{1}{1 + \cos x}$.

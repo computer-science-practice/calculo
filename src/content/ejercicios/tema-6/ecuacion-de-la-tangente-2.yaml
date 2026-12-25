@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- recta-tangente
+enunciado:
+  es: Halla la recta tangente a $f(x) = \dfrac{1}{x}$ en $x = 1$.
+  en: Find the tangent line to $f(x) = \dfrac{1}{x}$ at $x = 1$.
+respuesta:
+  valor: 2 - x
+etiqueta:
+  es: $y =$
+  en: $y =$
+variables:
+- x
+pistas:
+- es: Necesitas el punto y la pendiente.
+  en: You need the point and the slope.
+explicacion:
+  es: $f(1) = 1$ y $f'(1) = -1$. La [[recta-tangente|tangente]] es $y = 1 + (-1)(x - 1)$, es decir, $y
+    = 2 - x$.
+  en: $f(1) = 1$ and $f'(1) = -1$. The [[recta-tangente|tangent]] is $y = 1 + (-1)(x - 1)$, that is, $y
+    = 2 - x$.

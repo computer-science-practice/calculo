@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- reglas-de-derivacion
+enunciado:
+  es: Deriva $f(x) = x^2 \operatorname{sen} x$.
+  en: Differentiate $f(x) = x^2 \operatorname{sen} x$.
+respuesta:
+  valor: 2x sen(x) + x^2 cos(x)
+etiqueta:
+  es: $f'(x) =$
+  en: $f'(x) =$
+variables:
+- x
+pistas:
+- es: 'Es un producto: deriva cada factor dejando igual el otro.'
+  en: 'It is a product: differentiate each factor leaving the other as it is.'
+explicacion:
+  es: Por la [[reglas-de-derivacion|regla del producto]], $f'(x) = 2x \cdot \operatorname{sen} x + x^2
+    \cdot \cos x$.
+  en: By the [[reglas-de-derivacion|product rule]], $f'(x) = 2x \cdot \operatorname{sen} x + x^2 \cdot
+    \cos x$.

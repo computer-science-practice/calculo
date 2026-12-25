@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- regla-de-la-cadena
+enunciado:
+  es: Si $f$ es derivable y par, ¿qué simetría tiene $f'$?
+  en: If $f$ is differentiable and even, what symmetry does $f'$ have?
+opciones:
+- texto:
+    es: Depende de $f$
+    en: It depends on $f$
+  porque:
+    es: Se demuestra para todas.
+    en: It is proved for all of them.
+- texto:
+    es: Es impar
+    en: It is odd
+  correcta: true
+  porque:
+    es: Al derivar $f(-x) = f(x)$ sale $-f'(-x) = f'(x)$.
+    en: Differentiating $f(-x) = f(x)$ gives $-f'(-x) = f'(x)$.
+- texto:
+    es: Es par
+    en: It is even
+  porque:
+    es: $x^2$ es par y $2x$ no.
+    en: $x^2$ is even and $2x$ is not.
+- texto:
+    es: No tiene ninguna
+    en: It has none
+  porque:
+    es: La hereda, cambiada.
+    en: It inherits it, switched.
+pistas:
+- es: Deriva la igualdad $f(-x) = f(x)$.
+  en: Differentiate the equality $f(-x) = f(x)$.
+explicacion:
+  es: 'Con la [[regla-de-la-cadena|cadena]], $f''(-x) \cdot (-1) = f''(x)$, es decir, $f''(-x) = -f''(x)$:
+    es impar, como $2x$, la derivada de $x^2$.'
+  en: 'With the [[regla-de-la-cadena|chain rule]], $f''(-x) \cdot (-1) = f''(x)$, that is, $f''(-x) =
+    -f''(x)$: it is odd, like $2x$, the derivative of $x^2$.'

@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- recta-tangente
+enunciado:
+  es: ¿En qué valor de $x$ tienen tangentes paralelas $y = x^3$ e $y = 3x^2 - 3x$?
+  en: At which value of $x$ do $y = x^3$ and $y = 3x^2 - 3x$ have parallel tangents?
+respuesta:
+  valor: '1'
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: Paralelas quiere decir con la misma pendiente.
+  en: Parallel means with the same slope.
+explicacion:
+  es: '$3x^2 = 6x - 3$ equivale a $3(x - 1)^2 = 0$: solo pasa en $1$. Las curvas pasan ahí por $(1, 1)$
+    y $(1, 0)$: las tangentes son paralelas y distintas ([[recta-tangente|recta tangente]]).'
+  en: '$3x^2 = 6x - 3$ is equivalent to $3(x - 1)^2 = 0$: this only happens at $1$. There the curves pass
+    through $(1, 1)$ and $(1, 0)$: the tangents are parallel and different ([[recta-tangente|tangent line]]).'

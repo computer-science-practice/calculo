@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- derivada
+enunciado:
+  es: $f$ cumple $f(x + y) = f(x) \cdot f(y)$ para todo $x$ e $y$, $f(0) = 1$ y $f'(0) = 4$. ¿Cuánto vale
+    $\dfrac{f'(x)}{f(x)}$?
+  en: $f$ satisfies $f(x + y) = f(x) \cdot f(y)$ for all $x$ and $y$, $f(0) = 1$ and $f'(0) = 4$. What
+    is $\dfrac{f'(x)}{f(x)}$?
+respuesta:
+  valor: '4'
+pistas:
+- es: Usa la definición y la propiedad con $y = h$.
+  en: Use the definition and the property with $y = h$.
+explicacion:
+  es: $\dfrac{f(x + h) - f(x)}{h} = f(x) \cdot \dfrac{f(h) - 1}{h}$, y el segundo factor tiende a $f'(0)
+    = 4$. Así que $f'(x) = 4f(x)$ ([[derivada|derivada]]); $e^{4x}$ es así.
+  en: $\dfrac{f(x + h) - f(x)}{h} = f(x) \cdot \dfrac{f(h) - 1}{h}$, and the second factor tends to $f'(0)
+    = 4$. So $f'(x) = 4f(x)$ ([[derivada|derivative]]); $e^{4x}$ is like that.

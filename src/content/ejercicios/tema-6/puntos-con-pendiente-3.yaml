@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- recta-tangente
+enunciado:
+  es: ¿En qué valores de $x$ tiene pendiente $1$ la tangente a $f(x) = e^x - 2x$? Escríbelos todos.
+  en: At which values of $x$ does the tangent to $f(x) = e^x - 2x$ have slope $1$? Write them all.
+respuesta:
+  soluciones:
+  - ln(3)
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: Iguala la derivada a la pendiente.
+  en: Set the derivative equal to the slope.
+explicacion:
+  es: $f'(x) = e^x - 2$. Al igualarla a $1$ sale $x = \ln 3$ ([[recta-tangente|recta tangente]]).
+  en: $f'(x) = e^x - 2$. Setting it equal to $1$ gives $x = \ln 3$ ([[recta-tangente|tangent line]]).

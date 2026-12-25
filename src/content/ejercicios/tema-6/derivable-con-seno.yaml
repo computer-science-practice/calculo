@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- funcion-derivable
+- derivada
+enunciado:
+  es: Sea $f(x) = x^2 \operatorname{sen}\dfrac{1}{x}$ si $x \neq 0$ y $f(0) = 0$. ¿Cuánto vale $f'(0)$?
+  en: Let $f(x) = x^2 \operatorname{sen}\dfrac{1}{x}$ if $x \neq 0$ and $f(0) = 0$. What is $f'(0)$?
+respuesta:
+  limite: '0'
+etiqueta:
+  es: $f'(0) =$
+  en: $f'(0) =$
+pistas:
+- es: 'Con la definición: no sirve derivar la fórmula y sustituir.'
+  en: 'Use the definition: differentiating the formula and substituting does not work.'
+explicacion:
+  es: $\dfrac{f(h) - f(0)}{h} = h \operatorname{sen}\dfrac{1}{h}$, que tiende a $0$ por ser algo que va
+    a $0$ por algo acotado. Es [[funcion-derivable|derivable]], aunque la derivada fuera de $0$ no tenga
+    límite ahí.
+  en: $\dfrac{f(h) - f(0)}{h} = h \operatorname{sen}\dfrac{1}{h}$, which tends to $0$ as something going
+    to $0$ times something bounded. It is [[funcion-derivable|differentiable]], even though the derivative
+    away from $0$ has no limit there.

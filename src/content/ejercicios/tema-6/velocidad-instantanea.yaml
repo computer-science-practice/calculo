@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- derivada
+enunciado:
+  es: La posición de un móvil es $s(t) = t^2 + 3t$ metros, con $t$ en segundos. ¿Qué velocidad lleva,
+    en metros por segundo, en $t = 4$?
+  en: The position of a moving object is $s(t) = t^2 + 3t$ metres, with $t$ in seconds. What is its velocity,
+    in metres per second, at $t = 4$?
+respuesta:
+  valor: '11'
+pistas:
+- es: La velocidad es la derivada de la posición.
+  en: Velocity is the derivative of position.
+explicacion:
+  es: $s'(t) = 2t + 3$ y $s'(4) = 11$ m/s. $\dfrac{s(4)}{4} = 7$ es la velocidad media desde el principio,
+    no la de ese instante ([[derivada|derivada]]).
+  en: $s'(t) = 2t + 3$ and $s'(4) = 11$ m/s. $\dfrac{s(4)}{4} = 7$ is the average velocity since the start,
+    not the one at that instant ([[derivada|derivative]]).

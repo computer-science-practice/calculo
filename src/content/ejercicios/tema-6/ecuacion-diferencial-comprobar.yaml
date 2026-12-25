@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- derivadas-sucesivas
+enunciado:
+  es: $f(x) = e^{kx}$ cumple $f'' - 5f' + 6f = 0$. ¿Para qué valores de $k$? Escríbelos todos.
+  en: $f(x) = e^{kx}$ satisfies $f'' - 5f' + 6f = 0$. For which values of $k$? Write them all.
+respuesta:
+  soluciones:
+  - '2'
+  - '3'
+etiqueta:
+  es: $k =$
+  en: $k =$
+pistas:
+- es: Deriva dos veces y saca factor común $e^{kx}$.
+  en: Differentiate twice and take out the common factor $e^{kx}$.
+explicacion:
+  es: $f' = ke^{kx}$ y $f'' = k^2 e^{kx}$. Queda $e^{kx}(k^2 - 5k + 6) = 0$, y como $e^{kx}$ no se anula,
+    $k = 2$ o $k = 3$ ([[derivadas-sucesivas|derivadas sucesivas]]).
+  en: $f' = ke^{kx}$ and $f'' = k^2 e^{kx}$. We get $e^{kx}(k^2 - 5k + 6) = 0$, and as $e^{kx}$ never
+    vanishes, $k = 2$ or $k = 3$ ([[derivadas-sucesivas|higher-order derivatives]]).

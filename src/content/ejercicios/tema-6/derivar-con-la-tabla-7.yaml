@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- tabla-de-derivadas
+enunciado:
+  es: Deriva $f(x) = 2^x + x^2$.
+  en: Differentiate $f(x) = 2^x + x^2$.
+respuesta:
+  valor: 2^x ln(2) + 2x
+etiqueta:
+  es: $f'(x) =$
+  en: $f'(x) =$
+variables:
+- x
+pistas:
+- es: Deriva cada sumando por separado, con la tabla.
+  en: Differentiate each term separately, using the table.
+explicacion:
+  es: 'Con la [[tabla-de-derivadas|tabla]], $2^x$ es una exponencial y $x^2$, una potencia: cada una tiene
+    su regla. Queda $f''(x) = 2^x \ln 2 + 2x$.'
+  en: 'Using the [[tabla-de-derivadas|table]], $2^x$ is an exponential and $x^2$, a power: each has its
+    own rule. This gives $f''(x) = 2^x \ln 2 + 2x$.'

@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- derivadas-sucesivas
+enunciado:
+  es: Calcula la derivada de orden $27$ de $f(x) = \operatorname{sen} x$.
+  en: Find the derivative of order $27$ of $f(x) = \operatorname{sen} x$.
+respuesta:
+  valor: -cos(x)
+etiqueta:
+  es: $f^{(27)}(x) =$
+  en: $f^{(27)}(x) =$
+variables:
+- x
+pistas:
+- es: Calcula las primeras y busca el patrón.
+  en: Find the first few and look for the pattern.
+explicacion:
+  es: 'Las primeras son $\cos x$, $-\operatorname{sen} x$, $-\cos x$, $\operatorname{sen} x$. Se repiten
+    cada cuatro, y $27 = 4 \cdot 6 + 3$: sale la tercera ([[derivadas-sucesivas|derivadas sucesivas]]).'
+  en: 'The first ones are $\cos x$, $-\operatorname{sen} x$, $-\cos x$, $\operatorname{sen} x$. They repeat
+    every four, and $27 = 4 \cdot 6 + 3$: we get the third ([[derivadas-sucesivas|higher-order derivatives]]).'

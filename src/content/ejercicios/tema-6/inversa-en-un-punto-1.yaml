@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- derivada-de-la-inversa
+enunciado:
+  es: $f(x) = x^3 + 2x$ es inyectiva. Calcula $(f^{-1})'(3)$.
+  en: $f(x) = x^3 + 2x$ is injective. Find $(f^{-1})'(3)$.
+respuesta:
+  valor: 1/5
+pistas:
+- es: 'Busca primero el $a$ con $f(a) = 3$: es un número sencillo.'
+  en: 'First find the $a$ with $f(a) = 3$: it is a simple number.'
+explicacion:
+  es: $f(1) = 3$ y $f'(x) = 3x^2 + 2$, así que $f'(1) = 5$. La [[derivada-de-la-inversa|derivada de la
+    inversa]] en $3$ es $\dfrac{1}{5}$.
+  en: $f(1) = 3$ and $f'(x) = 3x^2 + 2$, so $f'(1) = 5$. The [[derivada-de-la-inversa|derivative of the
+    inverse]] at $3$ is $\dfrac{1}{5}$.

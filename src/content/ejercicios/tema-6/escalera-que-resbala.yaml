@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- regla-de-la-cadena
+enunciado:
+  es: Una escalera de $5$ m se apoya en una pared. El pie se aleja a $0{,}6$ m/s. ¿A qué velocidad, en
+    m/s, baja el extremo de arriba cuando el pie está a $3$ m de la pared?
+  en: A $5$ m ladder leans against a wall. Its foot slides away at $0{,}6$ m/s. At what speed, in m/s,
+    does the top slide down when the foot is $3$ m from the wall?
+respuesta:
+  valor: 0,45
+pistas:
+- es: La altura $y$ cumple $x^2 + y^2 = 25$.
+  en: The height $y$ satisfies $x^2 + y^2 = 25$.
+- es: Deriva esa igualdad respecto al tiempo.
+  en: Differentiate that equality with respect to time.
+explicacion:
+  es: '$2xx'' + 2yy'' = 0$. Con $x = 3$, $y = 4$ y $x'' = 0{,}6$: $y'' = -\dfrac{3 \cdot 0{,}6}{4} = -0{,}45$.
+    Baja a $0{,}45$ m/s ([[regla-de-la-cadena|regla de la cadena]]).'
+  en: '$2xx'' + 2yy'' = 0$. With $x = 3$, $y = 4$ and $x'' = 0{,}6$: $y'' = -\dfrac{3 \cdot 0{,}6}{4}
+    = -0{,}45$. It slides down at $0{,}45$ m/s ([[regla-de-la-cadena|chain rule]]).'

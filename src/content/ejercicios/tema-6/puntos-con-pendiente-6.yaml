@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- recta-tangente
+enunciado:
+  es: ¿En qué valores de $x$ tiene pendiente $\dfrac{1}{6}$ la tangente a $f(x) = \sqrt{x}$? Escríbelos
+    todos.
+  en: At which values of $x$ does the tangent to $f(x) = \sqrt{x}$ have slope $\dfrac{1}{6}$? Write them
+    all.
+respuesta:
+  soluciones:
+  - '9'
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: Iguala la derivada a la pendiente.
+  en: Set the derivative equal to the slope.
+explicacion:
+  es: $f'(x) = \dfrac{1}{2 \sqrt{x}}$. Al igualarla a $\dfrac{1}{6}$ sale $x = 9$ ([[recta-tangente|recta
+    tangente]]).
+  en: $f'(x) = \dfrac{1}{2 \sqrt{x}}$. Setting it equal to $\dfrac{1}{6}$ gives $x = 9$ ([[recta-tangente|tangent
+    line]]).

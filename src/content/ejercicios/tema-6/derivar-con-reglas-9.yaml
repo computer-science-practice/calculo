@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- regla-de-la-cadena
+enunciado:
+  es: Deriva $f(x) = (x^2 + 1)^4$.
+  en: Differentiate $f(x) = (x^2 + 1)^4$.
+respuesta:
+  valor: 8x(x^2 + 1)^3
+etiqueta:
+  es: $f'(x) =$
+  en: $f'(x) =$
+variables:
+- x
+pistas:
+- es: ¿Cuál es la función de fuera y cuál la de dentro?
+  en: Which is the outer function and which the inner one?
+explicacion:
+  es: Por la [[regla-de-la-cadena|regla de la cadena]], $f'(x) = 4(x^2 + 1)^3 \cdot 2x = 8x(x^2 + 1)^3$.
+  en: By the [[regla-de-la-cadena|chain rule]], $f'(x) = 4(x^2 + 1)^3 \cdot 2x = 8x(x^2 + 1)^3$.

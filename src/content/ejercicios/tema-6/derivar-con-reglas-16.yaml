@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- reglas-de-derivacion
+- regla-de-la-cadena
+enunciado:
+  es: Deriva $f(x) = e^{-x} \operatorname{sen}(2x)$.
+  en: Differentiate $f(x) = e^{-x} \operatorname{sen}(2x)$.
+respuesta:
+  valor: e^(-x)(2cos(2x) - sen(2x))
+etiqueta:
+  es: $f'(x) =$
+  en: $f'(x) =$
+variables:
+- x
+pistas:
+- es: Es un producto de dos funciones.
+  en: It is a product of two functions.
+explicacion:
+  es: Por la [[reglas-de-derivacion|regla del producto]] y la [[regla-de-la-cadena|cadena]], $f'(x) =
+    -e^{-x} \cdot \operatorname{sen}(2x) + e^{-x} \cdot 2\cos(2x) = e^{-x}(2 \cos(2x) - \operatorname{sen}(2x))$.
+  en: By the [[reglas-de-derivacion|product rule]] and the [[regla-de-la-cadena|chain rule]], $f'(x) =
+    -e^{-x} \cdot \operatorname{sen}(2x) + e^{-x} \cdot 2\cos(2x) = e^{-x}(2 \cos(2x) - \operatorname{sen}(2x))$.

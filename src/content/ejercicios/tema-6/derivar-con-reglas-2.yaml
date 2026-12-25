@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- reglas-de-derivacion
+enunciado:
+  es: Deriva $f(x) = \dfrac{2x - 3}{x + 4}$.
+  en: Differentiate $f(x) = \dfrac{2x - 3}{x + 4}$.
+respuesta:
+  valor: 11/(x + 4)^2
+etiqueta:
+  es: $f'(x) =$
+  en: $f'(x) =$
+variables:
+- x
+pistas:
+- es: 'Es un cociente: $f''g - fg''$ entre $g^2$.'
+  en: 'It is a quotient: $f''g - fg''$ over $g^2$.'
+explicacion:
+  es: Por la [[reglas-de-derivacion|regla del cociente]], $f'(x) = \dfrac{2(x + 4) - (2x - 3)}{(x + 4)^2}
+    = \dfrac{11}{(x + 4)^2}$.
+  en: By the [[reglas-de-derivacion|quotient rule]], $f'(x) = \dfrac{2(x + 4) - (2x - 3)}{(x + 4)^2} =
+    \dfrac{11}{(x + 4)^2}$.

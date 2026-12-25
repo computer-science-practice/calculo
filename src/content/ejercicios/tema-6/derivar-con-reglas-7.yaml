@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- reglas-de-derivacion
+- regla-de-la-cadena
+enunciado:
+  es: Deriva $f(x) = x^2e^{-3x}$.
+  en: Differentiate $f(x) = x^2e^{-3x}$.
+respuesta:
+  valor: (2x - 3x^2)e^(-3x)
+etiqueta:
+  es: $f'(x) =$
+  en: $f'(x) =$
+variables:
+- x
+pistas:
+- es: Es un producto de dos funciones.
+  en: It is a product of two functions.
+explicacion:
+  es: Por la [[reglas-de-derivacion|regla del producto]] y la [[regla-de-la-cadena|cadena]], $f'(x) =
+    2x \cdot e^{-3x} + x^2 \cdot (-3e^{-3x}) = (2x - 3x^2)e^{-3x}$.
+  en: By the [[reglas-de-derivacion|product rule]] and the [[regla-de-la-cadena|chain rule]], $f'(x) =
+    2x \cdot e^{-3x} + x^2 \cdot (-3e^{-3x}) = (2x - 3x^2)e^{-3x}$.

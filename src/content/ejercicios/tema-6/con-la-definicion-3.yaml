@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- derivada
+enunciado:
+  es: Calcula con la definición $f'(4)$, para $f(x) = \sqrt{x}$.
+  en: Use the definition to find $f'(4)$, for $f(x) = \sqrt{x}$.
+respuesta:
+  valor: 1/4
+pistas:
+- es: Escribe el cociente de incrementos y simplifica la $h$.
+  en: Write the difference quotient and cancel $h$.
+explicacion:
+  es: El cociente es $\displaystyle \frac{\sqrt{4 + h} - 2}{h} = \frac{1}{\sqrt{4 + h} + 2}$. Cuando $h
+    \to 0$ queda $\dfrac{1}{4}$ ([[derivada|derivada]]).
+  en: The quotient is $\displaystyle \frac{\sqrt{4 + h} - 2}{h} = \frac{1}{\sqrt{4 + h} + 2}$. When $h
+    \to 0$ this gives $\dfrac{1}{4}$ ([[derivada|derivative]]).

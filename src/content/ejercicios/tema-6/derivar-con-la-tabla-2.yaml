@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- tabla-de-derivadas
+enunciado:
+  es: Deriva $f(x) = 2x^5 + 7x$.
+  en: Differentiate $f(x) = 2x^5 + 7x$.
+respuesta:
+  valor: 10x^4 + 7
+etiqueta:
+  es: $f'(x) =$
+  en: $f'(x) =$
+variables:
+- x
+pistas:
+- es: Deriva cada sumando por separado, con la tabla.
+  en: Differentiate each term separately, using the table.
+explicacion:
+  es: 'Con la [[tabla-de-derivadas|tabla]], los números que multiplican se quedan delante: $2 \cdot 5x^4$
+    y $7 \cdot 1$. Queda $f''(x) = 10x^4 + 7$.'
+  en: 'Using the [[tabla-de-derivadas|table]], multiplying numbers stay in front: $2 \cdot 5x^4$ and $7
+    \cdot 1$. This gives $f''(x) = 10x^4 + 7$.'

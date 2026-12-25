@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- derivada-de-la-inversa
+enunciado:
+  es: ¿Qué hay que saber para calcular $(f^{-1})'(5)$ si $f$ es derivable e inyectiva?
+  en: What must be known to calculate $(f^{-1})'(5)$ if $f$ is differentiable and injective?
+opciones:
+- texto:
+    es: El valor de $f(5)$ y el de $f'(5)$
+    en: The values of $f(5)$ and $f'(5)$
+  porque:
+    es: El $5$ es un valor de $f$, no un punto de su dominio.
+    en: The $5$ is a value of $f$, not a point of its domain.
+- texto:
+    es: El $a$ con $f(a) = 5$ y el valor de $f'(a)$
+    en: The $a$ with $f(a) = 5$ and the value of $f'(a)$
+  correcta: true
+  porque:
+    es: El resultado es $\frac{1}{f'(a)}$.
+    en: The result is $\frac{1}{f'(a)}$.
+- texto:
+    es: Solo el valor de $f'(5)$, para invertirlo
+    en: Only the value of $f'(5)$, to invert it
+  porque:
+    es: $f'$ se evalúa en $a$, no en $5$.
+    en: $f'$ is evaluated at $a$, not at $5$.
+- texto:
+    es: La fórmula de $f^{-1}$, para poder derivarla
+    en: The formula of $f^{-1}$, to be able to differentiate it
+  porque:
+    es: 'No hace falta: esa es la ventaja del teorema.'
+    en: 'It is not needed: that is the advantage of the theorem.'
+pistas:
+- es: ¿Qué papel tiene el $5$ para $f$?
+  en: What role does $5$ play for $f$?
+explicacion:
+  es: '$5$ es la altura: hay que buscar el punto $a$ del que viene y mirar ahí la pendiente de $f$ ([[derivada-de-la-inversa|derivada
+    de la inversa]]).'
+  en: '$5$ is the height: we must find the point $a$ it comes from and look at the slope of $f$ there
+    ([[derivada-de-la-inversa|derivative of the inverse]]).'

@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- regla-de-la-cadena
+enunciado:
+  es: Deriva $f(x) = (4x - 1)^3$.
+  en: Differentiate $f(x) = (4x - 1)^3$.
+respuesta:
+  valor: 12(4x - 1)^2
+etiqueta:
+  es: $f'(x) =$
+  en: $f'(x) =$
+variables:
+- x
+pistas:
+- es: Deriva la función de fuera y multiplica por la derivada de lo de dentro.
+  en: Differentiate the outer function and multiply by the derivative of the inside.
+explicacion:
+  es: Lo de dentro es $4x - 1$, con derivada $4$. Por la [[regla-de-la-cadena|regla de la cadena]], $f'(x)
+    = 12(4x - 1)^2$.
+  en: The inside is $4x - 1$, with derivative $4$. By the [[regla-de-la-cadena|chain rule]], $f'(x) =
+    12(4x - 1)^2$.

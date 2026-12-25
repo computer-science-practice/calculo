@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- derivacion-logaritmica
+enunciado:
+  es: Deriva $f(x) = x^{2x}$, con $x > 0$.
+  en: Differentiate $f(x) = x^{2x}$, with $x > 0$.
+respuesta:
+  valor: x^(2x)(2ln(x) + 2)
+etiqueta:
+  es: $f'(x) =$
+  en: $f'(x) =$
+variables:
+- x
+pistas:
+- es: Toma logaritmos antes de derivar.
+  en: Take logarithms before differentiating.
+explicacion:
+  es: $\ln f(x) = 2x \ln x$. Al derivar, $\dfrac{f'(x)}{f(x)} = 2 \ln x + 2$, y se despeja $f'(x) = x^{2x}(2
+    \ln x + 2)$ ([[derivacion-logaritmica|derivación logarítmica]]).
+  en: $\ln f(x) = 2x \ln x$. Differentiating, $\dfrac{f'(x)}{f(x)} = 2 \ln x + 2$, and we solve for $f'(x)
+    = x^{2x}(2 \ln x + 2)$ ([[derivacion-logaritmica|logarithmic differentiation]]).

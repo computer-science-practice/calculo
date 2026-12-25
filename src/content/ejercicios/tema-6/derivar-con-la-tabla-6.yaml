@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- tabla-de-derivadas
+enunciado:
+  es: Deriva $f(x) = 5 \cos x + \ln x$.
+  en: Differentiate $f(x) = 5 \cos x + \ln x$.
+respuesta:
+  valor: 1/x - 5sen(x)
+etiqueta:
+  es: $f'(x) =$
+  en: $f'(x) =$
+variables:
+- x
+pistas:
+- es: Deriva cada sumando por separado, con la tabla.
+  en: Differentiate each term separately, using the table.
+explicacion:
+  es: Con la [[tabla-de-derivadas|tabla]], la derivada del coseno es menos el seno y la del logaritmo,
+    $\dfrac{1}{x}$. Queda $f'(x) = \dfrac{1}{x} - 5 \operatorname{sen} x$.
+  en: Using the [[tabla-de-derivadas|table]], the derivative of the cosine is minus the sine and that
+    of the logarithm, $\dfrac{1}{x}$. This gives $f'(x) = \dfrac{1}{x} - 5 \operatorname{sen} x$.

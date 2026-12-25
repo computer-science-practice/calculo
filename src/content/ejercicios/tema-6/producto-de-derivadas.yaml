@@ -1,0 +1,29 @@
+tipo: test
+dificultad: baja
+conceptos:
+- reglas-de-derivacion
+enunciado:
+  es: ¿Verdadero o falso? La derivada de $x^2 \cdot \operatorname{sen} x$ es $2x \cdot \cos x$.
+  en: True or false? The derivative of $x^2 \cdot \operatorname{sen} x$ is $2x \cdot \cos x$.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿Qué dice la regla del producto?
+  en: What does the product rule say?
+explicacion:
+  es: 'Es $2x \operatorname{sen} x + x^2 \cos x$: la derivada de un producto no es el producto de las
+    derivadas ([[reglas-de-derivacion|regla del producto]]).'
+  en: 'It is $2x \operatorname{sen} x + x^2 \cos x$: the derivative of a product is not the product of
+    the derivatives ([[reglas-de-derivacion|product rule]]).'

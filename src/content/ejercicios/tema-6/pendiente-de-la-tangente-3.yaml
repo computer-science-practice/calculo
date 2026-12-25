@@ -1,0 +1,16 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- recta-tangente
+enunciado:
+  es: ¿Qué pendiente tiene la recta tangente a $y = \dfrac{5}{x}$ en $x = 5$?
+  en: What is the slope of the tangent line to $y = \dfrac{5}{x}$ at $x = 5$?
+respuesta:
+  valor: -1/5
+pistas:
+- es: Es la derivada en ese punto.
+  en: It is the derivative at that point.
+explicacion:
+  es: 'La derivada es $-\dfrac{5}{x^2}$, y en $5$ vale $-\dfrac{1}{5}$: esa es la pendiente de la [[recta-tangente|tangente]].'
+  en: 'The derivative is $-\dfrac{5}{x^2}$, and at $5$ it equals $-\dfrac{1}{5}$: that is the slope of
+    the [[recta-tangente|tangent]].'

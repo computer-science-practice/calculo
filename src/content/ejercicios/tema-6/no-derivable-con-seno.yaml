@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- funcion-derivable
+enunciado:
+  es: Sea $f(x) = x \operatorname{sen}\dfrac{1}{x}$ si $x \neq 0$ y $f(0) = 0$. ¿Qué se puede decir de
+    $f$ en $0$?
+  en: Let $f(x) = x \operatorname{sen}\dfrac{1}{x}$ if $x \neq 0$ and $f(0) = 0$. What can be said about
+    $f$ at $0$?
+opciones:
+- texto:
+    es: Es continua, pero no derivable
+    en: It is continuous, but not differentiable
+  correcta: true
+  porque:
+    es: El cociente es $\operatorname{sen}\frac{1}{h}$, que oscila.
+    en: The quotient is $\operatorname{sen}\frac{1}{h}$, which oscillates.
+- texto:
+    es: Es derivable, pero no continua
+    en: It is differentiable, but not continuous
+  porque:
+    es: Eso no puede pasar nunca.
+    en: That can never happen.
+- texto:
+    es: Es continua y también derivable
+    en: It is continuous and also differentiable
+  porque:
+    es: El cociente no tiene límite.
+    en: The quotient has no limit.
+- texto:
+    es: No es continua ni derivable
+    en: It is neither continuous nor differentiable
+  porque:
+    es: $|f(x)| \leq |x|$, así que es continua.
+    en: $|f(x)| \leq |x|$, so it is continuous.
+pistas:
+- es: Estudia el cociente de incrementos en $0$.
+  en: Study the difference quotient at $0$.
+explicacion:
+  es: '$\dfrac{f(h) - f(0)}{h} = \operatorname{sen}\dfrac{1}{h}$ no tiene límite. Falta suavidad: con
+    $x^2$ en lugar de $x$ sí sería [[funcion-derivable|derivable]].'
+  en: '$\dfrac{f(h) - f(0)}{h} = \operatorname{sen}\dfrac{1}{h}$ has no limit. It is not smooth enough:
+    with $x^2$ instead of $x$ it would be [[funcion-derivable|differentiable]].'

@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- funcion-derivable
+enunciado:
+  es: Halla $a$, $b$ y $c$ para que sea derivable en todo $\mathbb{R}$ la función que vale $ax^2 + bx
+    + c$ si $x < 0$ y $\operatorname{sen}(3x) + 2$ si $x \geq 0$, y además $f(-1) = 0$.
+  en: Find $a$, $b$ and $c$ so that the function equal to $ax^2 + bx + c$ if $x < 0$ and $\operatorname{sen}(3x)
+    + 2$ if $x \geq 0$ is differentiable on all of $\mathbb{R}$, and also $f(-1) = 0$.
+respuesta:
+  punto:
+  - '1'
+  - '3'
+  - '2'
+etiqueta:
+  es: $(a, b, c) =$
+  en: $(a, b, c) =$
+pistas:
+- es: 'Hay tres condiciones: continuidad, derivadas iguales y el valor en $-1$.'
+  en: 'There are three conditions: continuity, equal derivatives and the value at $-1$.'
+explicacion:
+  es: 'Continuidad en $0$: $c = 2$. Derivadas iguales en $0$: $b = 3\cos 0 = 3$. Y $a - b + c = 0$ da
+    $a = 1$ ([[funcion-derivable|función derivable]]).'
+  en: 'Continuity at $0$: $c = 2$. Equal derivatives at $0$: $b = 3\cos 0 = 3$. And $a - b + c = 0$ gives
+    $a = 1$ ([[funcion-derivable|differentiable function]]).'

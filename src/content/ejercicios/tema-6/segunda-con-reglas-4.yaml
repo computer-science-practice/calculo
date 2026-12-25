@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- derivadas-sucesivas
+enunciado:
+  es: Calcula la derivada segunda de $f(x) = \dfrac{1}{1 + x}$.
+  en: Find the second derivative of $f(x) = \dfrac{1}{1 + x}$.
+respuesta:
+  valor: 2/(1 + x)^3
+etiqueta:
+  es: $f''(x) =$
+  en: $f''(x) =$
+variables:
+- x
+pistas:
+- es: Simplifica la primera derivada antes de derivar otra vez.
+  en: Simplify the first derivative before differentiating again.
+explicacion:
+  es: $f'(x) = -\dfrac{1}{(1 + x)^2}$ y, al derivar de nuevo, $f''(x) = \dfrac{2}{(1 + x)^3}$ ([[derivadas-sucesivas|derivadas
+    sucesivas]]).
+  en: $f'(x) = -\dfrac{1}{(1 + x)^2}$ and, differentiating again, $f''(x) = \dfrac{2}{(1 + x)^3}$ ([[derivadas-sucesivas|higher-order
+    derivatives]]).

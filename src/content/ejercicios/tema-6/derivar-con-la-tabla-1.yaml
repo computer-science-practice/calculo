@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- tabla-de-derivadas
+enunciado:
+  es: Deriva $f(x) = x^4 - 3x^2 + 5$.
+  en: Differentiate $f(x) = x^4 - 3x^2 + 5$.
+respuesta:
+  valor: 4x^3 - 6x
+etiqueta:
+  es: $f'(x) =$
+  en: $f'(x) =$
+variables:
+- x
+pistas:
+- es: Deriva cada sumando por separado, con la tabla.
+  en: Differentiate each term separately, using the table.
+explicacion:
+  es: Con la [[tabla-de-derivadas|tabla]], se deriva cada sumando con la regla de $x^r$, y la derivada
+    de $5$ es $0$. Queda $f'(x) = 4x^3 - 6x$.
+  en: Using the [[tabla-de-derivadas|table]], each term is differentiated with the rule for $x^r$, and
+    the derivative of $5$ is $0$. This gives $f'(x) = 4x^3 - 6x$.

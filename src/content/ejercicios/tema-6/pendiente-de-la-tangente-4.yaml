@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- recta-tangente
+enunciado:
+  es: ¿Qué pendiente tiene la recta tangente a $y = \sqrt{x}$ en $x = 9$?
+  en: What is the slope of the tangent line to $y = \sqrt{x}$ at $x = 9$?
+respuesta:
+  valor: 1/6
+pistas:
+- es: Es la derivada en ese punto.
+  en: It is the derivative at that point.
+explicacion:
+  es: 'La derivada es $\dfrac{1}{2 \sqrt{x}}$, y en $9$ vale $\dfrac{1}{6}$: esa es la pendiente de la
+    [[recta-tangente|tangente]].'
+  en: 'The derivative is $\dfrac{1}{2 \sqrt{x}}$, and at $9$ it equals $\dfrac{1}{6}$: that is the slope
+    of the [[recta-tangente|tangent]].'

@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- derivada-de-la-inversa
+enunciado:
+  es: $f$ es inyectiva, $f(2) = 7$ y $f'(2) = 5$. ¿Cuánto vale $(f^{-1})'(7)$?
+  en: $f$ is injective, $f(2) = 7$ and $f'(2) = 5$. What is $(f^{-1})'(7)$?
+respuesta:
+  valor: 1/5
+pistas:
+- es: Las pendientes de una función y su inversa son inversas.
+  en: The slopes of a function and its inverse are reciprocals.
+explicacion:
+  es: Como $f(2) = 7$, la [[derivada-de-la-inversa|derivada de la inversa]] en $7$ es $\dfrac{1}{f'(2)}
+    = \dfrac{1}{5}$.
+  en: As $f(2) = 7$, the [[derivada-de-la-inversa|derivative of the inverse]] at $7$ is $\dfrac{1}{f'(2)}
+    = \dfrac{1}{5}$.

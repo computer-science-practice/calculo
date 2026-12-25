@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- derivadas-sucesivas
+enunciado:
+  es: Calcula la derivada segunda de $f(x) = \ln x$.
+  en: Find the second derivative of $f(x) = \ln x$.
+respuesta:
+  valor: -1/x^2
+etiqueta:
+  es: $f''(x) =$
+  en: $f''(x) =$
+variables:
+- x
+pistas:
+- es: Deriva dos veces.
+  en: Differentiate twice.
+explicacion:
+  es: $f'(x) = \dfrac{1}{x}$ y, al derivar otra vez, $f''(x) = -\dfrac{1}{x^2}$ ([[derivadas-sucesivas|derivadas
+    sucesivas]]).
+  en: $f'(x) = \dfrac{1}{x}$ and, differentiating again, $f''(x) = -\dfrac{1}{x^2}$ ([[derivadas-sucesivas|higher-order
+    derivatives]]).

@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- regla-de-la-cadena
+enunciado:
+  es: Deriva $f(x) = \cos(x^2)$.
+  en: Differentiate $f(x) = \cos(x^2)$.
+respuesta:
+  valor: -2x sen(x^2)
+etiqueta:
+  es: $f'(x) =$
+  en: $f'(x) =$
+variables:
+- x
+pistas:
+- es: Deriva la función de fuera y multiplica por la derivada de lo de dentro.
+  en: Differentiate the outer function and multiply by the derivative of the inside.
+explicacion:
+  es: Lo de dentro es $x^2$, con derivada $2x$. Por la [[regla-de-la-cadena|regla de la cadena]], $f'(x)
+    = -2x \operatorname{sen}(x^2)$.
+  en: The inside is $x^2$, with derivative $2x$. By the [[regla-de-la-cadena|chain rule]], $f'(x) = -2x
+    \operatorname{sen}(x^2)$.

@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- funcion-derivable
+enunciado:
+  es: ¿En qué valores de $x$ no es derivable $f(x) = |x^2 - 4x|$? Escríbelos todos.
+  en: At which values of $x$ is $f(x) = |x^2 - 4x|$ not differentiable? Write them all.
+respuesta:
+  soluciones:
+  - '0'
+  - '4'
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: ¿Dónde cambia de signo lo de dentro de las barras?
+  en: Where does the inside of the bars change sign?
+explicacion:
+  es: 'En $0$ y en $4$ lo de dentro cambia de signo con pendiente distinta de $0$ ($-4$ y $4$), y las
+    derivadas laterales salen opuestas: hay puntos angulosos ([[funcion-derivable|función derivable]]).'
+  en: 'At $0$ and at $4$ the inside changes sign with non-zero slope ($-4$ and $4$), and the one-sided
+    derivatives are opposite: there are corners ([[funcion-derivable|differentiable function]]).'

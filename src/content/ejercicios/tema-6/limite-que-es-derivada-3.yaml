@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- derivada
+enunciado:
+  es: Calcula $\displaystyle\lim_{x \to e} \dfrac{\ln x - 1}{x - e}$ reconociéndolo como una derivada.
+  en: Find $\displaystyle\lim_{x \to e} \dfrac{\ln x - 1}{x - e}$ by recognising it as a derivative.
+respuesta:
+  limite: 1/e
+pistas:
+- es: Compara con $\displaystyle\lim_{x \to a} \frac{g(x) - g(a)}{x - a}$.
+  en: Compare with $\displaystyle\lim_{x \to a} \frac{g(x) - g(a)}{x - a}$.
+explicacion:
+  es: Es la [[derivada|derivada]] de $g(x) = \ln x$ en $e$, que vale $\dfrac{1}{e}$.
+  en: It is the [[derivada|derivative]] of $g(x) = \ln x$ at $e$, which equals $\dfrac{1}{e}$.

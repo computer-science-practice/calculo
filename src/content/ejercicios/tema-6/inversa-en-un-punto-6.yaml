@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- derivada-de-la-inversa
+enunciado:
+  es: $f(x) = e^{2x} + 3x$ es inyectiva. Calcula $(f^{-1})'(1)$.
+  en: $f(x) = e^{2x} + 3x$ is injective. Find $(f^{-1})'(1)$.
+respuesta:
+  valor: 1/5
+pistas:
+- es: 'Busca primero el $a$ con $f(a) = 1$: es un número sencillo.'
+  en: 'First find the $a$ with $f(a) = 1$: it is a simple number.'
+explicacion:
+  es: $f(0) = 1$ y $f'(x) = 2e^{2x} + 3$, así que $f'(0) = 5$. La [[derivada-de-la-inversa|derivada de
+    la inversa]] en $1$ es $\dfrac{1}{5}$.
+  en: $f(0) = 1$ and $f'(x) = 2e^{2x} + 3$, so $f'(0) = 5$. The [[derivada-de-la-inversa|derivative of
+    the inverse]] at $1$ is $\dfrac{1}{5}$.

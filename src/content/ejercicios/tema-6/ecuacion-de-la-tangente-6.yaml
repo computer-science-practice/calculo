@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- recta-tangente
+enunciado:
+  es: Halla la recta tangente a $f(x) = \ln(2x - 1)$ en $x = 1$.
+  en: Find the tangent line to $f(x) = \ln(2x - 1)$ at $x = 1$.
+respuesta:
+  valor: 2x - 2
+etiqueta:
+  es: $y =$
+  en: $y =$
+variables:
+- x
+pistas:
+- es: Necesitas el punto y la pendiente.
+  en: You need the point and the slope.
+explicacion:
+  es: $f(1) = 0$ y $f'(1) = 2$. La [[recta-tangente|tangente]] es $y = 0 + 2(x - 1)$, es decir, $y = 2x
+    - 2$.
+  en: $f(1) = 0$ and $f'(1) = 2$. The [[recta-tangente|tangent]] is $y = 0 + 2(x - 1)$, that is, $y =
+    2x - 2$.

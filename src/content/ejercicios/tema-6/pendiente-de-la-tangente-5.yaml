@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- recta-tangente
+enunciado:
+  es: ¿Qué pendiente tiene la recta tangente a $y = e^x + 4x$ en $x = 0$?
+  en: What is the slope of the tangent line to $y = e^x + 4x$ at $x = 0$?
+respuesta:
+  valor: '5'
+pistas:
+- es: Es la derivada en ese punto.
+  en: It is the derivative at that point.
+explicacion:
+  es: 'La derivada es $e^x + 4$, y en $0$ vale $5$: esa es la pendiente de la [[recta-tangente|tangente]].'
+  en: 'The derivative is $e^x + 4$, and at $0$ it equals $5$: that is the slope of the [[recta-tangente|tangent]].'

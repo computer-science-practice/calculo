@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- derivadas-sucesivas
+enunciado:
+  es: Un móvil está en $s(t) = t^3 - 6t^2 + 9t$ metros a los $t$ segundos. ¿Qué aceleración tiene, en
+    m/s², cuando se para por primera vez?
+  en: A moving object is at $s(t) = t^3 - 6t^2 + 9t$ metres after $t$ seconds. What is its acceleration,
+    in m/s², when it first stops?
+respuesta:
+  valor: '-6'
+pistas:
+- es: Se para cuando la velocidad es $0$.
+  en: It stops when its velocity is $0$.
+- es: La aceleración es la derivada segunda.
+  en: Acceleration is the second derivative.
+explicacion:
+  es: $s'(t) = 3t^2 - 12t + 9$ se anula en $1$ y en $3$. La primera vez es $t = 1$, y $s''(1) = 6 \cdot
+    1 - 12 = -6$ m/s² ([[derivadas-sucesivas|derivadas sucesivas]]).
+  en: $s'(t) = 3t^2 - 12t + 9$ vanishes at $1$ and at $3$. The first time is $t = 1$, and $s''(1) = 6
+    \cdot 1 - 12 = -6$ m/s² ([[derivadas-sucesivas|higher-order derivatives]]).

@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- derivadas-sucesivas
+enunciado:
+  es: Calcula la derivada segunda de $f(x) = x \cos x$.
+  en: Find the second derivative of $f(x) = x \cos x$.
+respuesta:
+  valor: -2sen(x) - x cos(x)
+etiqueta:
+  es: $f''(x) =$
+  en: $f''(x) =$
+variables:
+- x
+pistas:
+- es: Simplifica la primera derivada antes de derivar otra vez.
+  en: Simplify the first derivative before differentiating again.
+explicacion:
+  es: $f'(x) = \cos x - x \operatorname{sen} x$ y, al derivar de nuevo, $f''(x) = -2 \operatorname{sen}
+    x - x \cos x$ ([[derivadas-sucesivas|derivadas sucesivas]]).
+  en: $f'(x) = \cos x - x \operatorname{sen} x$ and, differentiating again, $f''(x) = -2 \operatorname{sen}
+    x - x \cos x$ ([[derivadas-sucesivas|higher-order derivatives]]).

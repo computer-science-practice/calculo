@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- regla-de-la-cadena
+enunciado:
+  es: Deriva $f(x) = e^{-2x}$.
+  en: Differentiate $f(x) = e^{-2x}$.
+respuesta:
+  valor: -2e^(-2x)
+etiqueta:
+  es: $f'(x) =$
+  en: $f'(x) =$
+variables:
+- x
+pistas:
+- es: Deriva la función de fuera y multiplica por la derivada de lo de dentro.
+  en: Differentiate the outer function and multiply by the derivative of the inside.
+explicacion:
+  es: Lo de dentro es $-2x$, con derivada $-2$. Por la [[regla-de-la-cadena|regla de la cadena]], $f'(x)
+    = -2e^{-2x}$.
+  en: The inside is $-2x$, with derivative $-2$. By the [[regla-de-la-cadena|chain rule]], $f'(x) = -2e^{-2x}$.

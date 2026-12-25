@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- derivadas-sucesivas
+enunciado:
+  es: Calcula la derivada de orden $100$ de $f(x) = \cos x$.
+  en: Find the derivative of order $100$ of $f(x) = \cos x$.
+respuesta:
+  valor: cos(x)
+etiqueta:
+  es: $f^{(100)}(x) =$
+  en: $f^{(100)}(x) =$
+variables:
+- x
+pistas:
+- es: Calcula las primeras y busca el patrón.
+  en: Find the first few and look for the pattern.
+explicacion:
+  es: 'Las primeras son $-\operatorname{sen} x$, $-\cos x$, $\operatorname{sen} x$, $\cos x$. Se repiten
+    cada cuatro, y $100$ es múltiplo de $4$: vuelve a salir el coseno ([[derivadas-sucesivas|derivadas
+    sucesivas]]).'
+  en: 'The first ones are $-\operatorname{sen} x$, $-\cos x$, $\operatorname{sen} x$, $\cos x$. They repeat
+    every four, and $100$ is a multiple of $4$: the cosine appears again ([[derivadas-sucesivas|higher-order
+    derivatives]]).'

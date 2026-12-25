@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- funcion-derivable
+enunciado:
+  es: $f$ no es continua en $4$. ¿Puede ser derivable en $4$?
+  en: $f$ is not continuous at $4$. Can it be differentiable at $4$?
+opciones:
+- texto:
+    es: Solo si es evitable
+    en: Only if it is removable
+  porque:
+    es: También ahí falla el cociente.
+    en: The quotient fails there too.
+- texto:
+    es: Sí, siempre
+    en: Yes, always
+  porque:
+    es: Sin continuidad no hay derivada.
+    en: Without continuity there is no derivative.
+- texto:
+    es: Solo si hay un salto
+    en: Only if there is a jump
+  porque:
+    es: En un salto el cociente se hace infinito.
+    en: At a jump the quotient becomes infinite.
+- texto:
+    es: No, nunca
+    en: No, never
+  correcta: true
+  porque:
+    es: Ser derivable obliga a ser continua.
+    en: Being differentiable forces continuity.
+pistas:
+- es: Recuerda qué se demuestra al escribir $f(x) - f(a)$ como un producto.
+  en: Recall what writing $f(x) - f(a)$ as a product proves.
+explicacion:
+  es: Si fuera derivable, sería continua ([[funcion-derivable|función derivable]]). Como no es continua,
+    no es derivable.
+  en: If it were differentiable, it would be continuous ([[funcion-derivable|differentiable function]]).
+    As it is not continuous, it is not differentiable.

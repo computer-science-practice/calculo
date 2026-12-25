@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- regla-de-la-cadena
+enunciado:
+  es: Deriva $f(x) = \operatorname{arcsen}\left(\dfrac{x}{2}\right)$.
+  en: Differentiate $f(x) = \operatorname{arcsen}\left(\dfrac{x}{2}\right)$.
+respuesta:
+  valor: 1/raiz(4 - x^2)
+etiqueta:
+  es: $f'(x) =$
+  en: $f'(x) =$
+variables:
+- x
+pistas:
+- es: ¿Cuál es la función de fuera y cuál la de dentro?
+  en: Which is the outer function and which the inner one?
+explicacion:
+  es: Por la [[regla-de-la-cadena|regla de la cadena]], $f'(x) = \dfrac{1}{\sqrt{1 - \frac{x^2}{4}}} \cdot
+    \dfrac{1}{2} = \dfrac{1}{\sqrt{4 - x^2}}$.
+  en: By the [[regla-de-la-cadena|chain rule]], $f'(x) = \dfrac{1}{\sqrt{1 - \frac{x^2}{4}}} \cdot \dfrac{1}{2}
+    = \dfrac{1}{\sqrt{4 - x^2}}$.

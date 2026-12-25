@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- tabla-de-derivadas
+enunciado:
+  es: Deriva $f(x) = 3e^x - 2 \operatorname{sen} x$.
+  en: Differentiate $f(x) = 3e^x - 2 \operatorname{sen} x$.
+respuesta:
+  valor: 3e^x - 2cos(x)
+etiqueta:
+  es: $f'(x) =$
+  en: $f'(x) =$
+variables:
+- x
+pistas:
+- es: Deriva cada sumando por separado, con la tabla.
+  en: Differentiate each term separately, using the table.
+explicacion:
+  es: Con la [[tabla-de-derivadas|tabla]], la derivada de $e^x$ es ella misma y la del seno, el coseno.
+    Queda $f'(x) = 3e^x - 2 \cos x$.
+  en: Using the [[tabla-de-derivadas|table]], the derivative of $e^x$ is itself and that of the sine,
+    the cosine. This gives $f'(x) = 3e^x - 2 \cos x$.

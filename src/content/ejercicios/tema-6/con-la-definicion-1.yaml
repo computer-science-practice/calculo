@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- derivada
+enunciado:
+  es: Calcula con la definición $f'(2)$, para $f(x) = x^2 - 5x$.
+  en: Use the definition to find $f'(2)$, for $f(x) = x^2 - 5x$.
+respuesta:
+  valor: '-1'
+pistas:
+- es: Escribe el cociente de incrementos y simplifica la $h$.
+  en: Write the difference quotient and cancel $h$.
+explicacion:
+  es: El cociente es $\displaystyle \frac{(2 + h)^2 - 5(2 + h) + 6}{h} = \frac{h^2 - h}{h} = h - 1$. Cuando
+    $h \to 0$ queda $-1$ ([[derivada|derivada]]).
+  en: The quotient is $\displaystyle \frac{(2 + h)^2 - 5(2 + h) + 6}{h} = \frac{h^2 - h}{h} = h - 1$.
+    When $h \to 0$ this gives $-1$ ([[derivada|derivative]]).

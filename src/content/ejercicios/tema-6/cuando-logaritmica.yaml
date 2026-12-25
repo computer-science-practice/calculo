@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- derivacion-logaritmica
+enunciado:
+  es: ¿Para derivar cuál de estas funciones hace falta la derivación logarítmica?
+  en: Which of these functions needs logarithmic differentiation?
+opciones:
+- texto:
+    es: La función $(x + 1)^x$
+    en: The function $(x + 1)^x$
+  correcta: true
+  porque:
+    es: La $x$ está en la base y en el exponente.
+    en: $x$ is in both the base and the exponent.
+- texto:
+    es: La función $x \ln x$
+    en: The function $x \ln x$
+  porque:
+    es: Es un producto.
+    en: It is a product.
+- texto:
+    es: La función $(x + 1)^5$
+    en: The function $(x + 1)^5$
+  porque:
+    es: 'Es una potencia: basta la cadena.'
+    en: 'It is a power: the chain rule is enough.'
+- texto:
+    es: La función $5^{x + 1}$
+    en: The function $5^{x + 1}$
+  porque:
+    es: Es una exponencial de base fija.
+    en: It is an exponential with a fixed base.
+pistas:
+- es: ¿En cuál hay $x$ en la base y en el exponente?
+  en: Which one has $x$ in both the base and the exponent?
+explicacion:
+  es: Ni la regla de $x^r$ ni la de $b^x$ sirven cuando las dos partes cambian ([[derivacion-logaritmica|derivación
+    logarítmica]]).
+  en: Neither the rule for $x^r$ nor that for $b^x$ works when both parts change ([[derivacion-logaritmica|logarithmic
+    differentiation]]).

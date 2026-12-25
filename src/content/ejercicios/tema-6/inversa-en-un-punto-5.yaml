@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- derivada-de-la-inversa
+enunciado:
+  es: $f(x) = x^3 + x - 10$ es inyectiva. Calcula $(f^{-1})'(0)$.
+  en: $f(x) = x^3 + x - 10$ is injective. Find $(f^{-1})'(0)$.
+respuesta:
+  valor: 1/13
+pistas:
+- es: 'Busca primero el $a$ con $f(a) = 0$: es un número sencillo.'
+  en: 'First find the $a$ with $f(a) = 0$: it is a simple number.'
+explicacion:
+  es: $f(2) = 0$ y $f'(x) = 3x^2 + 1$, así que $f'(2) = 13$. La [[derivada-de-la-inversa|derivada de la
+    inversa]] en $0$ es $\dfrac{1}{13}$.
+  en: $f(2) = 0$ and $f'(x) = 3x^2 + 1$, so $f'(2) = 13$. The [[derivada-de-la-inversa|derivative of the
+    inverse]] at $0$ is $\dfrac{1}{13}$.

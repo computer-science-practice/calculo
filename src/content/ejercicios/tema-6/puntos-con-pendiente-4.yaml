@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- recta-tangente
+enunciado:
+  es: ¿En qué valores de $x$ tiene pendiente $\dfrac{1}{5}$ la tangente a $f(x) = \ln x$? Escríbelos todos.
+  en: At which values of $x$ does the tangent to $f(x) = \ln x$ have slope $\dfrac{1}{5}$? Write them
+    all.
+respuesta:
+  soluciones:
+  - '5'
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: Iguala la derivada a la pendiente.
+  en: Set the derivative equal to the slope.
+explicacion:
+  es: $f'(x) = \dfrac{1}{x}$. Al igualarla a $\dfrac{1}{5}$ sale $x = 5$ ([[recta-tangente|recta tangente]]).
+  en: $f'(x) = \dfrac{1}{x}$. Setting it equal to $\dfrac{1}{5}$ gives $x = 5$ ([[recta-tangente|tangent
+    line]]).

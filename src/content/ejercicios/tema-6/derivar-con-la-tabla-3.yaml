@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- tabla-de-derivadas
+enunciado:
+  es: Deriva $f(x) = \dfrac{1}{x^3}$.
+  en: Differentiate $f(x) = \dfrac{1}{x^3}$.
+respuesta:
+  valor: -3/x^4
+etiqueta:
+  es: $f'(x) =$
+  en: $f'(x) =$
+variables:
+- x
+pistas:
+- es: Deriva cada sumando por separado, con la tabla.
+  en: Differentiate each term separately, using the table.
+explicacion:
+  es: Con la [[tabla-de-derivadas|tabla]], se escribe como $x^{-3}$, con derivada $-3x^{-4}$. Queda $f'(x)
+    = -\dfrac{3}{x^4}$.
+  en: Using the [[tabla-de-derivadas|table]], write it as $x^{-3}$, with derivative $-3x^{-4}$. This gives
+    $f'(x) = -\dfrac{3}{x^4}$.

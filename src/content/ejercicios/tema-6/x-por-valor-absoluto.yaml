@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- funcion-derivable
+enunciado:
+  es: ¿Es derivable $f(x) = x|x|$ en $0$?
+  en: Is $f(x) = x|x|$ differentiable at $0$?
+opciones:
+- texto:
+    es: No, porque no es continua
+    en: No, because it is not continuous
+  porque:
+    es: Es producto de continuas.
+    en: It is a product of continuous functions.
+- texto:
+    es: No, porque $|x|$ no lo es
+    en: No, because $|x|$ is not
+  porque:
+    es: El factor $x$ lo arregla.
+    en: The factor $x$ fixes it.
+- texto:
+    es: Sí, y $f'(0) = 1$
+    en: Yes, and $f'(0) = 1$
+  porque:
+    es: El cociente tiende a $0$.
+    en: The quotient tends to $0$.
+- texto:
+    es: Sí, y $f'(0) = 0$
+    en: Yes, and $f'(0) = 0$
+  correcta: true
+  porque:
+    es: El cociente es $|h|$, que tiende a $0$.
+    en: The quotient is $|h|$, which tends to $0$.
+pistas:
+- es: Usa la definición o escribe la función a trozos.
+  en: Use the definition or write the function piecewise.
+explicacion:
+  es: $\dfrac{h|h|}{h} = |h| \to 0$. A trozos es $-x^2$ y $x^2$, con derivadas laterales iguales a $0$
+    en $0$ ([[funcion-derivable|función derivable]]).
+  en: $\dfrac{h|h|}{h} = |h| \to 0$. Piecewise it is $-x^2$ and $x^2$, with one-sided derivatives equal
+    to $0$ at $0$ ([[funcion-derivable|differentiable function]]).

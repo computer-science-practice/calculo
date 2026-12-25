@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- reglas-de-derivacion
+enunciado:
+  es: Deriva $f(x) = xe^x$.
+  en: Differentiate $f(x) = xe^x$.
+respuesta:
+  valor: (1 + x)e^x
+etiqueta:
+  es: $f'(x) =$
+  en: $f'(x) =$
+variables:
+- x
+pistas:
+- es: 'Es un producto: deriva cada factor dejando igual el otro.'
+  en: 'It is a product: differentiate each factor leaving the other as it is.'
+explicacion:
+  es: Por la [[reglas-de-derivacion|regla del producto]], $f'(x) = 1 \cdot e^x + x \cdot e^x$.
+  en: By the [[reglas-de-derivacion|product rule]], $f'(x) = 1 \cdot e^x + x \cdot e^x$.

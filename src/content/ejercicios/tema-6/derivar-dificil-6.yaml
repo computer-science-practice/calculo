@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- reglas-de-derivacion
+- regla-de-la-cadena
+enunciado:
+  es: Deriva $f(x) = x \operatorname{arcsen} x + \sqrt{1 - x^2}$.
+  en: Differentiate $f(x) = x \operatorname{arcsen} x + \sqrt{1 - x^2}$.
+respuesta:
+  valor: arcsen(x)
+etiqueta:
+  es: $f'(x) =$
+  en: $f'(x) =$
+variables:
+- x
+pistas:
+- es: Es un producto de dos funciones.
+  en: It is a product of two functions.
+explicacion:
+  es: Por la [[reglas-de-derivacion|regla del producto]] y la [[regla-de-la-cadena|cadena]], $f'(x) =
+    \operatorname{arcsen} x + \dfrac{x}{\sqrt{1 - x^2}} - \dfrac{x}{\sqrt{1 - x^2}} = \operatorname{arcsen}
+    x$.
+  en: By the [[reglas-de-derivacion|product rule]] and the [[regla-de-la-cadena|chain rule]], $f'(x) =
+    \operatorname{arcsen} x + \dfrac{x}{\sqrt{1 - x^2}} - \dfrac{x}{\sqrt{1 - x^2}} = \operatorname{arcsen}
+    x$.

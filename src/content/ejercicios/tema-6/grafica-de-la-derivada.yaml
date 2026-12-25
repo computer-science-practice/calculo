@@ -1,0 +1,40 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- derivada
+enunciado:
+  es: La figura es la gráfica de $f'$, no la de $f$. ¿En qué valores de $x$ es horizontal la tangente
+    a $f$? Escríbelos todos.
+  en: The figure is the graph of $f'$, not that of $f$. At which values of $x$ is the tangent to $f$ horizontal?
+    Write them all.
+figura:
+  grafica:
+    descripcion:
+      es: Parábola abierta hacia arriba que corta al eje horizontal en −1 y en 3, con el vértice en (1,
+        −2).
+      en: Parabola opening upwards that crosses the horizontal axis at −1 and at 3, with its vertex at
+        (1, −2).
+    x:
+    - -4
+    - 6
+    y:
+    - -4
+    - 7
+    curvas:
+    - f: (x + 1)(x - 3)/2
+      etiqueta: $f'$
+respuesta:
+  soluciones:
+  - '-1'
+  - '3'
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: ¿Qué pendiente tiene una tangente horizontal?
+  en: What slope does a horizontal tangent have?
+explicacion:
+  es: 'Horizontal quiere decir pendiente $0$, es decir, $f''(x) = 0$: donde la gráfica de $f''$ corta
+    al eje X. En $1$, $f''$ tiene su valor más bajo, pero no es $0$ ([[derivada|derivada]]).'
+  en: 'Horizontal means slope $0$, that is, $f''(x) = 0$: where the graph of $f''$ crosses the X axis.
+    At $1$, $f''$ has its lowest value, but it is not $0$ ([[derivada|derivative]]).'

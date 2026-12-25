@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- derivada
+enunciado:
+  es: ¿Qué límite es $f'(5)$ si $f(x) = \sqrt{x}$?
+  en: Which limit is $f'(5)$ if $f(x) = \sqrt{x}$?
+opciones:
+- texto:
+    es: El límite $\displaystyle\lim_{h \to 5} \frac{\sqrt{5 + h} - \sqrt{5}}{h}$
+    en: The limit $\displaystyle\lim_{h \to 5} \frac{\sqrt{5 + h} - \sqrt{5}}{h}$
+  porque:
+    es: El incremento tiene que tender a $0$.
+    en: The increment must tend to $0$.
+- texto:
+    es: El límite $\displaystyle\lim_{h \to 0} \frac{\sqrt{5 + h}}{h}$
+    en: The limit $\displaystyle\lim_{h \to 0} \frac{\sqrt{5 + h}}{h}$
+  porque:
+    es: Falta restar $f(5)$.
+    en: $f(5)$ must be subtracted.
+- texto:
+    es: El límite $\displaystyle\lim_{h \to 0} \frac{\sqrt{5 + h} - \sqrt{5}}{h}$
+    en: The limit $\displaystyle\lim_{h \to 0} \frac{\sqrt{5 + h} - \sqrt{5}}{h}$
+  correcta: true
+  porque:
+    es: Es la definición, con $a = 5$.
+    en: It is the definition, with $a = 5$.
+- texto:
+    es: El límite $\displaystyle\lim_{h \to 0} \frac{\sqrt{h} - \sqrt{5}}{h}$
+    en: The limit $\displaystyle\lim_{h \to 0} \frac{\sqrt{h} - \sqrt{5}}{h}$
+  porque:
+    es: La función se evalúa en $5 + h$.
+    en: The function is evaluated at $5 + h$.
+pistas:
+- es: Escribe la definición con $a = 5$.
+  en: Write the definition with $a = 5$.
+explicacion:
+  es: '$f''(a) = \displaystyle\lim_{h \to 0} \frac{f(a + h) - f(a)}{h}$: arriba, lo que cambia $f$ y abajo,
+    lo que cambia $x$ ([[derivada|derivada]]).'
+  en: '$f''(a) = \displaystyle\lim_{h \to 0} \frac{f(a + h) - f(a)}{h}$: the change in $f$ on top and
+    the change in $x$ below ([[derivada|derivative]]).'

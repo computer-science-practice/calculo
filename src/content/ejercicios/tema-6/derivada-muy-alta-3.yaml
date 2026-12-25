@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- derivadas-sucesivas
+enunciado:
+  es: Calcula la derivada de orden $51$ de $f(x) = e^{-x}$.
+  en: Find the derivative of order $51$ of $f(x) = e^{-x}$.
+respuesta:
+  valor: -e^(-x)
+etiqueta:
+  es: $f^{(51)}(x) =$
+  en: $f^{(51)}(x) =$
+variables:
+- x
+pistas:
+- es: Calcula las primeras y busca el patrón.
+  en: Find the first few and look for the pattern.
+explicacion:
+  es: Las primeras son $-e^{-x}$, $e^{-x}$, $-e^{-x}$, $e^{-x}$. Solo cambia el signo, y $51$ es impar
+    ([[derivadas-sucesivas|derivadas sucesivas]]).
+  en: The first ones are $-e^{-x}$, $e^{-x}$, $-e^{-x}$, $e^{-x}$. Only the sign changes, and $51$ is
+    odd ([[derivadas-sucesivas|higher-order derivatives]]).

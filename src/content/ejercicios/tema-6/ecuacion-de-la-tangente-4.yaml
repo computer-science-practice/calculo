@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- recta-tangente
+enunciado:
+  es: Halla la recta tangente a $f(x) = xe^x$ en $x = 0$.
+  en: Find the tangent line to $f(x) = xe^x$ at $x = 0$.
+respuesta:
+  valor: x
+etiqueta:
+  es: $y =$
+  en: $y =$
+variables:
+- x
+pistas:
+- es: Necesitas el punto y la pendiente.
+  en: You need the point and the slope.
+explicacion:
+  es: $f(0) = 0$ y $f'(0) = 1$. La [[recta-tangente|tangente]] es $y = 0 + 1(x )$, es decir, $y = x$.
+  en: $f(0) = 0$ and $f'(0) = 1$. The [[recta-tangente|tangent]] is $y = 0 + 1(x )$, that is, $y = x$.

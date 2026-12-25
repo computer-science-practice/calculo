@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- recta-tangente
+enunciado:
+  es: Halla la recta tangente a $f(x) = \sqrt{x + 3}$ en $x = 1$.
+  en: Find the tangent line to $f(x) = \sqrt{x + 3}$ at $x = 1$.
+respuesta:
+  valor: x/4 + 7/4
+etiqueta:
+  es: $y =$
+  en: $y =$
+variables:
+- x
+pistas:
+- es: Necesitas el punto y la pendiente.
+  en: You need the point and the slope.
+explicacion:
+  es: $f(1) = 2$ y $f'(1) = \dfrac{1}{4}$. La [[recta-tangente|tangente]] es $y = 2 + \dfrac{1}{4}(x -
+    1)$, es decir, $y = \dfrac{x}{4} + \dfrac{7}{4}$.
+  en: $f(1) = 2$ and $f'(1) = \dfrac{1}{4}$. The [[recta-tangente|tangent]] is $y = 2 + \dfrac{1}{4}(x
+    - 1)$, that is, $y = \dfrac{x}{4} + \dfrac{7}{4}$.

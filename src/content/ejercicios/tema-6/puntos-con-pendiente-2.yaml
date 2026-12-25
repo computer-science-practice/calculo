@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- recta-tangente
+enunciado:
+  es: ¿En qué valores de $x$ tiene pendiente $0$ la tangente a $f(x) = x + \dfrac{4}{x}$? Escríbelos todos.
+  en: At which values of $x$ does the tangent to $f(x) = x + \dfrac{4}{x}$ have slope $0$? Write them
+    all.
+respuesta:
+  soluciones:
+  - '2'
+  - '-2'
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: Iguala la derivada a la pendiente.
+  en: Set the derivative equal to the slope.
+explicacion:
+  es: $f'(x) = 1 - \dfrac{4}{x^2}$. Al igualarla a $0$ sale $x = 2$ y $x = -2$ ([[recta-tangente|recta
+    tangente]]).
+  en: $f'(x) = 1 - \dfrac{4}{x^2}$. Setting it equal to $0$ gives $x = 2$ and $x = -2$ ([[recta-tangente|tangent
+    line]]).

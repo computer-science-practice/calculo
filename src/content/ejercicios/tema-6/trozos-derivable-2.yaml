@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- funcion-derivable
+enunciado:
+  es: Halla $a$ y $b$ para que sea derivable en $1$ la función $f(x) = \begin{cases} ax^2 & \text{si }
+    x \leq 1 \\ x + b & \text{si } x > 1 \end{cases}$
+  en: Find $a$ and $b$ that make the function $f(x) = \begin{cases} ax^2 & \text{if } x \leq 1 \\ x +
+    b & \text{if } x > 1 \end{cases}$ differentiable at $1$.
+respuesta:
+  punto:
+  - 1/2
+  - -1/2
+etiqueta:
+  es: $(a, b) =$
+  en: $(a, b) =$
+pistas:
+- es: 'Hacen falta dos ecuaciones: continuidad y derivadas iguales.'
+  en: 'Two equations are needed: continuity and equal derivatives.'
+explicacion:
+  es: 'Continuidad: $a = b + 1$. Derivadas laterales iguales: $2a = 1$. Sale $a = \dfrac{1}{2}$ y $b =
+    -\dfrac{1}{2}$ ([[funcion-derivable|función derivable]]).'
+  en: 'Continuity: $a = b + 1$. Equal one-sided derivatives: $2a = 1$. This gives $a = \dfrac{1}{2}$ and
+    $b = -\dfrac{1}{2}$ ([[funcion-derivable|differentiable function]]).'

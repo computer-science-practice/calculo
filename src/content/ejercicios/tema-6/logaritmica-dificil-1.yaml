@@ -1,0 +1,26 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- derivacion-logaritmica
+enunciado:
+  es: Deriva $f(x) = x^{\operatorname{sen} x}$ donde la base es positiva.
+  en: Differentiate $f(x) = x^{\operatorname{sen} x}$ where the base is positive.
+respuesta:
+  valor: x^(sen(x))(cos(x)ln(x) + sen(x)/x)
+etiqueta:
+  es: $f'(x) =$
+  en: $f'(x) =$
+variables:
+- x
+pistas:
+- es: La variable está en la base y en el exponente.
+  en: The variable is in both the base and the exponent.
+- es: Deriva $\ln f(x) = \operatorname{sen} x \ln x$ como un producto.
+  en: Differentiate $\ln f(x) = \operatorname{sen} x \ln x$ as a product.
+explicacion:
+  es: $\ln f(x) = \operatorname{sen} x \ln x$. Al derivar los dos lados y despejar, $f'(x) = x^{\operatorname{sen}
+    x}\left(\cos x \ln x + \dfrac{\operatorname{sen} x}{x}\right)$ ([[derivacion-logaritmica|derivación
+    logarítmica]]).
+  en: $\ln f(x) = \operatorname{sen} x \ln x$. Differentiating both sides and solving, $f'(x) = x^{\operatorname{sen}
+    x}\left(\cos x \ln x + \dfrac{\operatorname{sen} x}{x}\right)$ ([[derivacion-logaritmica|logarithmic
+    differentiation]]).

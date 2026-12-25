@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- derivada-de-la-inversa
+enunciado:
+  es: $f(x) = x^5 + x + 1$ es inyectiva. Calcula $(f^{-1})'(3)$.
+  en: $f(x) = x^5 + x + 1$ is injective. Find $(f^{-1})'(3)$.
+respuesta:
+  valor: 1/6
+pistas:
+- es: 'Busca primero el $a$ con $f(a) = 3$: es un número sencillo.'
+  en: 'First find the $a$ with $f(a) = 3$: it is a simple number.'
+explicacion:
+  es: $f(1) = 3$ y $f'(x) = 5x^4 + 1$, así que $f'(1) = 6$. La [[derivada-de-la-inversa|derivada de la
+    inversa]] en $3$ es $\dfrac{1}{6}$.
+  en: $f(1) = 3$ and $f'(x) = 5x^4 + 1$, so $f'(1) = 6$. The [[derivada-de-la-inversa|derivative of the
+    inverse]] at $3$ is $\dfrac{1}{6}$.

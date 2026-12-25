@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- regla-de-la-cadena
+enunciado:
+  es: Deriva $f(x) = \sqrt{6x + 5}$.
+  en: Differentiate $f(x) = \sqrt{6x + 5}$.
+respuesta:
+  valor: 3/raiz(6x + 5)
+etiqueta:
+  es: $f'(x) =$
+  en: $f'(x) =$
+variables:
+- x
+pistas:
+- es: Deriva la función de fuera y multiplica por la derivada de lo de dentro.
+  en: Differentiate the outer function and multiply by the derivative of the inside.
+explicacion:
+  es: Lo de dentro es $6x + 5$, con derivada $6$. Por la [[regla-de-la-cadena|regla de la cadena]], $f'(x)
+    = \dfrac{3}{\sqrt{6x + 5}}$.
+  en: The inside is $6x + 5$, with derivative $6$. By the [[regla-de-la-cadena|chain rule]], $f'(x) =
+    \dfrac{3}{\sqrt{6x + 5}}$.

@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- derivadas-sucesivas
+enunciado:
+  es: Calcula la derivada segunda de $f(x) = x^2 \ln x$.
+  en: Find the second derivative of $f(x) = x^2 \ln x$.
+respuesta:
+  valor: 2ln(x) + 3
+etiqueta:
+  es: $f''(x) =$
+  en: $f''(x) =$
+variables:
+- x
+pistas:
+- es: Simplifica la primera derivada antes de derivar otra vez.
+  en: Simplify the first derivative before differentiating again.
+explicacion:
+  es: $f'(x) = 2x \ln x + x$ y, al derivar de nuevo, $f''(x) = 2 \ln x + 3$ ([[derivadas-sucesivas|derivadas
+    sucesivas]]).
+  en: $f'(x) = 2x \ln x + x$ and, differentiating again, $f''(x) = 2 \ln x + 3$ ([[derivadas-sucesivas|higher-order
+    derivatives]]).

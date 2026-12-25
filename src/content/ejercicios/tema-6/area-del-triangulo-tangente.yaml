@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- recta-tangente
+enunciado:
+  es: La tangente a $y = \dfrac{1}{x}$ en el punto de abscisa $a > 0$ forma un triángulo con los ejes.
+    ¿Cuánto vale su área?
+  en: The tangent to $y = \dfrac{1}{x}$ at the point with $x$-coordinate $a > 0$ forms a triangle with
+    the axes. What is its area?
+respuesta:
+  valor: '2'
+pistas:
+- es: Halla los cortes de la tangente con los ejes.
+  en: Find where the tangent crosses the axes.
+explicacion:
+  es: La tangente es $y = \dfrac{1}{a} - \dfrac{x - a}{a^2}$. Corta al eje Y en $\dfrac{2}{a}$ y al eje
+    X en $2a$, así que el área es $\dfrac{1}{2} \cdot 2a \cdot \dfrac{2}{a} = 2$, sea cual sea $a$ ([[recta-tangente|recta
+    tangente]]).
+  en: The tangent is $y = \dfrac{1}{a} - \dfrac{x - a}{a^2}$. It crosses the Y axis at $\dfrac{2}{a}$
+    and the X axis at $2a$, so the area is $\dfrac{1}{2} \cdot 2a \cdot \dfrac{2}{a} = 2$, whatever $a$
+    is ([[recta-tangente|tangent line]]).

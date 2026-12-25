@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- regla-de-la-cadena
+enunciado:
+  es: Deriva $f(x) = \sqrt{x^2 + 4x}$.
+  en: Differentiate $f(x) = \sqrt{x^2 + 4x}$.
+respuesta:
+  valor: (x + 2)/raiz(x^2 + 4x)
+etiqueta:
+  es: $f'(x) =$
+  en: $f'(x) =$
+variables:
+- x
+pistas:
+- es: ¿Cuál es la función de fuera y cuál la de dentro?
+  en: Which is the outer function and which the inner one?
+explicacion:
+  es: Por la [[regla-de-la-cadena|regla de la cadena]], $f'(x) = \dfrac{2x + 4}{2\sqrt{x^2 + 4x}} = \dfrac{x
+    + 2}{\sqrt{x^2 + 4x}}$.
+  en: By the [[regla-de-la-cadena|chain rule]], $f'(x) = \dfrac{2x + 4}{2\sqrt{x^2 + 4x}} = \dfrac{x +
+    2}{\sqrt{x^2 + 4x}}$.

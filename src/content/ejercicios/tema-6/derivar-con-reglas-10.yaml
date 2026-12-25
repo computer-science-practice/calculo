@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- regla-de-la-cadena
+enunciado:
+  es: Deriva $f(x) = (\operatorname{sen} x)^3$.
+  en: Differentiate $f(x) = (\operatorname{sen} x)^3$.
+respuesta:
+  valor: 3(sen(x))^2 cos(x)
+etiqueta:
+  es: $f'(x) =$
+  en: $f'(x) =$
+variables:
+- x
+pistas:
+- es: ¿Cuál es la función de fuera y cuál la de dentro?
+  en: Which is the outer function and which the inner one?
+explicacion:
+  es: Por la [[regla-de-la-cadena|regla de la cadena]], $f'(x) = 3\operatorname{sen}^2 x \cdot \cos x
+    = 3(\operatorname{sen} x)^2 \cos x$.
+  en: By the [[regla-de-la-cadena|chain rule]], $f'(x) = 3\operatorname{sen}^2 x \cdot \cos x = 3(\operatorname{sen}
+    x)^2 \cos x$.

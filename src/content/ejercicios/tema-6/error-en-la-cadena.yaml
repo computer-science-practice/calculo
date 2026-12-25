@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- regla-de-la-cadena
+enunciado:
+  es: ¿Dónde está el error? "La derivada de $\operatorname{sen}^2(5x)$ es $2\operatorname{sen}(5x) \cdot
+    \cos(5x)$".
+  en: Where is the mistake? "The derivative of $\operatorname{sen}^2(5x)$ is $2\operatorname{sen}(5x)
+    \cdot \cos(5x)$".
+opciones:
+- texto:
+    es: En que sobra el factor $2$ que hay delante
+    en: In that the factor $2$ in front is superfluous
+  porque:
+    es: Sale de derivar el cuadrado.
+    en: It comes from differentiating the square.
+- texto:
+    es: En que falta el factor $5$ de la capa interior
+    en: In that the factor $5$ of the innermost layer is missing
+  correcta: true
+  porque:
+    es: 'Hay tres capas: cuadrado, seno y $5x$.'
+    en: 'There are three layers: square, sine and $5x$.'
+- texto:
+    es: En que el seno tendría que quedar al cuadrado
+    en: In that the sine should remain squared
+  porque:
+    es: Al derivar el cuadrado, el exponente baja a $1$.
+    en: When differentiating the square, the exponent drops to $1$.
+- texto:
+    es: En que el coseno tendría que llevar un signo menos
+    en: In that the cosine should carry a minus sign
+  porque:
+    es: La derivada del seno es el coseno, con signo más.
+    en: The derivative of the sine is the cosine, with a plus sign.
+pistas:
+- es: Cuenta las capas de la composición.
+  en: Count the layers of the composition.
+explicacion:
+  es: Con la [[regla-de-la-cadena|cadena]] sale $2\operatorname{sen}(5x) \cdot \cos(5x) \cdot 5 = 10\operatorname{sen}(5x)\cos(5x)$.
+  en: With the [[regla-de-la-cadena|chain rule]] we get $2\operatorname{sen}(5x) \cdot \cos(5x) \cdot
+    5 = 10\operatorname{sen}(5x)\cos(5x)$.

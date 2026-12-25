@@ -1,0 +1,16 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- recta-tangente
+enunciado:
+  es: ¿Qué pendiente tiene la recta tangente a $y = 2 \ln x + x$ en $x = 4$?
+  en: What is the slope of the tangent line to $y = 2 \ln x + x$ at $x = 4$?
+respuesta:
+  valor: 3/2
+pistas:
+- es: Es la derivada en ese punto.
+  en: It is the derivative at that point.
+explicacion:
+  es: 'La derivada es $\dfrac{2}{x} + 1$, y en $4$ vale $\dfrac{3}{2}$: esa es la pendiente de la [[recta-tangente|tangente]].'
+  en: 'The derivative is $\dfrac{2}{x} + 1$, and at $4$ it equals $\dfrac{3}{2}$: that is the slope of
+    the [[recta-tangente|tangent]].'

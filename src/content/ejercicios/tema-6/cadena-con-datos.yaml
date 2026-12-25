@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- regla-de-la-cadena
+enunciado:
+  es: Se sabe que $g(1) = 4$, $g'(1) = -2$, $f(4) = 9$ y $f'(4) = 3$. Si $h(x) = f(g(x))$, ¿cuánto vale
+    $h'(1)$?
+  en: We know that $g(1) = 4$, $g'(1) = -2$, $f(4) = 9$ and $f'(4) = 3$. If $h(x) = f(g(x))$, what is
+    $h'(1)$?
+respuesta:
+  valor: '-6'
+etiqueta:
+  es: $h'(1) =$
+  en: $h'(1) =$
+pistas:
+- es: $f'$ se evalúa en $g(1)$, no en $1$.
+  en: $f'$ is evaluated at $g(1)$, not at $1$.
+explicacion:
+  es: $h'(1) = f'(g(1)) \cdot g'(1) = f'(4) \cdot (-2) = 3 \cdot (-2) = -6$ ([[regla-de-la-cadena|regla
+    de la cadena]]).
+  en: $h'(1) = f'(g(1)) \cdot g'(1) = f'(4) \cdot (-2) = 3 \cdot (-2) = -6$ ([[regla-de-la-cadena|chain
+    rule]]).

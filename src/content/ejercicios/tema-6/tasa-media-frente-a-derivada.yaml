@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- tasa-de-variacion-media
+enunciado:
+  es: Para $f(x) = x^2$, ¿en qué punto coincide la derivada con la tasa de variación media entre $1$ y
+    $5$?
+  en: For $f(x) = x^2$, at which point does the derivative equal the average rate of change between $1$
+    and $5$?
+respuesta:
+  valor: '3'
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: Calcula primero la tasa media.
+  en: First find the average rate.
+explicacion:
+  es: La [[tasa-de-variacion-media|tasa media]] es $\dfrac{25 - 1}{4} = 6$, y $2x = 6$ da $x = 3$, el
+    punto medio.
+  en: The [[tasa-de-variacion-media|average rate]] is $\dfrac{25 - 1}{4} = 6$, and $2x = 6$ gives $x =
+    3$, the midpoint.

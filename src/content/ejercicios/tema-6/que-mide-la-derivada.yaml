@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- derivada
+enunciado:
+  es: $f(t)$ es la temperatura de un horno, en grados, a los $t$ minutos, y $f'(10) = 3$. ¿Qué significa?
+  en: $f(t)$ is the temperature of an oven, in degrees, after $t$ minutes, and $f'(10) = 3$. What does
+    it mean?
+opciones:
+- texto:
+    es: A los 10 minutos la temperatura del horno es de 3 grados
+    en: At 10 minutes the temperature of the oven is 3 degrees
+  porque:
+    es: Eso sería $f(10) = 3$.
+    en: That would be $f(10) = 3$.
+- texto:
+    es: A los 10 minutos sube a un ritmo de 3 grados por minuto
+    en: At 10 minutes it is rising at 3 degrees per minute
+  correcta: true
+  porque:
+    es: La derivada es un ritmo en un instante.
+    en: The derivative is a rate at an instant.
+- texto:
+    es: En los 10 primeros minutos ha subido 3 grados en total
+    en: In the first 10 minutes it has risen by 3 degrees in total
+  porque:
+    es: Eso sería $f(10) - f(0) = 3$.
+    en: That would be $f(10) - f(0) = 3$.
+- texto:
+    es: A los 3 minutos sube a un ritmo de 10 grados por minuto
+    en: At 3 minutes it is rising at 10 degrees per minute
+  porque:
+    es: Eso sería $f'(3) = 10$.
+    en: That would be $f'(3) = 10$.
+pistas:
+- es: ¿En qué unidades se mide $f'$?
+  en: In which units is $f'$ measured?
+explicacion:
+  es: '$f''$ se mide en grados por minuto, y en $t = 10$ vale $3$: es el ritmo en ese instante ([[derivada|derivada]]).'
+  en: '$f''$ is measured in degrees per minute, and at $t = 10$ it is $3$: it is the rate at that instant
+    ([[derivada|derivative]]).'

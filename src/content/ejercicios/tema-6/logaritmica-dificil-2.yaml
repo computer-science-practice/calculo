@@ -1,0 +1,26 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- derivacion-logaritmica
+enunciado:
+  es: Deriva $f(x) = \left(1 + \dfrac{1}{x}\right)^x$ donde la base es positiva.
+  en: Differentiate $f(x) = \left(1 + \dfrac{1}{x}\right)^x$ where the base is positive.
+respuesta:
+  valor: (1 + 1/x)^x (ln(1 + 1/x) - 1/(x + 1))
+etiqueta:
+  es: $f'(x) =$
+  en: $f'(x) =$
+variables:
+- x
+pistas:
+- es: La variable está en la base y en el exponente.
+  en: The variable is in both the base and the exponent.
+- es: Deriva $\ln f(x) = x \ln\left(1 + \dfrac{1}{x}\right)$ como un producto.
+  en: Differentiate $\ln f(x) = x \ln\left(1 + \dfrac{1}{x}\right)$ as a product.
+explicacion:
+  es: $\ln f(x) = x \ln\left(1 + \dfrac{1}{x}\right)$. Al derivar los dos lados y despejar, $f'(x) = \left(1
+    + \dfrac{1}{x}\right)^x\left(\ln\left(1 + \dfrac{1}{x}\right) - \dfrac{1}{x + 1}\right)$ ([[derivacion-logaritmica|derivación
+    logarítmica]]).
+  en: $\ln f(x) = x \ln\left(1 + \dfrac{1}{x}\right)$. Differentiating both sides and solving, $f'(x)
+    = \left(1 + \dfrac{1}{x}\right)^x\left(\ln\left(1 + \dfrac{1}{x}\right) - \dfrac{1}{x + 1}\right)$
+    ([[derivacion-logaritmica|logarithmic differentiation]]).

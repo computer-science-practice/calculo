@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- tabla-de-derivadas
+enunciado:
+  es: ¿Cuál es la derivada de $3^x$?
+  en: What is the derivative of $3^x$?
+opciones:
+- texto:
+    es: Es $\dfrac{3^x}{\ln 3}$
+    en: It is $\dfrac{3^x}{\ln 3}$
+  porque:
+    es: El logaritmo multiplica, no divide.
+    en: The logarithm multiplies, it does not divide.
+- texto:
+    es: Es $x \cdot 3^{x - 1}$
+    en: It is $x \cdot 3^{x - 1}$
+  porque:
+    es: Esa regla es para $x^r$, con exponente fijo.
+    en: That rule is for $x^r$, with a fixed exponent.
+- texto:
+    es: Es $3^x \ln 3$
+    en: It is $3^x \ln 3$
+  correcta: true
+  porque:
+    es: La base es fija y el exponente, variable.
+    en: The base is fixed and the exponent, variable.
+- texto:
+    es: Es $3^x$, sin cambios
+    en: It is $3^x$, unchanged
+  porque:
+    es: Eso solo pasa con la base $e$.
+    en: That only happens with base $e$.
+pistas:
+- es: ¿Dónde está la $x$, en la base o en el exponente?
+  en: Where is $x$, in the base or in the exponent?
+explicacion:
+  es: $3^x = e^{x \ln 3}$, y al derivar sale el factor $\ln 3$ ([[tabla-de-derivadas|tabla de derivadas]]).
+  en: $3^x = e^{x \ln 3}$, and differentiating brings out the factor $\ln 3$ ([[tabla-de-derivadas|table
+    of derivatives]]).

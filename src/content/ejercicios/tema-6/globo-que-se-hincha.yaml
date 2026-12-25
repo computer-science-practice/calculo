@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- regla-de-la-cadena
+enunciado:
+  es: El radio de un globo esférico crece a $2$ cm/s. ¿A qué ritmo, en cm³/s, crece su volumen cuando
+    el radio mide $5$ cm? El volumen es $V = \dfrac{4}{3}\pi r^3$.
+  en: The radius of a spherical balloon grows at $2$ cm/s. At what rate, in cm³/s, does its volume grow
+    when the radius is $5$ cm? The volume is $V = \dfrac{4}{3}\pi r^3$.
+respuesta:
+  valor: 200pi
+pistas:
+- es: '$V$ depende de $r$, y $r$ depende del tiempo: es una composición.'
+  en: '$V$ depends on $r$, and $r$ depends on time: it is a composition.'
+explicacion:
+  es: Por la [[regla-de-la-cadena|cadena]], $V'(t) = 4\pi r^2 \cdot r'(t) = 4\pi \cdot 25 \cdot 2 = 200\pi$
+    cm³/s.
+  en: By the [[regla-de-la-cadena|chain rule]], $V'(t) = 4\pi r^2 \cdot r'(t) = 4\pi \cdot 25 \cdot 2
+    = 200\pi$ cm³/s.

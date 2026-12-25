@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- recta-tangente
+enunciado:
+  es: ¿En qué valores de $x$ tiene pendiente $-2$ la tangente a $f(x) = x^2 - 6x + 1$? Escríbelos todos.
+  en: At which values of $x$ does the tangent to $f(x) = x^2 - 6x + 1$ have slope $-2$? Write them all.
+respuesta:
+  soluciones:
+  - '2'
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: Iguala la derivada a la pendiente.
+  en: Set the derivative equal to the slope.
+explicacion:
+  es: $f'(x) = 2x - 6$. Al igualarla a $-2$ sale $x = 2$ ([[recta-tangente|recta tangente]]).
+  en: $f'(x) = 2x - 6$. Setting it equal to $-2$ gives $x = 2$ ([[recta-tangente|tangent line]]).

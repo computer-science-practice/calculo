@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- derivadas-sucesivas
+enunciado:
+  es: Calcula la derivada segunda de $f(x) = e^{-x^2}$.
+  en: Find the second derivative of $f(x) = e^{-x^2}$.
+respuesta:
+  valor: (4x^2 - 2)e^(-x^2)
+etiqueta:
+  es: $f''(x) =$
+  en: $f''(x) =$
+variables:
+- x
+pistas:
+- es: Simplifica la primera derivada antes de derivar otra vez.
+  en: Simplify the first derivative before differentiating again.
+explicacion:
+  es: $f'(x) = -2xe^{-x^2}$ y, al derivar de nuevo, $f''(x) = (4x^2 - 2)e^{-x^2}$ ([[derivadas-sucesivas|derivadas
+    sucesivas]]).
+  en: $f'(x) = -2xe^{-x^2}$ and, differentiating again, $f''(x) = (4x^2 - 2)e^{-x^2}$ ([[derivadas-sucesivas|higher-order
+    derivatives]]).

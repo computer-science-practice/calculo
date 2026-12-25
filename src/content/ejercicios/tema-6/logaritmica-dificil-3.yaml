@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- derivacion-logaritmica
+enunciado:
+  es: Deriva $f(x) = (\ln x)^x$ donde la base es positiva.
+  en: Differentiate $f(x) = (\ln x)^x$ where the base is positive.
+respuesta:
+  valor: (ln(x))^x (ln(ln(x)) + 1/ln(x))
+etiqueta:
+  es: $f'(x) =$
+  en: $f'(x) =$
+variables:
+- x
+pistas:
+- es: La variable está en la base y en el exponente.
+  en: The variable is in both the base and the exponent.
+- es: Deriva $\ln f(x) = x \ln(\ln x)$ como un producto.
+  en: Differentiate $\ln f(x) = x \ln(\ln x)$ as a product.
+explicacion:
+  es: $\ln f(x) = x \ln(\ln x)$. Al derivar los dos lados y despejar, $f'(x) = (\ln x)^x\left(\ln(\ln
+    x) + \dfrac{1}{\ln x}\right)$ ([[derivacion-logaritmica|derivación logarítmica]]).
+  en: $\ln f(x) = x \ln(\ln x)$. Differentiating both sides and solving, $f'(x) = (\ln x)^x\left(\ln(\ln
+    x) + \dfrac{1}{\ln x}\right)$ ([[derivacion-logaritmica|logarithmic differentiation]]).

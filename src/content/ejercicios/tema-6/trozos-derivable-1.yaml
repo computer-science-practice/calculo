@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- funcion-derivable
+enunciado:
+  es: Halla $a$ y $b$ para que sea derivable en $1$ la función $f(x) = \begin{cases} x^2 + a & \text{si
+    } x \leq 1 \\ bx + 2 & \text{si } x > 1 \end{cases}$
+  en: Find $a$ and $b$ that make the function $f(x) = \begin{cases} x^2 + a & \text{if } x \leq 1 \\ bx
+    + 2 & \text{if } x > 1 \end{cases}$ differentiable at $1$.
+respuesta:
+  punto:
+  - '3'
+  - '2'
+etiqueta:
+  es: $(a, b) =$
+  en: $(a, b) =$
+pistas:
+- es: 'Hacen falta dos ecuaciones: continuidad y derivadas iguales.'
+  en: 'Two equations are needed: continuity and equal derivatives.'
+explicacion:
+  es: 'Continuidad: $a + 1 = b + 2$. Derivadas laterales iguales: $2 = b$. Sale $a = 3$ y $b = 2$ ([[funcion-derivable|función
+    derivable]]).'
+  en: 'Continuity: $a + 1 = b + 2$. Equal one-sided derivatives: $2 = b$. This gives $a = 3$ and $b =
+    2$ ([[funcion-derivable|differentiable function]]).'

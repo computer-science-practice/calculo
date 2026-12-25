@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- tabla-de-derivadas
+enunciado:
+  es: Deriva $f(x) = \operatorname{arctg} x + 3x$.
+  en: Differentiate $f(x) = \operatorname{arctg} x + 3x$.
+respuesta:
+  valor: 1/(1 + x^2) + 3
+etiqueta:
+  es: $f'(x) =$
+  en: $f'(x) =$
+variables:
+- x
+pistas:
+- es: Deriva cada sumando por separado, con la tabla.
+  en: Differentiate each term separately, using the table.
+explicacion:
+  es: Con la [[tabla-de-derivadas|tabla]], la derivada del arcotangente es $\dfrac{1}{1 + x^2}$. Queda
+    $f'(x) = \dfrac{1}{1 + x^2} + 3$.
+  en: Using the [[tabla-de-derivadas|table]], the derivative of the arctangent is $\dfrac{1}{1 + x^2}$.
+    This gives $f'(x) = \dfrac{1}{1 + x^2} + 3$.

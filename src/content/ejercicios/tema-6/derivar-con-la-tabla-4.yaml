@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- tabla-de-derivadas
+enunciado:
+  es: Deriva $f(x) = x \sqrt{x}$.
+  en: Differentiate $f(x) = x \sqrt{x}$.
+respuesta:
+  valor: 3raiz(x)/2
+etiqueta:
+  es: $f'(x) =$
+  en: $f'(x) =$
+variables:
+- x
+pistas:
+- es: Deriva cada sumando por separado, con la tabla.
+  en: Differentiate each term separately, using the table.
+explicacion:
+  es: Con la [[tabla-de-derivadas|tabla]], se escribe como $x^{3/2}$, con derivada $\dfrac{3}{2} x^{1/2}$.
+    Queda $f'(x) = \dfrac{3 \sqrt{x}}{2}$.
+  en: Using the [[tabla-de-derivadas|table]], write it as $x^{3/2}$, with derivative $\dfrac{3}{2} x^{1/2}$.
+    This gives $f'(x) = \dfrac{3 \sqrt{x}}{2}$.

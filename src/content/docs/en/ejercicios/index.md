@@ -17,3 +17,7 @@ exact result is given ($\sqrt{2}$, not $1{,}41$).
 3. [The limit of a function](tema-3/) · [exam](tema-3/examen/)
 4. [Infinite limits, indeterminate forms and asymptotes](tema-4/) · [exam](tema-4/examen/)
 5. [Continuity](tema-5/) · [exam](tema-5/examen/)
+
+## Derivatives
+
+6. [The derivative](tema-6/) · [exam](tema-6/examen/)

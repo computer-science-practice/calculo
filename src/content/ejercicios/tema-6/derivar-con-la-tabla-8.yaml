@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- tabla-de-derivadas
+enunciado:
+  es: Deriva $f(x) = 4 \sqrt{x} - \dfrac{1}{x}$.
+  en: Differentiate $f(x) = 4 \sqrt{x} - \dfrac{1}{x}$.
+respuesta:
+  valor: 2/raiz(x) + 1/x^2
+etiqueta:
+  es: $f'(x) =$
+  en: $f'(x) =$
+variables:
+- x
+pistas:
+- es: Deriva cada sumando por separado, con la tabla.
+  en: Differentiate each term separately, using the table.
+explicacion:
+  es: Con la [[tabla-de-derivadas|tabla]], la derivada de $\sqrt{x}$ es $\dfrac{1}{2\sqrt{x}}$ y la de
+    $x^{-1}$, $-x^{-2}$. Queda $f'(x) = \dfrac{2}{\sqrt{x}} + \dfrac{1}{x^2}$.
+  en: Using the [[tabla-de-derivadas|table]], the derivative of $\sqrt{x}$ is $\dfrac{1}{2\sqrt{x}}$ and
+    that of $x^{-1}$, $-x^{-2}$. This gives $f'(x) = \dfrac{2}{\sqrt{x}} + \dfrac{1}{x^2}$.

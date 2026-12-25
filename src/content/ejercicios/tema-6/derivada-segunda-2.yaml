@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- derivadas-sucesivas
+enunciado:
+  es: Calcula la derivada segunda de $f(x) = \operatorname{sen} x$.
+  en: Find the second derivative of $f(x) = \operatorname{sen} x$.
+respuesta:
+  valor: -sen(x)
+etiqueta:
+  es: $f''(x) =$
+  en: $f''(x) =$
+variables:
+- x
+pistas:
+- es: Deriva dos veces.
+  en: Differentiate twice.
+explicacion:
+  es: $f'(x) = \cos x$ y, al derivar otra vez, $f''(x) = -\operatorname{sen} x$ ([[derivadas-sucesivas|derivadas
+    sucesivas]]).
+  en: $f'(x) = \cos x$ and, differentiating again, $f''(x) = -\operatorname{sen} x$ ([[derivadas-sucesivas|higher-order
+    derivatives]]).

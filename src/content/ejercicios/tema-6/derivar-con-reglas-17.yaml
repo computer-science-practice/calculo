@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- regla-de-la-cadena
+enunciado:
+  es: Deriva $f(x) = (\ln x)^2$.
+  en: Differentiate $f(x) = (\ln x)^2$.
+respuesta:
+  valor: 2ln(x)/x
+etiqueta:
+  es: $f'(x) =$
+  en: $f'(x) =$
+variables:
+- x
+pistas:
+- es: ¿Cuál es la función de fuera y cuál la de dentro?
+  en: Which is the outer function and which the inner one?
+explicacion:
+  es: Por la [[regla-de-la-cadena|regla de la cadena]], $f'(x) = 2\ln x \cdot \dfrac{1}{x} = \dfrac{2
+    \ln x}{x}$.
+  en: By the [[regla-de-la-cadena|chain rule]], $f'(x) = 2\ln x \cdot \dfrac{1}{x} = \dfrac{2 \ln x}{x}$.
