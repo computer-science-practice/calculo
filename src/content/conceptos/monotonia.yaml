@@ -1,0 +1,14 @@
+nombre: { es: "Crecimiento y decrecimiento", en: "Increasing and decreasing functions" }
+tipo: teorema
+definicion:
+  es: "Una función crece en los intervalos donde su derivada es positiva y decrece donde es negativa."
+  en: "A function increases on the intervals where its derivative is positive and decreases where it is negative."
+formula: "$f' > 0: \\ f \\nearrow, \\quad f' < 0: \\ f \\searrow$"
+ejemplo:
+  es: "$x^3 - 3x$ decrece en $(-1, 1)$ y crece en $(-\\infty, -1)$ y en $(1, +\\infty)$."
+  en: "$x^3 - 3x$ decreases on $(-1, 1)$ and increases on $(-\\infty, -1)$ and on $(1, +\\infty)$."
+alias: { es: ["monotonía", "creciente", "decreciente", "intervalos de crecimiento"], en: ["monotonicity", "increasing", "decreasing", "intervals of increase"] }
+relacionados: [derivada, teorema-del-valor-medio, extremos-relativos]
+errores:
+  - es: "Unir intervalos separados: $\\dfrac{1}{x}$ decrece en $(-\\infty, 0)$ y en $(0, +\\infty)$, pero no en su unión."
+    en: "Joining separate intervals: $\\dfrac{1}{x}$ decreases on $(-\\infty, 0)$ and on $(0, +\\infty)$, but not on their union."

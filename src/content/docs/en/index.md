@@ -40,7 +40,7 @@ Each topic builds on the previous ones, so it is best to follow the order.
 
 6. [The derivative](temario/tema-6/) · [summary](resumen/tema-6/) · [exercises](ejercicios/tema-6/) · [exam](ejercicios/tema-6/examen/)
 7. [Mean value theorem and L'Hôpital's rule](temario/tema-7/) · [summary](resumen/tema-7/) · [exercises](ejercicios/tema-7/) · [exam](ejercicios/tema-7/examen/)
-8. Extrema, optimisation and curve sketching
+8. [Extrema, optimisation and curve sketching](temario/tema-8/) · [summary](resumen/tema-8/) · [exercises](ejercicios/tema-8/) · [exam](ejercicios/tema-8/examen/)
 9. Taylor polynomials and Newton's method
 
 ### Integrals

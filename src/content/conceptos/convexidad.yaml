@@ -1,0 +1,11 @@
+nombre: { es: "Convexidad y concavidad", en: "Convexity and concavity" }
+tipo: definicion
+definicion:
+  es: "Una función es convexa donde su derivada segunda es positiva (se abre hacia arriba) y cóncava donde es negativa (se abre hacia abajo)."
+  en: "A function is convex where its second derivative is positive (it opens upwards) and concave where it is negative (it opens downwards)."
+formula: "$f'' > 0: \\ \\cup, \\quad f'' < 0: \\ \\cap$"
+ejemplo:
+  es: "$x^2$ es convexa en $\\mathbb{R}$; $\\ln x$ es cóncava en su dominio."
+  en: "$x^2$ is convex on $\\mathbb{R}$; $\\ln x$ is concave on its domain."
+alias: { es: ["convexa", "cóncava", "curvatura"], en: ["convex", "concave", "concave up", "concave down"] }
+relacionados: [punto-de-inflexion, derivadas-sucesivas]

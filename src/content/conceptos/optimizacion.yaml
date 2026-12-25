@@ -1,0 +1,13 @@
+nombre: { es: "Problemas de optimización", en: "Optimisation problems" }
+tipo: metodo
+definicion:
+  es: "Encontrar el mejor valor de una cantidad: se escribe como función de una sola variable, con la condición del enunciado, y se busca su extremo absoluto."
+  en: "Finding the best value of a quantity: write it as a function of a single variable, using the condition in the statement, and look for its absolute extremum."
+ejemplo:
+  es: "Con $40$ m de valla y un lado junto al río, el área máxima es $200$ m²."
+  en: "With $40$ m of fence and one side along the river, the maximum area is $200$ m²."
+alias: { es: ["optimizar", "problemas de máximos y mínimos"], en: ["optimise", "maximum and minimum problems"] }
+relacionados: [extremos-absolutos]
+errores:
+  - es: "No comprobar que el punto crítico es el máximo o el mínimo, o contestar $x$ cuando se pide otra cosa."
+    en: "Not checking that the critical point is the maximum or the minimum, or answering $x$ when something else is asked."

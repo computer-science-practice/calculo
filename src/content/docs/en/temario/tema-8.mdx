@@ -1,0 +1,168 @@
+---
+title: 'Topic 8. Extrema, optimisation and curve sketching'
+description: 'Increasing and decreasing functions, relative and absolute extrema, convexity and inflection points, optimisation problems and curve sketching.'
+sidebar:
+  label: '8. Extrema, optimisation and curve sketching'
+  order: 8
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Grafica from '@computer-science-practice/toolkit/components/Grafica.astro';
+
+The sign of the derivative tells us where a function rises and where it falls, and with that, where its highest and lowest values are. It is the tool for answering questions such as "which dimensions use the least
+material?" or "which price gives the most profit?".
+
+## Where it increases and where it decreases
+
+<Explica concepto="monotonia">
+
+A function is **increasing** on an interval if a larger $x$ corresponds to a larger $f(x)$, and **decreasing** if it corresponds to a smaller one. The derivative tells us without comparing values:
+
+- if $f'(x) > 0$ on an interval, $f$ is increasing on it;
+- if $f'(x) < 0$ on an interval, $f$ is decreasing on it.
+
+**Where it comes from.** If $u < v$, by the mean value theorem $f(v) - f(u) = f'(c)(v - u)$, which has the sign of $f'(c)$.
+
+**How to study it.**
+
+1. Find the points where $f'(x) = 0$ and where $f$ or $f'$ do not exist.
+2. Those points split the domain into intervals, and on each one $f'$ has a single sign.
+3. Check the sign with a test point.
+
+**Example.** For $f(x) = x^3 - 3x$, $f'(x) = 3x^2 - 3$ vanishes at $-1$ and at $1$:
+
+| Interval | $(-\infty, -1)$ | $(-1, 1)$ | $(1, +\infty)$ |
+|---|---|---|---|
+| Sign of $f'$ | $+$ | $-$ | $+$ |
+| $f$ | increases | decreases | increases |
+
+</Explica>
+
+## Extrema
+
+<Explica concepto="extremos-relativos">
+
+$f$ has a **relative maximum** at $a$ if $f(a)$ is the highest value on some neighbourhood of $a$, and a **relative minimum** if it is the lowest. Both are called **relative extrema**.
+
+**Where they can be.** If $f$ has a relative extremum at an inner point of its domain and is differentiable there, **its derivative there is $0$** (this was proved with Rolle's theorem, topic 7). So the candidates are the
+**critical points**: where $f' = 0$ and where $f'$ does not exist.
+
+$f'(a) = 0$ **is not enough**: $x^3$ has derivative $0$ at $0$ and is always increasing.
+
+</Explica>
+
+<Explica concepto="criterios-de-extremos">
+
+There are two ways to decide whether there is an extremum at a critical point $a$ where $f$ is continuous.
+
+**With the sign of $f'$:**
+
+| $f'$ before $a$ | $f'$ after $a$ | At $a$ there is |
+|---|---|---|
+| $+$ | $-$ | a relative maximum |
+| $-$ | $+$ | a relative minimum |
+| the same sign | the same sign | no extremum |
+
+**With the second derivative**, if $f'(a) = 0$:
+
+- $f''(a) < 0$: relative maximum;
+- $f''(a) > 0$: relative minimum;
+- $f''(a) = 0$: **it does not decide**, and we must check the sign of $f'$. At $0$, $x^4$ has a minimum, $-x^4$ a maximum and $x^3$ nothing, and all three satisfy $f''(0) = 0$.
+
+**Example.** For $f(x) = x^3 - 3x$, $f''(x) = 6x$. As $f''(-1) = -6$, there is a maximum at $-1$, with value $2$; and as $f''(1) = 6$, a minimum at $1$, with value $-2$.
+
+</Explica>
+
+<Explica concepto="extremos-absolutos">
+
+The **absolute maximum** is the highest value on the whole set being studied, and the **absolute minimum**, the lowest.
+
+**On a closed interval** $[a, b]$, if $f$ is continuous, they certainly exist (Weierstrass theorem) and are found without studying signs:
+
+1. Find the critical points inside $(a, b)$.
+2. Calculate $f$ at them **and at both ends of the interval**.
+3. The largest is the absolute maximum and the smallest, the absolute minimum.
+
+**Example.** $f(x) = x^3 - 3x$ on $[0, 3]$: the only critical point inside is $1$. The values are $f(0) = 0$, $f(1) = -2$ and $f(3) = 18$. The maximum is $18$ and the minimum, $-2$.
+
+**On other intervals** they may not exist. If $f$ is continuous and has a **single** critical point, and it is a relative minimum, it is also the absolute minimum; the same goes for a maximum.
+
+</Explica>
+
+## The shape of the curve
+
+<Explica concepto="convexidad">
+
+The second derivative tells us how the graph bends:
+
+- if $f'' > 0$ on an interval, the slopes increase and the curve opens upwards ($\cup$): it is **convex**;
+- if $f'' < 0$, the slopes decrease and it opens downwards ($\cap$): it is **concave**.
+
+A convex curve lies above its tangents, and a concave one, below. Other books say "concave up" and "concave down"; here the parabola $x^2$ is convex.
+
+</Explica>
+
+<Explica concepto="punto-de-inflexion">
+
+It is a point where $f$ is continuous and the curve **changes from convex to concave or the other way round**. The candidates are the points with $f'' = 0$ or where $f''$ does not exist, and we must check that $f''$ changes sign.
+
+**Example.** For $x^3 - 3x$, $f''(x) = 6x$ changes sign at $0$: there is an inflection. For $x^4$, $f''(x) = 12x^2$ vanishes at $0$ but does not change sign: there is no inflection.
+
+</Explica>
+
+## Optimisation problems
+
+<Explica concepto="optimizacion">
+
+The aim is to find the best value of a quantity. The steps are always the same:
+
+1. **Name** the variables, with a sketch if it helps.
+2. Write the function to be made as large or as small as possible.
+3. If it has two variables, use the **condition** in the statement to leave just one.
+4. Decide on which interval the variable can lie.
+5. Find the absolute extremum on that interval and **check** that it is one.
+6. Answer what is asked, which is sometimes not $x$.
+
+**Example.** With $40$ m of fence we want to enclose a rectangular field next to a river, with no fence on that side. Which dimensions give the largest area?
+
+- If $x$ is each side perpendicular to the river and $y$ the parallel one, the area is $A = xy$.
+- The condition is $2x + y = 40$, so $y = 40 - 2x$ and $A(x) = 40x - 2x^2$, with $0 \leq x \leq 20$.
+- $A'(x) = 40 - 4x$ vanishes at $x = 10$. At the ends the area is $0$ and $A(10) = 200$: it is the maximum.
+- The dimensions are $10$ m and $20$ m, and the area, $200$ m².
+
+</Explica>
+
+## Drawing a function
+
+<Explica concepto="representacion-de-funciones">
+
+To draw the graph we gather all of the above:
+
+1. **Domain**, symmetries and period.
+2. **Crossings** with the axes.
+3. **Asymptotes** (topic 4).
+4. **Increase, decrease and extrema**, with $f'$.
+5. **Convexity and inflections**, with $f''$.
+
+**Example.** $f(x) = \dfrac{x}{x^2 + 1}$:
+
+- Domain $\mathbb{R}$, odd, crosses the axes only at the origin.
+- Horizontal asymptote $y = 0$.
+- $f'(x) = \dfrac{1 - x^2}{(x^2 + 1)^2}$: it decreases until $-1$, increases on $(-1, 1)$ and decreases afterwards. Minimum at $\left(-1, -\frac{1}{2}\right)$ and maximum at $\left(1, \frac{1}{2}\right)$.
+- $f''(x) = \dfrac{2x(x^2 - 3)}{(x^2 + 1)^3}$: inflections at $-\sqrt{3}$, $0$ and $\sqrt{3}$.
+
+<Grafica
+	descripcion="Graph of x/(x² + 1): it falls to a minimum at (−1, −1/2), rises through the origin to a maximum at (1, 1/2) and approaches 0 again. The inflection points are at −√3, 0 and √3."
+	x={[-6, 6]} y={[-1, 1]} paso={[1, 0.5]}
+	curvas={[{ f: 'x/(x^2 + 1)', etiqueta: '$f(x) = \\dfrac{x}{x^2 + 1}$' }]}
+	puntos={[{ x: -1, y: -0.5 }, { x: 1, y: 0.5 }, { x: 0, y: 0, color: 1 }, { x: 1.732, y: 0.433, color: 1 }, { x: -1.732, y: -0.433, color: 1 }]}
+/>
+
+</Explica>
+
+## Practice
+
+- Study the increase, decrease and relative extrema of $f(x) = x^2 e^{-x}$.
+- Find the absolute maximum and minimum of $f(x) = x^4 - 8x^2$ on $[-1, 3]$.
+- We want to make a cylindrical can of $1000$ cm³ with the least amount of metal. What is the relationship between its height and its radius?
+- Sketch $f(x) = \dfrac{x^2}{x - 1}$.

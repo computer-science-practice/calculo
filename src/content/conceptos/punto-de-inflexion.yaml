@@ -1,0 +1,13 @@
+nombre: { es: "Punto de inflexión", en: "Inflection point" }
+tipo: definicion
+definicion:
+  es: "Punto donde la función es continua y pasa de convexa a cóncava o al revés: la derivada segunda cambia de signo."
+  en: "A point where the function is continuous and changes from convex to concave or the other way round: the second derivative changes sign."
+ejemplo:
+  es: "$x^3 - 3x$ tiene uno en $0$; $x^4$ no lo tiene, aunque $f''(0) = 0$."
+  en: "$x^3 - 3x$ has one at $0$; $x^4$ does not, even though $f''(0) = 0$."
+alias: { es: ["inflexión"], en: ["inflection"] }
+relacionados: [convexidad]
+errores:
+  - es: "Quedarse en $f''(a) = 0$ sin comprobar el cambio de signo."
+    en: "Stopping at $f''(a) = 0$ without checking the change of sign."

@@ -1,0 +1,168 @@
+---
+title: 'Tema 8. Extremos, optimización y representación de funciones'
+description: 'Crecimiento, extremos relativos y absolutos, convexidad y puntos de inflexión, problemas de optimización y representación de una función a partir de su estudio.'
+sidebar:
+  label: '8. Extremos, optimización y representación de funciones'
+  order: 8
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Grafica from '@computer-science-practice/toolkit/components/Grafica.astro';
+
+Con el signo de la derivada se sabe dónde sube y dónde baja una función, y con eso, dónde están sus valores más altos y más bajos. Es la herramienta para responder preguntas como "¿qué medidas gastan menos
+material?" o "¿qué precio da más beneficio?".
+
+## Dónde crece y dónde decrece
+
+<Explica concepto="monotonia">
+
+Una función es **creciente** en un intervalo si a mayor $x$ le corresponde mayor $f(x)$, y **decreciente** si le corresponde menor. Con la derivada se sabe sin comparar valores:
+
+- si $f'(x) > 0$ en un intervalo, $f$ es creciente en él;
+- si $f'(x) < 0$ en un intervalo, $f$ es decreciente en él.
+
+**De dónde sale.** Si $u < v$, por el teorema del valor medio $f(v) - f(u) = f'(c)(v - u)$, que tiene el signo de $f'(c)$.
+
+**Cómo se estudia.**
+
+1. Se calculan los puntos donde $f'(x) = 0$ y donde $f$ o $f'$ no existen.
+2. Esos puntos parten el dominio en intervalos, y en cada uno $f'$ tiene un solo signo.
+3. Se mira el signo con un punto de prueba.
+
+**Ejemplo.** Para $f(x) = x^3 - 3x$, $f'(x) = 3x^2 - 3$ se anula en $-1$ y en $1$:
+
+| Intervalo | $(-\infty, -1)$ | $(-1, 1)$ | $(1, +\infty)$ |
+|---|---|---|---|
+| Signo de $f'$ | $+$ | $-$ | $+$ |
+| $f$ | crece | decrece | crece |
+
+</Explica>
+
+## Extremos
+
+<Explica concepto="extremos-relativos">
+
+$f$ tiene un **máximo relativo** en $a$ si $f(a)$ es el valor más alto en algún entorno de $a$, y un **mínimo relativo** si es el más bajo. Los dos se llaman **extremos relativos**.
+
+**Dónde pueden estar.** Si $f$ tiene un extremo relativo en un punto de dentro del dominio y es derivable en él, **su derivada ahí es $0$** (se demostró con el teorema de Rolle, tema 7). Por eso los candidatos son los
+**puntos críticos**: donde $f' = 0$ y donde $f'$ no existe.
+
+Que $f'(a) = 0$ **no basta**: $x^3$ tiene derivada $0$ en $0$ y es siempre creciente.
+
+</Explica>
+
+<Explica concepto="criterios-de-extremos">
+
+Hay dos formas de decidir si en un punto crítico $a$, donde $f$ es continua, hay un extremo.
+
+**Con el signo de $f'$:**
+
+| $f'$ antes de $a$ | $f'$ después de $a$ | En $a$ hay |
+|---|---|---|
+| $+$ | $-$ | un máximo relativo |
+| $-$ | $+$ | un mínimo relativo |
+| el mismo signo | el mismo signo | ningún extremo |
+
+**Con la derivada segunda**, si $f'(a) = 0$:
+
+- $f''(a) < 0$: máximo relativo;
+- $f''(a) > 0$: mínimo relativo;
+- $f''(a) = 0$: **no decide**, y hay que mirar el signo de $f'$. En $0$, $x^4$ tiene un mínimo, $-x^4$ un máximo y $x^3$ nada, y las tres cumplen $f''(0) = 0$.
+
+**Ejemplo.** En $f(x) = x^3 - 3x$, $f''(x) = 6x$. Como $f''(-1) = -6$, hay un máximo en $-1$, de valor $2$; y como $f''(1) = 6$, un mínimo en $1$, de valor $-2$.
+
+</Explica>
+
+<Explica concepto="extremos-absolutos">
+
+El **máximo absoluto** es el valor más alto en todo el conjunto que se estudia, y el **mínimo absoluto**, el más bajo.
+
+**En un intervalo cerrado** $[a, b]$, si $f$ es continua, existen seguro (teorema de Weierstrass) y se encuentran sin estudiar signos:
+
+1. Se calculan los puntos críticos de dentro de $(a, b)$.
+2. Se calcula $f$ en ellos **y en los dos extremos del intervalo**.
+3. El mayor es el máximo absoluto y el menor, el mínimo absoluto.
+
+**Ejemplo.** $f(x) = x^3 - 3x$ en $[0, 3]$: el único punto crítico de dentro es $1$. Los valores son $f(0) = 0$, $f(1) = -2$ y $f(3) = 18$. El máximo es $18$ y el mínimo, $-2$.
+
+**En otro intervalo** pueden no existir. Si $f$ es continua y tiene un **solo** punto crítico, y es un mínimo relativo, también es el mínimo absoluto; con un máximo pasa lo mismo.
+
+</Explica>
+
+## La forma de la curva
+
+<Explica concepto="convexidad">
+
+La derivada segunda dice cómo se curva la gráfica:
+
+- si $f'' > 0$ en un intervalo, las pendientes aumentan y la curva se abre hacia arriba ($\cup$): es **convexa**;
+- si $f'' < 0$, las pendientes disminuyen y se abre hacia abajo ($\cap$): es **cóncava**.
+
+Una curva convexa queda por encima de sus tangentes, y una cóncava, por debajo. En algunos libros los nombres están cambiados; aquí la parábola $x^2$ es convexa.
+
+</Explica>
+
+<Explica concepto="punto-de-inflexion">
+
+Es un punto donde $f$ es continua y la curva **cambia de convexa a cóncava o al revés**. Los candidatos son los puntos con $f'' = 0$ o donde $f''$ no existe, y hay que comprobar que $f''$ cambia de signo.
+
+**Ejemplo.** En $x^3 - 3x$, $f''(x) = 6x$ cambia de signo en $0$: hay inflexión. En $x^4$, $f''(x) = 12x^2$ se anula en $0$ pero no cambia de signo: no hay inflexión.
+
+</Explica>
+
+## Problemas de optimización
+
+<Explica concepto="optimizacion">
+
+Se trata de encontrar el mejor valor de una cantidad. Los pasos son siempre los mismos:
+
+1. **Nombrar** las variables, con un dibujo si ayuda.
+2. Escribir la función que hay que hacer máxima o mínima.
+3. Si tiene dos variables, usar la **condición** del enunciado para dejar solo una.
+4. Decidir en qué intervalo puede estar la variable.
+5. Buscar el extremo absoluto en ese intervalo y **comprobar** que lo es.
+6. Contestar lo que se pregunta, que a veces no es la $x$.
+
+**Ejemplo.** Con $40$ m de valla se quiere cercar un terreno rectangular pegado a un río, sin valla en ese lado. ¿Qué medidas dan la mayor área?
+
+- Si $x$ es cada lado perpendicular al río e $y$ el paralelo, el área es $A = xy$.
+- La condición es $2x + y = 40$, así que $y = 40 - 2x$ y $A(x) = 40x - 2x^2$, con $0 \leq x \leq 20$.
+- $A'(x) = 40 - 4x$ se anula en $x = 10$. En los extremos el área es $0$ y $A(10) = 200$: es el máximo.
+- Las medidas son $10$ m y $20$ m, y el área, $200$ m².
+
+</Explica>
+
+## Dibujar una función
+
+<Explica concepto="representacion-de-funciones">
+
+Para dibujar la gráfica se reúne todo lo anterior:
+
+1. **Dominio**, simetrías y periodo.
+2. **Cortes** con los ejes.
+3. **Asíntotas** (tema 4).
+4. **Crecimiento y extremos**, con $f'$.
+5. **Convexidad e inflexiones**, con $f''$.
+
+**Ejemplo.** $f(x) = \dfrac{x}{x^2 + 1}$:
+
+- Dominio $\mathbb{R}$, impar, corta a los ejes solo en el origen.
+- Asíntota horizontal $y = 0$.
+- $f'(x) = \dfrac{1 - x^2}{(x^2 + 1)^2}$: decrece hasta $-1$, crece en $(-1, 1)$ y decrece después. Mínimo en $\left(-1, -\frac{1}{2}\right)$ y máximo en $\left(1, \frac{1}{2}\right)$.
+- $f''(x) = \dfrac{2x(x^2 - 3)}{(x^2 + 1)^3}$: inflexiones en $-\sqrt{3}$, $0$ y $\sqrt{3}$.
+
+<Grafica
+	descripcion="Gráfica de x/(x² + 1): baja hasta un mínimo en (−1, −1/2), sube pasando por el origen hasta un máximo en (1, 1/2) y vuelve a acercarse a 0. Los puntos de inflexión están en −√3, 0 y √3."
+	x={[-6, 6]} y={[-1, 1]} paso={[1, 0.5]}
+	curvas={[{ f: 'x/(x^2 + 1)', etiqueta: '$f(x) = \\dfrac{x}{x^2 + 1}$' }]}
+	puntos={[{ x: -1, y: -0.5 }, { x: 1, y: 0.5 }, { x: 0, y: 0, color: 1 }, { x: 1.732, y: 0.433, color: 1 }, { x: -1.732, y: -0.433, color: 1 }]}
+/>
+
+</Explica>
+
+## Para practicar
+
+- Estudia el crecimiento y los extremos relativos de $f(x) = x^2 e^{-x}$.
+- Halla el máximo y el mínimo absolutos de $f(x) = x^4 - 8x^2$ en $[-1, 3]$.
+- Se quiere hacer una lata cilíndrica de $1000$ cm³ con la menor cantidad de chapa. ¿Qué relación hay entre su altura y su radio?
+- Representa $f(x) = \dfrac{x^2}{x - 1}$.

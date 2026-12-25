@@ -1,0 +1,14 @@
+nombre: { es: "Criterios para los extremos", en: "Tests for extrema" }
+tipo: metodo
+definicion:
+  es: "En un punto crítico hay un máximo si la derivada pasa de positiva a negativa, y un mínimo si es al revés. También decide el signo de la derivada segunda, si no es cero."
+  en: "At a critical point there is a maximum if the derivative goes from positive to negative, and a minimum if it is the other way round. The sign of the second derivative also decides, if it is not zero."
+formula: "$f'(a) = 0, \\ f''(a) < 0 \\implies \\text{max}$"
+ejemplo:
+  es: "En $x^3 - 3x$, $f''(1) = 6 > 0$: mínimo en $1$."
+  en: "For $x^3 - 3x$, $f''(1) = 6 > 0$: minimum at $1$."
+alias: { es: ["criterio de la derivada primera", "criterio de la derivada segunda"], en: ["first derivative test", "second derivative test"] }
+relacionados: [extremos-relativos, derivadas-sucesivas]
+errores:
+  - es: "Decir que no hay extremo porque $f''(a) = 0$: $x^4$ tiene un mínimo en $0$."
+    en: "Saying that there is no extremum because $f''(a) = 0$: $x^4$ has a minimum at $0$."

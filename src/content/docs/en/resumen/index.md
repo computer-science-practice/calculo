@@ -20,7 +20,7 @@ A condensed version of each topic, for revision.
 
 6. [The derivative](tema-6/)
 7. [Mean value theorem and L'Hôpital's rule](tema-7/)
-8. Extrema, optimisation and curve sketching
+8. [Extrema, optimisation and curve sketching](tema-8/)
 9. Taylor polynomials and Newton's method
 
 ## Integrals

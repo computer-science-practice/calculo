@@ -1,0 +1,10 @@
+nombre: { es: "Representación de funciones", en: "Curve sketching" }
+tipo: metodo
+definicion:
+  es: "Dibujar la gráfica a partir del dominio, las simetrías, los cortes, las asíntotas, el crecimiento y la convexidad."
+  en: "Drawing the graph from the domain, symmetries, crossings, asymptotes, increase and decrease, and convexity."
+ejemplo:
+  es: "$\\dfrac{x}{x^2 + 1}$: impar, asíntota $y = 0$, mínimo en $-1$ y máximo en $1$."
+  en: "$\\dfrac{x}{x^2 + 1}$: odd, asymptote $y = 0$, minimum at $-1$ and maximum at $1$."
+alias: { es: ["estudio de una función", "dibujar una función"], en: ["graphing a function", "sketching a graph"] }
+relacionados: [monotonia, convexidad, asintota-horizontal, simetria-de-una-funcion]

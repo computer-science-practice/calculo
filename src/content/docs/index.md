@@ -40,7 +40,7 @@ Cada tema se apoya en los anteriores, así que lo mejor es seguir el orden.
 
 6. [La derivada](temario/tema-6/) · [resumen](resumen/tema-6/) · [ejercicios](ejercicios/tema-6/) · [examen](ejercicios/tema-6/examen/)
 7. [Teorema del valor medio y regla de L'Hôpital](temario/tema-7/) · [resumen](resumen/tema-7/) · [ejercicios](ejercicios/tema-7/) · [examen](ejercicios/tema-7/examen/)
-8. Extremos, optimización y representación de funciones
+8. [Extremos, optimización y representación de funciones](temario/tema-8/) · [resumen](resumen/tema-8/) · [ejercicios](ejercicios/tema-8/) · [examen](ejercicios/tema-8/examen/)
 9. Polinomio de Taylor y método de Newton
 
 ### Integrales
