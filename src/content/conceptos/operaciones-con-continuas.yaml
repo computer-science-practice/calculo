@@ -1,0 +1,10 @@
+nombre: { es: "Operaciones con funciones continuas", en: "Operations with continuous functions" }
+tipo: regla
+definicion:
+  es: "La suma, el producto, el cociente (si no se divide entre cero) y la composición de funciones continuas son continuas. Las funciones elementales lo son en todo su dominio."
+  en: "The sum, product, quotient (with no division by zero) and composition of continuous functions are continuous. The elementary functions are so on their whole domain."
+ejemplo:
+  es: "$e^{\\cos x}$ es continua en todos los números reales."
+  en: "$e^{\\cos x}$ is continuous at every real number."
+alias: { es: ["continuidad de las funciones elementales"], en: ["continuity of elementary functions"] }
+relacionados: [continuidad, funcion-elemental, composicion-de-funciones]

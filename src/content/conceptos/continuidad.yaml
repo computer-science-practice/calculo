@@ -1,0 +1,14 @@
+nombre: { es: "Función continua", en: "Continuous function" }
+tipo: definicion
+definicion:
+  es: "Una función es continua en un punto si su límite ahí existe y coincide con su valor. Lo es en un intervalo si lo es en todos sus puntos."
+  en: "A function is continuous at a point if its limit there exists and equals its value. It is continuous on an interval if it is so at every point."
+formula: "$\\displaystyle\\lim_{x \\to a} f(x) = f(a)$"
+ejemplo:
+  es: "$x^2$ es continua en $3$: el límite y el valor son $9$."
+  en: "$x^2$ is continuous at $3$: the limit and the value are $9$."
+alias: { es: ["continua", "continuidad en un punto", "continuidad lateral"], en: ["continuous", "continuity at a point", "one-sided continuity"] }
+relacionados: [limite, operaciones-con-continuas, discontinuidad-evitable]
+errores:
+  - es: "Comprobar solo que existe el límite: tiene que ser igual a $f(a)$."
+    en: "Checking only that the limit exists: it must equal $f(a)$."

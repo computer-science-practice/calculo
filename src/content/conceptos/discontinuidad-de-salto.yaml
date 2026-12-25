@@ -1,0 +1,10 @@
+nombre: { es: "Discontinuidad de salto", en: "Jump discontinuity" }
+tipo: definicion
+definicion:
+  es: "Los dos límites laterales son números, pero distintos. El salto es la distancia entre ellos."
+  en: "Both one-sided limits are numbers, but different. The jump is the distance between them."
+ejemplo:
+  es: "$\\dfrac{|x|}{x}$ en $0$ pasa de $-1$ a $1$: el salto es $2$."
+  en: "$\\dfrac{|x|}{x}$ at $0$ goes from $-1$ to $1$: the jump is $2$."
+alias: { es: ["salto finito", "discontinuidad de primera especie"], en: ["finite jump", "discontinuity of the first kind"] }
+relacionados: [limites-laterales, discontinuidad-evitable, discontinuidad-esencial]

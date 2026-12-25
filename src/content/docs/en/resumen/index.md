@@ -14,7 +14,7 @@ A condensed version of each topic, for revision.
 2. [Functions](tema-2/)
 3. [The limit of a function](tema-3/)
 4. [Infinite limits, indeterminate forms and asymptotes](tema-4/)
-5. Continuity
+5. [Continuity](tema-5/)
 
 ## Derivatives
 

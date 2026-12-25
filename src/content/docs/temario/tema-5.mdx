@@ -1,0 +1,172 @@
+---
+title: 'Tema 5. Continuidad'
+description: 'Función continua en un punto y en un intervalo, tipos de discontinuidad, teoremas de Bolzano, de los valores intermedios y de Weierstrass, y método de bisección.'
+sidebar:
+  label: '5. Continuidad'
+  order: 5
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Grafica from '@computer-science-practice/toolkit/components/Grafica.astro';
+
+Una función es continua cuando no da sorpresas: cerca de un punto toma valores cercanos al que toma en el punto. Eso permite asegurar cosas sin calcularlas, como que una
+ecuación tiene solución, y encontrarla con tantos decimales como haga falta.
+
+## Continuidad en un punto
+
+<Explica concepto="continuidad">
+
+Una función $f$ es **continua en $a$** si
+
+$$
+\lim_{x \to a} f(x) = f(a).
+$$
+
+En esa igualdad hay tres condiciones:
+
+1. Existe $f(a)$.
+2. Existe $\displaystyle\lim_{x \to a} f(x)$ y es un número.
+3. Los dos coinciden.
+
+La idea de "dibujar la gráfica sin levantar el lápiz" sirve cuando el dominio es un intervalo, pero lo que se comprueba es el límite.
+
+**Por un lado.** $f$ es continua por la derecha en $a$ si $\displaystyle\lim_{x \to a^+} f(x) = f(a)$, y por la izquierda si lo cumple el otro lateral. Es continua en $[a, b]$ si lo es en todos los puntos
+de dentro, por la derecha en $a$ y por la izquierda en $b$.
+
+</Explica>
+
+<Explica concepto="operaciones-con-continuas">
+
+Las funciones elementales (polinomios, raíces, exponenciales, logaritmos y trigonométricas) son **continuas en todo su dominio**. Y la continuidad se conserva al operar:
+
+- La suma, la resta y el producto de continuas son continuas.
+- El cociente también, donde no se anula el denominador.
+- La composición $g(f(x))$ es continua en $a$ si $f$ lo es en $a$ y $g$ lo es en $f(a)$.
+
+Por eso solo hay que mirar con cuidado los puntos que faltan en el dominio y aquellos en los que **la función cambia de fórmula**.
+
+**Ejemplo.** ¿Para qué $k$ es continua en $1$ la función $f(x) = \begin{cases} x^2 + k & \text{si } x \leq 1 \\ 3x & \text{si } x > 1 \end{cases}$
+
+Por la izquierda el límite es $1 + k$, que es también $f(1)$, y por la derecha, $3$. Tienen que ser iguales: $k = 2$. En los demás puntos es continua porque los dos trozos son polinomios.
+
+</Explica>
+
+## Tipos de discontinuidad
+
+Si falla alguna de las tres condiciones hay una **discontinuidad** en $a$. Los laterales dicen de qué tipo es.
+
+<Explica concepto="discontinuidad-evitable">
+
+El límite existe y es un número, pero $f(a)$ no existe o vale otra cosa. Se llama **evitable** porque se arregla cambiando un solo valor: basta con definir $f(a)$ como el límite.
+
+**Ejemplo.** $f(x) = \dfrac{x^2 - 9}{x - 3}$ no existe en $3$, pero su límite es $6$. Al poner $f(3) = 6$ queda continua.
+
+</Explica>
+
+<Explica concepto="discontinuidad-de-salto">
+
+Los dos laterales son números, pero distintos. El **salto** es la distancia entre ellos:
+
+$$
+\left| \lim_{x \to a^+} f(x) - \lim_{x \to a^-} f(x) \right|.
+$$
+
+No hay valor de $f(a)$ que la arregle.
+
+</Explica>
+
+<Explica concepto="discontinuidad-esencial">
+
+Algún lateral no es un número. Hay dos casos:
+
+- **Infinita**: algún lateral es $+\infty$ o $-\infty$, como $\dfrac{1}{x}$ en $0$. Hay una asíntota vertical.
+- **Por oscilación**: algún lateral no existe, como $\operatorname{sen}\dfrac{1}{x}$ en $0$.
+
+<Grafica
+	descripcion="Función con tres discontinuidades: un hueco en x = −2, un salto en x = 1 y una asíntota vertical en x = 4."
+	x={[-5, 7]} y={[-4, 6]}
+	curvas={[
+		{ f: 'x + 3', hasta: 1, color: 0 },
+		{ f: '1/(4 - x)', desde: 1, color: 0 },
+	]}
+	verticales={[4]}
+	puntos={[{ x: -2, y: 1, abierto: true }, { x: 1, y: 4 }, { x: 1, y: 0.3333, abierto: true }]}
+	pie="Evitable en $-2$, de salto en $1$ e infinita en $4$."
+/>
+
+</Explica>
+
+## Lo que aseguran las funciones continuas
+
+<Explica concepto="teorema-de-bolzano">
+
+Si $f$ es continua en $[a, b]$ y $f(a)$ y $f(b)$ tienen **signos distintos**, entonces hay al menos un $c$ entre $a$ y $b$ con $f(c) = 0$.
+
+La gráfica pasa de un lado del eje X al otro sin saltos, así que lo cruza.
+
+**De dónde sale.** Se parte el intervalo por la mitad y se elige la mitad en la que sigue habiendo cambio de signo. Al repetirlo sin parar, los extremos izquierdos crecen y tienen un supremo $c$
+(tema 1). Los intervalos se cierran sobre $c$, así que cerca de $c$ hay valores positivos y negativos, y por continuidad $f(c)$ no puede ser ni positivo ni negativo.
+
+**Ejemplo.** $x^3 + x - 1 = 0$ tiene solución entre $0$ y $1$: $f(x) = x^3 + x - 1$ es un polinomio, $f(0) = -1$ y $f(1) = 1$.
+
+Hay que comprobar las dos condiciones. $f(x) = \dfrac{1}{x}$ tiene signos distintos en $-1$ y en $1$ y no se anula: no es continua en $0$. Y el teorema no dice **cuántas** soluciones hay: solo que hay alguna.
+Tampoco vale al revés: $x^2$ se anula en $0$ sin cambiar de signo.
+
+</Explica>
+
+<Explica concepto="teorema-de-los-valores-intermedios">
+
+Si $f$ es continua en $[a, b]$, toma **todos los valores entre $f(a)$ y $f(b)$**. Es Bolzano aplicado a $f(x) - k$.
+
+Sirve para ecuaciones del tipo $f(x) = k$ y también para $f(x) = g(x)$: se estudia la resta $h(x) = f(x) - g(x)$.
+
+**Ejemplo.** $\cos x = x$ tiene solución entre $0$ y $1$: con $h(x) = \cos x - x$, $h(0) = 1 > 0$ y $h(1) \approx -0{,}46 < 0$.
+
+</Explica>
+
+<Explica concepto="teorema-de-weierstrass">
+
+Si $f$ es continua en un intervalo **cerrado y acotado** $[a, b]$, alcanza un valor máximo y un valor mínimo en él.
+
+Si falta alguna condición puede fallar: $\dfrac{1}{x}$ en $(0, 1]$ no tiene máximo, y $x$ en $(0, 1)$ no tiene ni máximo ni mínimo. En el tema 8 se verá cómo encontrarlos.
+
+</Explica>
+
+## Aproximar una solución: la bisección
+
+<Explica concepto="metodo-de-biseccion">
+
+El teorema de Bolzano se convierte en un método para calcular. Se empieza con un intervalo $[a, b]$ en el que $f$ es continua y cambia de signo, y en cada paso:
+
+1. Se calcula el punto medio, $m = \dfrac{a + b}{2}$, y el signo de $f(m)$.
+2. Si $f(m) = 0$, ya está.
+3. Si no, se sigue con la mitad en la que hay cambio de signo.
+
+**Ejemplo.** Para $f(x) = x^3 + x - 1$ en $[0, 1]$, donde $f(0) < 0$ y $f(1) > 0$:
+
+| Paso | Intervalo | Punto medio | $f(m)$ |
+|---|---|---|---|
+| 1 | $[0; 1]$ | $0{,}5$ | $-0{,}375$ |
+| 2 | $[0{,}5; 1]$ | $0{,}75$ | $0{,}1719$ |
+| 3 | $[0{,}5; 0{,}75]$ | $0{,}625$ | $-0{,}1309$ |
+| 4 | $[0{,}625; 0{,}75]$ | $0{,}6875$ | $0{,}0125$ |
+
+La solución está en $[0{,}625; 0{,}6875]$. La exacta es $0{,}6823\ldots$
+
+**Cuántos pasos hacen falta.** Cada paso divide el intervalo entre dos, así que después de $n$ pasos mide
+
+$$
+\frac{b - a}{2^n}.
+$$
+
+Para que mida menos que un error $E$ hace falta $2^n > \dfrac{b - a}{E}$. Con $b - a = 1$ y $E = 0{,}001$ son $10$ pasos, porque $2^{10} = 1024$. Es un método lento pero seguro; en el tema 9 se
+verá otro mucho más rápido.
+
+</Explica>
+
+## Para practicar
+
+- Clasifica las discontinuidades de $f(x) = \dfrac{x^2 - x - 2}{x^2 - 4}$.
+- Halla $a$ y $b$ para que sea continua la función que vale $2x + a$ si $x < 0$, $b$ si $x = 0$ y $\dfrac{\operatorname{sen}(3x)}{x}$ si $x > 0$.
+- Demuestra que $e^x = 3 - x$ tiene una solución entre $0$ y $1$, y da un intervalo de longitud $0{,}25$ que la contenga.
+- ¿Cuántos pasos de bisección hacen falta para pasar de $[2, 4]$ a un intervalo de longitud menor que $0{,}01$?

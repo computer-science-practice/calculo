@@ -1,0 +1,10 @@
+nombre: { es: "Teorema de los valores intermedios", en: "Intermediate value theorem" }
+tipo: teorema
+definicion:
+  es: "Una función continua en un intervalo cerrado toma todos los valores que hay entre los de sus extremos."
+  en: "A continuous function on a closed interval takes every value between those at its ends."
+ejemplo:
+  es: "$x^2$ va de $1$ a $4$ en $[1, 2]$, así que vale $2$ en algún punto: $\\sqrt{2}$."
+  en: "$x^2$ goes from $1$ to $4$ on $[1, 2]$, so it equals $2$ at some point: $\\sqrt{2}$."
+alias: { es: ["propiedad de Darboux", "valor intermedio"], en: ["Darboux property", "intermediate value"] }
+relacionados: [teorema-de-bolzano, continuidad]

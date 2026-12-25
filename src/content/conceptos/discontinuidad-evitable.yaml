@@ -1,0 +1,10 @@
+nombre: { es: "Discontinuidad evitable", en: "Removable discontinuity" }
+tipo: definicion
+definicion:
+  es: "El límite en el punto es un número, pero la función no existe ahí o vale otra cosa. Se arregla cambiando ese valor por el límite."
+  en: "The limit at the point is a number, but the function does not exist there or has another value. It is fixed by changing that value to the limit."
+ejemplo:
+  es: "$\\dfrac{x^2 - 9}{x - 3}$ en $3$: con $f(3) = 6$ queda continua."
+  en: "$\\dfrac{x^2 - 9}{x - 3}$ at $3$: with $f(3) = 6$ it becomes continuous."
+alias: { es: ["discontinuidades", "discontinuidad", "hueco"], en: ["discontinuities", "discontinuity", "hole"] }
+relacionados: [continuidad, discontinuidad-de-salto, discontinuidad-esencial]

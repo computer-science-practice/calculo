@@ -1,0 +1,11 @@
+nombre: { es: "Método de bisección", en: "Bisection method" }
+tipo: metodo
+definicion:
+  es: "Aproxima una solución de $f(x) = 0$: se parte el intervalo por la mitad y se sigue con la mitad en la que la función cambia de signo."
+  en: "It approximates a solution of $f(x) = 0$: halve the interval and continue with the half on which the function changes sign."
+formula: "$\\dfrac{b - a}{2^n}$"
+ejemplo:
+  es: "De $[0, 1]$ a una longitud menor que $0{,}001$ hacen falta $10$ pasos."
+  en: "From $[0, 1]$ to a length less than $0{,}001$ takes $10$ steps."
+alias: { es: ["bisección"], en: ["bisection"] }
+relacionados: [teorema-de-bolzano]

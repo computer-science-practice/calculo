@@ -1,0 +1,13 @@
+nombre: { es: "Teorema de Weierstrass", en: "Weierstrass theorem" }
+tipo: teorema
+definicion:
+  es: "Una función continua en un intervalo cerrado y acotado alcanza un valor máximo y uno mínimo."
+  en: "A continuous function on a closed and bounded interval attains a maximum value and a minimum value."
+ejemplo:
+  es: "$x^2$ en $[-1, 2]$ alcanza el mínimo, $0$, y el máximo, $4$."
+  en: "$x^2$ on $[-1, 2]$ attains its minimum, $0$, and its maximum, $4$."
+alias: { es: ["teorema de los valores extremos"], en: ["extreme value theorem"] }
+relacionados: [continuidad, conjunto-acotado]
+errores:
+  - es: "Usarlo en un intervalo abierto."
+    en: "Using it on an open interval."

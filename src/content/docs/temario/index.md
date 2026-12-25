@@ -14,7 +14,7 @@ Explicación completa de cada tema de la asignatura.
 2. [Funciones](tema-2/)
 3. [El límite de una función](tema-3/)
 4. [Límites infinitos, indeterminaciones y asíntotas](tema-4/)
-5. Continuidad
+5. [Continuidad](tema-5/)
 
 ## Derivadas
 

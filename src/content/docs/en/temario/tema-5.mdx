@@ -1,0 +1,172 @@
+---
+title: 'Topic 5. Continuity'
+description: 'Continuous functions at a point and on an interval, types of discontinuity, Bolzano''s, intermediate value and Weierstrass theorems, and the bisection method.'
+sidebar:
+  label: '5. Continuity'
+  order: 5
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Grafica from '@computer-science-practice/toolkit/components/Grafica.astro';
+
+A function is continuous when it holds no surprises: near a point it takes values close to the one it takes at the point. That lets us guarantee things without calculating them, such as an
+equation having a solution, and find that solution with as many decimals as needed.
+
+## Continuity at a point
+
+<Explica concepto="continuidad">
+
+A function $f$ is **continuous at $a$** if
+
+$$
+\lim_{x \to a} f(x) = f(a).
+$$
+
+That equality holds three conditions:
+
+1. $f(a)$ exists.
+2. $\displaystyle\lim_{x \to a} f(x)$ exists and is a number.
+3. The two agree.
+
+The idea of "drawing the graph without lifting the pencil" works when the domain is an interval, but what we check is the limit.
+
+**From one side.** $f$ is continuous from the right at $a$ if $\displaystyle\lim_{x \to a^+} f(x) = f(a)$, and from the left if the other one-sided limit satisfies it. It is continuous on $[a, b]$ if it is continuous at every
+inner point, from the right at $a$ and from the left at $b$.
+
+</Explica>
+
+<Explica concepto="operaciones-con-continuas">
+
+The elementary functions (polynomials, roots, exponentials, logarithms and trigonometric functions) are **continuous on their whole domain**. And continuity is preserved by operations:
+
+- The sum, difference and product of continuous functions are continuous.
+- So is the quotient, wherever the denominator does not vanish.
+- The composition $g(f(x))$ is continuous at $a$ if $f$ is continuous at $a$ and $g$ at $f(a)$.
+
+So we only need to look carefully at the points missing from the domain and those where **the function changes formula**.
+
+**Example.** For which $k$ is the function $f(x) = \begin{cases} x^2 + k & \text{if } x \leq 1 \\ 3x & \text{if } x > 1 \end{cases}$ continuous at $1$?
+
+From the left the limit is $1 + k$, which is also $f(1)$, and from the right, $3$. They must be equal: $k = 2$. At the other points it is continuous because both pieces are polynomials.
+
+</Explica>
+
+## Types of discontinuity
+
+If any of the three conditions fails there is a **discontinuity** at $a$. The one-sided limits tell us its type.
+
+<Explica concepto="discontinuidad-evitable">
+
+The limit exists and is a number, but $f(a)$ does not exist or has another value. It is called **removable** because changing a single value fixes it: it is enough to define $f(a)$ as the limit.
+
+**Example.** $f(x) = \dfrac{x^2 - 9}{x - 3}$ does not exist at $3$, but its limit is $6$. Setting $f(3) = 6$ makes it continuous.
+
+</Explica>
+
+<Explica concepto="discontinuidad-de-salto">
+
+Both one-sided limits are numbers, but different. The **jump** is the distance between them:
+
+$$
+\left| \lim_{x \to a^+} f(x) - \lim_{x \to a^-} f(x) \right|.
+$$
+
+No value of $f(a)$ can fix it.
+
+</Explica>
+
+<Explica concepto="discontinuidad-esencial">
+
+Some one-sided limit is not a number. There are two cases:
+
+- **Infinite**: some one-sided limit is $+\infty$ or $-\infty$, like $\dfrac{1}{x}$ at $0$. There is a vertical asymptote.
+- **Oscillating**: some one-sided limit does not exist, like $\operatorname{sen}\dfrac{1}{x}$ at $0$.
+
+<Grafica
+	descripcion="Function with three discontinuities: a hole at x = −2, a jump at x = 1 and a vertical asymptote at x = 4."
+	x={[-5, 7]} y={[-4, 6]}
+	curvas={[
+		{ f: 'x + 3', hasta: 1, color: 0 },
+		{ f: '1/(4 - x)', desde: 1, color: 0 },
+	]}
+	verticales={[4]}
+	puntos={[{ x: -2, y: 1, abierto: true }, { x: 1, y: 4 }, { x: 1, y: 0.3333, abierto: true }]}
+	pie="Removable at $-2$, jump at $1$ and infinite at $4$."
+/>
+
+</Explica>
+
+## What continuous functions guarantee
+
+<Explica concepto="teorema-de-bolzano">
+
+If $f$ is continuous on $[a, b]$ and $f(a)$ and $f(b)$ have **different signs**, then there is at least one $c$ between $a$ and $b$ with $f(c) = 0$.
+
+The graph goes from one side of the X axis to the other without jumps, so it crosses it.
+
+**Where it comes from.** Split the interval in half and choose the half that still has a change of sign. Repeating this forever, the left ends increase and have a supremum $c$
+(topic 1). The intervals close in on $c$, so near $c$ there are positive and negative values, and by continuity $f(c)$ can be neither positive nor negative.
+
+**Example.** $x^3 + x - 1 = 0$ has a solution between $0$ and $1$: $f(x) = x^3 + x - 1$ is a polynomial, $f(0) = -1$ and $f(1) = 1$.
+
+Both conditions must be checked. $f(x) = \dfrac{1}{x}$ has different signs at $-1$ and at $1$ and never vanishes: it is not continuous at $0$. And the theorem does not say **how many** solutions there are: only that there is at least one.
+The converse does not hold either: $x^2$ vanishes at $0$ without changing sign.
+
+</Explica>
+
+<Explica concepto="teorema-de-los-valores-intermedios">
+
+If $f$ is continuous on $[a, b]$, it takes **every value between $f(a)$ and $f(b)$**. It is Bolzano applied to $f(x) - k$.
+
+It works for equations such as $f(x) = k$ and also for $f(x) = g(x)$: we study the difference $h(x) = f(x) - g(x)$.
+
+**Example.** $\cos x = x$ has a solution between $0$ and $1$: with $h(x) = \cos x - x$, $h(0) = 1 > 0$ and $h(1) \approx -0{,}46 < 0$.
+
+</Explica>
+
+<Explica concepto="teorema-de-weierstrass">
+
+If $f$ is continuous on a **closed and bounded** interval $[a, b]$, it attains a maximum value and a minimum value on it.
+
+If a condition is missing it can fail: $\dfrac{1}{x}$ on $(0, 1]$ has no maximum, and $x$ on $(0, 1)$ has neither a maximum nor a minimum. Topic 8 shows how to find them.
+
+</Explica>
+
+## Approximating a solution: bisection
+
+<Explica concepto="metodo-de-biseccion">
+
+Bolzano's theorem becomes a calculation method. We start with an interval $[a, b]$ on which $f$ is continuous and changes sign, and at each step:
+
+1. Calculate the midpoint, $m = \dfrac{a + b}{2}$, and the sign of $f(m)$.
+2. If $f(m) = 0$, we are done.
+3. Otherwise, continue with the half on which there is a change of sign.
+
+**Example.** For $f(x) = x^3 + x - 1$ on $[0, 1]$, where $f(0) < 0$ and $f(1) > 0$:
+
+| Step | Interval | Midpoint | $f(m)$ |
+|---|---|---|---|
+| 1 | $[0; 1]$ | $0{,}5$ | $-0{,}375$ |
+| 2 | $[0{,}5; 1]$ | $0{,}75$ | $0{,}1719$ |
+| 3 | $[0{,}5; 0{,}75]$ | $0{,}625$ | $-0{,}1309$ |
+| 4 | $[0{,}625; 0{,}75]$ | $0{,}6875$ | $0{,}0125$ |
+
+The solution is in $[0{,}625; 0{,}6875]$. The exact one is $0{,}6823\ldots$
+
+**How many steps are needed.** Each step halves the interval, so after $n$ steps it measures
+
+$$
+\frac{b - a}{2^n}.
+$$
+
+For it to measure less than an error $E$ we need $2^n > \dfrac{b - a}{E}$. With $b - a = 1$ and $E = 0{,}001$ that takes $10$ steps, because $2^{10} = 1024$. It is a slow but safe method; topic 9
+shows a much faster one.
+
+</Explica>
+
+## Practice
+
+- Classify the discontinuities of $f(x) = \dfrac{x^2 - x - 2}{x^2 - 4}$.
+- Find $a$ and $b$ that make continuous the function equal to $2x + a$ if $x < 0$, $b$ if $x = 0$ and $\dfrac{\operatorname{sen}(3x)}{x}$ if $x > 0$.
+- Prove that $e^x = 3 - x$ has a solution between $0$ and $1$, and give an interval of length $0{,}25$ containing it.
+- How many bisection steps are needed to go from $[2, 4]$ to an interval of length less than $0{,}01$?

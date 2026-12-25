@@ -1,0 +1,13 @@
+nombre: { es: "Teorema de Bolzano", en: "Bolzano's theorem" }
+tipo: teorema
+definicion:
+  es: "Una función continua en un intervalo cerrado, con signos distintos en los extremos, se anula al menos una vez dentro."
+  en: "A continuous function on a closed interval, with different signs at the ends, vanishes at least once inside."
+formula: "$f(a) \\cdot f(b) < 0 \\implies f(c) = 0$"
+ejemplo:
+  es: "$x^3 + x - 1$ vale $-1$ en $0$ y $1$ en $1$: se anula entre los dos."
+  en: "$x^3 + x - 1$ is $-1$ at $0$ and $1$ at $1$: it vanishes between them."
+relacionados: [continuidad, teorema-de-los-valores-intermedios, metodo-de-biseccion]
+errores:
+  - es: "Aplicarlo sin comprobar que la función es continua, o creer que dice cuántas soluciones hay."
+    en: "Applying it without checking that the function is continuous, or believing that it says how many solutions there are."

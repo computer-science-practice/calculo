@@ -1,0 +1,10 @@
+nombre: { es: "Discontinuidad esencial", en: "Essential discontinuity" }
+tipo: definicion
+definicion:
+  es: "Algún límite lateral es infinito o no existe. Si es infinito, hay una asíntota vertical."
+  en: "Some one-sided limit is infinite or does not exist. If it is infinite, there is a vertical asymptote."
+ejemplo:
+  es: "$\\dfrac{1}{x}$ en $0$ es infinita; $\\operatorname{sen}\\dfrac{1}{x}$ en $0$, por oscilación."
+  en: "$\\dfrac{1}{x}$ at $0$ is infinite; $\\operatorname{sen}\\dfrac{1}{x}$ at $0$, oscillating."
+alias: { es: ["discontinuidad infinita", "salto infinito", "discontinuidad de segunda especie"], en: ["infinite discontinuity", "infinite jump", "discontinuity of the second kind"] }
+relacionados: [limite-infinito, asintota-vertical, discontinuidad-de-salto]
