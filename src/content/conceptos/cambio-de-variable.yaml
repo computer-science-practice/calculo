@@ -1,0 +1,14 @@
+nombre: { es: "Cambio de variable", en: "Substitution" }
+tipo: metodo
+definicion:
+  es: "Se sustituye una parte de la función por una letra nueva, se cambia también $dx$, se integra y se deshace el cambio."
+  en: "Part of the function is replaced with a new letter, $dx$ is changed too, we integrate and undo the substitution."
+formula: "$t = g(x) \\implies dt = g'(x)\\,dx$"
+ejemplo:
+  es: "Con $t = \\sqrt{x}$, $\\displaystyle\\int \\frac{dx}{1 + \\sqrt{x}} = \\int \\frac{2t}{1 + t}\\,dt$."
+  en: "With $t = \\sqrt{x}$, $\\displaystyle\\int \\frac{dx}{1 + \\sqrt{x}} = \\int \\frac{2t}{1 + t}\\,dt$."
+alias: { es: ["sustitución", "integración por sustitución"], en: ["change of variable", "integration by substitution", "u-substitution"] }
+relacionados: [primitivas-casi-inmediatas, regla-de-la-cadena]
+errores:
+  - es: "Cambiar la función y olvidarse de $dx$, o dejar la respuesta en $t$."
+    en: "Changing the function and forgetting $dx$, or leaving the answer in $t$."

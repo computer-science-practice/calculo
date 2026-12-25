@@ -45,7 +45,7 @@ Cada tema se apoya en los anteriores, así que lo mejor es seguir el orden.
 
 ### Integrales
 
-10. Primitivas
+10. [Primitivas](temario/tema-10/) · [resumen](resumen/tema-10/) · [ejercicios](ejercicios/tema-10/) · [examen](ejercicios/tema-10/examen/)
 11. Primitivas de funciones racionales
 12. La integral de Riemann y el teorema fundamental del cálculo
 13. Áreas, volúmenes e integración numérica

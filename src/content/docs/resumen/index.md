@@ -25,7 +25,7 @@ Versión condensada de cada tema, pensada para repasar.
 
 ## Integrales
 
-10. Primitivas
+10. [Primitivas](tema-10/)
 11. Primitivas de funciones racionales
 12. La integral de Riemann y el teorema fundamental del cálculo
 13. Áreas, volúmenes e integración numérica

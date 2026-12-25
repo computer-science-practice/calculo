@@ -1,0 +1,14 @@
+nombre: { es: "Integrales de senos y cosenos", en: "Integrals of sines and cosines" }
+tipo: metodo
+definicion:
+  es: "Con un exponente impar se separa un factor y el resto se cambia con $\\operatorname{sen}^2 x + \\cos^2 x = 1$. Con los dos pares se usan las fórmulas del ángulo doble."
+  en: "With an odd exponent, take out one factor and change the rest with $\\operatorname{sen}^2 x + \\cos^2 x = 1$. With both even, use the double-angle formulas."
+formula: "$\\operatorname{sen}^2 x = \\dfrac{1 - \\cos(2x)}{2}$, $\\ \\cos^2 x = \\dfrac{1 + \\cos(2x)}{2}$"
+ejemplo:
+  es: "$\\displaystyle\\int \\cos^2 x\\,dx = \\frac{x}{2} + \\frac{\\operatorname{sen}(2x)}{4} + C$"
+  en: "$\\displaystyle\\int \\cos^2 x\\,dx = \\frac{x}{2} + \\frac{\\operatorname{sen}(2x)}{4} + C$"
+alias: { es: ["potencias de senos y cosenos", "ángulo doble"], en: ["powers of sines and cosines", "double angle"] }
+relacionados: [funciones-trigonometricas, primitivas-casi-inmediatas]
+errores:
+  - es: "Escribir que la primitiva de $\\operatorname{sen}^2 x$ es $\\dfrac{\\operatorname{sen}^3 x}{3}$."
+    en: "Writing that the antiderivative of $\\operatorname{sen}^2 x$ is $\\dfrac{\\operatorname{sen}^3 x}{3}$."

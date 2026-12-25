@@ -1,0 +1,189 @@
+---
+title: 'Topic 10. Antiderivatives'
+description: 'What an antiderivative is, the table of antiderivatives, almost immediate ones, integration by parts, substitution, and integrals of sines and cosines.'
+sidebar:
+  label: '10. Antiderivatives'
+  order: 10
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+Differentiation has rules for everything; undoing the derivative does not. We must recognise the shape of the function and choose a path. This topic covers the three main ones: checking the table, integrating by
+parts and substituting. Quotients of polynomials are left for topic 11.
+
+## Antiderivatives
+
+<Explica concepto="primitiva">
+
+$F$ is an **antiderivative** of $f$ on an interval if $F'(x) = f(x)$ at every point. For instance, $x^2$ is an antiderivative of $2x$, and so are $x^2 + 5$ and $x^2 - 1$.
+
+**There are no others.** Two functions with the same derivative on an interval differ by a number (topic 7), so all antiderivatives are $F(x) + C$. The set of all of them is called the
+**indefinite integral**:
+
+$$
+\int f(x)\,dx = F(x) + C.
+$$
+
+**A particular antiderivative.** If a value is given, $C$ can be found. The antiderivative of $2x$ that equals $7$ at $x = 2$ satisfies $4 + C = 7$: it is $x^2 + 3$.
+
+**Checking is easy.** Just differentiate the result and see whether the original function appears. It is worth doing every time.
+
+</Explica>
+
+<Explica concepto="tabla-de-primitivas">
+
+It is the table of derivatives (topic 6) read backwards:
+
+| $f(x)$ | $\displaystyle\int f(x)\,dx$ |
+|---|---|
+| $x^n$, with $n \neq -1$ | $\dfrac{x^{n+1}}{n + 1} + C$ |
+| $\dfrac{1}{x}$ | $\ln \lvert x \rvert + C$ |
+| $e^x$ | $e^x + C$ |
+| $a^x$, with $a > 0$ and $a \neq 1$ | $\dfrac{a^x}{\ln a} + C$ |
+| $\cos x$ | $\operatorname{sen} x + C$ |
+| $\operatorname{sen} x$ | $-\cos x + C$ |
+| $\dfrac{1}{\cos^2 x}$ | $\operatorname{tg} x + C$ |
+| $\dfrac{1}{1 + x^2}$ | $\operatorname{arctg} x + C$ |
+| $\dfrac{1}{\sqrt{1 - x^2}}$ | $\operatorname{arcsen} x + C$ |
+
+The integral respects sums and multiplying numbers:
+
+$$
+\int (a f(x) + b g(x))\,dx = a\int f(x)\,dx + b\int g(x)\,dx.
+$$
+
+**Example.** $\displaystyle\int \left(3x^2 - \frac{2}{x} + \sqrt{x}\right) dx = x^3 - 2\ln|x| + \frac{2}{3}x\sqrt{x} + C$, because $\sqrt{x} = x^{1/2}$ and its antiderivative is $\dfrac{x^{3/2}}{3/2}$.
+
+**There is no rule for products or quotients.** $\int x\cos x\,dx$ is **not** $\dfrac{x^2}{2}\operatorname{sen} x$; differentiating it shows why. Sometimes the function can be prepared first:
+
+$$
+\int \frac{x^2 + 1}{x}\,dx = \int \left(x + \frac{1}{x}\right) dx = \frac{x^2}{2} + \ln|x| + C.
+$$
+
+</Explica>
+
+## When the derivative is already inside
+
+<Explica concepto="primitivas-casi-inmediatas">
+
+The chain rule, backwards: if $F$ is an antiderivative of $f$,
+
+$$
+\int f(u(x))\,u'(x)\,dx = F(u(x)) + C.
+$$
+
+We look for an inner function, $u$, whose derivative appears as a factor, except for a number:
+
+| Form | Antiderivative |
+|---|---|
+| $u^n u'$, with $n \neq -1$ | $\dfrac{u^{n+1}}{n + 1} + C$ |
+| $\dfrac{u'}{u}$ | $\ln \lvert u \rvert + C$ |
+| $e^u u'$ | $e^u + C$ |
+| $u'\cos u$ | $\operatorname{sen} u + C$ |
+| $\dfrac{u'}{1 + u^2}$ | $\operatorname{arctg} u + C$ |
+
+**Examples.**
+
+- $\displaystyle\int x e^{x^2} dx = \frac{1}{2}\int 2x e^{x^2} dx = \frac{1}{2}e^{x^2} + C$. A $2$ is missing: we multiply and divide by it.
+- $\displaystyle\int \frac{x}{x^2 + 1}\,dx = \frac{1}{2}\ln(x^2 + 1) + C$.
+- $\displaystyle\int \operatorname{tg} x\,dx = \int \frac{\operatorname{sen} x}{\cos x}\,dx = -\ln|\cos x| + C$.
+- $\displaystyle\int \operatorname{sen}^2 x \cos x\,dx = \frac{\operatorname{sen}^3 x}{3} + C$.
+
+Only a **number** can be adjusted. In $\int e^{x^2} dx$ an $x$ is missing, and it cannot be taken out of the integral: that function has no antiderivative that can be written with the usual functions.
+
+</Explica>
+
+## Integration by parts
+
+<Explica concepto="integracion-por-partes">
+
+It comes from the derivative of a product. As $(uv)' = u'v + uv'$,
+
+$$
+\int u\,dv = uv - \int v\,du.
+$$
+
+We split what is inside into two pieces: $u$, which is differentiated, and $dv$, which is integrated. It is useful if the remaining integral is easier.
+
+**How to choose $u$.** Take as $u$ the first type that appears in this list: inverse trigonometric functions ($\operatorname{arctg}$, $\operatorname{arcsen}$), logarithms, polynomials, exponentials, sines and cosines. It is a guide, not a law.
+
+**Example.** In $\displaystyle\int x e^x dx$, $u = x$ and $dv = e^x dx$. So $du = dx$ and $v = e^x$:
+
+$$
+\int x e^x dx = x e^x - \int e^x dx = x e^x - e^x + C.
+$$
+
+**Three cases that keep appearing.**
+
+- **A single factor.** In $\displaystyle\int \ln x\,dx$ we take $dv = dx$: we get $x\ln x - \displaystyle\int x \cdot \frac{1}{x}\,dx = x\ln x - x + C$.
+- **Several times.** With $x^2 e^x$ it must be done twice: each time lowers the polynomial by one degree.
+- **The same one comes back.** In $I = \displaystyle\int e^x \cos x\,dx$, doing it twice gives $I = e^x\operatorname{sen} x + e^x\cos x - I$. Solve for it: $I = \dfrac{e^x(\operatorname{sen} x + \cos x)}{2} + C$.
+
+</Explica>
+
+## Substitution
+
+<Explica concepto="cambio-de-variable">
+
+We replace part of the function with a new letter so that something known is left. **Everything** must change, including $dx$:
+
+1. Choose $t = g(x)$ (or $x = h(t)$).
+2. Differentiate: $dt = g'(x)\,dx$, and solve for $dx$.
+3. Write the integral using only $t$ and solve it.
+4. **Undo the substitution**: the answer is in $x$.
+
+**Example.** In $\displaystyle\int \frac{dx}{1 + \sqrt{x}}$ we take $t = \sqrt{x}$. So $x = t^2$ and $dx = 2t\,dt$:
+
+$$
+\int \frac{2t}{1 + t}\,dt = \int \left(2 - \frac{2}{1 + t}\right) dt = 2t - 2\ln|1 + t| + C = 2\sqrt{x} - 2\ln(1 + \sqrt{x}) + C.
+$$
+
+**Useful substitutions.**
+
+| If this appears | Try |
+|---|---|
+| $\sqrt{ax + b}$ | $t = \sqrt{ax + b}$ |
+| Only $e^x$ | $t = e^x$, with $dx = \dfrac{dt}{t}$ |
+| $\sqrt{a^2 - x^2}$ | $x = a\operatorname{sen} t$, with $dx = a\cos t\,dt$ |
+
+In the last one, with $a > 0$ and $t$ between $-\dfrac{\pi}{2}$ and $\dfrac{\pi}{2}$, the root $\sqrt{a^2 - a^2\operatorname{sen}^2 t}$ becomes $a\cos t$.
+
+</Explica>
+
+## Sines and cosines
+
+<Explica concepto="integrales-trigonometricas">
+
+For $\displaystyle\int \operatorname{sen}^m x \cos^n x\,dx$ we check whether the exponents are even or odd.
+
+- **One of them odd.** Take out one factor of it and change the rest with $\operatorname{sen}^2 x + \cos^2 x = 1$:
+
+$$
+\int \operatorname{sen}^3 x\,dx = \int (1 - \cos^2 x)\operatorname{sen} x\,dx = -\cos x + \frac{\cos^3 x}{3} + C.
+$$
+
+- **Both even.** Lower the degree with the double-angle formulas, $\operatorname{sen}^2 x = \dfrac{1 - \cos(2x)}{2}$ and $\cos^2 x = \dfrac{1 + \cos(2x)}{2}$:
+
+$$
+\int \cos^2 x\,dx = \int \frac{1 + \cos(2x)}{2}\,dx = \frac{x}{2} + \frac{\operatorname{sen}(2x)}{4} + C.
+$$
+
+For the tangent we use $\operatorname{tg}^2 x = \dfrac{1}{\cos^2 x} - 1$: $\displaystyle\int \operatorname{tg}^2 x\,dx = \operatorname{tg} x - x + C$.
+
+</Explica>
+
+## Which method to choose
+
+1. Is it in the table, or can it be prepared (split into sums, expanded, written as powers)?
+2. Is there an inner function with its derivative next to it? Almost immediate.
+3. Is it a product of two different types, or a logarithm or an inverse trigonometric function on its own? By parts.
+4. Is a root or an exponential in the way? Substitution.
+
+Two correct paths may give results that look different: they must differ only by a number. $\operatorname{sen}^2 x$ and $-\cos^2 x$ are antiderivatives of the same function.
+
+## Practice
+
+- Find $\displaystyle\int \frac{(x + 1)^2}{\sqrt{x}}\,dx$ and check the result by differentiating.
+- Find $\displaystyle\int x^2 \ln x\,dx$ and $\displaystyle\int \operatorname{arctg} x\,dx$.
+- Find $\displaystyle\int \frac{e^{2x}}{1 + e^x}\,dx$ using a substitution.
+- Find the antiderivative of $x\cos x$ that equals $1$ at $x = 0$.

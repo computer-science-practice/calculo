@@ -1,0 +1,14 @@
+nombre: { es: "Tabla de primitivas", en: "Table of antiderivatives" }
+tipo: metodo
+definicion:
+  es: "Las primitivas que hay que saber: es la tabla de derivadas leída al revés. La integral de una suma es la suma de las integrales, y los números que multiplican salen fuera."
+  en: "The antiderivatives worth knowing: it is the table of derivatives read backwards. The integral of a sum is the sum of the integrals, and multiplying numbers can be taken out."
+formula: "$\\displaystyle\\int x^n dx = \\frac{x^{n+1}}{n + 1} + C$ si $n \\neq -1$; $\\displaystyle\\int \\frac{1}{x}\\,dx = \\ln|x| + C$ || $\\displaystyle\\int x^n dx = \\frac{x^{n+1}}{n + 1} + C$ if $n \\neq -1$; $\\displaystyle\\int \\frac{1}{x}\\,dx = \\ln|x| + C$"
+ejemplo:
+  es: "$\\displaystyle\\int (3x^2 - \\operatorname{sen} x)\\,dx = x^3 + \\cos x + C$"
+  en: "$\\displaystyle\\int (3x^2 - \\operatorname{sen} x)\\,dx = x^3 + \\cos x + C$"
+alias: { es: ["integrales inmediatas", "linealidad de la integral"], en: ["immediate integrals", "linearity of the integral"] }
+relacionados: [primitiva, tabla-de-derivadas, primitivas-casi-inmediatas]
+errores:
+  - es: "Integrar un producto multiplicando las primitivas."
+    en: "Integrating a product by multiplying the antiderivatives."

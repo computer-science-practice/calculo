@@ -1,0 +1,14 @@
+nombre: { es: "Primitivas casi inmediatas", en: "Almost immediate antiderivatives" }
+tipo: metodo
+definicion:
+  es: "Las que salen al leer al revés la regla de la cadena: hay una función de dentro y su derivada está multiplicando, salvo un número que se puede ajustar."
+  en: "Those that come from reading the chain rule backwards: there is an inner function and its derivative appears as a factor, except for a number that can be adjusted."
+formula: "$\\displaystyle\\int f(u(x))\\,u'(x)\\,dx = F(u(x)) + C$"
+ejemplo:
+  es: "$\\displaystyle\\int x e^{x^2} dx = \\frac{1}{2}e^{x^2} + C$"
+  en: "$\\displaystyle\\int x e^{x^2} dx = \\frac{1}{2}e^{x^2} + C$"
+alias: { es: ["cuasi inmediatas", "regla de la cadena al revés"], en: ["reverse chain rule"] }
+relacionados: [regla-de-la-cadena, tabla-de-primitivas, cambio-de-variable]
+errores:
+  - es: "Ajustar con una $x$ en vez de con un número."
+    en: "Adjusting with an $x$ instead of a number."

@@ -1,0 +1,189 @@
+---
+title: 'Tema 10. Primitivas'
+description: 'Qué es una primitiva, la tabla de primitivas, las que salen casi de inmediato, la integración por partes, el cambio de variable y las integrales de senos y cosenos.'
+sidebar:
+  label: '10. Primitivas'
+  order: 10
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+Derivar tiene reglas para todo; deshacer la derivada, no. Hay que reconocer la forma de la función y elegir un camino. En este tema están los tres principales: mirar la tabla, integrar por partes y cambiar de
+variable. Los cocientes de polinomios se dejan para el tema 11.
+
+## Primitivas
+
+<Explica concepto="primitiva">
+
+$F$ es una **primitiva** de $f$ en un intervalo si $F'(x) = f(x)$ en todos sus puntos. Por ejemplo, $x^2$ es una primitiva de $2x$, y también lo son $x^2 + 5$ y $x^2 - 1$.
+
+**No hay más que esas.** Dos funciones con la misma derivada en un intervalo se diferencian en un número (tema 7), así que todas las primitivas son $F(x) + C$. El conjunto de todas se llama
+**integral indefinida**:
+
+$$
+\int f(x)\,dx = F(x) + C.
+$$
+
+**Una primitiva concreta.** Si se da un valor, se puede hallar $C$. La primitiva de $2x$ que vale $7$ en $x = 2$ cumple $4 + C = 7$: es $x^2 + 3$.
+
+**Comprobar es fácil.** Basta con derivar el resultado y ver si sale la función de partida. Conviene hacerlo siempre.
+
+</Explica>
+
+<Explica concepto="tabla-de-primitivas">
+
+Es la tabla de derivadas (tema 6) leída al revés:
+
+| $f(x)$ | $\displaystyle\int f(x)\,dx$ |
+|---|---|
+| $x^n$, con $n \neq -1$ | $\dfrac{x^{n+1}}{n + 1} + C$ |
+| $\dfrac{1}{x}$ | $\ln \lvert x \rvert + C$ |
+| $e^x$ | $e^x + C$ |
+| $a^x$, con $a > 0$ y $a \neq 1$ | $\dfrac{a^x}{\ln a} + C$ |
+| $\cos x$ | $\operatorname{sen} x + C$ |
+| $\operatorname{sen} x$ | $-\cos x + C$ |
+| $\dfrac{1}{\cos^2 x}$ | $\operatorname{tg} x + C$ |
+| $\dfrac{1}{1 + x^2}$ | $\operatorname{arctg} x + C$ |
+| $\dfrac{1}{\sqrt{1 - x^2}}$ | $\operatorname{arcsen} x + C$ |
+
+La integral respeta las sumas y los números que multiplican:
+
+$$
+\int (a f(x) + b g(x))\,dx = a\int f(x)\,dx + b\int g(x)\,dx.
+$$
+
+**Ejemplo.** $\displaystyle\int \left(3x^2 - \frac{2}{x} + \sqrt{x}\right) dx = x^3 - 2\ln|x| + \frac{2}{3}x\sqrt{x} + C$, porque $\sqrt{x} = x^{1/2}$ y su primitiva es $\dfrac{x^{3/2}}{3/2}$.
+
+**No hay regla para el producto ni para el cociente.** $\int x\cos x\,dx$ **no** es $\dfrac{x^2}{2}\operatorname{sen} x$; basta con derivarlo para verlo. A veces se puede preparar antes la función:
+
+$$
+\int \frac{x^2 + 1}{x}\,dx = \int \left(x + \frac{1}{x}\right) dx = \frac{x^2}{2} + \ln|x| + C.
+$$
+
+</Explica>
+
+## Cuando la derivada ya está dentro
+
+<Explica concepto="primitivas-casi-inmediatas">
+
+La regla de la cadena, al revés: si $F$ es una primitiva de $f$,
+
+$$
+\int f(u(x))\,u'(x)\,dx = F(u(x)) + C.
+$$
+
+Hay que buscar una función de dentro, $u$, cuya derivada aparezca multiplicando, salvo un número:
+
+| Forma | Primitiva |
+|---|---|
+| $u^n u'$, con $n \neq -1$ | $\dfrac{u^{n+1}}{n + 1} + C$ |
+| $\dfrac{u'}{u}$ | $\ln \lvert u \rvert + C$ |
+| $e^u u'$ | $e^u + C$ |
+| $u'\cos u$ | $\operatorname{sen} u + C$ |
+| $\dfrac{u'}{1 + u^2}$ | $\operatorname{arctg} u + C$ |
+
+**Ejemplos.**
+
+- $\displaystyle\int x e^{x^2} dx = \frac{1}{2}\int 2x e^{x^2} dx = \frac{1}{2}e^{x^2} + C$. Falta un $2$: se multiplica y se divide.
+- $\displaystyle\int \frac{x}{x^2 + 1}\,dx = \frac{1}{2}\ln(x^2 + 1) + C$.
+- $\displaystyle\int \operatorname{tg} x\,dx = \int \frac{\operatorname{sen} x}{\cos x}\,dx = -\ln|\cos x| + C$.
+- $\displaystyle\int \operatorname{sen}^2 x \cos x\,dx = \frac{\operatorname{sen}^3 x}{3} + C$.
+
+Solo se puede ajustar un **número**. En $\int e^{x^2} dx$ falta una $x$, y no se puede sacar de la integral: esa función no tiene una primitiva que se escriba con las funciones de siempre.
+
+</Explica>
+
+## Integración por partes
+
+<Explica concepto="integracion-por-partes">
+
+Sale de la derivada de un producto. Como $(uv)' = u'v + uv'$,
+
+$$
+\int u\,dv = uv - \int v\,du.
+$$
+
+Se parte lo que hay dentro en dos trozos: $u$, que se deriva, y $dv$, que se integra. Sirve si la integral que queda es más fácil.
+
+**Cómo elegir $u$.** Se toma como $u$ el primer tipo que aparezca en esta lista: **a**rcos ($\operatorname{arctg}$, $\operatorname{arcsen}$), **l**ogaritmos, **p**olinomios, **e**xponenciales, **s**enos y cosenos. Es una guía, no una ley.
+
+**Ejemplo.** En $\displaystyle\int x e^x dx$, $u = x$ y $dv = e^x dx$. Entonces $du = dx$ y $v = e^x$:
+
+$$
+\int x e^x dx = x e^x - \int e^x dx = x e^x - e^x + C.
+$$
+
+**Tres casos que se repiten.**
+
+- **Un solo factor.** En $\displaystyle\int \ln x\,dx$ se toma $dv = dx$: queda $x\ln x - \displaystyle\int x \cdot \frac{1}{x}\,dx = x\ln x - x + C$.
+- **Varias veces.** Con $x^2 e^x$ hay que hacerlo dos veces: cada una baja un grado al polinomio.
+- **Vuelve la misma.** En $I = \displaystyle\int e^x \cos x\,dx$, al hacerlo dos veces sale $I = e^x\operatorname{sen} x + e^x\cos x - I$. Se despeja: $I = \dfrac{e^x(\operatorname{sen} x + \cos x)}{2} + C$.
+
+</Explica>
+
+## Cambio de variable
+
+<Explica concepto="cambio-de-variable">
+
+Se sustituye una parte de la función por una letra nueva para que quede algo conocido. Hay que cambiar **todo**, también $dx$:
+
+1. Elegir $t = g(x)$ (o $x = h(t)$).
+2. Derivar: $dt = g'(x)\,dx$, y despejar $dx$.
+3. Escribir la integral solo con $t$ y resolverla.
+4. **Deshacer el cambio**: la respuesta va en $x$.
+
+**Ejemplo.** En $\displaystyle\int \frac{dx}{1 + \sqrt{x}}$ se toma $t = \sqrt{x}$. Entonces $x = t^2$ y $dx = 2t\,dt$:
+
+$$
+\int \frac{2t}{1 + t}\,dt = \int \left(2 - \frac{2}{1 + t}\right) dt = 2t - 2\ln|1 + t| + C = 2\sqrt{x} - 2\ln(1 + \sqrt{x}) + C.
+$$
+
+**Cambios útiles.**
+
+| Si aparece | Probar |
+|---|---|
+| $\sqrt{ax + b}$ | $t = \sqrt{ax + b}$ |
+| Solo $e^x$ | $t = e^x$, con $dx = \dfrac{dt}{t}$ |
+| $\sqrt{a^2 - x^2}$ | $x = a\operatorname{sen} t$, con $dx = a\cos t\,dt$ |
+
+En el último, con $a > 0$ y $t$ entre $-\dfrac{\pi}{2}$ y $\dfrac{\pi}{2}$, la raíz $\sqrt{a^2 - a^2\operatorname{sen}^2 t}$ se queda en $a\cos t$.
+
+</Explica>
+
+## Senos y cosenos
+
+<Explica concepto="integrales-trigonometricas">
+
+Para $\displaystyle\int \operatorname{sen}^m x \cos^n x\,dx$ se mira si los exponentes son pares o impares.
+
+- **Alguno impar.** Se separa un factor de ese y el resto se cambia con $\operatorname{sen}^2 x + \cos^2 x = 1$:
+
+$$
+\int \operatorname{sen}^3 x\,dx = \int (1 - \cos^2 x)\operatorname{sen} x\,dx = -\cos x + \frac{\cos^3 x}{3} + C.
+$$
+
+- **Los dos pares.** Se baja el grado con las fórmulas del ángulo doble, $\operatorname{sen}^2 x = \dfrac{1 - \cos(2x)}{2}$ y $\cos^2 x = \dfrac{1 + \cos(2x)}{2}$:
+
+$$
+\int \cos^2 x\,dx = \int \frac{1 + \cos(2x)}{2}\,dx = \frac{x}{2} + \frac{\operatorname{sen}(2x)}{4} + C.
+$$
+
+Para la tangente se usa $\operatorname{tg}^2 x = \dfrac{1}{\cos^2 x} - 1$: $\displaystyle\int \operatorname{tg}^2 x\,dx = \operatorname{tg} x - x + C$.
+
+</Explica>
+
+## Qué método elegir
+
+1. ¿Está en la tabla, o se puede preparar (separar en sumas, operar, poner potencias)?
+2. ¿Hay una función de dentro con su derivada al lado? Casi inmediata.
+3. ¿Es un producto de dos tipos distintos, o un logaritmo o un arco solo? Por partes.
+4. ¿Estorba una raíz o una exponencial? Cambio de variable.
+
+Dos caminos correctos pueden dar resultados con distinto aspecto: tienen que diferenciarse solo en un número. $\operatorname{sen}^2 x$ y $-\cos^2 x$ son primitivas de la misma función.
+
+## Practica
+
+- Calcula $\displaystyle\int \frac{(x + 1)^2}{\sqrt{x}}\,dx$ y comprueba el resultado derivando.
+- Calcula $\displaystyle\int x^2 \ln x\,dx$ y $\displaystyle\int \operatorname{arctg} x\,dx$.
+- Calcula $\displaystyle\int \frac{e^{2x}}{1 + e^x}\,dx$ con un cambio de variable.
+- Halla la primitiva de $x\cos x$ que vale $1$ en $x = 0$.

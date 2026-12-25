@@ -1,0 +1,14 @@
+nombre: { es: "Primitiva", en: "Antiderivative" }
+tipo: definicion
+definicion:
+  es: "Una función cuya derivada es la función dada. En un intervalo, todas las primitivas se diferencian en un número, y el conjunto de todas es la integral indefinida."
+  en: "A function whose derivative is the given function. On an interval, all antiderivatives differ by a number, and the set of all of them is the indefinite integral."
+formula: "$\\displaystyle\\int f(x)\\,dx = F(x) + C$, con $F'(x) = f(x)$ || $\\displaystyle\\int f(x)\\,dx = F(x) + C$, with $F'(x) = f(x)$"
+ejemplo:
+  es: "$x^2$ y $x^2 + 5$ son primitivas de $2x$."
+  en: "$x^2$ and $x^2 + 5$ are antiderivatives of $2x$."
+alias: { es: ["integral indefinida", "antiderivada", "constante de integración"], en: ["indefinite integral", "primitive", "constant of integration"] }
+relacionados: [tabla-de-primitivas, derivada-nula-en-un-intervalo, derivada]
+errores:
+  - es: "Olvidar la constante $C$."
+    en: "Forgetting the constant $C$."

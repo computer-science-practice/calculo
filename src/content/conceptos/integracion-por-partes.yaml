@@ -1,0 +1,14 @@
+nombre: { es: "Integración por partes", en: "Integration by parts" }
+tipo: metodo
+definicion:
+  es: "Cambia la integral de un producto por otra más fácil: un trozo se deriva y el otro se integra."
+  en: "Changes the integral of a product into an easier one: one piece is differentiated and the other is integrated."
+formula: "$\\displaystyle\\int u\\,dv = uv - \\int v\\,du$"
+ejemplo:
+  es: "$\\displaystyle\\int x e^x dx = x e^x - e^x + C$, con $u = x$."
+  en: "$\\displaystyle\\int x e^x dx = x e^x - e^x + C$, with $u = x$."
+alias: { es: ["por partes", "ALPES"], en: ["by parts", "LIATE"] }
+relacionados: [reglas-de-derivacion, primitiva]
+errores:
+  - es: "Elegir $u$ y $dv$ al revés, de modo que la integral que queda es más difícil."
+    en: "Choosing $u$ and $dv$ the wrong way round, so that the remaining integral is harder."

@@ -45,7 +45,7 @@ Each topic builds on the previous ones, so it is best to follow the order.
 
 ### Integrals
 
-10. Antiderivatives
+10. [Antiderivatives](temario/tema-10/) · [summary](resumen/tema-10/) · [exercises](ejercicios/tema-10/) · [exam](ejercicios/tema-10/examen/)
 11. Antiderivatives of rational functions
 12. The Riemann integral and the fundamental theorem of calculus
 13. Areas, volumes and numerical integration
