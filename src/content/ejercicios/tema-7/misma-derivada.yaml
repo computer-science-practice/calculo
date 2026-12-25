@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- derivada-nula-en-un-intervalo
+enunciado:
+  es: $f$ y $g$ tienen la misma derivada en $\mathbb{R}$. ¿Qué se puede asegurar?
+  en: $f$ and $g$ have the same derivative on $\mathbb{R}$. What can be guaranteed?
+opciones:
+- texto:
+    es: Que $f$ y $g$ son constantes
+    en: That $f$ and $g$ are constant
+  porque:
+    es: Su derivada no tiene por qué ser $0$.
+    en: Their derivative need not be $0$.
+- texto:
+    es: Que se cortan en un punto
+    en: That they meet at a point
+  porque:
+    es: Pueden ser paralelas, a distancia fija.
+    en: They can be parallel, a fixed distance apart.
+- texto:
+    es: Que $f$ y $g$ son iguales
+    en: That $f$ and $g$ are equal
+  porque:
+    es: $x^2$ y $x^2 + 1$ tienen la misma derivada.
+    en: $x^2$ and $x^2 + 1$ have the same derivative.
+- texto:
+    es: Que $f - g$ es constante
+    en: That $f - g$ is constant
+  correcta: true
+  porque:
+    es: Su derivada es $0$.
+    en: Its derivative is $0$.
+pistas:
+- es: Deriva la resta.
+  en: Differentiate the difference.
+explicacion:
+  es: $(f - g)' = 0$ en un intervalo, así que $f - g$ es un número ([[derivada-nula-en-un-intervalo|derivada
+    nula]]).
+  en: $(f - g)' = 0$ on an interval, so $f - g$ is a number ([[derivada-nula-en-un-intervalo|zero derivative]]).

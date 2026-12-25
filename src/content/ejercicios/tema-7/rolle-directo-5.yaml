@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- teorema-de-rolle
+enunciado:
+  es: $f(x) = \operatorname{sen} x$ cumple las condiciones de Rolle en $[0, \pi]$. ¿En qué $c$ se anula
+    su derivada?
+  en: $f(x) = \operatorname{sen} x$ satisfies the conditions of Rolle on $[0, \pi]$. At which $c$ does
+    its derivative vanish?
+respuesta:
+  valor: pi/2
+etiqueta:
+  es: $c =$
+  en: $c =$
+pistas:
+- es: Resuelve $f'(x) = 0$ y quédate con lo que está dentro del intervalo.
+  en: Solve $f'(x) = 0$ and keep what lies inside the interval.
+explicacion:
+  es: $f$ vale $0$ en los dos extremos. $f'(x) = \cos x$ se anula en $\dfrac{\pi}{2}$, que está dentro
+    ([[teorema-de-rolle|teorema de Rolle]]).
+  en: $f$ equals $0$ at both ends. $f'(x) = \cos x$ vanishes at $\dfrac{\pi}{2}$, which is inside ([[teorema-de-rolle|Rolle's
+    theorem]]).

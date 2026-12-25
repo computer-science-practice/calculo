@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- indeterminaciones-sin-cociente
+enunciado:
+  es: Calcula $\displaystyle\lim_{x \to 1} \left(\dfrac{1}{x - 1} - \dfrac{1}{\ln x}\right)$.
+  en: Find $\displaystyle\lim_{x \to 1} \left(\dfrac{1}{x - 1} - \dfrac{1}{\ln x}\right)$.
+respuesta:
+  limite: -1/2
+pistas:
+- es: 'Es infinito menos infinito: haz la resta.'
+  en: 'It is infinity minus infinity: do the subtraction.'
+- es: Después aplica la regla dos veces.
+  en: Then apply the rule twice.
+explicacion:
+  es: Al restar queda $\dfrac{\ln x - x + 1}{(x - 1) \ln x}$, que es $\dfrac{0}{0}$. Con dos derivadas
+    arriba y abajo sale $-\dfrac{1}{2}$ ([[indeterminaciones-sin-cociente|infinito menos infinito]]).
+  en: Subtracting gives $\dfrac{\ln x - x + 1}{(x - 1) \ln x}$, which is $\dfrac{0}{0}$. Two derivatives
+    on top and below give $-\dfrac{1}{2}$ ([[indeterminaciones-sin-cociente|infinity minus infinity]]).

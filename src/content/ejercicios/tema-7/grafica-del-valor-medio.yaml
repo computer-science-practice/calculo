@@ -1,0 +1,45 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- teorema-del-valor-medio
+enunciado:
+  es: La recta discontinua une los extremos de la curva. ¿En cuántos puntos de dentro es la tangente paralela
+    a ella?
+  en: The dashed line joins the ends of the curve. At how many inner points is the tangent parallel to
+    it?
+figura:
+  grafica:
+    descripcion:
+      es: Una curva entre x = −3 y x = 3 que sube, baja y vuelve a subir, y la recta horizontal que une
+        sus extremos, los dos a altura 0.
+      en: A curve between x = −3 and x = 3 that rises, falls and rises again, and the horizontal line
+        joining its ends, both at height 0.
+    x:
+    - -4
+    - 4
+    y:
+    - -4
+    - 4
+    curvas:
+    - f: (x^3 - 9x)/4
+      desde: -3
+      hasta: 3
+      color: 0
+    - f: '0'
+      color: 2
+      discontinua: true
+    puntos:
+    - x: -3
+      y: 0
+    - x: 3
+      y: 0
+respuesta:
+  valor: '2'
+pistas:
+- es: 'La recta es horizontal: busca tangentes horizontales.'
+  en: 'The line is horizontal: look for horizontal tangents.'
+explicacion:
+  es: Hay una arriba, a la izquierda, y otra abajo, a la derecha. El [[teorema-del-valor-medio|teorema
+    del valor medio]] asegura al menos un punto; aquí hay dos.
+  en: There is one at the top, on the left, and one at the bottom, on the right. The [[teorema-del-valor-medio|mean
+    value theorem]] guarantees at least one point; here there are two.

@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- teorema-de-rolle
+enunciado:
+  es: Halla todos los $c$ que da el teorema de Rolle para $f(x) = x^3 - 9x + 4$ en $[-3, 3]$.
+  en: Find every $c$ given by Rolle's theorem for $f(x) = x^3 - 9x + 4$ on $[-3, 3]$.
+respuesta:
+  soluciones:
+  - raiz(3)
+  - -raiz(3)
+etiqueta:
+  es: $c =$
+  en: $c =$
+pistas:
+- es: Resuelve $f'(x) = 0$.
+  en: Solve $f'(x) = 0$.
+- es: Solo cuentan los puntos de dentro del intervalo.
+  en: Only the points inside the interval count.
+explicacion:
+  es: $f(-3) = f(3) = 4$. Los ceros de $f'(x) = 3x^2 - 9$ que están en $(-3, 3)$ son $\sqrt{3}$ y $-\sqrt{3}$
+    ([[teorema-de-rolle|Rolle]]).
+  en: $f(-3) = f(3) = 4$. The zeros of $f'(x) = 3x^2 - 9$ in $(-3, 3)$ are $\sqrt{3}$ and $-\sqrt{3}$
+    ([[teorema-de-rolle|Rolle]]).

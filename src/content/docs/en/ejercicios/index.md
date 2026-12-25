@@ -21,3 +21,4 @@ exact result is given ($\sqrt{2}$, not $1{,}41$).
 ## Derivatives
 
 6. [The derivative](tema-6/) · [exam](tema-6/examen/)
+7. [Mean value theorem and L'Hôpital's rule](tema-7/) · [exam](tema-7/examen/)

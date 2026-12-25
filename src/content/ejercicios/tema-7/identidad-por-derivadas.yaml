@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- derivada-nula-en-un-intervalo
+enunciado:
+  es: Para $x > 1$, $f(x) = 2\operatorname{arctg} x + \operatorname{arcsen}\dfrac{2x}{1 + x^2}$ tiene
+    derivada $0$. ¿Cuánto vale?
+  en: For $x > 1$, $f(x) = 2\operatorname{arctg} x + \operatorname{arcsen}\dfrac{2x}{1 + x^2}$ has derivative
+    $0$. What does it equal?
+respuesta:
+  valor: pi
+pistas:
+- es: Calcula el límite en un extremo del intervalo.
+  en: Find the limit at one end of the interval.
+explicacion:
+  es: 'Es constante en $(1, +\infty)$. Cuando $x \to 1^+$ tiende a $2 \cdot \dfrac{\pi}{4} + \dfrac{\pi}{2}
+    = \pi$, así que vale $\pi$ ([[derivada-nula-en-un-intervalo|derivada nula]]). En $(-1, 1)$ sería otra
+    función: $4\operatorname{arctg} x$.'
+  en: 'It is constant on $(1, +\infty)$. When $x \to 1^+$ it tends to $2 \cdot \dfrac{\pi}{4} + \dfrac{\pi}{2}
+    = \pi$, so it equals $\pi$ ([[derivada-nula-en-un-intervalo|zero derivative]]). On $(-1, 1)$ it would
+    be another function: $4\operatorname{arctg} x$.'

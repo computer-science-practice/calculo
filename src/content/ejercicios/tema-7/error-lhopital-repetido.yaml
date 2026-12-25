@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- regla-de-lhopital
+enunciado:
+  es: ¿Dónde está el error? "$\displaystyle\lim_{x \to 1} \frac{x^3 - 1}{x^2 - 1} = \lim_{x \to 1} \frac{3x^2}{2x}
+    = \lim_{x \to 1} \frac{6x}{2} = 3$".
+  en: Where is the mistake? "$\displaystyle\lim_{x \to 1} \frac{x^3 - 1}{x^2 - 1} = \lim_{x \to 1} \frac{3x^2}{2x}
+    = \lim_{x \to 1} \frac{6x}{2} = 3$".
+opciones:
+- texto:
+    es: En aplicarla la primera vez, porque no había indeterminación
+    en: In applying it the first time, as there was no indeterminate form
+  porque:
+    es: Salía $\frac{0}{0}$.
+    en: It gave $\frac{0}{0}$.
+- texto:
+    es: En derivar mal el numerador o el denominador la primera vez
+    en: In differentiating the numerator or denominator wrongly the first time
+  porque:
+    es: $3x^2$ y $2x$ son correctas.
+    en: $3x^2$ and $2x$ are correct.
+- texto:
+    es: En que había que derivar la fracción con la regla del cociente
+    en: In that the fraction had to be differentiated with the quotient rule
+  porque:
+    es: Se derivan por separado.
+    en: They are differentiated separately.
+- texto:
+    es: En aplicar la regla por segunda vez, sin indeterminación
+    en: In applying the rule a second time, with no indeterminate form
+  correcta: true
+  porque:
+    es: $\frac{3x^2}{2x}$ en $1$ ya vale $\frac{3}{2}$.
+    en: $\frac{3x^2}{2x}$ at $1$ already equals $\frac{3}{2}$.
+pistas:
+- es: Sustituye después de cada paso.
+  en: Substitute after each step.
+explicacion:
+  es: 'Después del primer paso sale $\dfrac{3}{2}$, un número: ese es el límite. La [[regla-de-lhopital|regla]]
+    solo se repite mientras siga la indeterminación.'
+  en: 'After the first step we get $\dfrac{3}{2}$, a number: that is the limit. The [[regla-de-lhopital|rule]]
+    is repeated only while the indeterminate form remains.'

@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- regla-de-lhopital
+enunciado:
+  es: Calcula $\displaystyle\lim_{x \to 1} \dfrac{x^3 - 3x + 2}{x^2 - 2x + 1}$.
+  en: Find $\displaystyle\lim_{x \to 1} \dfrac{x^3 - 3x + 2}{x^2 - 2x + 1}$.
+respuesta:
+  limite: '3'
+pistas:
+- es: Después de derivar una vez, vuelve a sustituir.
+  en: After differentiating once, substitute again.
+explicacion:
+  es: 'Con la [[regla-de-lhopital|regla de L''Hôpital]] sale $\displaystyle \frac{3x^2 - 3}{2x - 2}$,
+    luego $\displaystyle\frac{6x}{2}$. En el último ya se puede calcular: $3$.'
+  en: 'With [[regla-de-lhopital|L''Hôpital''s rule]] we get $\displaystyle \frac{3x^2 - 3}{2x - 2}$, then
+    $\displaystyle\frac{6x}{2}$. In the last one the limit can be found: $3$.'

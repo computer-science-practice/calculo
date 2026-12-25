@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- numero-de-soluciones
+enunciado:
+  es: ¿Para qué valores de $k$ tiene $x^3 - 3x = k$ **tres** soluciones reales distintas? Escribe el intervalo.
+  en: For which values of $k$ does $x^3 - 3x = k$ have **three** different real solutions? Write the interval.
+respuesta:
+  intervalo: (-2; 2)
+pistas:
+- es: Calcula $x^3 - 3x$ donde se anula su derivada.
+  en: Calculate $x^3 - 3x$ where its derivative vanishes.
+explicacion:
+  es: 'La derivada se anula en $\pm 1$, así que hay como mucho tres. $f(x) = x^3 - 3x$ va de $-\infty$
+    a $f(-1) = 2$, baja a $f(1) = -2$ y sube a $+\infty$: toma tres veces los valores entre $-2$ y $2$
+    ([[numero-de-soluciones|número de soluciones]]).'
+  en: 'The derivative vanishes at $\pm 1$, so there are at most three. $f(x) = x^3 - 3x$ goes from $-\infty$
+    to $f(-1) = 2$, falls to $f(1) = -2$ and rises to $+\infty$: it takes three times the values between
+    $-2$ and $2$ ([[numero-de-soluciones|number of solutions]]).'

@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- teorema-de-rolle
+enunciado:
+  es: Dos corredores salen a la vez y llegan a la vez a la meta. ¿Qué función demuestra que en algún instante
+    llevaban la misma velocidad?
+  en: Two runners start together and reach the finish together. Which function proves that at some instant
+    they had the same speed?
+opciones:
+- texto:
+    es: El cociente de sus posiciones, con L'Hôpital
+    en: The quotient of their positions, with L'Hôpital
+  porque:
+    es: L'Hôpital calcula límites.
+    en: L'Hôpital finds limits.
+- texto:
+    es: La diferencia de sus velocidades, con Rolle
+    en: The difference of their speeds, with Rolle
+  porque:
+    es: Eso daría un punto con la misma aceleración, y no se sabe si valen lo mismo en los extremos.
+    en: That would give a point of equal acceleration, and we do not know whether it has the same value
+      at the ends.
+- texto:
+    es: La diferencia de sus posiciones, con Rolle
+    en: The difference of their positions, with Rolle
+  correcta: true
+  porque:
+    es: Vale $0$ al principio y al final.
+    en: It is $0$ at the start and at the end.
+- texto:
+    es: La suma de sus posiciones, con el valor medio
+    en: The sum of their positions, with the mean value theorem
+  porque:
+    es: No compara a los dos corredores.
+    en: It does not compare the two runners.
+pistas:
+- es: Busca una función que valga lo mismo en los dos extremos.
+  en: Look for a function with the same value at both ends.
+explicacion:
+  es: Si $h = s_1 - s_2$, $h$ vale $0$ en la salida y en la llegada. Por [[teorema-de-rolle|Rolle]], hay
+    un instante con $h'(c) = 0$, es decir, con $s_1'(c)$ igual a $s_2'(c)$.
+  en: If $h = s_1 - s_2$, $h$ is $0$ at the start and at the finish. By [[teorema-de-rolle|Rolle]], there
+    is an instant with $h'(c) = 0$, that is, with $s_1'(c)$ equal to $s_2'(c)$.

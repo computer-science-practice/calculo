@@ -21,3 +21,4 @@ resultado exacto ($\sqrt{2}$, no $1{,}41$).
 ## Derivadas
 
 6. [La derivada](tema-6/) · [examen](tema-6/examen/)
+7. [Teorema del valor medio y regla de L'Hôpital](tema-7/) · [examen](tema-7/examen/)

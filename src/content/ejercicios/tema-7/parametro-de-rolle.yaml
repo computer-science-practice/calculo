@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- teorema-de-rolle
+enunciado:
+  es: ¿Para qué valor de $k$ cumple $f(x) = x^3 + kx$ las condiciones de Rolle en $[0, 3]$?
+  en: For which value of $k$ does $f(x) = x^3 + kx$ satisfy the conditions of Rolle on $[0, 3]$?
+respuesta:
+  valor: '-9'
+etiqueta:
+  es: $k =$
+  en: $k =$
+pistas:
+- es: Tiene que valer lo mismo en los dos extremos.
+  en: It must have the same value at both ends.
+explicacion:
+  es: Es continua y derivable siempre. $f(0) = 0$ y $f(3) = 27 + 3k$ son iguales si $k = -9$ ([[teorema-de-rolle|Rolle]]).
+  en: It is always continuous and differentiable. $f(0) = 0$ and $f(3) = 27 + 3k$ are equal if $k = -9$
+    ([[teorema-de-rolle|Rolle]]).

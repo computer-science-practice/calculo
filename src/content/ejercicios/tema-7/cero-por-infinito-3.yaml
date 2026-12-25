@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- indeterminaciones-sin-cociente
+enunciado:
+  es: Calcula $\displaystyle\lim_{x \to +\infty} xe^{-x}$.
+  en: Find $\displaystyle\lim_{x \to +\infty} xe^{-x}$.
+respuesta:
+  limite: '0'
+pistas:
+- es: Escribe el producto como un cociente.
+  en: Write the product as a quotient.
+explicacion:
+  es: 'Es cero por infinito: se escribe como $\displaystyle \frac{x}{e^x}$, y al derivar $\displaystyle\frac{1}{e^x}$,
+    que tiende a $0$ ([[indeterminaciones-sin-cociente|indeterminaciones sin cociente]]).'
+  en: 'It is zero times infinity: write it as $\displaystyle \frac{x}{e^x}$, and differentiating gives
+    $\displaystyle\frac{1}{e^x}$, which tends to $0$ ([[indeterminaciones-sin-cociente|indeterminate forms
+    without a quotient]]).'

@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- numero-de-soluciones
+enunciado:
+  es: ¿Cuántas soluciones reales tiene $e^x - x - 2 = 0$?
+  en: How many real solutions does $e^x - x - 2 = 0$ have?
+respuesta:
+  valor: '2'
+pistas:
+- es: La derivada dice cuántas puede haber como mucho.
+  en: The derivative says how many there can be at most.
+- es: Los cambios de signo dicen cuántas hay seguro.
+  en: The changes of sign say how many there certainly are.
+explicacion:
+  es: 'Hay $2$: la derivada, $e^x - 1$, solo se anula en $0$, así que hay como mucho dos, y $f(-2) > 0$,
+    $f(0) < 0$ y $f(2) > 0$ ([[numero-de-soluciones|número de soluciones]]).'
+  en: 'There are $2$: the derivative, $e^x - 1$, vanishes only at $0$, so there are at most two, and $f(-2)
+    > 0$, $f(0) < 0$ and $f(2) > 0$ ([[numero-de-soluciones|number of solutions]]).'

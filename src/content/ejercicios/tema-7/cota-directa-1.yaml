@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- acotar-con-la-derivada
+enunciado:
+  es: Se sabe que $|f'(x)| \leq 3$ para todo $x$. ¿Cuánto puede valer como mucho $|f(7) - f(2)|$?
+  en: We know that $|f'(x)| \leq 3$ for every $x$. What is the most that $|f(7) - f(2)|$ can be?
+respuesta:
+  valor: '15'
+pistas:
+- es: Multiplica la cota de la derivada por la distancia entre los puntos.
+  en: Multiply the bound on the derivative by the distance between the points.
+explicacion:
+  es: $|f(7) - f(2)| \leq 3 \cdot 5 = 15$, y la recta de pendiente $3$ llega a ese valor ([[acotar-con-la-derivada|acotar
+    con la derivada]]).
+  en: $|f(7) - f(2)| \leq 3 \cdot 5 = 15$, and the line with slope $3$ reaches that value ([[acotar-con-la-derivada|bounding
+    with the derivative]]).

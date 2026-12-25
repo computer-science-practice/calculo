@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- regla-de-lhopital
+enunciado:
+  es: ¿Para qué valores de $a$ se cumple $\displaystyle\lim_{x \to 0} \dfrac{e^{ax} - 1 - ax}{x^2} = 18$?
+    Escríbelos todos.
+  en: For which values of $a$ is $\displaystyle\lim_{x \to 0} \dfrac{e^{ax} - 1 - ax}{x^2} = 18$? Write
+    them all.
+respuesta:
+  soluciones:
+  - '6'
+  - '-6'
+etiqueta:
+  es: $a =$
+  en: $a =$
+pistas:
+- es: Aplica la regla con la letra $a$ como un número más.
+  en: Apply the rule treating the letter $a$ as just another number.
+explicacion:
+  es: Con la [[regla-de-lhopital|regla de L'Hôpital]] el límite es $\dfrac{a^2}{2}$. Al igualarlo a $18$
+    sale $a = 6$ o $a = -6$.
+  en: With [[regla-de-lhopital|L'Hôpital's rule]] the limit is $\dfrac{a^2}{2}$. Setting it equal to $18$
+    gives $a = 6$ or $a = -6$.

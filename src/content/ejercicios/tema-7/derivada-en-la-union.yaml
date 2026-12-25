@@ -1,0 +1,46 @@
+tipo: test
+dificultad: alta
+conceptos:
+- teorema-del-valor-medio
+- regla-de-lhopital
+enunciado:
+  es: $f$ es continua en $0$, derivable fuera de $0$ y $\displaystyle\lim_{x \to 0} f'(x) = 5$. ¿Qué se
+    puede decir de $f'(0)$?
+  en: $f$ is continuous at $0$, differentiable away from $0$ and $\displaystyle\lim_{x \to 0} f'(x) =
+    5$. What can be said about $f'(0)$?
+opciones:
+- texto:
+    es: Que puede no existir
+    en: That it may not exist
+  porque:
+    es: El límite de las derivadas y la continuidad lo aseguran.
+    en: The limit of the derivatives and continuity guarantee it.
+- texto:
+    es: Que existe y vale $5$
+    en: That it exists and equals $5$
+  correcta: true
+  porque:
+    es: $\frac{f(h) - f(0)}{h} = f'(c)$, con $c$ entre $0$ y $h$.
+    en: $\frac{f(h) - f(0)}{h} = f'(c)$, with $c$ between $0$ and $h$.
+- texto:
+    es: Que vale $0$, porque es el punto de unión
+    en: That it equals $0$, because it is the joining point
+  porque:
+    es: Nada lo hace horizontal ahí.
+    en: Nothing makes it horizontal there.
+- texto:
+    es: Que existe, pero no se sabe cuánto vale
+    en: That it exists, but its value is unknown
+  porque:
+    es: Tiene que ser el límite.
+    en: It must be the limit.
+pistas:
+- es: Aplica el teorema del valor medio entre $0$ y $h$.
+  en: Apply the mean value theorem between $0$ and $h$.
+explicacion:
+  es: Hay un $c$ entre $0$ y $h$ con $\dfrac{f(h) - f(0)}{h} = f'(c)$. Si $h \to 0$, $c \to 0$ y $f'(c)
+    \to 5$. Por eso en las funciones a trozos se comparan las derivadas de los trozos ([[teorema-del-valor-medio|valor
+    medio]]).
+  en: There is a $c$ between $0$ and $h$ with $\dfrac{f(h) - f(0)}{h} = f'(c)$. If $h \to 0$, $c \to 0$
+    and $f'(c) \to 5$. That is why for piecewise functions we compare the derivatives of the pieces ([[teorema-del-valor-medio|mean
+    value]]).

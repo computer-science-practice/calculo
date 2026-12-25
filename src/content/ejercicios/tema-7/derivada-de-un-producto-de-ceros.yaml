@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- teorema-de-rolle
+enunciado:
+  es: $f(x) = (x - 1)(x - 2)(x - 3)(x - 4)$. Sin derivar, ¿cuántas soluciones reales tiene $f'(x) = 0$?
+  en: $f(x) = (x - 1)(x - 2)(x - 3)(x - 4)$. Without differentiating, how many real solutions does $f'(x)
+    = 0$ have?
+respuesta:
+  valor: '3'
+pistas:
+- es: Rolle da un mínimo; el grado de $f'$, un máximo.
+  en: Rolle gives a minimum; the degree of $f'$, a maximum.
+explicacion:
+  es: 'Por [[teorema-de-rolle|Rolle]] hay una en cada uno de los intervalos $(1, 2)$, $(2, 3)$ y $(3,
+    4)$: al menos tres. Y $f''$ es de grado $3$, así que no hay más.'
+  en: 'By [[teorema-de-rolle|Rolle]] there is one in each of the intervals $(1, 2)$, $(2, 3)$ and $(3,
+    4)$: at least three. And $f''$ has degree $3$, so there are no more.'

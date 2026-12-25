@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- indeterminaciones-sin-cociente
+enunciado:
+  es: Si $\displaystyle\lim_{x \to 0^+} \ln f(x) = 3$, ¿cuánto vale $\displaystyle\lim_{x \to 0^+} f(x)$?
+  en: If $\displaystyle\lim_{x \to 0^+} \ln f(x) = 3$, what is $\displaystyle\lim_{x \to 0^+} f(x)$?
+respuesta:
+  limite: e^3
+pistas:
+- es: Deshaz el logaritmo.
+  en: Undo the logarithm.
+explicacion:
+  es: $f(x) = e^{\ln f(x)}$, así que tiende a $e^3$. Es el último paso en las [[indeterminaciones-sin-cociente|indeterminaciones
+    de potencias]].
+  en: $f(x) = e^{\ln f(x)}$, so it tends to $e^3$. It is the last step in [[indeterminaciones-sin-cociente|indeterminate
+    powers]].

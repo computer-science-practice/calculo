@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- indeterminaciones-sin-cociente
+enunciado:
+  es: Calcula $\displaystyle\lim_{x \to 0^+} x^2 \ln x$.
+  en: Find $\displaystyle\lim_{x \to 0^+} x^2 \ln x$.
+respuesta:
+  limite: '0'
+pistas:
+- es: Escribe el producto como un cociente.
+  en: Write the product as a quotient.
+explicacion:
+  es: 'Es cero por infinito: se escribe como $\displaystyle \frac{\ln x}{x^{-2}}$, y al derivar $\displaystyle\frac{1/x}{-2x^{-3}}
+    = -\frac{x^2}{2}$, que tiende a $0$ ([[indeterminaciones-sin-cociente|indeterminaciones sin cociente]]).'
+  en: 'It is zero times infinity: write it as $\displaystyle \frac{\ln x}{x^{-2}}$, and differentiating
+    gives $\displaystyle\frac{1/x}{-2x^{-3}} = -\frac{x^2}{2}$, which tends to $0$ ([[indeterminaciones-sin-cociente|indeterminate
+    forms without a quotient]]).'

@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- regla-de-lhopital
+enunciado:
+  es: Calcula $\displaystyle\lim_{x \to +\infty} \frac{2x + \operatorname{sen} x}{x}$.
+  en: Find $\displaystyle\lim_{x \to +\infty} \frac{2x + \operatorname{sen} x}{x}$.
+respuesta:
+  limite: '2'
+pistas:
+- es: 'Al derivar sale algo que oscila: prueba otro camino.'
+  en: 'Differentiating gives something that oscillates: try another way.'
+explicacion:
+  es: 'Es $2 + \dfrac{\operatorname{sen} x}{x}$, que tiende a $2$. Con L''Hôpital saldría $2 + \cos x$,
+    que no tiene límite: entonces la [[regla-de-lhopital|regla]] no dice nada.'
+  en: 'It is $2 + \dfrac{\operatorname{sen} x}{x}$, which tends to $2$. L''Hôpital would give $2 + \cos
+    x$, which has no limit: in that case the [[regla-de-lhopital|rule]] says nothing.'

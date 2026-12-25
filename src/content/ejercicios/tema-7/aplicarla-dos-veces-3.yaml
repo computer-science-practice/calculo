@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- regla-de-lhopital
+enunciado:
+  es: Calcula $\displaystyle\lim_{x \to 0} \dfrac{x - \operatorname{sen} x}{x^3}$.
+  en: Find $\displaystyle\lim_{x \to 0} \dfrac{x - \operatorname{sen} x}{x^3}$.
+respuesta:
+  limite: 1/6
+pistas:
+- es: Después de derivar una vez, vuelve a sustituir.
+  en: After differentiating once, substitute again.
+explicacion:
+  es: 'Con la [[regla-de-lhopital|regla de L''Hôpital]] sale $\displaystyle \frac{1 - \cos x}{3x^2}$,
+    luego $\displaystyle\frac{\operatorname{sen} x}{6x}$. En el último ya se puede calcular: $\dfrac{1}{6}$.'
+  en: 'With [[regla-de-lhopital|L''Hôpital''s rule]] we get $\displaystyle \frac{1 - \cos x}{3x^2}$, then
+    $\displaystyle\frac{\operatorname{sen} x}{6x}$. In the last one the limit can be found: $\dfrac{1}{6}$.'

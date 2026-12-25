@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- numero-de-soluciones
+enunciado:
+  es: $f$ es derivable en $\mathbb{R}$ y $f'(x) = 0$ tiene exactamente $1$ solución. ¿Cuántas soluciones
+    puede tener como mucho $f(x) = 0$?
+  en: $f$ is differentiable on $\mathbb{R}$ and $f'(x) = 0$ has exactly $1$ solution. How many solutions
+    can $f(x) = 0$ have at most?
+respuesta:
+  valor: '2'
+pistas:
+- es: Entre dos ceros de $f$ hay siempre uno de $f'$.
+  en: Between two zeros of $f$ there is always one of $f'$.
+explicacion:
+  es: Si $f$ tuviera $3$ ceros, por Rolle $f'$ tendría al menos $2$. Como mucho son $2$ ([[numero-de-soluciones|número
+    de soluciones]]).
+  en: If $f$ had $3$ zeros, by Rolle $f'$ would have at least $2$. There are at most $2$ ([[numero-de-soluciones|number
+    of solutions]]).

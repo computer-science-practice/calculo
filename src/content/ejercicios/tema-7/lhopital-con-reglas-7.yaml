@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- regla-de-lhopital
+enunciado:
+  es: Calcula $\displaystyle\lim_{x \to +\infty} \dfrac{\ln x}{\sqrt{x}}$.
+  en: Find $\displaystyle\lim_{x \to +\infty} \dfrac{\ln x}{\sqrt{x}}$.
+respuesta:
+  limite: '0'
+pistas:
+- es: Comprueba qué indeterminación sale y deriva por separado.
+  en: Check which indeterminate form appears and differentiate separately.
+explicacion:
+  es: Por la [[regla-de-lhopital|regla de L'Hôpital]] el límite es el de $\displaystyle \frac{1/x}{1/(2\sqrt{x})}
+    = \frac{2}{\sqrt{x}}$, que vale $0$.
+  en: By [[regla-de-lhopital|L'Hôpital's rule]] the limit is that of $\displaystyle \frac{1/x}{1/(2\sqrt{x})}
+    = \frac{2}{\sqrt{x}}$, which equals $0$.

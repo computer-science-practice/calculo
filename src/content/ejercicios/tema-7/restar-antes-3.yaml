@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- indeterminaciones-sin-cociente
+enunciado:
+  es: Calcula $\displaystyle\lim_{x \to 0} \left(\dfrac{1}{x} - \dfrac{1}{\operatorname{sen} x}\right)$.
+  en: Find $\displaystyle\lim_{x \to 0} \left(\dfrac{1}{x} - \dfrac{1}{\operatorname{sen} x}\right)$.
+respuesta:
+  limite: '0'
+pistas:
+- es: 'Es infinito menos infinito: haz la resta.'
+  en: 'It is infinity minus infinity: do the subtraction.'
+- es: Después aplica la regla dos veces.
+  en: Then apply the rule twice.
+explicacion:
+  es: Al restar queda $\dfrac{\operatorname{sen} x - x}{x \operatorname{sen} x}$, que es $\dfrac{0}{0}$.
+    Con dos derivadas arriba y abajo sale $0$ ([[indeterminaciones-sin-cociente|infinito menos infinito]]).
+  en: Subtracting gives $\dfrac{\operatorname{sen} x - x}{x \operatorname{sen} x}$, which is $\dfrac{0}{0}$.
+    Two derivatives on top and below give $0$ ([[indeterminaciones-sin-cociente|infinity minus infinity]]).

@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- regla-de-lhopital
+enunciado:
+  es: ¿Cuántas veces hay que aplicar L'Hôpital para demostrar que $\displaystyle\lim_{x \to +\infty} \frac{x^7}{e^x}
+    = 0$ derivando sin más?
+  en: How many times must L'Hôpital be applied to prove that $\displaystyle\lim_{x \to +\infty} \frac{x^7}{e^x}
+    = 0$ by simply differentiating?
+respuesta:
+  valor: '7'
+pistas:
+- es: ¿Cuándo deja de tender a infinito el numerador?
+  en: When does the numerator stop tending to infinity?
+explicacion:
+  es: 'Después de $7$ derivadas arriba queda $7!$, un número, y abajo sigue $e^x$: el límite es $0$. Con
+    $x^n$ harían falta $n$: así se demuestra que la exponencial gana a cualquier potencia ([[regla-de-lhopital|regla
+    de L''Hôpital]]).'
+  en: 'After $7$ derivatives the top is $7!$, a number, and the bottom is still $e^x$: the limit is $0$.
+    With $x^n$ it would take $n$: this is how we prove that the exponential beats any power ([[regla-de-lhopital|L''Hôpital''s
+    rule]]).'

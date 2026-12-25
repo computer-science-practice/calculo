@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- regla-de-lhopital
+enunciado:
+  es: Calcula $\displaystyle\lim_{x \to 0} \dfrac{3^x - 2^x}{x}$.
+  en: Find $\displaystyle\lim_{x \to 0} \dfrac{3^x - 2^x}{x}$.
+respuesta:
+  limite: ln(3/2)
+pistas:
+- es: Comprueba qué indeterminación sale y deriva por separado.
+  en: Check which indeterminate form appears and differentiate separately.
+explicacion:
+  es: Por la [[regla-de-lhopital|regla de L'Hôpital]] el límite es el de $\displaystyle \frac{3^x \ln
+    3 - 2^x \ln 2}{1}$, que vale $\ln\left(\dfrac{3}{2}\right)$.
+  en: By [[regla-de-lhopital|L'Hôpital's rule]] the limit is that of $\displaystyle \frac{3^x \ln 3 -
+    2^x \ln 2}{1}$, which equals $\ln\left(\dfrac{3}{2}\right)$.

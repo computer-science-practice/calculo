@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- regla-de-lhopital
+enunciado:
+  es: Calcula $\displaystyle\lim_{x \to 0} \dfrac{\cos x - 1}{x}$ con la regla de L'Hôpital.
+  en: Find $\displaystyle\lim_{x \to 0} \dfrac{\cos x - 1}{x}$ using L'Hôpital's rule.
+respuesta:
+  limite: '0'
+pistas:
+- es: Comprueba que sale $\frac{0}{0}$ y deriva por separado arriba y abajo.
+  en: Check that you get $\frac{0}{0}$ and differentiate top and bottom separately.
+explicacion:
+  es: Sale $\dfrac{0}{0}$. Por la [[regla-de-lhopital|regla de L'Hôpital]], el límite es el de $\displaystyle
+    \frac{-\operatorname{sen} x}{1}$ en $0$, que vale $0$.
+  en: We get $\dfrac{0}{0}$. By [[regla-de-lhopital|L'Hôpital's rule]], the limit is that of $\displaystyle
+    \frac{-\operatorname{sen} x}{1}$ at $0$, which equals $0$.

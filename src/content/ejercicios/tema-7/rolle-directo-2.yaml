@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- teorema-de-rolle
+enunciado:
+  es: $f(x) = x^2 + 2x$ cumple las condiciones de Rolle en $[-3, 1]$. ¿En qué $c$ se anula su derivada?
+  en: $f(x) = x^2 + 2x$ satisfies the conditions of Rolle on $[-3, 1]$. At which $c$ does its derivative
+    vanish?
+respuesta:
+  valor: '-1'
+etiqueta:
+  es: $c =$
+  en: $c =$
+pistas:
+- es: Resuelve $f'(x) = 0$ y quédate con lo que está dentro del intervalo.
+  en: Solve $f'(x) = 0$ and keep what lies inside the interval.
+explicacion:
+  es: $f$ vale $3$ en los dos extremos. $f'(x) = 2x + 2$ se anula en $-1$, que está dentro ([[teorema-de-rolle|teorema
+    de Rolle]]).
+  en: $f$ equals $3$ at both ends. $f'(x) = 2x + 2$ vanishes at $-1$, which is inside ([[teorema-de-rolle|Rolle's
+    theorem]]).

@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- derivada-nula-en-un-intervalo
+enunciado:
+  es: $f'(x) = 0$ para todo $x$ real y $f(2) = 7$. ¿Cuánto vale $f(100)$?
+  en: $f'(x) = 0$ for every real $x$ and $f(2) = 7$. What is $f(100)$?
+respuesta:
+  valor: '7'
+pistas:
+- es: ¿Cómo es una función que no cambia nunca?
+  en: What is a function that never changes like?
+explicacion:
+  es: 'Con derivada nula en todo un intervalo, $f$ es constante: vale $7$ en todas partes ([[derivada-nula-en-un-intervalo|derivada
+    nula]]).'
+  en: 'With zero derivative on a whole interval, $f$ is constant: it equals $7$ everywhere ([[derivada-nula-en-un-intervalo|zero
+    derivative]]).'

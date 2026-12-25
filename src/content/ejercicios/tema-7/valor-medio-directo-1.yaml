@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- teorema-del-valor-medio
+enunciado:
+  es: Halla el $c$ del teorema del valor medio para $f(x) = x^2$ en $[1, 5]$.
+  en: Find the $c$ of the mean value theorem for $f(x) = x^2$ on $[1, 5]$.
+respuesta:
+  valor: '3'
+etiqueta:
+  es: $c =$
+  en: $c =$
+pistas:
+- es: Calcula primero la pendiente de la secante.
+  en: First find the slope of the secant.
+explicacion:
+  es: La pendiente de la secante es $\dfrac{f(5) - f(1)}{5 - 1} = 6$. $f'(c) = 6$ da $c = 3$ dentro del
+    intervalo ([[teorema-del-valor-medio|teorema del valor medio]]).
+  en: The slope of the secant is $\dfrac{f(5) - f(1)}{5 - 1} = 6$. $f'(c) = 6$ gives $c = 3$ inside the
+    interval ([[teorema-del-valor-medio|mean value theorem]]).

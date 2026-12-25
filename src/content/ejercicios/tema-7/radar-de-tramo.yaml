@@ -1,0 +1,44 @@
+tipo: test
+dificultad: baja
+conceptos:
+- teorema-del-valor-medio
+enunciado:
+  es: Un coche recorre un tramo de $15$ km en $6$ minutos. El límite es de $120$ km/h. ¿Qué asegura el
+    teorema del valor medio?
+  en: A car covers a $15$ km stretch in $6$ minutes. The limit is $120$ km/h. What does the mean value
+    theorem guarantee?
+opciones:
+- texto:
+    es: Que nunca superó el límite de $120$ km/h
+    en: That it never exceeded the $120$ km/h limit
+  porque:
+    es: 'Al contrario: en algún instante lo superó.'
+    en: 'On the contrary: at some instant it exceeded it.'
+- texto:
+    es: Que no pasó de $150$ km/h en ningún momento
+    en: That it never exceeded $150$ km/h at any moment
+  porque:
+    es: Pudo ir más deprisa en algún punto.
+    en: It may have gone faster at some point.
+- texto:
+    es: Que en todo momento iba exactamente a $150$ km/h
+    en: That at every moment it was going at exactly $150$ km/h
+  porque:
+    es: Solo asegura un instante, no todos.
+    en: It guarantees one instant only, not all.
+- texto:
+    es: Que en algún instante iba exactamente a $150$ km/h
+    en: That at some instant it was going at exactly $150$ km/h
+  correcta: true
+  porque:
+    es: Es la velocidad media del tramo.
+    en: It is the average speed on the stretch.
+pistas:
+- es: Calcula la velocidad media en km/h.
+  en: Find the average speed in km/h.
+explicacion:
+  es: '$6$ minutos son $0{,}1$ horas y $\dfrac{15}{0{,}1} = 150$ km/h. En algún instante la velocidad
+    (la derivada de la posición) fue la media: superó el límite ([[teorema-del-valor-medio|valor medio]]).'
+  en: '$6$ minutes are $0{,}1$ hours and $\dfrac{15}{0{,}1} = 150$ km/h. At some instant the speed (the
+    derivative of the position) was the average: it exceeded the limit ([[teorema-del-valor-medio|mean
+    value]]).'

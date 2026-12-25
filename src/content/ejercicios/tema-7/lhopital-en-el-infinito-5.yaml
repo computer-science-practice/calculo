@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- regla-de-lhopital
+enunciado:
+  es: Calcula $\displaystyle\lim_{x \to +\infty} \dfrac{\ln(3x)}{\ln x}$.
+  en: Find $\displaystyle\lim_{x \to +\infty} \dfrac{\ln(3x)}{\ln x}$.
+respuesta:
+  limite: '1'
+pistas:
+- es: Es infinito entre infinito.
+  en: It is infinity over infinity.
+explicacion:
+  es: Sale $\dfrac{\infty}{\infty}$. Por la [[regla-de-lhopital|regla de L'Hôpital]] se mira $\displaystyle
+    \frac{1/x}{1/x} = 1$, que tiende a $1$.
+  en: We get $\dfrac{\infty}{\infty}$. By [[regla-de-lhopital|L'Hôpital's rule]] we look at $\displaystyle
+    \frac{1/x}{1/x} = 1$, which tends to $1$.

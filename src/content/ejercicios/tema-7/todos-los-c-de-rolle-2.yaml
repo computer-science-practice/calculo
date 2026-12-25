@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- teorema-de-rolle
+enunciado:
+  es: Halla todos los $c$ que da el teorema de Rolle para $f(x) = x^3 - 3x^2 + 2x$ en $[0, 2]$.
+  en: Find every $c$ given by Rolle's theorem for $f(x) = x^3 - 3x^2 + 2x$ on $[0, 2]$.
+respuesta:
+  soluciones:
+  - 1 + raiz(3)/3
+  - 1 - raiz(3)/3
+etiqueta:
+  es: $c =$
+  en: $c =$
+pistas:
+- es: Resuelve $f'(x) = 0$.
+  en: Solve $f'(x) = 0$.
+- es: Solo cuentan los puntos de dentro del intervalo.
+  en: Only the points inside the interval count.
+explicacion:
+  es: $f(0) = f(2) = 0$. Los ceros de $f'(x) = 3x^2 - 6x + 2$ que están en $(0, 2)$ son $1 + \dfrac{\sqrt{3}}{3}$
+    y $1 - \dfrac{\sqrt{3}}{3}$ ([[teorema-de-rolle|Rolle]]).
+  en: $f(0) = f(2) = 0$. The zeros of $f'(x) = 3x^2 - 6x + 2$ in $(0, 2)$ are $1 + \dfrac{\sqrt{3}}{3}$
+    and $1 - \dfrac{\sqrt{3}}{3}$ ([[teorema-de-rolle|Rolle]]).

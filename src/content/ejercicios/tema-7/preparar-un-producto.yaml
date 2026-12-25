@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- indeterminaciones-sin-cociente
+enunciado:
+  es: ¿Cómo hay que escribir $x^2 \ln x$ para aplicar L'Hôpital en $0^+$?
+  en: How must $x^2 \ln x$ be written to apply L'Hôpital at $0^+$?
+opciones:
+- texto:
+    es: Como $\dfrac{\ln x}{x^{-2}}$
+    en: As $\dfrac{\ln x}{x^{-2}}$
+  correcta: true
+  porque:
+    es: Sale $\frac{\infty}{\infty}$ y al derivar desaparece el logaritmo.
+    en: It gives $\frac{\infty}{\infty}$ and differentiating removes the logarithm.
+- texto:
+    es: Como $\dfrac{x^2}{\ln x}$
+    en: As $\dfrac{x^2}{\ln x}$
+  porque:
+    es: Esa es otra función.
+    en: That is another function.
+- texto:
+    es: Como $\dfrac{\ln x}{x^2}$
+    en: As $\dfrac{\ln x}{x^2}$
+  porque:
+    es: Esa es otra función.
+    en: That is another function.
+- texto:
+    es: Tal como está, sin cambiarlo
+    en: As it is, unchanged
+  porque:
+    es: La regla solo sirve para cocientes.
+    en: The rule only works for quotients.
+pistas:
+- es: Multiplicar por $x^2$ es dividir entre su inverso.
+  en: Multiplying by $x^2$ is dividing by its reciprocal.
+explicacion:
+  es: $x^2 \ln x = \dfrac{\ln x}{1/x^2}$, que es $\dfrac{\infty}{\infty}$ salvo el signo ([[indeterminaciones-sin-cociente|indeterminaciones
+    sin cociente]]).
+  en: $x^2 \ln x = \dfrac{\ln x}{1/x^2}$, which is $\dfrac{\infty}{\infty}$ up to sign ([[indeterminaciones-sin-cociente|indeterminate
+    forms without a quotient]]).

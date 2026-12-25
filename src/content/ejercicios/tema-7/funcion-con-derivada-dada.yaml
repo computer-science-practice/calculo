@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- derivada-nula-en-un-intervalo
+enunciado:
+  es: $f'(x) = 2x$ en todo $\mathbb{R}$ y $f(3) = 5$. Halla $f(x)$.
+  en: $f'(x) = 2x$ on all of $\mathbb{R}$ and $f(3) = 5$. Find $f(x)$.
+respuesta:
+  valor: x^2 - 4
+etiqueta:
+  es: $f(x) =$
+  en: $f(x) =$
+variables:
+- x
+pistas:
+- es: $x^2$ tiene esa derivada. ¿En qué se pueden diferenciar?
+  en: $x^2$ has that derivative. How can they differ?
+explicacion:
+  es: $x^2$ tiene la misma derivada, así que $f(x) = x^2 + C$. Con $f(3) = 9 + C = 5$, $C = -4$ ([[derivada-nula-en-un-intervalo|misma
+    derivada]]).
+  en: $x^2$ has the same derivative, so $f(x) = x^2 + C$. With $f(3) = 9 + C = 5$, $C = -4$ ([[derivada-nula-en-un-intervalo|same
+    derivative]]).

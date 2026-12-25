@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- acotar-con-la-derivada
+enunciado:
+  es: ¿Cuál es la mejor cota que da el teorema del valor medio para $|\operatorname{sen}(3{,}02) - \operatorname{sen}(3)|$
+    usando solo que $|\cos x| \leq 1$?
+  en: What is the best bound that the mean value theorem gives for $|\operatorname{sen}(3{,}02) - \operatorname{sen}(3)|$
+    using only $|\cos x| \leq 1$?
+respuesta:
+  valor: 0,02
+pistas:
+- es: La derivada del seno es el coseno.
+  en: The derivative of the sine is the cosine.
+explicacion:
+  es: $|\operatorname{sen} b - \operatorname{sen} a| = |\cos c| \cdot |b - a| \leq |b - a| = 0{,}02$ ([[acotar-con-la-derivada|acotar
+    con la derivada]]).
+  en: $|\operatorname{sen} b - \operatorname{sen} a| = |\cos c| \cdot |b - a| \leq |b - a| = 0{,}02$ ([[acotar-con-la-derivada|bounding
+    with the derivative]]).

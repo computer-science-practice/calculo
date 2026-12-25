@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- teorema-del-valor-medio
+enunciado:
+  es: Halla el $c$ del teorema del valor medio para $f(x) = \operatorname{arctg} x$ en $[0, 1]$.
+  en: Find the $c$ of the mean value theorem for $f(x) = \operatorname{arctg} x$ on $[0, 1]$.
+respuesta:
+  valor: raiz(4/pi - 1)
+etiqueta:
+  es: $c =$
+  en: $c =$
+pistas:
+- es: Resuelve $f'(c) =$ pendiente de la secante.
+  en: Solve $f'(c) =$ slope of the secant.
+explicacion:
+  es: La secante tiene pendiente $\dfrac{\pi}{4}$ y $f'(x) = \dfrac{1}{x^2 + 1}$. Al igualarlas, la solución
+    que está dentro del intervalo es $c = \sqrt{\dfrac{4}{\pi} - 1}$ ([[teorema-del-valor-medio|valor
+    medio]]).
+  en: The secant has slope $\dfrac{\pi}{4}$ and $f'(x) = \dfrac{1}{x^2 + 1}$. Setting them equal, the
+    solution inside the interval is $c = \sqrt{\dfrac{4}{\pi} - 1}$ ([[teorema-del-valor-medio|mean value]]).

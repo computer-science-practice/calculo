@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- indeterminaciones-sin-cociente
+enunciado:
+  es: Calcula $\displaystyle\lim_{x \to +\infty} (x - \ln(1 + e^x))$.
+  en: Find $\displaystyle\lim_{x \to +\infty} (x - \ln(1 + e^x))$.
+respuesta:
+  limite: '0'
+pistas:
+- es: 'No es un cociente: transfórmalo antes de derivar.'
+  en: 'It is not a quotient: transform it before differentiating.'
+explicacion:
+  es: Como $x = \ln e^x$, es $\ln\dfrac{e^x}{1 + e^x}$, y la fracción tiende a $1$. El límite es $0$ ([[indeterminaciones-sin-cociente|indeterminaciones
+    sin cociente]]).
+  en: As $x = \ln e^x$, it is $\ln\dfrac{e^x}{1 + e^x}$, and the fraction tends to $1$. The limit is $0$
+    ([[indeterminaciones-sin-cociente|indeterminate forms without a quotient]]).

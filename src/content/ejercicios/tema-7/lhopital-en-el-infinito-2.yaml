@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- regla-de-lhopital
+enunciado:
+  es: Calcula $\displaystyle\lim_{x \to +\infty} \dfrac{x}{e^x}$.
+  en: Find $\displaystyle\lim_{x \to +\infty} \dfrac{x}{e^x}$.
+respuesta:
+  limite: '0'
+pistas:
+- es: Es infinito entre infinito.
+  en: It is infinity over infinity.
+explicacion:
+  es: Sale $\dfrac{\infty}{\infty}$. Por la [[regla-de-lhopital|regla de L'Hôpital]] se mira $\displaystyle
+    \frac{1}{e^x}$, que tiende a $0$.
+  en: We get $\dfrac{\infty}{\infty}$. By [[regla-de-lhopital|L'Hôpital's rule]] we look at $\displaystyle
+    \frac{1}{e^x}$, which tends to $0$.

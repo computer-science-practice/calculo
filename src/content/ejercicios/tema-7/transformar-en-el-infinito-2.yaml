@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- indeterminaciones-sin-cociente
+enunciado:
+  es: Calcula $\displaystyle\lim_{x \to +\infty} \left(x - x^2 \ln\left(1 + \dfrac{1}{x}\right)\right)$.
+  en: Find $\displaystyle\lim_{x \to +\infty} \left(x - x^2 \ln\left(1 + \dfrac{1}{x}\right)\right)$.
+respuesta:
+  limite: 1/2
+pistas:
+- es: 'No es un cociente: transfórmalo antes de derivar.'
+  en: 'It is not a quotient: transform it before differentiating.'
+explicacion:
+  es: Es $\dfrac{u - \ln(1 + u)}{u^2}$ con $u = \dfrac{1}{x} \to 0$, y al derivar queda $\dfrac{1}{2(1
+    + u)}$. El límite es $\dfrac{1}{2}$ ([[indeterminaciones-sin-cociente|indeterminaciones sin cociente]]).
+  en: It is $\dfrac{u - \ln(1 + u)}{u^2}$ with $u = \dfrac{1}{x} \to 0$, and differentiating gives $\dfrac{1}{2(1
+    + u)}$. The limit is $\dfrac{1}{2}$ ([[indeterminaciones-sin-cociente|indeterminate forms without
+    a quotient]]).

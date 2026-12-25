@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- regla-de-lhopital
+enunciado:
+  es: Calcula $\displaystyle\lim_{x \to 0} \dfrac{1 - \cos(3x)}{x^2}$.
+  en: Find $\displaystyle\lim_{x \to 0} \dfrac{1 - \cos(3x)}{x^2}$.
+respuesta:
+  limite: 9/2
+pistas:
+- es: Después de derivar una vez, vuelve a sustituir.
+  en: After differentiating once, substitute again.
+explicacion:
+  es: 'Con la [[regla-de-lhopital|regla de L''Hôpital]] sale $\displaystyle \frac{3\operatorname{sen}(3x)}{2x}$,
+    luego $\displaystyle\frac{9\cos(3x)}{2}$. En el último ya se puede calcular: $\dfrac{9}{2}$.'
+  en: 'With [[regla-de-lhopital|L''Hôpital''s rule]] we get $\displaystyle \frac{3\operatorname{sen}(3x)}{2x}$,
+    then $\displaystyle\frac{9\cos(3x)}{2}$. In the last one the limit can be found: $\dfrac{9}{2}$.'

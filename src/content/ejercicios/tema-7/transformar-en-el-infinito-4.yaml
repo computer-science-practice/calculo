@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- indeterminaciones-sin-cociente
+enunciado:
+  es: Calcula $\displaystyle\lim_{x \to +\infty} x\left(\dfrac{\pi}{2} - \operatorname{arctg} x\right)$.
+  en: Find $\displaystyle\lim_{x \to +\infty} x\left(\dfrac{\pi}{2} - \operatorname{arctg} x\right)$.
+respuesta:
+  limite: '1'
+pistas:
+- es: 'No es un cociente: transfórmalo antes de derivar.'
+  en: 'It is not a quotient: transform it before differentiating.'
+explicacion:
+  es: Es $\dfrac{\frac{\pi}{2} - \operatorname{arctg} x}{1/x}$, y al derivar queda $\dfrac{x^2}{1 + x^2}$.
+    El límite es $1$ ([[indeterminaciones-sin-cociente|indeterminaciones sin cociente]]).
+  en: It is $\dfrac{\frac{\pi}{2} - \operatorname{arctg} x}{1/x}$, and differentiating gives $\dfrac{x^2}{1
+    + x^2}$. The limit is $1$ ([[indeterminaciones-sin-cociente|indeterminate forms without a quotient]]).

@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- numero-de-soluciones
+enunciado:
+  es: ¿Cuántas soluciones reales tiene $\ln x + x - 5 = 0$?
+  en: How many real solutions does $\ln x + x - 5 = 0$ have?
+respuesta:
+  valor: '1'
+pistas:
+- es: La derivada dice cuántas puede haber como mucho.
+  en: The derivative says how many there can be at most.
+- es: Los cambios de signo dicen cuántas hay seguro.
+  en: The changes of sign say how many there certainly are.
+explicacion:
+  es: 'Hay $1$: la derivada, $\dfrac{1}{x} + 1$, es positiva en todo el dominio, y hay cambio de signo
+    entre $1$ y $5$ ([[numero-de-soluciones|número de soluciones]]).'
+  en: 'There is $1$: the derivative, $\dfrac{1}{x} + 1$, is positive on the whole domain, and there is
+    a change of sign between $1$ and $5$ ([[numero-de-soluciones|number of solutions]]).'

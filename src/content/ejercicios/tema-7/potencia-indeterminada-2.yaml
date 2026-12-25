@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- indeterminaciones-sin-cociente
+enunciado:
+  es: Calcula $\displaystyle\lim_{x \to 0^+} x^{2x}$.
+  en: Find $\displaystyle\lim_{x \to 0^+} x^{2x}$.
+respuesta:
+  limite: '1'
+pistas:
+- es: Calcula antes el límite del logaritmo.
+  en: First find the limit of the logarithm.
+explicacion:
+  es: El logaritmo es $\displaystyle 2x \ln x$, que tiende a $0$ (con la regla de L'Hôpital). El límite
+    es $e^{0} = 1$ ([[indeterminaciones-sin-cociente|indeterminaciones de potencias]]).
+  en: The logarithm is $\displaystyle 2x \ln x$, which tends to $0$ (with L'Hôpital's rule). The limit
+    is $e^{0} = 1$ ([[indeterminaciones-sin-cociente|indeterminate powers]]).

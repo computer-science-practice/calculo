@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- acotar-con-la-derivada
+enunciado:
+  es: Se sabe que $|f'(x)| \leq 8$ para todo $x$. ¿Cuánto puede valer como mucho $|f(1) - f(-1)|$?
+  en: We know that $|f'(x)| \leq 8$ for every $x$. What is the most that $|f(1) - f(-1)|$ can be?
+respuesta:
+  valor: '16'
+pistas:
+- es: Multiplica la cota de la derivada por la distancia entre los puntos.
+  en: Multiply the bound on the derivative by the distance between the points.
+explicacion:
+  es: $|f(1) - f(-1)| \leq 8 \cdot 2 = 16$, y la recta de pendiente $8$ llega a ese valor ([[acotar-con-la-derivada|acotar
+    con la derivada]]).
+  en: $|f(1) - f(-1)| \leq 8 \cdot 2 = 16$, and the line with slope $8$ reaches that value ([[acotar-con-la-derivada|bounding
+    with the derivative]]).

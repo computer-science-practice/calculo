@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- acotar-con-la-derivada
+enunciado:
+  es: Se sabe que $|f'(x)| \leq \dfrac{3}{4}$ para todo $x$. ¿Cuánto puede valer como mucho $|f(12) -
+    f(4)|$?
+  en: We know that $|f'(x)| \leq \dfrac{3}{4}$ for every $x$. What is the most that $|f(12) - f(4)|$ can
+    be?
+respuesta:
+  valor: '6'
+pistas:
+- es: Multiplica la cota de la derivada por la distancia entre los puntos.
+  en: Multiply the bound on the derivative by the distance between the points.
+explicacion:
+  es: $|f(12) - f(4)| \leq \dfrac{3}{4} \cdot 8 = 6$, y la recta de pendiente $\dfrac{3}{4}$ llega a ese
+    valor ([[acotar-con-la-derivada|acotar con la derivada]]).
+  en: $|f(12) - f(4)| \leq \dfrac{3}{4} \cdot 8 = 6$, and the line with slope $\dfrac{3}{4}$ reaches that
+    value ([[acotar-con-la-derivada|bounding with the derivative]]).

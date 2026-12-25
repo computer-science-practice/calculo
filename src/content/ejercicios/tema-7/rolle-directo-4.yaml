@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- teorema-de-rolle
+enunciado:
+  es: $f(x) = x^2 - 5x + 6$ cumple las condiciones de Rolle en $[2, 3]$. ¿En qué $c$ se anula su derivada?
+  en: $f(x) = x^2 - 5x + 6$ satisfies the conditions of Rolle on $[2, 3]$. At which $c$ does its derivative
+    vanish?
+respuesta:
+  valor: 5/2
+etiqueta:
+  es: $c =$
+  en: $c =$
+pistas:
+- es: Resuelve $f'(x) = 0$ y quédate con lo que está dentro del intervalo.
+  en: Solve $f'(x) = 0$ and keep what lies inside the interval.
+explicacion:
+  es: $f$ vale $0$ en los dos extremos. $f'(x) = 2x - 5$ se anula en $\dfrac{5}{2}$, que está dentro ([[teorema-de-rolle|teorema
+    de Rolle]]).
+  en: $f$ equals $0$ at both ends. $f'(x) = 2x - 5$ vanishes at $\dfrac{5}{2}$, which is inside ([[teorema-de-rolle|Rolle's
+    theorem]]).

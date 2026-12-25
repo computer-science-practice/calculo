@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- teorema-del-valor-medio
+enunciado:
+  es: Halla el $c$ del teorema del valor medio para $f(x) = x^3 - x$ en $[0, 2]$.
+  en: Find the $c$ of the mean value theorem for $f(x) = x^3 - x$ on $[0, 2]$.
+respuesta:
+  valor: 2raiz(3)/3
+etiqueta:
+  es: $c =$
+  en: $c =$
+pistas:
+- es: Resuelve $f'(c) =$ pendiente de la secante.
+  en: Solve $f'(c) =$ slope of the secant.
+explicacion:
+  es: La secante tiene pendiente $3$ y $f'(x) = 3x^2 - 1$. Al igualarlas, la solución que está dentro
+    del intervalo es $c = \dfrac{2 \sqrt{3}}{3}$ ([[teorema-del-valor-medio|valor medio]]).
+  en: The secant has slope $3$ and $f'(x) = 3x^2 - 1$. Setting them equal, the solution inside the interval
+    is $c = \dfrac{2 \sqrt{3}}{3}$ ([[teorema-del-valor-medio|mean value]]).

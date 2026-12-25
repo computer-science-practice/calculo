@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- regla-de-lhopital
+enunciado:
+  es: ¿Para qué valores de $a$ se cumple $\displaystyle\lim_{x \to 0} \dfrac{e^{ax} - e^{-x}}{x} = 5$?
+    Escríbelos todos.
+  en: For which values of $a$ is $\displaystyle\lim_{x \to 0} \dfrac{e^{ax} - e^{-x}}{x} = 5$? Write them
+    all.
+respuesta:
+  soluciones:
+  - '4'
+etiqueta:
+  es: $a =$
+  en: $a =$
+pistas:
+- es: Aplica la regla con la letra $a$ como un número más.
+  en: Apply the rule treating the letter $a$ as just another number.
+explicacion:
+  es: Con la [[regla-de-lhopital|regla de L'Hôpital]] el límite es $a + 1$. Al igualarlo a $5$ sale $a
+    = 4$.
+  en: With [[regla-de-lhopital|L'Hôpital's rule]] the limit is $a + 1$. Setting it equal to $5$ gives
+    $a = 4$.

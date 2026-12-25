@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- teorema-del-valor-medio
+enunciado:
+  es: ¿Cómo se demuestra que $e^x > 1 + x$ si $x > 0$?
+  en: How do we prove that $e^x > 1 + x$ if $x > 0$?
+opciones:
+- texto:
+    es: 'Con el valor medio en $[0, x]$: $e^x - 1 = e^c x$ y $e^c > 1$'
+    en: 'With the mean value theorem on $[0, x]$: $e^x - 1 = e^c x$ and $e^c > 1$'
+  correcta: true
+  porque:
+    es: $c > 0$, así que $e^c x > x$.
+    en: $c > 0$, so $e^c x > x$.
+- texto:
+    es: 'Con Bolzano en $[0, x]$: $e^x - 1 - x$ cambia de signo'
+    en: 'With Bolzano on $[0, x]$: $e^x - 1 - x$ changes sign'
+  porque:
+    es: 'No cambia de signo: eso es lo que se quiere probar.'
+    en: 'It does not change sign: that is what we want to prove.'
+- texto:
+    es: 'Con Rolle en $[0, x]$: la derivada de $e^x$ se anula en algún $c$'
+    en: 'With Rolle on $[0, x]$: the derivative of $e^x$ vanishes at some $c$'
+  porque:
+    es: $e^x$ no vale lo mismo en los extremos.
+    en: $e^x$ does not have the same value at both ends.
+- texto:
+    es: 'Con L''Hôpital: $\frac{e^x}{1 + x}$ tiende a $1$ cuando $x$ tiende a $0$'
+    en: 'With L''Hôpital: $\frac{e^x}{1 + x}$ tends to $1$ when $x$ tends to $0$'
+  porque:
+    es: Un límite en $0$ no dice nada de cada $x$.
+    en: A limit at $0$ says nothing about each $x$.
+pistas:
+- es: Compara el cambio de $e^x$ con el de $x$.
+  en: Compare the change in $e^x$ with that in $x$.
+explicacion:
+  es: Hay un $c$ entre $0$ y $x$ con $\dfrac{e^x - e^0}{x - 0} = e^c$. Como $e^c > 1$, $e^x - 1 > x$ ([[teorema-del-valor-medio|valor
+    medio]]).
+  en: There is a $c$ between $0$ and $x$ with $\dfrac{e^x - e^0}{x - 0} = e^c$. As $e^c > 1$, $e^x - 1
+    > x$ ([[teorema-del-valor-medio|mean value]]).

@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- teorema-del-valor-medio
+enunciado:
+  es: $f(x) = \begin{cases} x^2 & \text{si } x \leq 1 \\ 2x - 1 & \text{si } x > 1 \end{cases}$ ¿Se puede
+    aplicar el teorema del valor medio en $[0, 3]$, y qué $c$ sale?
+  en: $f(x) = \begin{cases} x^2 & \text{if } x \leq 1 \\ 2x - 1 & \text{if } x > 1 \end{cases}$ Can the
+    mean value theorem be applied on $[0, 3]$, and which $c$ does it give?
+opciones:
+- texto:
+    es: No, porque no es continua en $1$
+    en: No, because it is not continuous at $1$
+  porque:
+    es: Los dos trozos valen $1$.
+    en: Both pieces equal $1$.
+- texto:
+    es: No, porque no es derivable en $1$
+    en: No, because it is not differentiable at $1$
+  porque:
+    es: Las dos derivadas laterales son $2$.
+    en: Both one-sided derivatives are $2$.
+- texto:
+    es: Sí, y sale $c = \dfrac{3}{2}$
+    en: Yes, and it gives $c = \dfrac{3}{2}$
+  porque:
+    es: Ahí la derivada es $2$, no $\frac{5}{3}$.
+    en: There the derivative is $2$, not $\frac{5}{3}$.
+- texto:
+    es: Sí, y sale $c = \dfrac{5}{6}$
+    en: Yes, and it gives $c = \dfrac{5}{6}$
+  correcta: true
+  porque:
+    es: La secante tiene pendiente $\frac{5}{3}$ y $2c = \frac{5}{3}$.
+    en: The secant has slope $\frac{5}{3}$ and $2c = \frac{5}{3}$.
+pistas:
+- es: Comprueba si los trozos enlazan bien en $1$.
+  en: Check whether the pieces join smoothly at $1$.
+explicacion:
+  es: En $1$ los dos trozos valen $1$ y tienen derivada $2$, así que se puede aplicar. $\dfrac{f(3) -
+    f(0)}{3} = \dfrac{5}{3}$. En $(1, 3)$ la derivada es $2$; en $(0, 1)$, $2c = \dfrac{5}{3}$ da $c =
+    \dfrac{5}{6}$ ([[teorema-del-valor-medio|valor medio]]).
+  en: At $1$ both pieces equal $1$ and have derivative $2$, so it can be applied. $\dfrac{f(3) - f(0)}{3}
+    = \dfrac{5}{3}$. On $(1, 3)$ the derivative is $2$; on $(0, 1)$, $2c = \dfrac{5}{3}$ gives $c = \dfrac{5}{6}$
+    ([[teorema-del-valor-medio|mean value]]).

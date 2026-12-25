@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- teorema-de-rolle
+enunciado:
+  es: $f(x) = x^2 - 6x$ cumple las condiciones de Rolle en $[0, 6]$. ¿En qué $c$ se anula su derivada?
+  en: $f(x) = x^2 - 6x$ satisfies the conditions of Rolle on $[0, 6]$. At which $c$ does its derivative
+    vanish?
+respuesta:
+  valor: '3'
+etiqueta:
+  es: $c =$
+  en: $c =$
+pistas:
+- es: Resuelve $f'(x) = 0$ y quédate con lo que está dentro del intervalo.
+  en: Solve $f'(x) = 0$ and keep what lies inside the interval.
+explicacion:
+  es: $f$ vale $0$ en los dos extremos. $f'(x) = 2x - 6$ se anula en $3$, que está dentro ([[teorema-de-rolle|teorema
+    de Rolle]]).
+  en: $f$ equals $0$ at both ends. $f'(x) = 2x - 6$ vanishes at $3$, which is inside ([[teorema-de-rolle|Rolle's
+    theorem]]).

@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- acotar-con-la-derivada
+enunciado:
+  es: $f(1) = 4$ y $2 \leq f'(x) \leq 5$ para todo $x$. ¿Entre qué valores está $f(3)$? Escribe el intervalo.
+  en: $f(1) = 4$ and $2 \leq f'(x) \leq 5$ for every $x$. Between which values does $f(3)$ lie? Write
+    the interval.
+respuesta:
+  intervalo: '[8; 14]'
+pistas:
+- es: $f(3) - f(1) = f'(c) \cdot 2$.
+  en: $f(3) - f(1) = f'(c) \cdot 2$.
+explicacion:
+  es: $f(3) - f(1) = 2f'(c)$ está entre $4$ y $10$, así que $f(3)$ está entre $8$ y $14$ ([[acotar-con-la-derivada|acotar
+    con la derivada]]).
+  en: $f(3) - f(1) = 2f'(c)$ is between $4$ and $10$, so $f(3)$ is between $8$ and $14$ ([[acotar-con-la-derivada|bounding
+    with the derivative]]).

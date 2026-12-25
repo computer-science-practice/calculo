@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- teorema-de-rolle
+enunciado:
+  es: $f$ es derivable tantas veces como se quiera en $\mathbb{R}$ y se anula en $4$ puntos distintos.
+    ¿Cuántas veces se anula como mínimo $f^{(3)}$?
+  en: $f$ can be differentiated as many times as we like on $\mathbb{R}$ and vanishes at $4$ different
+    points. How many times does $f^{(3)}$ vanish at least?
+respuesta:
+  valor: '1'
+pistas:
+- es: Aplica Rolle a $f$, luego a $f'$ y luego a $f''$.
+  en: Apply Rolle to $f$, then to $f'$ and then to $f''$.
+explicacion:
+  es: 'Entre cada dos ceros seguidos de $f$ hay uno de $f''$: al menos $3$. Del mismo modo, $f''''$ tiene
+    al menos $2$ y $f^{(3)}$, al menos $1$ ([[teorema-de-rolle|Rolle]]).'
+  en: 'Between every two consecutive zeros of $f$ there is one of $f''$: at least $3$. In the same way,
+    $f''''$ has at least $2$ and $f^{(3)}$, at least $1$ ([[teorema-de-rolle|Rolle]]).'

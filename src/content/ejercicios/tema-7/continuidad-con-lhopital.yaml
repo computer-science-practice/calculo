@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- regla-de-lhopital
+enunciado:
+  es: ¿Qué valor hay que dar a $f(0)$ para que $f(x) = \dfrac{\ln(1 + x) - x}{\operatorname{sen}^2 x}$
+    sea continua en $0$?
+  en: Which value must $f(0)$ be given so that $f(x) = \dfrac{\ln(1 + x) - x}{\operatorname{sen}^2 x}$
+    is continuous at $0$?
+respuesta:
+  valor: -1/2
+etiqueta:
+  es: $f(0) =$
+  en: $f(0) =$
+pistas:
+- es: Tiene que ser el límite.
+  en: It must be the limit.
+explicacion:
+  es: Es $\dfrac{0}{0}$. Al derivar queda $\dfrac{\frac{-x}{1 + x}}{2\operatorname{sen} x\cos x} = \dfrac{-1}{2(1
+    + x)\cos x} \cdot \dfrac{x}{\operatorname{sen} x}$, que tiende a $-\dfrac{1}{2}$ ([[regla-de-lhopital|L'Hôpital]]).
+  en: It is $\dfrac{0}{0}$. Differentiating gives $\dfrac{\frac{-x}{1 + x}}{2\operatorname{sen} x\cos
+    x} = \dfrac{-1}{2(1 + x)\cos x} \cdot \dfrac{x}{\operatorname{sen} x}$, which tends to $-\dfrac{1}{2}$
+    ([[regla-de-lhopital|L'Hôpital]]).

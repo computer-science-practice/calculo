@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- regla-de-lhopital
+enunciado:
+  es: Calcula $\displaystyle\lim_{x \to 0} \dfrac{\ln(\cos(2x))}{\ln(\cos x)}$.
+  en: Find $\displaystyle\lim_{x \to 0} \dfrac{\ln(\cos(2x))}{\ln(\cos x)}$.
+respuesta:
+  limite: '4'
+pistas:
+- es: Antes de derivar a ciegas, mira si se puede simplificar o separar en factores.
+  en: Before differentiating blindly, see whether you can simplify or split into factors.
+explicacion:
+  es: Al derivar queda $\dfrac{-2\operatorname{tg}(2x)}{-\operatorname{tg} x}$, y como $\operatorname{tg}(2x)$
+    se comporta como $2x$, el límite es $4$. El límite es $4$ ([[regla-de-lhopital|regla de L'Hôpital]]).
+  en: Differentiating gives $\dfrac{-2\operatorname{tg}(2x)}{-\operatorname{tg} x}$, and as $\operatorname{tg}(2x)$
+    behaves like $2x$, the limit is $4$. The limit is $4$ ([[regla-de-lhopital|L'Hôpital's rule]]).

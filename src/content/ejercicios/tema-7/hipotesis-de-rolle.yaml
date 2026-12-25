@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- teorema-de-rolle
+enunciado:
+  es: ¿Qué condición de Rolle le falta a $f(x) = |x|$ en $[-2, 2]$?
+  en: Which condition of Rolle does $f(x) = |x|$ fail on $[-2, 2]$?
+opciones:
+- texto:
+    es: Estar definida en los dos extremos
+    en: Being defined at both ends
+  porque:
+    es: Está definida en todos los números.
+    en: It is defined at every number.
+- texto:
+    es: Valer lo mismo en los dos extremos
+    en: Having the same value at both ends
+  porque:
+    es: $f(-2) = f(2) = 2$.
+    en: $f(-2) = f(2) = 2$.
+- texto:
+    es: Ser derivable en todo $(-2, 2)$
+    en: Being differentiable on all of $(-2, 2)$
+  correcta: true
+  porque:
+    es: Tiene un punto anguloso en $0$.
+    en: It has a corner at $0$.
+- texto:
+    es: Ser continua en todo $[-2, 2]$
+    en: Being continuous on all of $[-2, 2]$
+  porque:
+    es: El valor absoluto es continuo.
+    en: The absolute value is continuous.
+pistas:
+- es: Repasa las tres condiciones en orden.
+  en: Go over the three conditions in order.
+explicacion:
+  es: 'Es continua y vale $2$ en los dos extremos, pero no es derivable en $0$: por eso su derivada puede
+    no anularse ([[teorema-de-rolle|Rolle]]).'
+  en: 'It is continuous and equals $2$ at both ends, but it is not differentiable at $0$: that is why
+    its derivative may never vanish ([[teorema-de-rolle|Rolle]]).'

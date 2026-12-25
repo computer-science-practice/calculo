@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- regla-de-lhopital
+enunciado:
+  es: Calcula $\displaystyle\lim_{x \to 0} \dfrac{e^{x^2} - \cos x}{x^2}$.
+  en: Find $\displaystyle\lim_{x \to 0} \dfrac{e^{x^2} - \cos x}{x^2}$.
+respuesta:
+  limite: 3/2
+pistas:
+- es: Antes de derivar a ciegas, mira si se puede simplificar o separar en factores.
+  en: Before differentiating blindly, see whether you can simplify or split into factors.
+explicacion:
+  es: Al derivar queda $\dfrac{2x e^{x^2} + \operatorname{sen} x}{2x} = e^{x^2} + \dfrac{\operatorname{sen}
+    x}{2x}$, que tiende a $1 + \dfrac{1}{2}$. El límite es $\dfrac{3}{2}$ ([[regla-de-lhopital|regla de
+    L'Hôpital]]).
+  en: Differentiating gives $\dfrac{2x e^{x^2} + \operatorname{sen} x}{2x} = e^{x^2} + \dfrac{\operatorname{sen}
+    x}{2x}$, which tends to $1 + \dfrac{1}{2}$. The limit is $\dfrac{3}{2}$ ([[regla-de-lhopital|L'Hôpital's
+    rule]]).

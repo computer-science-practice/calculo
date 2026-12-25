@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- regla-de-lhopital
+enunciado:
+  es: Calcula $\displaystyle\lim_{x \to 1} \dfrac{xe^x - e}{x - 1}$.
+  en: Find $\displaystyle\lim_{x \to 1} \dfrac{xe^x - e}{x - 1}$.
+respuesta:
+  limite: 2e
+pistas:
+- es: Comprueba qué indeterminación sale y deriva por separado.
+  en: Check which indeterminate form appears and differentiate separately.
+explicacion:
+  es: Por la [[regla-de-lhopital|regla de L'Hôpital]] el límite es el de $\displaystyle \frac{e^x + x
+    e^x}{1}$, que vale $2e$.
+  en: By [[regla-de-lhopital|L'Hôpital's rule]] the limit is that of $\displaystyle \frac{e^x + x e^x}{1}$,
+    which equals $2e$.

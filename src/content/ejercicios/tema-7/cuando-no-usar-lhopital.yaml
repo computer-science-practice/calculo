@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- regla-de-lhopital
+enunciado:
+  es: ¿En cuál de estos límites **no** se puede aplicar la regla de L'Hôpital?
+  en: In which of these limits can L'Hôpital's rule **not** be applied?
+opciones:
+- texto:
+    es: En $\displaystyle\lim_{x \to +\infty} \frac{\ln x}{x}$
+    en: In $\displaystyle\lim_{x \to +\infty} \frac{\ln x}{x}$
+  porque:
+    es: Sale $\frac{\infty}{\infty}$.
+    en: It gives $\frac{\infty}{\infty}$.
+- texto:
+    es: En $\displaystyle\lim_{x \to 0} \frac{\operatorname{sen} x}{x}$
+    en: In $\displaystyle\lim_{x \to 0} \frac{\operatorname{sen} x}{x}$
+  porque:
+    es: Sale $\frac{0}{0}$.
+    en: It gives $\frac{0}{0}$.
+- texto:
+    es: En $\displaystyle\lim_{x \to 1} \frac{\ln x}{x - 1}$
+    en: In $\displaystyle\lim_{x \to 1} \frac{\ln x}{x - 1}$
+  porque:
+    es: Sale $\frac{0}{0}$.
+    en: It gives $\frac{0}{0}$.
+- texto:
+    es: En $\displaystyle\lim_{x \to 0} \frac{\cos x}{x + 1}$
+    en: In $\displaystyle\lim_{x \to 0} \frac{\cos x}{x + 1}$
+  correcta: true
+  porque:
+    es: 'Sale $\frac{1}{1}$: no hay indeterminación.'
+    en: 'It gives $\frac{1}{1}$: there is no indeterminate form.'
+pistas:
+- es: Sustituye en cada uno.
+  en: Substitute in each one.
+explicacion:
+  es: 'El primero se calcula sustituyendo: vale $1$. Con la [[regla-de-lhopital|regla]] saldría $0$, que
+    es falso.'
+  en: 'The first is found by substituting: it is $1$. With the [[regla-de-lhopital|rule]] we would get
+    $0$, which is false.'

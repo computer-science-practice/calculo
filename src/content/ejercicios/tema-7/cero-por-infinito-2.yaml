@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- indeterminaciones-sin-cociente
+enunciado:
+  es: Calcula $\displaystyle\lim_{x \to +\infty} x\left(e^{\frac{1}{x}} - 1\right)$.
+  en: Find $\displaystyle\lim_{x \to +\infty} x\left(e^{\frac{1}{x}} - 1\right)$.
+respuesta:
+  limite: '1'
+pistas:
+- es: Escribe el producto como un cociente.
+  en: Write the product as a quotient.
+explicacion:
+  es: 'Es cero por infinito: se escribe como $\displaystyle \frac{e^{1/x} - 1}{1/x}$, y al derivar $\displaystyle
+    e^{1/x}$, que tiende a $1$ ([[indeterminaciones-sin-cociente|indeterminaciones sin cociente]]).'
+  en: 'It is zero times infinity: write it as $\displaystyle \frac{e^{1/x} - 1}{1/x}$, and differentiating
+    gives $\displaystyle e^{1/x}$, which tends to $1$ ([[indeterminaciones-sin-cociente|indeterminate
+    forms without a quotient]]).'

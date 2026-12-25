@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- teorema-de-rolle
+enunciado:
+  es: Halla todos los $c$ que da el teorema de Rolle para $f(x) = (x^2 - 1)^2$ en $[-1, 1]$.
+  en: Find every $c$ given by Rolle's theorem for $f(x) = (x^2 - 1)^2$ on $[-1, 1]$.
+respuesta:
+  soluciones:
+  - '0'
+etiqueta:
+  es: $c =$
+  en: $c =$
+pistas:
+- es: Resuelve $f'(x) = 0$.
+  en: Solve $f'(x) = 0$.
+- es: Solo cuentan los puntos de dentro del intervalo.
+  en: Only the points inside the interval count.
+explicacion:
+  es: $f(-1) = f(1) = 0$. Los ceros de $f'(x) = 4x(x^2 - 1)$ que están en $(-1, 1)$ son $0$ ([[teorema-de-rolle|Rolle]]).
+  en: $f(-1) = f(1) = 0$. The zeros of $f'(x) = 4x(x^2 - 1)$ in $(-1, 1)$ are $0$ ([[teorema-de-rolle|Rolle]]).

@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- regla-de-lhopital
+enunciado:
+  es: Calcula $\displaystyle\lim_{x \to 1} \dfrac{x \ln x - x + 1}{(x - 1)^2}$.
+  en: Find $\displaystyle\lim_{x \to 1} \dfrac{x \ln x - x + 1}{(x - 1)^2}$.
+respuesta:
+  limite: 1/2
+pistas:
+- es: Después de derivar una vez, vuelve a sustituir.
+  en: After differentiating once, substitute again.
+explicacion:
+  es: 'Con la [[regla-de-lhopital|regla de L''Hôpital]] sale $\displaystyle \frac{\ln x}{2(x - 1)}$, luego
+    $\displaystyle\frac{1/x}{2}$. En el último ya se puede calcular: $\dfrac{1}{2}$.'
+  en: 'With [[regla-de-lhopital|L''Hôpital''s rule]] we get $\displaystyle \frac{\ln x}{2(x - 1)}$, then
+    $\displaystyle\frac{1/x}{2}$. In the last one the limit can be found: $\dfrac{1}{2}$.'

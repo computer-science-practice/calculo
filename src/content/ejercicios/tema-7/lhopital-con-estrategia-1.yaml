@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- regla-de-lhopital
+enunciado:
+  es: Calcula $\displaystyle\lim_{x \to 0} \dfrac{\operatorname{tg} x - \operatorname{sen} x}{x^3}$.
+  en: Find $\displaystyle\lim_{x \to 0} \dfrac{\operatorname{tg} x - \operatorname{sen} x}{x^3}$.
+respuesta:
+  limite: 1/2
+pistas:
+- es: Antes de derivar a ciegas, mira si se puede simplificar o separar en factores.
+  en: Before differentiating blindly, see whether you can simplify or split into factors.
+explicacion:
+  es: 'Es $\dfrac{\operatorname{sen} x}{x} \cdot \dfrac{1 - \cos x}{x^2} \cdot \dfrac{1}{\cos x}$, con
+    límites $1$, $\dfrac{1}{2}$ y $1$: separar en factores ahorra derivadas. El límite es $\dfrac{1}{2}$
+    ([[regla-de-lhopital|regla de L''Hôpital]]).'
+  en: 'It is $\dfrac{\operatorname{sen} x}{x} \cdot \dfrac{1 - \cos x}{x^2} \cdot \dfrac{1}{\cos x}$,
+    with limits $1$, $\dfrac{1}{2}$ and $1$: splitting into factors saves derivatives. The limit is $\dfrac{1}{2}$
+    ([[regla-de-lhopital|L''Hôpital''s rule]]).'

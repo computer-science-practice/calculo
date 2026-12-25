@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- numero-de-soluciones
+enunciado:
+  es: ¿Cuántas soluciones reales tiene $x^4 + 4x + 5 = 0$?
+  en: How many real solutions does $x^4 + 4x + 5 = 0$ have?
+respuesta:
+  valor: '0'
+pistas:
+- es: La derivada dice cuántas puede haber como mucho.
+  en: The derivative says how many there can be at most.
+- es: Los cambios de signo dicen cuántas hay seguro.
+  en: The changes of sign say how many there certainly are.
+explicacion:
+  es: 'Hay $0$: la derivada, $4x^3 + 4$, solo se anula en $-1$, donde $f$ vale $2$; si $f$ se anulara,
+    al ser positiva en $-1$ y tender a $+\infty$, tendría que tener más puntos con derivada $0$ ([[numero-de-soluciones|número
+    de soluciones]]).'
+  en: 'There are $0$: the derivative, $4x^3 + 4$, vanishes only at $-1$, where $f$ equals $2$; if $f$
+    vanished, being positive at $-1$ and tending to $+\infty$, there would have to be more points with
+    derivative $0$ ([[numero-de-soluciones|number of solutions]]).'

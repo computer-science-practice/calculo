@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- regla-de-lhopital
+enunciado:
+  es: ¿Qué pasa al aplicar L'Hôpital a $\displaystyle\lim_{x \to +\infty} \frac{\sqrt{x^2 + 1}}{x}$?
+  en: What happens when L'Hôpital is applied to $\displaystyle\lim_{x \to +\infty} \frac{\sqrt{x^2 + 1}}{x}$?
+opciones:
+- texto:
+    es: Que sale $2x$, y el límite es $+\infty$
+    en: We get $2x$, and the limit is $+\infty$
+  porque:
+    es: La derivada de la raíz no es $2x$.
+    en: The derivative of the root is not $2x$.
+- texto:
+    es: Que sale $0$, y ese es el valor del límite
+    en: We get $0$, and that is the value of the limit
+  porque:
+    es: El límite es $1$.
+    en: The limit is $1$.
+- texto:
+    es: 'Que no se puede aplicar: no hay indeterminación'
+    en: 'It cannot be applied: there is no indeterminate form'
+  porque:
+    es: Es infinito entre infinito.
+    en: It is infinity over infinity.
+- texto:
+    es: Que sale $\dfrac{x}{\sqrt{x^2 + 1}}$ y vuelve a empezar
+    en: We get $\dfrac{x}{\sqrt{x^2 + 1}}$ and it starts over
+  correcta: true
+  porque:
+    es: El límite, $1$, hay que sacarlo comparando grados.
+    en: The limit, $1$, has to be found by comparing degrees.
+pistas:
+- es: Aplica la regla y compara con el cociente de partida.
+  en: Apply the rule and compare with the original quotient.
+explicacion:
+  es: 'La [[regla-de-lhopital|regla]] le da la vuelta a la fracción una y otra vez. No siempre es el mejor
+    camino: aquí basta con dividir arriba y abajo entre $x$.'
+  en: 'The [[regla-de-lhopital|rule]] flips the fraction again and again. It is not always the best way:
+    here it is enough to divide top and bottom by $x$.'

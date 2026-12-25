@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- regla-de-lhopital
+enunciado:
+  es: Calcula $\displaystyle\lim_{x \to +\infty} \dfrac{e^x}{3x}$.
+  en: Find $\displaystyle\lim_{x \to +\infty} \dfrac{e^x}{3x}$.
+respuesta:
+  limite: +inf
+pistas:
+- es: Es infinito entre infinito.
+  en: It is infinity over infinity.
+explicacion:
+  es: Sale $\dfrac{\infty}{\infty}$. Por la [[regla-de-lhopital|regla de L'Hôpital]] se mira $\displaystyle
+    \frac{e^x}{3}$, que tiende a $+\infty$.
+  en: We get $\dfrac{\infty}{\infty}$. By [[regla-de-lhopital|L'Hôpital's rule]] we look at $\displaystyle
+    \frac{e^x}{3}$, which tends to $+\infty$.

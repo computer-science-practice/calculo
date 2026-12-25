@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- indeterminaciones-sin-cociente
+enunciado:
+  es: Calcula $\displaystyle\lim_{x \to 0} \left(e^x + x\right)^{\frac{1}{x}}$.
+  en: Find $\displaystyle\lim_{x \to 0} \left(e^x + x\right)^{\frac{1}{x}}$.
+respuesta:
+  limite: e^(2)
+pistas:
+- es: Calcula antes el límite del logaritmo.
+  en: First find the limit of the logarithm.
+explicacion:
+  es: El logaritmo es $\displaystyle \frac{\ln(e^x + x)}{x}$, que tiende a $2$ (con la regla de L'Hôpital).
+    El límite es $e^{2}$ ([[indeterminaciones-sin-cociente|indeterminaciones de potencias]]).
+  en: The logarithm is $\displaystyle \frac{\ln(e^x + x)}{x}$, which tends to $2$ (with L'Hôpital's rule).
+    The limit is $e^{2}$ ([[indeterminaciones-sin-cociente|indeterminate powers]]).

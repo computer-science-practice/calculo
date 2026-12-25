@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- acotar-con-la-derivada
+enunciado:
+  es: $f(0) = -3$ y $f'(x) \geq 4$ para todo $x$. ¿Cuál es el menor $K$ para el que se puede asegurar
+    que $f(x) \geq 0$ si $x \geq K$?
+  en: $f(0) = -3$ and $f'(x) \geq 4$ for every $x$. What is the smallest $K$ for which we can guarantee
+    $f(x) \geq 0$ if $x \geq K$?
+respuesta:
+  valor: 3/4
+etiqueta:
+  es: $K =$
+  en: $K =$
+pistas:
+- es: $f(x) - f(0) = f'(c) \cdot x$.
+  en: $f(x) - f(0) = f'(c) \cdot x$.
+explicacion:
+  es: Para $x > 0$, $f(x) = -3 + f'(c) x \geq -3 + 4x$, que es positivo o cero si $x \geq \dfrac{3}{4}$.
+    Con $f(x) = 4x - 3$ no se puede mejorar ([[acotar-con-la-derivada|acotar con la derivada]]).
+  en: For $x > 0$, $f(x) = -3 + f'(c) x \geq -3 + 4x$, which is positive or zero if $x \geq \dfrac{3}{4}$.
+    With $f(x) = 4x - 3$ it cannot be improved ([[acotar-con-la-derivada|bounding with the derivative]]).

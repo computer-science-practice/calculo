@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- indeterminaciones-sin-cociente
+enunciado:
+  es: Calcula $\displaystyle\lim_{x \to 0} \left(x + e^{2x}\right)^{\frac{1}{x}}$.
+  en: Find $\displaystyle\lim_{x \to 0} \left(x + e^{2x}\right)^{\frac{1}{x}}$.
+respuesta:
+  limite: e^(3)
+pistas:
+- es: Calcula el límite del logaritmo con la regla de L'Hôpital.
+  en: Find the limit of the logarithm with L'Hôpital's rule.
+- es: Al final, deshaz el logaritmo.
+  en: At the end, undo the logarithm.
+explicacion:
+  es: 'El logaritmo es $\displaystyle \frac{\ln(x + e^{2x})}{x}$: al derivar queda $\dfrac{1 + 2e^{2x}}{x
+    + e^{2x}}$. Tiende a $3$, y el límite es $e^3$ ([[indeterminaciones-sin-cociente|potencias indeterminadas]]).'
+  en: 'The logarithm is $\displaystyle \frac{\ln(x + e^{2x})}{x}$: differentiating gives $\dfrac{1 + 2e^{2x}}{x
+    + e^{2x}}$. It tends to $3$, and the limit is $e^3$ ([[indeterminaciones-sin-cociente|indeterminate
+    powers]]).'

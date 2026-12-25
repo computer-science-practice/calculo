@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- regla-de-lhopital
+enunciado:
+  es: Calcula $\displaystyle\lim_{x \to +\infty} \dfrac{x^2}{e^{2x}}$.
+  en: Find $\displaystyle\lim_{x \to +\infty} \dfrac{x^2}{e^{2x}}$.
+respuesta:
+  limite: '0'
+pistas:
+- es: Después de derivar una vez, vuelve a sustituir.
+  en: After differentiating once, substitute again.
+explicacion:
+  es: 'Con la [[regla-de-lhopital|regla de L''Hôpital]] sale $\displaystyle \frac{2x}{2e^{2x}}$, luego
+    $\displaystyle\frac{2}{4e^{2x}}$. En el último ya se puede calcular: $0$.'
+  en: 'With [[regla-de-lhopital|L''Hôpital''s rule]] we get $\displaystyle \frac{2x}{2e^{2x}}$, then $\displaystyle\frac{2}{4e^{2x}}$.
+    In the last one the limit can be found: $0$.'

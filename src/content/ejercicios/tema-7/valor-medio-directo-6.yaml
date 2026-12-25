@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- teorema-del-valor-medio
+enunciado:
+  es: Halla el $c$ del teorema del valor medio para $f(x) = x^3$ en $[0, 1]$.
+  en: Find the $c$ of the mean value theorem for $f(x) = x^3$ on $[0, 1]$.
+respuesta:
+  valor: raiz(3)/3
+etiqueta:
+  es: $c =$
+  en: $c =$
+pistas:
+- es: Calcula primero la pendiente de la secante.
+  en: First find the slope of the secant.
+explicacion:
+  es: La pendiente de la secante es $\dfrac{f(1) - f(0)}{1 - 0} = 1$. $f'(c) = 1$ da $c = \dfrac{\sqrt{3}}{3}$
+    dentro del intervalo ([[teorema-del-valor-medio|teorema del valor medio]]).
+  en: The slope of the secant is $\dfrac{f(1) - f(0)}{1 - 0} = 1$. $f'(c) = 1$ gives $c = \dfrac{\sqrt{3}}{3}$
+    inside the interval ([[teorema-del-valor-medio|mean value theorem]]).

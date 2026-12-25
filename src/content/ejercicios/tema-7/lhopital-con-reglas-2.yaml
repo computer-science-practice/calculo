@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- regla-de-lhopital
+enunciado:
+  es: Calcula $\displaystyle\lim_{x \to 0} \dfrac{\ln(\cos x)}{x}$.
+  en: Find $\displaystyle\lim_{x \to 0} \dfrac{\ln(\cos x)}{x}$.
+respuesta:
+  limite: '0'
+pistas:
+- es: Comprueba qué indeterminación sale y deriva por separado.
+  en: Check which indeterminate form appears and differentiate separately.
+explicacion:
+  es: Por la [[regla-de-lhopital|regla de L'Hôpital]] el límite es el de $\displaystyle \frac{-\operatorname{tg}
+    x}{1}$, que vale $0$.
+  en: By [[regla-de-lhopital|L'Hôpital's rule]] the limit is that of $\displaystyle \frac{-\operatorname{tg}
+    x}{1}$, which equals $0$.

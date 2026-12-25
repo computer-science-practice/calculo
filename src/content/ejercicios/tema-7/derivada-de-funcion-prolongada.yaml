@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- regla-de-lhopital
+enunciado:
+  es: Sea $f(x) = \dfrac{\operatorname{sen} x}{x}$ si $x \neq 0$ y $f(0) = 1$. ¿Cuánto vale $f'(0)$?
+  en: Let $f(x) = \dfrac{\operatorname{sen} x}{x}$ if $x \neq 0$ and $f(0) = 1$. What is $f'(0)$?
+respuesta:
+  valor: '0'
+etiqueta:
+  es: $f'(0) =$
+  en: $f'(0) =$
+pistas:
+- es: Usa la definición de derivada en $0$.
+  en: Use the definition of the derivative at $0$.
+explicacion:
+  es: $\dfrac{f(h) - 1}{h} = \dfrac{\operatorname{sen} h - h}{h^2}$. Con la [[regla-de-lhopital|regla]],
+    $\dfrac{\cos h - 1}{2h}$ y luego $\dfrac{-\operatorname{sen} h}{2} \to 0$.
+  en: $\dfrac{f(h) - 1}{h} = \dfrac{\operatorname{sen} h - h}{h^2}$. With the [[regla-de-lhopital|rule]],
+    $\dfrac{\cos h - 1}{2h}$ and then $\dfrac{-\operatorname{sen} h}{2} \to 0$.

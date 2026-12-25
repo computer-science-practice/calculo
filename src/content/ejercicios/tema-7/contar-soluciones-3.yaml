@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- numero-de-soluciones
+enunciado:
+  es: ¿Cuántas soluciones reales tiene $x^3 - 12x + 1 = 0$?
+  en: How many real solutions does $x^3 - 12x + 1 = 0$ have?
+respuesta:
+  valor: '3'
+pistas:
+- es: La derivada dice cuántas puede haber como mucho.
+  en: The derivative says how many there can be at most.
+- es: Los cambios de signo dicen cuántas hay seguro.
+  en: The changes of sign say how many there certainly are.
+explicacion:
+  es: 'Hay $3$: la derivada se anula en $\pm 2$, así que hay como mucho tres, y $f(-4) < 0$, $f(-2) >
+    0$, $f(2) < 0$ y $f(4) > 0$ ([[numero-de-soluciones|número de soluciones]]).'
+  en: 'There are $3$: the derivative vanishes at $\pm 2$, so there are at most three, and $f(-4) < 0$,
+    $f(-2) > 0$, $f(2) < 0$ and $f(4) > 0$ ([[numero-de-soluciones|number of solutions]]).'

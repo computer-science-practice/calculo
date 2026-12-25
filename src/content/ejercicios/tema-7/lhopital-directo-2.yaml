@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- regla-de-lhopital
+enunciado:
+  es: Calcula $\displaystyle\lim_{x \to 1} \dfrac{\ln x}{x - 1}$ con la regla de L'Hôpital.
+  en: Find $\displaystyle\lim_{x \to 1} \dfrac{\ln x}{x - 1}$ using L'Hôpital's rule.
+respuesta:
+  limite: '1'
+pistas:
+- es: Comprueba que sale $\frac{0}{0}$ y deriva por separado arriba y abajo.
+  en: Check that you get $\frac{0}{0}$ and differentiate top and bottom separately.
+explicacion:
+  es: Sale $\dfrac{0}{0}$. Por la [[regla-de-lhopital|regla de L'Hôpital]], el límite es el de $\displaystyle
+    \frac{1/x}{1}$ en $1$, que vale $1$.
+  en: We get $\dfrac{0}{0}$. By [[regla-de-lhopital|L'Hôpital's rule]], the limit is that of $\displaystyle
+    \frac{1/x}{1}$ at $1$, which equals $1$.

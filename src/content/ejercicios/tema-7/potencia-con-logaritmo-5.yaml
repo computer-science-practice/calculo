@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- indeterminaciones-sin-cociente
+enunciado:
+  es: Calcula $\displaystyle\lim_{x \to 0} \left(\dfrac{2^x + 8^x}{2}\right)^{\frac{1}{x}}$.
+  en: Find $\displaystyle\lim_{x \to 0} \left(\dfrac{2^x + 8^x}{2}\right)^{\frac{1}{x}}$.
+respuesta:
+  limite: '4'
+pistas:
+- es: Calcula el límite del logaritmo con la regla de L'Hôpital.
+  en: Find the limit of the logarithm with L'Hôpital's rule.
+- es: Al final, deshaz el logaritmo.
+  en: At the end, undo the logarithm.
+explicacion:
+  es: 'El logaritmo es $\displaystyle \frac{\ln\frac{2^x + 8^x}{2}}{x}$: al derivar queda $\dfrac{2^x\ln
+    2 + 8^x\ln 8}{2^x + 8^x}$, que tiende a $\dfrac{\ln 16}{2} = \ln 4$. Tiende a $\ln 4$, y el límite
+    es $4$ ([[indeterminaciones-sin-cociente|potencias indeterminadas]]).'
+  en: 'The logarithm is $\displaystyle \frac{\ln\frac{2^x + 8^x}{2}}{x}$: differentiating gives $\dfrac{2^x\ln
+    2 + 8^x\ln 8}{2^x + 8^x}$, which tends to $\dfrac{\ln 16}{2} = \ln 4$. It tends to $\ln 4$, and the
+    limit is $4$ ([[indeterminaciones-sin-cociente|indeterminate powers]]).'

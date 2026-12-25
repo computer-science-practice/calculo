@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- derivada-nula-en-un-intervalo
+enunciado:
+  es: $f(x) = \operatorname{arctg} x + \operatorname{arctg}\dfrac{1}{x}$ tiene derivada $0$ en $(0, +\infty)$.
+    ¿Cuánto vale en todo ese intervalo?
+  en: $f(x) = \operatorname{arctg} x + \operatorname{arctg}\dfrac{1}{x}$ has derivative $0$ on $(0, +\infty)$.
+    What does it equal on that whole interval?
+respuesta:
+  valor: pi/2
+pistas:
+- es: Basta con calcularla en un punto fácil.
+  en: It is enough to calculate it at an easy point.
+explicacion:
+  es: Es constante, y en $x = 1$ vale $\dfrac{\pi}{4} + \dfrac{\pi}{4} = \dfrac{\pi}{2}$ ([[derivada-nula-en-un-intervalo|derivada
+    nula]]).
+  en: It is constant, and at $x = 1$ it equals $\dfrac{\pi}{4} + \dfrac{\pi}{4} = \dfrac{\pi}{2}$ ([[derivada-nula-en-un-intervalo|zero
+    derivative]]).

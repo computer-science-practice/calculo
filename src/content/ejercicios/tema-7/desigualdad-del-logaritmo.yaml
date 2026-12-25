@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- teorema-del-valor-medio
+enunciado:
+  es: ¿Qué desigualdad da el teorema del valor medio aplicado a $\ln x$ en $[1, 1 + x]$, con $x > 0$?
+  en: What inequality does the mean value theorem give when applied to $\ln x$ on $[1, 1 + x]$, with $x
+    > 0$?
+opciones:
+- texto:
+    es: Que $x < \ln(1 + x) < 1 + x$
+    en: That $x < \ln(1 + x) < 1 + x$
+  porque:
+    es: Con $x = 1$, $\ln 2 \approx 0{,}69$ es menor que $1$.
+    en: With $x = 1$, $\ln 2 \approx 0{,}69$ is less than $1$.
+- texto:
+    es: Que $\ln(1 + x) < \dfrac{x}{1 + x}$
+    en: That $\ln(1 + x) < \dfrac{x}{1 + x}$
+  porque:
+    es: Con $x = 1$, $0{,}69$ es mayor que $0{,}5$.
+    en: With $x = 1$, $0{,}69$ is greater than $0{,}5$.
+- texto:
+    es: Que $\dfrac{x}{1 + x} < \ln(1 + x) < x$
+    en: That $\dfrac{x}{1 + x} < \ln(1 + x) < x$
+  correcta: true
+  porque:
+    es: $\ln(1 + x) = \frac{x}{c}$ con $1 < c < 1 + x$.
+    en: $\ln(1 + x) = \frac{x}{c}$ with $1 < c < 1 + x$.
+- texto:
+    es: Que $1 < \ln(1 + x) < 1 + x$
+    en: That $1 < \ln(1 + x) < 1 + x$
+  porque:
+    es: Con $x = 1$, $0{,}69$ es menor que $1$.
+    en: With $x = 1$, $0{,}69$ is less than $1$.
+pistas:
+- es: La derivada en $c$ es $\dfrac{1}{c}$. ¿Entre qué valores está?
+  en: The derivative at $c$ is $\dfrac{1}{c}$. Between which values is it?
+explicacion:
+  es: $\ln(1 + x) - \ln 1 = \dfrac{1}{c} \cdot x$. Como $1 < c < 1 + x$, $\dfrac{1}{1 + x} < \dfrac{1}{c}
+    < 1$; al multiplicar por $x$ sale la desigualdad ([[teorema-del-valor-medio|valor medio]]).
+  en: $\ln(1 + x) - \ln 1 = \dfrac{1}{c} \cdot x$. As $1 < c < 1 + x$, $\dfrac{1}{1 + x} < \dfrac{1}{c}
+    < 1$; multiplying by $x$ gives the inequality ([[teorema-del-valor-medio|mean value]]).

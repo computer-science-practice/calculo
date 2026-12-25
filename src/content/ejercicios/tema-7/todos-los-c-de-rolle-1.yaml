@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- teorema-de-rolle
+enunciado:
+  es: Halla todos los $c$ que da el teorema de Rolle para $f(x) = x^3 - 4x$ en $[-2, 2]$.
+  en: Find every $c$ given by Rolle's theorem for $f(x) = x^3 - 4x$ on $[-2, 2]$.
+respuesta:
+  soluciones:
+  - 2raiz(3)/3
+  - -2raiz(3)/3
+etiqueta:
+  es: $c =$
+  en: $c =$
+pistas:
+- es: Resuelve $f'(x) = 0$.
+  en: Solve $f'(x) = 0$.
+- es: Solo cuentan los puntos de dentro del intervalo.
+  en: Only the points inside the interval count.
+explicacion:
+  es: $f(-2) = f(2) = 0$. Los ceros de $f'(x) = 3x^2 - 4$ que están en $(-2, 2)$ son $\dfrac{2 \sqrt{3}}{3}$
+    y $-\dfrac{2 \sqrt{3}}{3}$ ([[teorema-de-rolle|Rolle]]).
+  en: $f(-2) = f(2) = 0$. The zeros of $f'(x) = 3x^2 - 4$ in $(-2, 2)$ are $\dfrac{2 \sqrt{3}}{3}$ and
+    $-\dfrac{2 \sqrt{3}}{3}$ ([[teorema-de-rolle|Rolle]]).

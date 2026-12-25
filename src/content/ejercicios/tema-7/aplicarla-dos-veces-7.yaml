@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- regla-de-lhopital
+enunciado:
+  es: Calcula $\displaystyle\lim_{x \to 0} \dfrac{\operatorname{sen} x - x}{x \operatorname{sen} x}$.
+  en: Find $\displaystyle\lim_{x \to 0} \dfrac{\operatorname{sen} x - x}{x \operatorname{sen} x}$.
+respuesta:
+  limite: '0'
+pistas:
+- es: Después de derivar una vez, vuelve a sustituir.
+  en: After differentiating once, substitute again.
+explicacion:
+  es: 'Con la [[regla-de-lhopital|regla de L''Hôpital]] sale $\displaystyle \frac{\cos x - 1}{\operatorname{sen}
+    x + x\cos x}$, luego $\displaystyle\frac{-\operatorname{sen} x}{2\cos x - x\operatorname{sen} x}$.
+    En el último ya se puede calcular: $0$.'
+  en: 'With [[regla-de-lhopital|L''Hôpital''s rule]] we get $\displaystyle \frac{\cos x - 1}{\operatorname{sen}
+    x + x\cos x}$, then $\displaystyle\frac{-\operatorname{sen} x}{2\cos x - x\operatorname{sen} x}$.
+    In the last one the limit can be found: $0$.'

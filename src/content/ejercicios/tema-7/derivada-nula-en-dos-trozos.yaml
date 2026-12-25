@@ -1,0 +1,29 @@
+tipo: test
+dificultad: alta
+conceptos:
+- derivada-nula-en-un-intervalo
+enunciado:
+  es: ¿Verdadero o falso? Si $f'(x) = 0$ en todo el dominio de $f$, entonces $f$ es constante.
+  en: True or false? If $f'(x) = 0$ on the whole domain of $f$, then $f$ is constant.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿Y si el dominio no es un intervalo?
+  en: What if the domain is not an interval?
+explicacion:
+  es: $\dfrac{|x|}{x}$ tiene derivada $0$ en $(-\infty, 0) \cup (0, +\infty)$ y vale $-1$ en un trozo
+    y $1$ en el otro. El teorema es para [[derivada-nula-en-un-intervalo|un intervalo]].
+  en: $\dfrac{|x|}{x}$ has derivative $0$ on $(-\infty, 0) \cup (0, +\infty)$ and equals $-1$ on one piece
+    and $1$ on the other. The theorem is for [[derivada-nula-en-un-intervalo|an interval]].

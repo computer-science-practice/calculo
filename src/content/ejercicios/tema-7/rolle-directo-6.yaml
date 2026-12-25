@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- teorema-de-rolle
+enunciado:
+  es: $f(x) = 3x^2 - 12x + 5$ cumple las condiciones de Rolle en $[1, 3]$. ¿En qué $c$ se anula su derivada?
+  en: $f(x) = 3x^2 - 12x + 5$ satisfies the conditions of Rolle on $[1, 3]$. At which $c$ does its derivative
+    vanish?
+respuesta:
+  valor: '2'
+etiqueta:
+  es: $c =$
+  en: $c =$
+pistas:
+- es: Resuelve $f'(x) = 0$ y quédate con lo que está dentro del intervalo.
+  en: Solve $f'(x) = 0$ and keep what lies inside the interval.
+explicacion:
+  es: $f$ vale $-4$ en los dos extremos. $f'(x) = 6x - 12$ se anula en $2$, que está dentro ([[teorema-de-rolle|teorema
+    de Rolle]]).
+  en: $f$ equals $-4$ at both ends. $f'(x) = 6x - 12$ vanishes at $2$, which is inside ([[teorema-de-rolle|Rolle's
+    theorem]]).

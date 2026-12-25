@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- acotar-con-la-derivada
+enunciado:
+  es: ¿Cuál es el menor $M$ para el que $|\operatorname{arctg} b - \operatorname{arctg} a| \leq M|b -
+    a|$ con $a, b \geq 2$?
+  en: What is the smallest $M$ for which $|\operatorname{arctg} b - \operatorname{arctg} a| \leq M|b -
+    a|$ with $a, b \geq 2$?
+respuesta:
+  valor: 1/5
+etiqueta:
+  es: $M =$
+  en: $M =$
+pistas:
+- es: Busca el valor más grande de la derivada en $[2, +\infty)$.
+  en: Find the largest value of the derivative on $[2, +\infty)$.
+explicacion:
+  es: '$\dfrac{1}{1 + x^2}$ es menor cuanto mayor es $x$, así que en $[2, +\infty)$ su mayor valor es
+    $\dfrac{1}{5}$, en $x = 2$. No se puede bajar: cerca de $2$ el cociente se acerca a $\dfrac{1}{5}$
+    ([[acotar-con-la-derivada|acotar con la derivada]]).'
+  en: '$\dfrac{1}{1 + x^2}$ is smaller the larger $x$ is, so on $[2, +\infty)$ its largest value is $\dfrac{1}{5}$,
+    at $x = 2$. It cannot be lowered: near $2$ the quotient gets close to $\dfrac{1}{5}$ ([[acotar-con-la-derivada|bounding
+    with the derivative]]).'
