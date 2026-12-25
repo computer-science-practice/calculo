@@ -1,0 +1,14 @@
+nombre: { es: "Convergencia absoluta", en: "Absolute convergence" }
+tipo: teorema
+definicion:
+  es: "Si converge la integral del valor absoluto, converge la de la función. Permite usar la comparación con funciones que cambian de signo."
+  en: "If the integral of the absolute value converges, so does that of the function. It lets us use comparison with functions that change sign."
+formula: "$\\int |f|$ converge $\\implies \\int f$ converge || $\\int |f|$ converges $\\implies \\int f$ converges"
+ejemplo:
+  es: "$\\displaystyle\\int_1^{+\\infty} \\frac{\\operatorname{sen} x}{x^2}\\,dx$ converge."
+  en: "$\\displaystyle\\int_1^{+\\infty} \\frac{\\operatorname{sen} x}{x^2}\\,dx$ converges."
+alias: { es: ["convergencia condicional"], en: ["conditional convergence"] }
+relacionados: [comparacion-de-integrales, integral-impropia]
+errores:
+  - es: "Usar el recíproco: $\\int f$ puede converger aunque $\\int |f|$ diverja."
+    en: "Using the converse: $\\int f$ may converge even if $\\int |f|$ diverges."

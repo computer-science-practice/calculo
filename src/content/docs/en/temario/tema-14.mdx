@@ -1,0 +1,127 @@
+---
+title: 'Topic 14. Improper integrals'
+description: 'Integrals over infinite intervals and of unbounded functions: definition, reference integrals, comparison tests and absolute convergence.'
+sidebar:
+  label: '14. Improper integrals'
+  order: 14
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Grafica from '@computer-science-practice/toolkit/components/Grafica.astro';
+
+The integral of topic 12 requires an interval $[a, b]$ and a bounded function. This topic drops both conditions with the same idea: integrate as far as possible and take a limit. The result is surprising: some regions without
+end have a finite area.
+
+## Definition
+
+<Explica concepto="integral-impropia">
+
+**Infinite interval** (first kind). If $f$ is continuous on $[a, +\infty)$,
+
+$$
+\int_a^{+\infty} f(x)\,dx = \lim_{t \to +\infty} \int_a^t f(x)\,dx.
+$$
+
+**Unbounded function** (second kind). If $f$ is continuous on $(a, b]$ and is not bounded near $a$,
+
+$$
+\int_a^b f(x)\,dx = \lim_{t \to a^+} \int_t^b f(x)\,dx,
+$$
+
+and likewise if the problem is at $b$.
+
+If the limit exists and is finite, the integral is **convergent** and that is its value. Otherwise, it is **divergent**.
+
+<Grafica
+	descripcion="The curve y = 1/x² from x = 1 to the right, with the area under it shaded: the region never ends, but it gets thinner and thinner."
+	x={[-0.5, 6]} y={[-0.3, 1.6]}
+	curvas={[{ f: '1/x^2', desde: 0.7, hasta: 6, etiqueta: '$y = \\dfrac{1}{x^2}$' }]}
+	areas={[{ f: '1/x^2', g: '0', desde: 1, hasta: 6 }]}
+/>
+
+**Examples.**
+
+- $\displaystyle\int_1^{+\infty} \frac{dx}{x^2} = \lim_{t \to +\infty} \left(1 - \frac{1}{t}\right) = 1$: it converges.
+- $\displaystyle\int_1^{+\infty} \frac{dx}{x} = \lim_{t \to +\infty} \ln t = +\infty$: it diverges.
+- $\displaystyle\int_0^1 \frac{dx}{\sqrt{x}} = \lim_{t \to 0^+} \left(2 - 2\sqrt{t}\right) = 2$: it converges.
+- $\displaystyle\int_0^{+\infty} \cos x\,dx = \lim_{t \to +\infty} \operatorname{sen} t$, which does not exist: it diverges.
+
+</Explica>
+
+<Explica concepto="partir-integral-impropia">
+
+Each limit deals with **a single problem**. If there are several, split the integral into pieces with one problem each; it only converges if **all** of them converge.
+
+- **The whole line:** $\displaystyle\int_{-\infty}^{+\infty} f = \int_{-\infty}^{c} f + \int_{c}^{+\infty} f$, with any $c$.
+- **A problem in the middle:** if $f$ is not bounded near $c$, with $a < c < b$, $\displaystyle\int_a^b f = \int_a^c f + \int_c^b f$.
+
+**Example.** $\displaystyle\int_{-\infty}^{+\infty} \frac{dx}{1 + x^2} = \frac{\pi}{2} + \frac{\pi}{2} = \pi$.
+
+**Careful.** $\displaystyle\int_{-1}^1 \frac{dx}{x}$ diverges, because $\displaystyle\int_0^1 \frac{dx}{x} = +\infty$. We cannot say that the two sides cancel because the function is odd. Nor can we calculate $\displaystyle\int_{-\infty}^{+\infty} x\,dx$ as
+$\displaystyle\lim_{t \to +\infty} \int_{-t}^{t} x\,dx = 0$: the two ends must move separately.
+
+**Before applying Barrow's rule**, look for the points of the interval where the function is not bounded. There is no warning: $\displaystyle\int_0^3 \frac{dx}{(x - 1)^2}$ looks normal and is improper at $x = 1$.
+
+</Explica>
+
+## Deciding without calculating
+
+Often we only want to know whether the integral converges, and many times there is no antiderivative at hand. We compare it with others we know.
+
+<Explica concepto="integrales-de-referencia">
+
+$$
+\int_1^{+\infty} \frac{dx}{x^p} \ \text{converges if and only if}\ p > 1, \qquad \int_0^1 \frac{dx}{x^p} \ \text{converges if and only if}\ p < 1.
+$$
+
+**Where it comes from.** If $p \neq 1$, $\displaystyle\int_1^t \frac{dx}{x^p} = \frac{t^{1-p} - 1}{1 - p}$. When $t \to +\infty$, $t^{1-p}$ tends to $0$ if $p > 1$ and to $+\infty$ if $p < 1$. When $t \to 0^+$ the opposite happens. With $p = 1$ we get a logarithm, which diverges in both cases.
+
+When they converge, they equal $\dfrac{1}{p - 1}$ and $\dfrac{1}{1 - p}$. The second one also works for a problem at another point: $\displaystyle\int_a^b \frac{dx}{(x - a)^p}$ converges if and only if $p < 1$.
+
+**Exponential:** $\displaystyle\int_0^{+\infty} e^{-kx}dx = \frac{1}{k}$ if $k > 0$, and it diverges if $k \leq 0$.
+
+</Explica>
+
+<Explica concepto="comparacion-de-integrales">
+
+For **non-negative** functions with the problem at the same point.
+
+**Direct comparison.** If $0 \leq f(x) \leq g(x)$ near the problem:
+
+- if $\int g$ converges, $\int f$ converges;
+- if $\int f$ diverges, $\int g$ diverges.
+
+The reason: $\displaystyle\int_a^t f$ increases with $t$ and, if it cannot exceed some number, it has a finite limit.
+
+**Limit comparison.** If $\displaystyle\lim \frac{f(x)}{g(x)} = L$ at the problem point and $0 < L < +\infty$, both converge or both diverge. If $L = 0$ and $\int g$ converges, $\int f$ converges. If $L = +\infty$ and $\int g$ diverges, $\int f$ diverges.
+
+**How to choose $g$.** At $+\infty$, keep the dominant terms; near a point, the first Taylor term (topic 9).
+
+**Examples.**
+
+- $\displaystyle\int_1^{+\infty} \frac{x + 2}{x^3 + x}\,dx$: it looks like $\dfrac{x}{x^3} = \dfrac{1}{x^2}$, and the quotient tends to $1$. It converges.
+- $\displaystyle\int_0^1 \frac{dx}{\operatorname{sen} x}$: near $0$, $\operatorname{sen} x$ behaves like $x$. It diverges.
+- $\displaystyle\int_1^{+\infty} e^{-x^2}dx$: if $x \geq 1$, $x^2 \geq x$, so $e^{-x^2} \leq e^{-x}$. It converges.
+
+</Explica>
+
+<Explica concepto="convergencia-absoluta-de-integrales">
+
+If $f$ changes sign, the comparison tests cannot be applied to $f$, but they can be applied to $|f|$.
+
+**Theorem.** If $\int |f|$ converges, $\int f$ also converges. We say it converges **absolutely**.
+
+**Where it comes from.** $0 \leq f + |f| \leq 2|f|$, so $\int (f + |f|)$ converges by comparison. Subtracting $\int |f|$, which also converges, leaves $\int f$.
+
+**Example.** $\displaystyle\int_1^{+\infty} \frac{\operatorname{sen} x}{x^2}\,dx$ converges, because $\dfrac{|\operatorname{sen} x|}{x^2} \leq \dfrac{1}{x^2}$.
+
+**The converse is false:** $\displaystyle\int_1^{+\infty} \frac{\operatorname{sen} x}{x}\,dx$ converges, but $\displaystyle\int_1^{+\infty} \frac{|\operatorname{sen} x|}{x}\,dx$ diverges.
+
+</Explica>
+
+## Practice
+
+- Find $\displaystyle\int_0^{+\infty} x e^{-x}dx$ and $\displaystyle\int_0^1 \ln x\,dx$.
+- For which values of $p$ does $\displaystyle\int_2^{+\infty} \frac{dx}{x(\ln x)^p}$ converge?
+- Study whether $\displaystyle\int_1^{+\infty} \frac{\sqrt{x}}{x^2 + 1}\,dx$ and $\displaystyle\int_0^1 \frac{dx}{\sqrt{x} + x^2}$ converge.
+- Prove that $\displaystyle\int_1^{+\infty} \frac{\cos x}{x^3}\,dx$ converges.

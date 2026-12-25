@@ -1,0 +1,14 @@
+nombre: { es: "Integrales impropias de referencia", en: "Reference improper integrals" }
+tipo: regla
+definicion:
+  es: "Las integrales de $\\dfrac{1}{x^p}$ y de $e^{-kx}$, con las que se comparan las demás."
+  en: "The integrals of $\\dfrac{1}{x^p}$ and $e^{-kx}$, with which the others are compared."
+formula: "$\\displaystyle\\int_1^{+\\infty} \\frac{dx}{x^p} = \\frac{1}{p - 1}$ si $p > 1$; $\\displaystyle\\int_0^1 \\frac{dx}{x^p} = \\frac{1}{1 - p}$ si $p < 1$ || $\\displaystyle\\int_1^{+\\infty} \\frac{dx}{x^p} = \\frac{1}{p - 1}$ if $p > 1$; $\\displaystyle\\int_0^1 \\frac{dx}{x^p} = \\frac{1}{1 - p}$ if $p < 1$"
+ejemplo:
+  es: "$\\displaystyle\\int_0^1 \\frac{dx}{\\sqrt{x}} = 2$"
+  en: "$\\displaystyle\\int_0^1 \\frac{dx}{\\sqrt{x}} = 2$"
+alias: { es: ["integrales p"], en: ["p-integrals"] }
+relacionados: [integral-impropia, comparacion-de-integrales]
+errores:
+  - es: "Mezclar los dos casos: en $+\\infty$ hace falta $p > 1$ y en $0$, $p < 1$."
+    en: "Mixing the two cases: at $+\\infty$ we need $p > 1$ and at $0$, $p < 1$."

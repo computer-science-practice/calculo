@@ -1,0 +1,14 @@
+nombre: { es: "Partir una integral impropia", en: "Splitting an improper integral" }
+tipo: metodo
+definicion:
+  es: "Si una integral tiene varios problemas, se parte para que cada trozo tenga uno solo. Converge si convergen todos los trozos."
+  en: "If an integral has several problems, split it so that each piece has only one. It converges if all the pieces converge."
+formula: "$\\displaystyle\\int_{-\\infty}^{+\\infty} f = \\int_{-\\infty}^{c} f + \\int_{c}^{+\\infty} f$"
+ejemplo:
+  es: "$\\displaystyle\\int_{-\\infty}^{+\\infty} \\frac{dx}{1 + x^2} = \\pi$"
+  en: "$\\displaystyle\\int_{-\\infty}^{+\\infty} \\frac{dx}{1 + x^2} = \\pi$"
+alias: { es: ["integral en toda la recta", "asíntota en medio"], en: ["integral over the whole line", "asymptote in the middle"] }
+relacionados: [integral-impropia, propiedades-de-la-integral]
+errores:
+  - es: "Aplicar Barrow de un extremo a otro sin ver que la función no está acotada en medio."
+    en: "Applying Barrow's rule from one end to the other without noticing that the function is unbounded in the middle."

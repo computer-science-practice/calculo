@@ -1,0 +1,14 @@
+nombre: { es: "Criterios de comparación", en: "Comparison tests" }
+tipo: teorema
+definicion:
+  es: "Deciden si converge la integral de una función no negativa comparándola con otra conocida, con una desigualdad o con el límite del cociente."
+  en: "They decide whether the integral of a non-negative function converges by comparing it with a known one, through an inequality or the limit of the quotient."
+formula: "$0 \\leq f \\leq g$ y $\\int g$ converge $\\implies \\int f$ converge || $0 \\leq f \\leq g$ and $\\int g$ converges $\\implies \\int f$ converges"
+ejemplo:
+  es: "$\\displaystyle\\int_1^{+\\infty} e^{-x^2}dx$ converge, porque $e^{-x^2} \\leq e^{-x}$."
+  en: "$\\displaystyle\\int_1^{+\\infty} e^{-x^2}dx$ converges, because $e^{-x^2} \\leq e^{-x}$."
+alias: { es: ["comparación directa", "comparación por cociente", "criterio del límite"], en: ["direct comparison", "limit comparison"] }
+relacionados: [integrales-de-referencia, convergencia-absoluta-de-integrales]
+errores:
+  - es: "Sacar conclusiones de ser menor que una divergente: no dice nada."
+    en: "Drawing conclusions from being smaller than a divergent one: it says nothing."

@@ -1,0 +1,14 @@
+nombre: { es: "Integral impropia", en: "Improper integral" }
+tipo: definicion
+definicion:
+  es: "Una integral en un intervalo infinito o de una función no acotada. Se define como el límite de integrales normales."
+  en: "An integral over an infinite interval or of an unbounded function. It is defined as the limit of ordinary integrals."
+formula: "$\\displaystyle\\int_a^{+\\infty} f(x)\\,dx = \\lim_{t \\to +\\infty} \\int_a^t f(x)\\,dx$"
+ejemplo:
+  es: "$\\displaystyle\\int_1^{+\\infty} \\frac{dx}{x^2} = 1$"
+  en: "$\\displaystyle\\int_1^{+\\infty} \\frac{dx}{x^2} = 1$"
+alias: { es: ["primera especie", "segunda especie", "convergente", "divergente"], en: ["first kind", "second kind", "convergent", "divergent"] }
+relacionados: [regla-de-barrow, partir-integral-impropia, integrales-de-referencia]
+errores:
+  - es: "Creer que converge porque la función tiende a $0$: $\\dfrac{1}{x}$ también tiende a $0$ y su integral diverge."
+    en: "Thinking it converges because the function tends to $0$: $\\dfrac{1}{x}$ also tends to $0$ and its integral diverges."
