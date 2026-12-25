@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- progresion-geometrica
+enunciado:
+  es: Una sucesión es a la vez progresión aritmética y geométrica, y $a_1 = 4$. ¿Cuánto vale $a_{100}$?
+  en: A sequence is both an arithmetic and a geometric progression, and $a_1 = 4$. What is $a_{100}$?
+respuesta:
+  valor: '4'
+etiqueta:
+  es: $a_{100} =$
+  en: $a_{100} =$
+pistas:
+- es: Escribe $a_2 = 4r$ y $a_3 = 4r^2$, y pide que las diferencias sean iguales.
+  en: Write $a_2 = 4r$ and $a_3 = 4r^2$, and require equal differences.
+explicacion:
+  es: '$4r - 4 = 4r^2 - 4r$ da $(r - 1)^2 = 0$: $r = 1$ y la sucesión es constante ([[progresion-geometrica|progresión
+    geométrica]]).'
+  en: '$4r - 4 = 4r^2 - 4r$ gives $(r - 1)^2 = 0$: $r = 1$ and the sequence is constant ([[progresion-geometrica|geometric
+    progression]]).'

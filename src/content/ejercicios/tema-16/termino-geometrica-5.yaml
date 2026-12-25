@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- progresion-geometrica
+enunciado:
+  es: Una progresión geométrica tiene $a_1 = 1$ y razón $r = 10$. ¿Cuánto vale $a_{7}$?
+  en: A geometric progression has $a_1 = 1$ and common ratio $r = 10$. What is $a_{7}$?
+respuesta:
+  valor: '1000000'
+etiqueta:
+  es: $a_{7} =$
+  en: $a_{7} =$
+pistas:
+- es: Se multiplica por $r$ $6$ veces.
+  en: It is multiplied by $r$ $6$ times.
+explicacion:
+  es: $a_{7} = a_1 r^{6} = 1000000$ ([[progresion-geometrica|progresión geométrica]]).
+  en: $a_{7} = a_1 r^{6} = 1000000$ ([[progresion-geometrica|geometric progression]]).

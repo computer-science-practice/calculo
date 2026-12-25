@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- ecuacion-caracteristica
+enunciado:
+  es: $a_n = A \cdot 4^n + B \cdot (-1)^n$ es la solución general de $a_{n+2} = p\,a_{n+1} + q\,a_n$.
+    ¿Cuáles son $p$ y $q$?
+  en: $a_n = A \cdot 4^n + B \cdot (-1)^n$ is the general solution of $a_{n+2} = p\,a_{n+1} + q\,a_n$.
+    What are $p$ and $q$?
+respuesta:
+  punto:
+  - '3'
+  - '4'
+etiqueta:
+  es: $(p, q) =$
+  en: $(p, q) =$
+pistas:
+- es: La ecuación característica es $(r - 4)(r + 1) = 0$.
+  en: The characteristic equation is $(r - 4)(r + 1) = 0$.
+explicacion:
+  es: $r^2 - 3r - 4 = 0$, es decir, $r^2 = 3r + 4$ ([[ecuacion-caracteristica|ecuación característica]]).
+  en: $r^2 - 3r - 4 = 0$, that is, $r^2 = 3r + 4$ ([[ecuacion-caracteristica|characteristic equation]]).

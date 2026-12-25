@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- progresion-aritmetica
+enunciado:
+  es: En una progresión aritmética, $a_{4} = 0$ y $a_{9} = 25$. ¿Cuánto vale $a_{1}$?
+  en: In an arithmetic progression, $a_{4} = 0$ and $a_{9} = 25$. What is $a_{1}$?
+respuesta:
+  valor: '-15'
+etiqueta:
+  es: $a_{1} =$
+  en: $a_{1} =$
+pistas:
+- es: De $a_{4}$ a $a_{9}$ se suma $d$ $5$ veces.
+  en: From $a_{4}$ to $a_{9}$, $d$ is added $5$ times.
+explicacion:
+  es: $d = 5$, y $a_{1} = a_{4} - 3\,d = -15$ ([[progresion-aritmetica|progresión aritmética]]).
+  en: $d = 5$, and $a_{1} = a_{4} - 3\,d = -15$ ([[progresion-aritmetica|arithmetic progression]]).

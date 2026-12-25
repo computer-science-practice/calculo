@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- recurrencia-de-un-algoritmo
+enunciado:
+  es: Un algoritmo cumple $T(n) = T(n - 1) + n$ con $T(0) = 0$. ¿Cuánto vale $T(100)$?
+  en: An algorithm satisfies $T(n) = T(n - 1) + n$ with $T(0) = 0$. What is $T(100)$?
+respuesta:
+  valor: '5050'
+pistas:
+- es: Al desplegarla sale $1 + 2 + \dots + 100$.
+  en: Unrolling it gives $1 + 2 + \dots + 100$.
+explicacion:
+  es: $\dfrac{100 \cdot 101}{2} = 5050$ ([[recurrencia-de-un-algoritmo|quitar un dato]]).
+  en: $\dfrac{100 \cdot 101}{2} = 5050$ ([[recurrencia-de-un-algoritmo|removing one item]]).

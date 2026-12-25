@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- recurrencia-no-homogenea
+enunciado:
+  es: Resuelve $a_{n+1} = 2 a_n + n$ con $a_0 = 1$.
+  en: Solve $a_{n+1} = 2 a_n + n$ with $a_0 = 1$.
+respuesta:
+  valor: 2*2^n - n - 1
+etiqueta:
+  es: $a_n =$
+  en: $a_n =$
+naturales:
+- n
+variables:
+- n
+pistas:
+- es: Busca una solución particular con la forma de $n$.
+  en: Look for a particular solution with the form of $n$.
+explicacion:
+  es: Una solución particular es $-n - 1$, y se le suma $A \cdot 2^n$. Con $a_0 = 1$, $A = 2$ ([[recurrencia-no-homogenea|recurrencia
+    no homogénea]]).
+  en: A particular solution is $-n - 1$, and we add $A \cdot 2^n$. With $a_0 = 1$, $A = 2$ ([[recurrencia-no-homogenea|non-homogeneous
+    recurrence]]).

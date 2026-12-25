@@ -1,0 +1,26 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- recurrencia-no-homogenea
+enunciado:
+  es: Resuelve $a_{n+2} = 5a_{n+1} - 6a_n + 3^n$ con $a_0 = 1$ y $a_1 = 3$.
+  en: Solve $a_{n+2} = 5a_{n+1} - 6a_n + 3^n$ with $a_0 = 1$ and $a_1 = 3$.
+respuesta:
+  valor: 2^n + n*3^(n - 1)
+etiqueta:
+  es: $a_n =$
+  en: $a_n =$
+naturales:
+- n
+variables:
+- n
+pistas:
+- es: Halla las raíces, después una solución particular y, al final, las constantes.
+  en: Find the roots, then a particular solution and, at the end, the constants.
+explicacion:
+  es: Sin el término añadido, la solución es $A \cdot 2^n + B \cdot 3^n$. Una particular es $n \cdot 3^{n
+    - 1}$. Al cuadrar $a_0$ y $a_1$ queda $2^n + n \cdot 3^{n - 1}$ ([[recurrencia-no-homogenea|recurrencia
+    no homogénea]]).
+  en: Without the added term, the solution is $A \cdot 2^n + B \cdot 3^n$. A particular one is $n \cdot
+    3^{n - 1}$. Matching $a_0$ and $a_1$ gives $2^n + n \cdot 3^{n - 1}$ ([[recurrencia-no-homogenea|non-homogeneous
+    recurrence]]).

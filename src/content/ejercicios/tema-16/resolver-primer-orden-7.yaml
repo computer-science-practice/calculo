@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- recurrencia-de-primer-orden
+enunciado:
+  es: Resuelve $a_1 = 4$, $a_{n+1} = 5 a_n - 8$.
+  en: Solve $a_1 = 4$, $a_{n+1} = 5 a_n - 8$.
+respuesta:
+  valor: 2*5^(n - 1) + 2
+etiqueta:
+  es: $a_n =$
+  en: $a_n =$
+naturales:
+- n
+variables:
+- n
+pistas:
+- es: Busca primero la solución constante $c$.
+  en: First look for the constant solution $c$.
+explicacion:
+  es: La solución constante es $c = 2$ y $a_1 - c = 2$. Con $a_n = c + (a_1 - c)r^{n-1}$ queda $2 \cdot
+    5^{n - 1} + 2$ ([[recurrencia-de-primer-orden|primer orden]]).
+  en: The constant solution is $c = 2$ and $a_1 - c = 2$. With $a_n = c + (a_1 - c)r^{n-1}$ we get $2
+    \cdot 5^{n - 1} + 2$ ([[recurrencia-de-primer-orden|first order]]).

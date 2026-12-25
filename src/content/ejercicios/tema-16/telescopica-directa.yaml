@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- suma-telescopica
+enunciado:
+  es: ¿Cuánto vale $\displaystyle\sum_{i=1}^{99} \left(\sqrt{i + 1} - \sqrt{i}\right)$?
+  en: What is $\displaystyle\sum_{i=1}^{99} \left(\sqrt{i + 1} - \sqrt{i}\right)$?
+respuesta:
+  valor: '9'
+pistas:
+- es: Escribe los primeros y los últimos sumandos.
+  en: Write the first and last terms.
+explicacion:
+  es: 'Se anulan todos menos dos: $\sqrt{100} - \sqrt{1} = 9$ ([[suma-telescopica|suma telescópica]]).'
+  en: 'All cancel except two: $\sqrt{100} - \sqrt{1} = 9$ ([[suma-telescopica|telescoping sum]]).'

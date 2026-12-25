@@ -1,0 +1,47 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- recurrencia-de-primer-orden
+enunciado:
+  es: La figura muestra los términos $a_0 = 8$, $a_1 = 5$, $a_2 = 3{,}5$… de una sucesión $a_{n+1} = \dfrac{a_n}{2}
+    + b$. ¿A qué número tiende?
+  en: The figure shows the terms $a_0 = 8$, $a_1 = 5$, $a_2 = 3{,}5$… of a sequence $a_{n+1} = \dfrac{a_n}{2}
+    + b$. Which number does it tend to?
+figura:
+  grafica:
+    descripcion:
+      es: 'Siete puntos que bajan cada vez más despacio: (0, 8), (1, 5), (2, 3,5), (3, 2,75), (4, 2,38),
+        (5, 2,19) y (6, 2,09).'
+      en: 'Seven points going down more and more slowly: (0, 8), (1, 5), (2, 3.5), (3, 2.75), (4, 2.38),
+        (5, 2.19) and (6, 2.09).'
+    x:
+    - -0.5
+    - 7
+    y:
+    - -0.5
+    - 9
+    puntos:
+    - x: 0
+      y: 8.0
+    - x: 1
+      y: 5.0
+    - x: 2
+      y: 3.5
+    - x: 3
+      y: 2.75
+    - x: 4
+      y: 2.375
+    - x: 5
+      y: 2.1875
+    - x: 6
+      y: 2.0938
+respuesta:
+  valor: '2'
+pistas:
+- es: Halla primero $b$ con los dos primeros términos.
+  en: First find $b$ from the first two terms.
+explicacion:
+  es: $5 = 4 + b$ da $b = 1$, y $c = \dfrac{c}{2} + 1$ da $c = 2$ ([[recurrencia-de-primer-orden|solución
+    constante]]).
+  en: $5 = 4 + b$ gives $b = 1$, and $c = \dfrac{c}{2} + 1$ gives $c = 2$ ([[recurrencia-de-primer-orden|constant
+    solution]]).

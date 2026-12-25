@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- progresion-aritmetica
+enunciado:
+  es: ¿Cuántos términos de $4, 7, 10, \dots$ hay que sumar para que la suma sea $209$?
+  en: How many terms of $4, 7, 10, \dots$ must be added for the sum to be $209$?
+respuesta:
+  valor: '11'
+etiqueta:
+  es: $n =$
+  en: $n =$
+pistas:
+- es: $S_n = \dfrac{(4 + 3n + 1)n}{2}$.
+  en: $S_n = \dfrac{(4 + 3n + 1)n}{2}$.
+explicacion:
+  es: $a_n = 3n + 1$ y $\dfrac{(3n + 5)n}{2} = 209$ da $3n^2 + 5n - 418 = 0$, cuya raíz positiva es $11$
+    ([[progresion-aritmetica|suma aritmética]]).
+  en: $a_n = 3n + 1$ and $\dfrac{(3n + 5)n}{2} = 209$ gives $3n^2 + 5n - 418 = 0$, whose positive root
+    is $11$ ([[progresion-aritmetica|arithmetic sum]]).

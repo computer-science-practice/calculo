@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- progresion-geometrica
+enunciado:
+  es: Una progresión geométrica tiene $a_1 = 2$ y razón $r = -3$. ¿Cuánto vale $a_{5}$?
+  en: A geometric progression has $a_1 = 2$ and common ratio $r = -3$. What is $a_{5}$?
+respuesta:
+  valor: '162'
+etiqueta:
+  es: $a_{5} =$
+  en: $a_{5} =$
+pistas:
+- es: Se multiplica por $r$ $4$ veces.
+  en: It is multiplied by $r$ $4$ times.
+explicacion:
+  es: $a_{5} = a_1 r^{4} = 162$ ([[progresion-geometrica|progresión geométrica]]).
+  en: $a_{5} = a_1 r^{4} = 162$ ([[progresion-geometrica|geometric progression]]).

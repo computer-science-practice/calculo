@@ -1,0 +1,26 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- recurrencia-no-homogenea
+enunciado:
+  es: 'La recta número $n$ corta a las $n - 1$ anteriores en puntos distintos y añade $n$ regiones: $a_n
+    = a_{n-1} + n$, con $a_0 = 1$. ¿En cuántas regiones parten el plano $n$ rectas?'
+  en: 'Line number $n$ crosses the previous $n - 1$ at different points and adds $n$ regions: $a_n = a_{n-1}
+    + n$, with $a_0 = 1$. Into how many regions do $n$ lines split the plane?'
+respuesta:
+  valor: n(n + 1)/2 + 1
+etiqueta:
+  es: $a_n =$
+  en: $a_n =$
+naturales:
+- n
+variables:
+- n
+pistas:
+- es: '$1$ ya es raíz: prueba $Cn^2 + Dn$, o despliega la recurrencia.'
+  en: '$1$ is already a root: try $Cn^2 + Dn$, or unroll the recurrence.'
+explicacion:
+  es: $a_n = 1 + (1 + 2 + \dots + n) = 1 + \dfrac{n(n + 1)}{2}$ ([[recurrencia-no-homogenea|recurrencia
+    no homogénea]]).
+  en: $a_n = 1 + (1 + 2 + \dots + n) = 1 + \dfrac{n(n + 1)}{2}$ ([[recurrencia-no-homogenea|non-homogeneous
+    recurrence]]).

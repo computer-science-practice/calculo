@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- progresion-aritmetica
+enunciado:
+  es: Una progresión aritmética tiene $a_1 = 3$ y diferencia $d = 4$. ¿Cuánto vale $a_{10}$?
+  en: An arithmetic progression has $a_1 = 3$ and common difference $d = 4$. What is $a_{10}$?
+respuesta:
+  valor: '39'
+etiqueta:
+  es: $a_{10} =$
+  en: $a_{10} =$
+pistas:
+- es: La diferencia se suma $9$ veces.
+  en: The difference is added $9$ times.
+explicacion:
+  es: $a_{10} = a_1 + 9 \cdot d = 39$ ([[progresion-aritmetica|progresión aritmética]]).
+  en: $a_{10} = a_1 + 9 \cdot d = 39$ ([[progresion-aritmetica|arithmetic progression]]).

@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- progresion-geometrica
+enunciado:
+  es: ¿Cuánto suman los $10$ primeros términos de la progresión geométrica con $a_1 = 1$ y $r = 2$?
+  en: What is the sum of the first $10$ terms of the geometric progression with $a_1 = 1$ and $r = 2$?
+respuesta:
+  valor: '1023'
+etiqueta:
+  es: $S_{10} =$
+  en: $S_{10} =$
+pistas:
+- es: $S_n = a_1\dfrac{r^n - 1}{r - 1}$.
+  en: $S_n = a_1\dfrac{r^n - 1}{r - 1}$.
+explicacion:
+  es: $r^{10} = 1024$ y $r - 1 = 1$. Al sustituir sale $1023$ ([[progresion-geometrica|suma geométrica]]).
+  en: $r^{10} = 1024$ and $r - 1 = 1$. Substituting gives $1023$ ([[progresion-geometrica|geometric sum]]).

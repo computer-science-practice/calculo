@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- progresion-geometrica
+enunciado:
+  es: Se ingresan $10000$ € al $4\,\%$ anual, y los intereses se suman al capital cada año. ¿Cuántos euros
+    hay después de $8$ años? Redondea a dos decimales.
+  en: $10000$ € are deposited at $4\,\%$ per year, and the interest is added to the principal each year.
+    How many euros are there after $8$ years? Round to two decimal places.
+respuesta:
+  valor: 13685,69
+decimales: 2
+pistas:
+- es: Cada año el capital se multiplica por $1{,}04$.
+  en: Each year the capital is multiplied by $1{,}04$.
+explicacion:
+  es: $10000 \cdot 1{,}04^{8} \approx 13685{,}69$ ([[progresion-geometrica|interés compuesto]]).
+  en: $10000 \cdot 1{,}04^{8} \approx 13685{,}69$ ([[progresion-geometrica|compound interest]]).

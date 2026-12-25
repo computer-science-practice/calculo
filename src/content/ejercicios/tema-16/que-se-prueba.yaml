@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- recurrencia-no-homogenea
+enunciado:
+  es: En $a_{n+1} = 2a_n + 5^n$, ¿qué solución particular se prueba?
+  en: In $a_{n+1} = 2a_n + 5^n$, which particular solution do we try?
+opciones:
+- texto:
+    es: Una de la forma $C \cdot 2^n$
+    en: One of the form $C \cdot 2^n$
+  porque:
+    es: Esa es la solución sin $5^n$.
+    en: That is the solution without $5^n$.
+- texto:
+    es: Una de la forma $Cn + D$
+    en: One of the form $Cn + D$
+  porque:
+    es: Eso es para $\alpha n + \beta$.
+    en: That is for $\alpha n + \beta$.
+- texto:
+    es: Una de la forma $C \cdot n \cdot 5^n$
+    en: One of the form $C \cdot n \cdot 5^n$
+  porque:
+    es: La $n$ solo hace falta si $5^n$ ya es solución.
+    en: The $n$ is only needed if $5^n$ is already a solution.
+- texto:
+    es: Una de la forma $C \cdot 5^n$
+    en: One of the form $C \cdot 5^n$
+  correcta: true
+  porque:
+    es: La misma forma que el término añadido.
+    en: The same form as the added term.
+pistas:
+- es: Mira el término añadido.
+  en: Look at the added term.
+explicacion:
+  es: $5^n$ no es solución de $a_{n+1} = 2a_n$, así que basta con $C \cdot 5^n$ ([[recurrencia-no-homogenea|solución
+    particular]]).
+  en: $5^n$ is not a solution of $a_{n+1} = 2a_n$, so $C \cdot 5^n$ is enough ([[recurrencia-no-homogenea|particular
+    solution]]).

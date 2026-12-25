@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- suma-telescopica
+enunciado:
+  es: Calcula $\displaystyle\sum_{i=1}^{n} \ln\left(1 - \frac{1}{(i + 1)^2}\right)$ en función de $n$.
+  en: Find $\displaystyle\sum_{i=1}^{n} \ln\left(1 - \frac{1}{(i + 1)^2}\right)$ in terms of $n$.
+respuesta:
+  valor: ln((n + 2)/(2(n + 1)))
+etiqueta:
+  es: $S_n =$
+  en: $S_n =$
+naturales:
+- n
+variables:
+- n
+pistas:
+- es: '$1 - \dfrac{1}{(i + 1)^2} = \dfrac{i(i + 2)}{(i + 1)^2} = \dfrac{i + 2}{i + 1} : \dfrac{i + 1}{i}$.'
+  en: '$1 - \dfrac{1}{(i + 1)^2} = \dfrac{i(i + 2)}{(i + 1)^2} = \dfrac{i + 2}{i + 1} : \dfrac{i + 1}{i}$.'
+explicacion:
+  es: Con $b_i = \ln\dfrac{i + 1}{i}$, cada sumando es $b_{i+1} - b_i$. La suma es $b_{n+1} - b_1 = \ln\dfrac{n
+    + 2}{n + 1} - \ln 2$ ([[suma-telescopica|suma telescópica]]).
+  en: With $b_i = \ln\dfrac{i + 1}{i}$, each term is $b_{i+1} - b_i$. The sum is $b_{n+1} - b_1 = \ln\dfrac{n
+    + 2}{n + 1} - \ln 2$ ([[suma-telescopica|telescoping sum]]).

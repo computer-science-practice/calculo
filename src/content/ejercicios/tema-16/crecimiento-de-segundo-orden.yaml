@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- ecuacion-caracteristica
+enunciado:
+  es: $a_n = 7 \cdot 2^n - 3 \cdot (-3)^n$. ¿Qué término manda cuando $n$ es grande?
+  en: $a_n = 7 \cdot 2^n - 3 \cdot (-3)^n$. Which term dominates when $n$ is large?
+opciones:
+- texto:
+    es: Ninguno, porque se compensan entre ellos
+    en: Neither, because they balance each other
+  porque:
+    es: Uno crece mucho más deprisa.
+    en: One grows much faster.
+- texto:
+    es: El de $2^n$, porque su coeficiente es mayor
+    en: The one with $2^n$, because its coefficient is larger
+  porque:
+    es: El coeficiente no crece.
+    en: The coefficient does not grow.
+- texto:
+    es: El de $(-3)^n$, porque $|-3| > |2|$
+    en: The one with $(-3)^n$, because $|-3| > |2|$
+  correcta: true
+  porque:
+    es: $\left|\frac{2}{-3}\right|^n \to 0$.
+    en: $\left|\frac{2}{-3}\right|^n \to 0$.
+- texto:
+    es: El de $2^n$, porque $2 > -3$
+    en: The one with $2^n$, because $2 > -3$
+  porque:
+    es: Importa el valor absoluto.
+    en: The absolute value is what matters.
+pistas:
+- es: Compara los valores absolutos de las raíces.
+  en: Compare the absolute values of the roots.
+explicacion:
+  es: Manda la raíz de mayor valor absoluto, y los signos de $a_n$ acaban alternando ([[ecuacion-caracteristica|ecuación
+    característica]]).
+  en: The root with the largest absolute value dominates, and the signs of $a_n$ end up alternating ([[ecuacion-caracteristica|characteristic
+    equation]]).

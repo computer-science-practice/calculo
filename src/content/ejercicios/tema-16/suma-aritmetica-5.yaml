@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- progresion-aritmetica
+enunciado:
+  es: ¿Cuánto suman los $30$ primeros términos de $5, 10, 15, 20, \dots$, que es una progresión aritmética?
+  en: What is the sum of the first $30$ terms of $5, 10, 15, 20, \dots$, which is an arithmetic progression?
+respuesta:
+  valor: '2325'
+etiqueta:
+  es: $S_{30} =$
+  en: $S_{30} =$
+pistas:
+- es: Calcula primero el último término.
+  en: First find the last term.
+explicacion:
+  es: $a_{30} = 150$ y $S_{30} = \dfrac{(a_1 + a_{30}) \cdot 30}{2} = 2325$ ([[progresion-aritmetica|suma
+    aritmética]]).
+  en: $a_{30} = 150$ and $S_{30} = \dfrac{(a_1 + a_{30}) \cdot 30}{2} = 2325$ ([[progresion-aritmetica|arithmetic
+    sum]]).

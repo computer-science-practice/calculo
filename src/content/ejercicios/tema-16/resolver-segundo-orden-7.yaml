@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- ecuacion-caracteristica
+enunciado:
+  es: Resuelve $a_{n+2} = -a_{n+1} + 2a_n$ con $a_0 = 5$ y $a_1 = -1$.
+  en: Solve $a_{n+2} = -a_{n+1} + 2a_n$ with $a_0 = 5$ and $a_1 = -1$.
+respuesta:
+  valor: 3 + 2(-2)^n
+etiqueta:
+  es: $a_n =$
+  en: $a_n =$
+naturales:
+- n
+variables:
+- n
+pistas:
+- es: Halla las raíces de la ecuación característica y después las dos constantes.
+  en: Find the roots of the characteristic equation and then the two constants.
+explicacion:
+  es: 'Las raíces son $1$ y $-2$: $a_n = A \cdot 1^n + B \cdot (-2)^n$. Con $a_0$ y $a_1$ salen $A = 3$
+    y $B = 2$ ([[ecuacion-caracteristica|ecuación característica]]).'
+  en: 'The roots are $1$ and $-2$: $a_n = A \cdot 1^n + B \cdot (-2)^n$. With $a_0$ and $a_1$ we get $A
+    = 3$ and $B = 2$ ([[ecuacion-caracteristica|characteristic equation]]).'

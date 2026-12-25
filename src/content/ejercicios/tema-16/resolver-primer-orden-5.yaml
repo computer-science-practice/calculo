@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- recurrencia-de-primer-orden
+enunciado:
+  es: Resuelve $a_1 = 2$, $a_{n+1} = 4 a_n + 3$.
+  en: Solve $a_1 = 2$, $a_{n+1} = 4 a_n + 3$.
+respuesta:
+  valor: 3*4^(n - 1) - 1
+etiqueta:
+  es: $a_n =$
+  en: $a_n =$
+naturales:
+- n
+variables:
+- n
+pistas:
+- es: Busca primero la solución constante $c$.
+  en: First look for the constant solution $c$.
+explicacion:
+  es: La solución constante es $c = -1$ y $a_1 - c = 3$. Con $a_n = c + (a_1 - c)r^{n-1}$ queda $3 \cdot
+    4^{n - 1} - 1$ ([[recurrencia-de-primer-orden|primer orden]]).
+  en: The constant solution is $c = -1$ and $a_1 - c = 3$. With $a_n = c + (a_1 - c)r^{n-1}$ we get $3
+    \cdot 4^{n - 1} - 1$ ([[recurrencia-de-primer-orden|first order]]).

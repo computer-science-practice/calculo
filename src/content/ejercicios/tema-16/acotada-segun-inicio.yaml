@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- ecuacion-caracteristica
+enunciado:
+  es: $a_{n+2} = \dfrac{5}{2}a_{n+1} - a_n$ con $a_0 = 8$. ¿Qué valor de $a_1$ hace que la sucesión esté
+    acotada?
+  en: $a_{n+2} = \dfrac{5}{2}a_{n+1} - a_n$ with $a_0 = 8$. Which value of $a_1$ makes the sequence bounded?
+respuesta:
+  valor: '4'
+etiqueta:
+  es: $a_1 =$
+  en: $a_1 =$
+pistas:
+- es: 'Las raíces son $2$ y $\dfrac{1}{2}$: el sumando con $2^n$ tiene que desaparecer.'
+  en: 'The roots are $2$ and $\dfrac{1}{2}$: the term with $2^n$ must vanish.'
+explicacion:
+  es: $a_n = A \cdot 2^n + B \cdot \left(\dfrac{1}{2}\right)^n$. Con $A = 0$, $B = 8$ y $a_1 = 4$ ([[ecuacion-caracteristica|ecuación
+    característica]]).
+  en: $a_n = A \cdot 2^n + B \cdot \left(\dfrac{1}{2}\right)^n$. With $A = 0$, $B = 8$ and $a_1 = 4$ ([[ecuacion-caracteristica|characteristic
+    equation]]).

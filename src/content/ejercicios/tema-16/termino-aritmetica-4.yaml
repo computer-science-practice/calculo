@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- progresion-aritmetica
+enunciado:
+  es: Una progresión aritmética tiene $a_1 = 7$ y diferencia $d = 11$. ¿Cuánto vale $a_{100}$?
+  en: An arithmetic progression has $a_1 = 7$ and common difference $d = 11$. What is $a_{100}$?
+respuesta:
+  valor: '1096'
+etiqueta:
+  es: $a_{100} =$
+  en: $a_{100} =$
+pistas:
+- es: La diferencia se suma $99$ veces.
+  en: The difference is added $99$ times.
+explicacion:
+  es: $a_{100} = a_1 + 99 \cdot d = 1096$ ([[progresion-aritmetica|progresión aritmética]]).
+  en: $a_{100} = a_1 + 99 \cdot d = 1096$ ([[progresion-aritmetica|arithmetic progression]]).

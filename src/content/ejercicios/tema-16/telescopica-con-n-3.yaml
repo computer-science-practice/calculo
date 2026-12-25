@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- suma-telescopica
+enunciado:
+  es: Calcula $\displaystyle\sum_{i=1}^{n} \frac{1}{(2i - 1)(2i + 1)}$ en función de $n$.
+  en: Find $\displaystyle\sum_{i=1}^{n} \frac{1}{(2i - 1)(2i + 1)}$ in terms of $n$.
+respuesta:
+  valor: n/(2n + 1)
+etiqueta:
+  es: $S_n =$
+  en: $S_n =$
+naturales:
+- n
+variables:
+- n
+pistas:
+- es: Escribe cada sumando como una resta.
+  en: Write each term as a difference.
+explicacion:
+  es: 'Cada sumando es $\dfrac{1}{2}\left(\dfrac{1}{2i - 1} - \dfrac{1}{2i + 1}\right)$, y se anulan los
+    de en medio: queda $\dfrac{n}{2n + 1}$ ([[suma-telescopica|suma telescópica]]).'
+  en: 'Each term is $\dfrac{1}{2}\left(\dfrac{1}{2i - 1} - \dfrac{1}{2i + 1}\right)$, and the middle ones
+    cancel: we get $\dfrac{n}{2n + 1}$ ([[suma-telescopica|telescoping sum]]).'

@@ -1,0 +1,27 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- progresion-geometrica
+enunciado:
+  es: Calcula $S_n = \displaystyle\sum_{i=1}^{n} i \cdot 2^i$ restando $S_n$ y $r\,S_n$, con $r = 2$.
+  en: Find $S_n = \displaystyle\sum_{i=1}^{n} i \cdot 2^i$ by subtracting $S_n$ and $r\,S_n$, with $r
+    = 2$.
+respuesta:
+  valor: (n - 1)*2^(n + 1) + 2
+etiqueta:
+  es: $S_n =$
+  en: $S_n =$
+naturales:
+- n
+variables:
+- n
+pistas:
+- es: Al restar queda una suma geométrica y un término suelto.
+  en: Subtracting leaves a geometric sum and a single term.
+explicacion:
+  es: 'En $S_n - r\,S_n$ los coeficientes $i$ e $i - 1$ se restan y dan $1$: queda $\displaystyle\sum_{i=1}^{n}
+    r^i - n\,r^{n+1}$. Al sumar la geométrica y despejar, $S_n = (n - 1) \cdot 2^{n + 1} + 2$ ([[progresion-geometrica|suma
+    geométrica]]).'
+  en: 'In $S_n - r\,S_n$ the coefficients $i$ and $i - 1$ subtract to give $1$: we get $\displaystyle\sum_{i=1}^{n}
+    r^i - n\,r^{n+1}$. Adding the geometric sum and solving, $S_n = (n - 1) \cdot 2^{n + 1} + 2$ ([[progresion-geometrica|geometric
+    sum]]).'

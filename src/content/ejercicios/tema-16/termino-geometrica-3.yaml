@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- progresion-geometrica
+enunciado:
+  es: Una progresión geométrica tiene $a_1 = 64$ y razón $r = \dfrac{1}{2}$. ¿Cuánto vale $a_{9}$?
+  en: A geometric progression has $a_1 = 64$ and common ratio $r = \dfrac{1}{2}$. What is $a_{9}$?
+respuesta:
+  valor: 1/4
+etiqueta:
+  es: $a_{9} =$
+  en: $a_{9} =$
+pistas:
+- es: Se multiplica por $r$ $8$ veces.
+  en: It is multiplied by $r$ $8$ times.
+explicacion:
+  es: $a_{9} = a_1 r^{8} = \dfrac{1}{4}$ ([[progresion-geometrica|progresión geométrica]]).
+  en: $a_{9} = a_1 r^{8} = \dfrac{1}{4}$ ([[progresion-geometrica|geometric progression]]).

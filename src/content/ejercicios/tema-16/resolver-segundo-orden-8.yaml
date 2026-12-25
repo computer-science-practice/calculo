@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- ecuacion-caracteristica
+enunciado:
+  es: Resuelve $a_{n+2} = 6a_{n+1} - 8a_n$ con $a_0 = 1$ y $a_1 = 0$.
+  en: Solve $a_{n+2} = 6a_{n+1} - 8a_n$ with $a_0 = 1$ and $a_1 = 0$.
+respuesta:
+  valor: 2*2^n - 4^n
+etiqueta:
+  es: $a_n =$
+  en: $a_n =$
+naturales:
+- n
+variables:
+- n
+pistas:
+- es: Halla las raíces de la ecuación característica y después las dos constantes.
+  en: Find the roots of the characteristic equation and then the two constants.
+explicacion:
+  es: 'Las raíces son $2$ y $4$: $a_n = A \cdot 2^n + B \cdot 4^n$. Con $a_0$ y $a_1$ salen $A = 2$ y
+    $B = -1$ ([[ecuacion-caracteristica|ecuación característica]]).'
+  en: 'The roots are $2$ and $4$: $a_n = A \cdot 2^n + B \cdot 4^n$. With $a_0$ and $a_1$ we get $A =
+    2$ and $B = -1$ ([[ecuacion-caracteristica|characteristic equation]]).'

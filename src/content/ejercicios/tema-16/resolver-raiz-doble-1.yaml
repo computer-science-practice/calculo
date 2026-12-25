@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- ecuacion-caracteristica
+enunciado:
+  es: Resuelve $a_{n+2} = 6a_{n+1} - 9a_n$ con $a_0 = 1$ y $a_1 = 9$.
+  en: Solve $a_{n+2} = 6a_{n+1} - 9a_n$ with $a_0 = 1$ and $a_1 = 9$.
+respuesta:
+  valor: (1 + 2n)*3^n
+etiqueta:
+  es: $a_n =$
+  en: $a_n =$
+naturales:
+- n
+variables:
+- n
+pistas:
+- es: La ecuación característica tiene una raíz doble.
+  en: The characteristic equation has a double root.
+explicacion:
+  es: 'La raíz doble es $3$: $a_n = (A + Bn) \cdot 3^n$. $a_0$ da $A = 1$ y $a_1$, $B = 2$ ([[ecuacion-caracteristica|raíz
+    doble]]).'
+  en: 'The double root is $3$: $a_n = (A + Bn) \cdot 3^n$. $a_0$ gives $A = 1$ and $a_1$, $B = 2$ ([[ecuacion-caracteristica|double
+    root]]).'

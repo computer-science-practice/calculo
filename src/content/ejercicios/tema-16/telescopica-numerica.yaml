@@ -1,0 +1,16 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- suma-telescopica
+enunciado:
+  es: ¿Cuánto vale $\displaystyle\sum_{i=1}^{50} \frac{1}{i(i + 1)}$?
+  en: What is $\displaystyle\sum_{i=1}^{50} \frac{1}{i(i + 1)}$?
+respuesta:
+  valor: 50/51
+pistas:
+- es: $\dfrac{1}{i(i + 1)} = \dfrac{1}{i} - \dfrac{1}{i + 1}$.
+  en: $\dfrac{1}{i(i + 1)} = \dfrac{1}{i} - \dfrac{1}{i + 1}$.
+explicacion:
+  es: 'Quedan el primero y el último: $1 - \dfrac{1}{51} = \dfrac{50}{51}$ ([[suma-telescopica|suma telescópica]]).'
+  en: 'The first and the last remain: $1 - \dfrac{1}{51} = \dfrac{50}{51}$ ([[suma-telescopica|telescoping
+    sum]]).'

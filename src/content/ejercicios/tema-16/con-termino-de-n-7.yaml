@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- recurrencia-no-homogenea
+enunciado:
+  es: Resuelve $a_{n+1} = 5 a_n + 3 \cdot 2^n$ con $a_0 = 1$.
+  en: Solve $a_{n+1} = 5 a_n + 3 \cdot 2^n$ with $a_0 = 1$.
+respuesta:
+  valor: 2*5^n - 2^n
+etiqueta:
+  es: $a_n =$
+  en: $a_n =$
+naturales:
+- n
+variables:
+- n
+pistas:
+- es: Busca una solución particular con la forma de $3 \cdot 2^n$.
+  en: Look for a particular solution with the form of $3 \cdot 2^n$.
+explicacion:
+  es: Una solución particular es $-2^n$, y se le suma $A \cdot 5^n$. Con $a_0 = 1$, $A = 2$ ([[recurrencia-no-homogenea|recurrencia
+    no homogénea]]).
+  en: A particular solution is $-2^n$, and we add $A \cdot 5^n$. With $a_0 = 1$, $A = 2$ ([[recurrencia-no-homogenea|non-homogeneous
+    recurrence]]).

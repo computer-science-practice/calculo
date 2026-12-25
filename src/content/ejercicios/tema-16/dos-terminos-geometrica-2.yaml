@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- progresion-geometrica
+enunciado:
+  es: En una progresión geométrica de términos positivos, $a_{3} = 20$ y $a_{5} = 5$. ¿Cuánto vale $a_{6}$?
+  en: In a geometric progression with positive terms, $a_{3} = 20$ and $a_{5} = 5$. What is $a_{6}$?
+respuesta:
+  valor: 5/2
+etiqueta:
+  es: $a_{6} =$
+  en: $a_{6} =$
+pistas:
+- es: $a_{5} = a_{3} \cdot r^{2}$.
+  en: $a_{5} = a_{3} \cdot r^{2}$.
+explicacion:
+  es: $r^{2} = \dfrac{1}{4}$, así que $r = \dfrac{1}{2}$ y $a_{6} = \dfrac{5}{2}$ ([[progresion-geometrica|progresión
+    geométrica]]).
+  en: $r^{2} = \dfrac{1}{4}$, so $r = \dfrac{1}{2}$ and $a_{6} = \dfrac{5}{2}$ ([[progresion-geometrica|geometric
+    progression]]).

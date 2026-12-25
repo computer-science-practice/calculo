@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- progresion-geometrica
+enunciado:
+  es: ¿Cuánto vale $3^4 + 3^5 + \dots + 3^{9}$?
+  en: What is $3^4 + 3^5 + \dots + 3^{9}$?
+respuesta:
+  valor: '29484'
+pistas:
+- es: El primer término es $3^4$ y hay $6$.
+  en: The first term is $3^4$ and there are $6$.
+explicacion:
+  es: $3^4 \cdot \dfrac{3^6 - 1}{2} = 81 \cdot 364 = 29484$ ([[progresion-geometrica|suma geométrica]]).
+  en: $3^4 \cdot \dfrac{3^6 - 1}{2} = 81 \cdot 364 = 29484$ ([[progresion-geometrica|geometric sum]]).

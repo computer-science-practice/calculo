@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- recurrencia-de-primer-orden
+enunciado:
+  es: ¿Qué valor tiene que tener $a_1$ para que la sucesión $a_{n+1} = 3 a_n - 4$ sea constante?
+  en: What value must $a_1$ have for the sequence $a_{n+1} = 3 a_n - 4$ to be constant?
+respuesta:
+  valor: '2'
+etiqueta:
+  es: $a_1 =$
+  en: $a_1 =$
+pistas:
+- es: Sustituye $a_{n+1}$ y $a_n$ por el mismo número $c$.
+  en: Replace $a_{n+1}$ and $a_n$ with the same number $c$.
+explicacion:
+  es: $c = \dfrac{b}{1 - r}$, con $r = 3$ y $b = -4$, da $c = 2$ ([[recurrencia-de-primer-orden|solución
+    constante]]).
+  en: $c = \dfrac{b}{1 - r}$, with $r = 3$ and $b = -4$, gives $c = 2$ ([[recurrencia-de-primer-orden|constant
+    solution]]).

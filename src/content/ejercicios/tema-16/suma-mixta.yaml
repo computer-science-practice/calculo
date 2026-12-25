@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- progresion-aritmetica
+enunciado:
+  es: ¿Cuánto vale $\displaystyle\sum_{i=1}^{10} (2^i + 3i)$?
+  en: What is $\displaystyle\sum_{i=1}^{10} (2^i + 3i)$?
+respuesta:
+  valor: '2211'
+pistas:
+- es: Separa las dos sumas.
+  en: Split it into two sums.
+explicacion:
+  es: La geométrica vale $2(2^{10} - 1) = 2046$ y la aritmética, $3 \cdot 55 = 165$ ([[progresion-aritmetica|aritmética]]
+    y [[progresion-geometrica|geométrica]]).
+  en: The geometric one is $2(2^{10} - 1) = 2046$ and the arithmetic one, $3 \cdot 55 = 165$ ([[progresion-aritmetica|arithmetic]]
+    and [[progresion-geometrica|geometric]]).

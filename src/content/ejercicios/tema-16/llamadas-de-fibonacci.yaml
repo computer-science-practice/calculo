@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- recurrencia-de-un-algoritmo
+enunciado:
+  es: El programa que calcula $F_n$ llamándose dos veces hace $c_n = c_{n-1} + c_{n-2} + 1$ llamadas,
+    con $c_1 = c_2 = 1$. ¿Qué relación hay con $F_n$?
+  en: The program that calculates $F_n$ by calling itself twice makes $c_n = c_{n-1} + c_{n-2} + 1$ calls,
+    with $c_1 = c_2 = 1$. How is it related to $F_n$?
+opciones:
+- texto:
+    es: Es $c_n = F_n$, así que crece como $\varphi^n$
+    en: It is $c_n = F_n$, so it grows like $\varphi^n$
+  porque:
+    es: $c_3 = 3$ y $F_3 = 2$.
+    en: $c_3 = 3$ and $F_3 = 2$.
+- texto:
+    es: Es $c_n = 2F_n - 1$, así que crece como $\varphi^n$
+    en: It is $c_n = 2F_n - 1$, so it grows like $\varphi^n$
+  correcta: true
+  porque:
+    es: $c_n + 1$ cumple la recurrencia de Fibonacci y empieza en $2$.
+    en: $c_n + 1$ satisfies the Fibonacci recurrence and starts at $2$.
+- texto:
+    es: Es $c_n = 2^n - 1$, porque se llama dos veces
+    en: It is $c_n = 2^n - 1$, because it calls itself twice
+  porque:
+    es: $c_3 = 3$, no $7$.
+    en: $c_3 = 3$, not $7$.
+- texto:
+    es: Es $c_n = n$, porque hace una llamada por término
+    en: It is $c_n = n$, because it makes one call per term
+  porque:
+    es: $c_5 = 9$.
+    en: $c_5 = 9$.
+pistas:
+- es: Suma $1$ a los dos lados.
+  en: Add $1$ to both sides.
+explicacion:
+  es: '$c_n + 1 = (c_{n-1} + 1) + (c_{n-2} + 1)$, con los dos primeros iguales a $2$: $c_n + 1 = 2F_n$.
+    Por eso ese programa es tan lento ([[recurrencia-de-un-algoritmo|recurrencia de un algoritmo]]).'
+  en: '$c_n + 1 = (c_{n-1} + 1) + (c_{n-2} + 1)$, with the first two equal to $2$: $c_n + 1 = 2F_n$. That
+    is why that program is so slow ([[recurrencia-de-un-algoritmo|recurrence of an algorithm]]).'

@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- ecuacion-caracteristica
+enunciado:
+  es: Resuelve $a_{n+2} = 7a_{n+1} - 10a_n$ con $a_0 = 1$ y $a_1 = 11$.
+  en: Solve $a_{n+2} = 7a_{n+1} - 10a_n$ with $a_0 = 1$ and $a_1 = 11$.
+respuesta:
+  valor: 3*5^n - 2*2^n
+etiqueta:
+  es: $a_n =$
+  en: $a_n =$
+naturales:
+- n
+variables:
+- n
+pistas:
+- es: Halla las raíces de la ecuación característica y después las dos constantes.
+  en: Find the roots of the characteristic equation and then the two constants.
+explicacion:
+  es: 'Las raíces son $5$ y $2$: $a_n = A \cdot 5^n + B \cdot 2^n$. Con $a_0$ y $a_1$ salen $A = 3$ y
+    $B = -2$ ([[ecuacion-caracteristica|ecuación característica]]).'
+  en: 'The roots are $5$ and $2$: $a_n = A \cdot 5^n + B \cdot 2^n$. With $a_0$ and $a_1$ we get $A =
+    3$ and $B = -2$ ([[ecuacion-caracteristica|characteristic equation]]).'

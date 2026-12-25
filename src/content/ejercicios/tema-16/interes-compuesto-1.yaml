@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- progresion-geometrica
+enunciado:
+  es: Se ingresan $2000$ € al $3\,\%$ anual, y los intereses se suman al capital cada año. ¿Cuántos euros
+    hay después de $5$ años? Redondea a dos decimales.
+  en: $2000$ € are deposited at $3\,\%$ per year, and the interest is added to the principal each year.
+    How many euros are there after $5$ years? Round to two decimal places.
+respuesta:
+  valor: 2318,55
+decimales: 2
+pistas:
+- es: Cada año el capital se multiplica por $1{,}03$.
+  en: Each year the capital is multiplied by $1{,}03$.
+explicacion:
+  es: $2000 \cdot 1{,}03^{5} \approx 2318{,}55$ ([[progresion-geometrica|interés compuesto]]).
+  en: $2000 \cdot 1{,}03^{5} \approx 2318{,}55$ ([[progresion-geometrica|compound interest]]).

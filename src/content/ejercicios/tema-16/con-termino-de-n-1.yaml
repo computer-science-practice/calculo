@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- recurrencia-no-homogenea
+enunciado:
+  es: Resuelve $a_{n+1} = 2 a_n + 3^n$ con $a_0 = 1$.
+  en: Solve $a_{n+1} = 2 a_n + 3^n$ with $a_0 = 1$.
+respuesta:
+  valor: 3^n
+etiqueta:
+  es: $a_n =$
+  en: $a_n =$
+naturales:
+- n
+variables:
+- n
+pistas:
+- es: Busca una solución particular con la forma de $3^n$.
+  en: Look for a particular solution with the form of $3^n$.
+explicacion:
+  es: Una solución particular es $3^n$, y se le suma $A \cdot 2^n$. Con $a_0 = 1$, $A = 0$ ([[recurrencia-no-homogenea|recurrencia
+    no homogénea]]).
+  en: A particular solution is $3^n$, and we add $A \cdot 2^n$. With $a_0 = 1$, $A = 0$ ([[recurrencia-no-homogenea|non-homogeneous
+    recurrence]]).

@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- ecuacion-caracteristica
+enunciado:
+  es: ¿Cuáles son las raíces de la ecuación característica de $a_{n+2} = a_{n+1} + 12a_n$?
+  en: What are the roots of the characteristic equation of $a_{n+2} = a_{n+1} + 12a_n$?
+respuesta:
+  soluciones:
+  - '-3'
+  - '4'
+etiqueta:
+  es: $r =$
+  en: $r =$
+pistas:
+- es: Cambia $a_{n+2}$ por $r^2$, $a_{n+1}$ por $r$ y $a_n$ por $1$.
+  en: Replace $a_{n+2}$ with $r^2$, $a_{n+1}$ with $r$ and $a_n$ with $1$.
+explicacion:
+  es: La ecuación es $r^2 - r - 12 = 0$, con raíces $-3$ y $4$ ([[ecuacion-caracteristica|ecuación característica]]).
+  en: The equation is $r^2 - r - 12 = 0$, with roots $-3$ and $4$ ([[ecuacion-caracteristica|characteristic
+    equation]]).

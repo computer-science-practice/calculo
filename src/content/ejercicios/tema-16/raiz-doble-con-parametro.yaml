@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- ecuacion-caracteristica
+enunciado:
+  es: ¿Para qué $k > 0$ tiene raíz doble la ecuación característica de $a_{n+2} = k\,a_{n+1} - 16a_n$?
+  en: For which $k > 0$ does the characteristic equation of $a_{n+2} = k\,a_{n+1} - 16a_n$ have a double
+    root?
+respuesta:
+  valor: '8'
+etiqueta:
+  es: $k =$
+  en: $k =$
+pistas:
+- es: El discriminante de $r^2 - kr + 16$ tiene que ser $0$.
+  en: The discriminant of $r^2 - kr + 16$ must be $0$.
+explicacion:
+  es: $k^2 - 64 = 0$ da $k = 8$, con raíz doble $r = 4$ ([[ecuacion-caracteristica|raíz doble]]).
+  en: $k^2 - 64 = 0$ gives $k = 8$, with double root $r = 4$ ([[ecuacion-caracteristica|double root]]).

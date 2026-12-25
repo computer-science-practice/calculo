@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- progresion-aritmetica
+enunciado:
+  es: Escribe el término general de la progresión aritmética $4, 9, 14, 19, \dots$, desde $n = 1$.
+  en: Write the general term of the arithmetic progression $4, 9, 14, 19, \dots$, from $n = 1$.
+respuesta:
+  valor: 5n - 1
+etiqueta:
+  es: $a_n =$
+  en: $a_n =$
+naturales:
+- n
+variables:
+- n
+pistas:
+- es: $a_n = a_1 + (n - 1)d$.
+  en: $a_n = a_1 + (n - 1)d$.
+explicacion:
+  es: La diferencia es $5$, y al simplificar $a_1 + (n - 1)d$ queda $5n - 1$ ([[progresion-aritmetica|progresión
+    aritmética]]).
+  en: The common difference is $5$, and simplifying $a_1 + (n - 1)d$ gives $5n - 1$ ([[progresion-aritmetica|arithmetic
+    progression]]).

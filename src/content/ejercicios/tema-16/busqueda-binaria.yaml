@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- recurrencia-de-un-algoritmo
+enunciado:
+  es: La búsqueda binaria cumple $T(n) = T\left(\dfrac{n}{2}\right) + 1$ con $T(1) = 1$ y $n = 2^k$. ¿Cuánto
+    vale $T(1024)$?
+  en: Binary search satisfies $T(n) = T\left(\dfrac{n}{2}\right) + 1$ with $T(1) = 1$ and $n = 2^k$. What
+    is $T(1024)$?
+respuesta:
+  valor: '11'
+pistas:
+- es: $1024 = 2^{10}$.
+  en: $1024 = 2^{10}$.
+explicacion:
+  es: 'Con $a_k = T(2^k)$, $a_k = a_{k-1} + 1$ y $a_0 = 1$: $a_k = k + 1$. Con $k = 10$, $11$ ([[recurrencia-de-un-algoritmo|partir
+    por la mitad]]).'
+  en: 'With $a_k = T(2^k)$, $a_k = a_{k-1} + 1$ and $a_0 = 1$: $a_k = k + 1$. With $k = 10$, $11$ ([[recurrencia-de-un-algoritmo|splitting
+    in half]]).'

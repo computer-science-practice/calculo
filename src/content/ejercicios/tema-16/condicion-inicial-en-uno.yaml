@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- ecuacion-caracteristica
+enunciado:
+  es: $a_{n+2} = 2a_{n+1} + 8a_n$ con $a_1 = 2$ y $a_2 = 20$. ¿Cuánto vale $a_0$?
+  en: $a_{n+2} = 2a_{n+1} + 8a_n$ with $a_1 = 2$ and $a_2 = 20$. What is $a_0$?
+respuesta:
+  valor: '2'
+etiqueta:
+  es: $a_0 =$
+  en: $a_0 =$
+pistas:
+- es: Usa la recurrencia con $n = 0$ y despeja.
+  en: Use the recurrence with $n = 0$ and solve.
+explicacion:
+  es: $20 = 2 \cdot 2 + 8a_0$ da $a_0 = 2$. Empezar en $n = 0$ simplifica el sistema de $A$ y $B$ ([[ecuacion-caracteristica|ecuación
+    característica]]).
+  en: $20 = 2 \cdot 2 + 8a_0$ gives $a_0 = 2$. Starting at $n = 0$ simplifies the system for $A$ and $B$
+    ([[ecuacion-caracteristica|characteristic equation]]).

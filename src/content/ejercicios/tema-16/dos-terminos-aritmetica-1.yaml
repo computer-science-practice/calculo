@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- progresion-aritmetica
+enunciado:
+  es: En una progresión aritmética, $a_{3} = 11$ y $a_{8} = 31$. ¿Cuánto vale $a_{20}$?
+  en: In an arithmetic progression, $a_{3} = 11$ and $a_{8} = 31$. What is $a_{20}$?
+respuesta:
+  valor: '79'
+etiqueta:
+  es: $a_{20} =$
+  en: $a_{20} =$
+pistas:
+- es: De $a_{3}$ a $a_{8}$ se suma $d$ $5$ veces.
+  en: From $a_{3}$ to $a_{8}$, $d$ is added $5$ times.
+explicacion:
+  es: $d = 4$, y $a_{20} = a_{3} + 17\,d = 79$ ([[progresion-aritmetica|progresión aritmética]]).
+  en: $d = 4$, and $a_{20} = a_{3} + 17\,d = 79$ ([[progresion-aritmetica|arithmetic progression]]).

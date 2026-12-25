@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- progresion-geometrica
+enunciado:
+  es: $x$, $x + 6$ y $x + 18$ son tres términos seguidos de una progresión geométrica. ¿Cuánto vale $x$?
+  en: $x$, $x + 6$ and $x + 18$ are three consecutive terms of a geometric progression. What is $x$?
+respuesta:
+  valor: '6'
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: Los dos cocientes tienen que ser iguales.
+  en: Both ratios must be equal.
+explicacion:
+  es: '$(x + 6)^2 = x(x + 18)$ da $12x + 36 = 18x$, así que $x = 6$: los términos son $6, 12, 24$ ([[progresion-geometrica|progresión
+    geométrica]]).'
+  en: '$(x + 6)^2 = x(x + 18)$ gives $12x + 36 = 18x$, so $x = 6$: the terms are $6, 12, 24$ ([[progresion-geometrica|geometric
+    progression]]).'

@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- progresion-geometrica
+enunciado:
+  es: Se ingresan $500$ € al $1{,}5\,\%$ anual, y los intereses se suman al capital cada año. ¿Cuántos
+    euros hay después de $10$ años? Redondea a dos decimales.
+  en: $500$ € are deposited at $1{,}5\,\%$ per year, and the interest is added to the principal each year.
+    How many euros are there after $10$ years? Round to two decimal places.
+respuesta:
+  valor: 580,27
+decimales: 2
+pistas:
+- es: Cada año el capital se multiplica por $1{,}015$.
+  en: Each year the capital is multiplied by $1{,}015$.
+explicacion:
+  es: $500 \cdot 1{,}015^{10} \approx 580{,}27$ ([[progresion-geometrica|interés compuesto]]).
+  en: $500 \cdot 1{,}015^{10} \approx 580{,}27$ ([[progresion-geometrica|compound interest]]).

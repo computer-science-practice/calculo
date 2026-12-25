@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- recurrencia-de-primer-orden
+enunciado:
+  es: Cada mes un depósito pierde el $10\,\%$ del agua y se le añaden $30$ litros. ¿Hacia cuántos litros
+    tiende, empiece como empiece?
+  en: Each month a tank loses $10\,\%$ of its water and $30$ litres are added. Towards how many litres
+    does it tend, whatever it starts with?
+respuesta:
+  valor: '300'
+pistas:
+- es: $a_{n+1} = 0{,}9a_n + 30$.
+  en: $a_{n+1} = 0{,}9a_n + 30$.
+explicacion:
+  es: La solución constante cumple $0{,}1c = 30$, así que $c = 300$. Como $0{,}9 < 1$, la distancia a
+    $300$ tiende a $0$ ([[recurrencia-de-primer-orden|primer orden]]).
+  en: The constant solution satisfies $0{,}1c = 30$, so $c = 300$. As $0{,}9 < 1$, the distance to $300$
+    tends to $0$ ([[recurrencia-de-primer-orden|first order]]).

@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- ecuacion-caracteristica
+enunciado:
+  es: Se sube una escalera de $10$ peldaños de uno en uno o de dos en dos. ¿De cuántas formas se puede
+    subir?
+  en: A staircase of $10$ steps is climbed one or two steps at a time. In how many ways can it be climbed?
+respuesta:
+  valor: '89'
+pistas:
+- es: 'El último paso es de uno o de dos: $a_n = a_{n-1} + a_{n-2}$.'
+  en: 'The last move is of one or two: $a_n = a_{n-1} + a_{n-2}$.'
+explicacion:
+  es: '$a_1 = 1$ y $a_2 = 2$: $1, 2, 3, 5, 8, 13, 21, 34, 55, 89$. Es la recurrencia de Fibonacci ([[ecuacion-caracteristica|segundo
+    orden]]).'
+  en: '$a_1 = 1$ and $a_2 = 2$: $1, 2, 3, 5, 8, 13, 21, 34, 55, 89$. It is the Fibonacci recurrence ([[ecuacion-caracteristica|second
+    order]]).'

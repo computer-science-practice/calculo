@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- progresion-geometrica
+enunciado:
+  es: Cada $1$ de enero se ingresan $1000$ € al $2\,\%$ anual. ¿Cuánto hay justo después del décimo ingreso?
+    Redondea a dos decimales.
+  en: Every 1 January $1000$ € are deposited at $2\,\%$ per year. How much is there right after the tenth
+    deposit? Round to two decimal places.
+respuesta:
+  valor: 10949,72
+decimales: 2
+pistas:
+- es: El primer ingreso ha crecido $9$ años; el último, ninguno.
+  en: The first deposit has grown for $9$ years; the last one, none.
+explicacion:
+  es: $1000 + 1000 \cdot 1{,}02 + \dots + 1000 \cdot 1{,}02^9 = 1000 \cdot \dfrac{1{,}02^{10} - 1}{0{,}02}
+    \approx 10949{,}72$ ([[progresion-geometrica|suma geométrica]]).
+  en: $1000 + 1000 \cdot 1{,}02 + \dots + 1000 \cdot 1{,}02^9 = 1000 \cdot \dfrac{1{,}02^{10} - 1}{0{,}02}
+    \approx 10949{,}72$ ([[progresion-geometrica|geometric sum]]).

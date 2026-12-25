@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- progresion-geometrica
+enunciado:
+  es: En cada paso, cada lado de una figura se cambia por cuatro de un tercio de su longitud. El perímetro
+    inicial es $3$. ¿En qué paso pasa por primera vez de $30$?
+  en: At each step, each side of a figure is replaced with four of a third of its length. The initial
+    perimeter is $3$. At which step does it first exceed $30$?
+respuesta:
+  valor: '9'
+pistas:
+- es: El perímetro se multiplica por $\dfrac{4}{3}$ en cada paso.
+  en: The perimeter is multiplied by $\dfrac{4}{3}$ at each step.
+explicacion:
+  es: $\left(\dfrac{4}{3}\right)^n > 10$ si $n > \dfrac{\ln 10}{\ln 4 - \ln 3} \approx 8{,}004$. El perímetro
+    crece sin límite, aunque el área sea finita ([[progresion-geometrica|progresión geométrica]]).
+  en: $\left(\dfrac{4}{3}\right)^n > 10$ if $n > \dfrac{\ln 10}{\ln 4 - \ln 3} \approx 8{,}004$. The perimeter
+    grows without bound, although the area is finite ([[progresion-geometrica|geometric progression]]).

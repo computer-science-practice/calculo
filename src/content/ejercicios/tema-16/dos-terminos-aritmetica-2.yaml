@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- progresion-aritmetica
+enunciado:
+  es: En una progresión aritmética, $a_{5} = 2$ y $a_{12} = -19$. ¿Cuánto vale $a_{30}$?
+  en: In an arithmetic progression, $a_{5} = 2$ and $a_{12} = -19$. What is $a_{30}$?
+respuesta:
+  valor: '-73'
+etiqueta:
+  es: $a_{30} =$
+  en: $a_{30} =$
+pistas:
+- es: De $a_{5}$ a $a_{12}$ se suma $d$ $7$ veces.
+  en: From $a_{5}$ to $a_{12}$, $d$ is added $7$ times.
+explicacion:
+  es: $d = -3$, y $a_{30} = a_{5} + 25\,d = -73$ ([[progresion-aritmetica|progresión aritmética]]).
+  en: $d = -3$, and $a_{30} = a_{5} + 25\,d = -73$ ([[progresion-aritmetica|arithmetic progression]]).

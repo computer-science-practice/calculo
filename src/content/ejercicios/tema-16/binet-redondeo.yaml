@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- ecuacion-caracteristica
+enunciado:
+  es: Con $F_n = \dfrac{\varphi^n - \psi^n}{\sqrt{5}}$, ¿por qué $F_n$ es el entero más cercano a $\dfrac{\varphi^n}{\sqrt{5}}$?
+  en: With $F_n = \dfrac{\varphi^n - \psi^n}{\sqrt{5}}$, why is $F_n$ the integer closest to $\dfrac{\varphi^n}{\sqrt{5}}$?
+opciones:
+- texto:
+    es: Porque $\left|\dfrac{\psi^n}{\sqrt{5}}\right| < \dfrac{1}{2}$ para todo $n \geq 1$
+    en: Because $\left|\dfrac{\psi^n}{\sqrt{5}}\right| < \dfrac{1}{2}$ for every $n \geq 1$
+  correcta: true
+  porque:
+    es: $|\psi| \approx 0{,}618 < 1$.
+    en: $|\psi| \approx 0{,}618 < 1$.
+- texto:
+    es: Porque $\psi^n$ es siempre positivo
+    en: Because $\psi^n$ is always positive
+  porque:
+    es: $\psi$ es negativo, y sus potencias alternan.
+    en: $\psi$ is negative, and its powers alternate.
+- texto:
+    es: Porque $\sqrt{5}$ es casi un entero
+    en: Because $\sqrt{5}$ is almost an integer
+  porque:
+    es: Eso no influye.
+    en: That has no effect.
+- texto:
+    es: Porque $\varphi^n$ es siempre un número entero
+    en: Because $\varphi^n$ is always an integer
+  porque:
+    es: $\varphi^1$ ya no lo es.
+    en: $\varphi^1$ is already not one.
+pistas:
+- es: Mira cuánto vale $\psi$.
+  en: See what $\psi$ equals.
+explicacion:
+  es: La diferencia entre $F_n$ y $\dfrac{\varphi^n}{\sqrt{5}}$ es $\dfrac{|\psi|^n}{\sqrt{5}} \leq \dfrac{0{,}62}{2{,}23}
+    < \dfrac{1}{2}$ ([[ecuacion-caracteristica|Fibonacci]]).
+  en: The difference between $F_n$ and $\dfrac{\varphi^n}{\sqrt{5}}$ is $\dfrac{|\psi|^n}{\sqrt{5}} \leq
+    \dfrac{0{,}62}{2{,}23} < \dfrac{1}{2}$ ([[ecuacion-caracteristica|Fibonacci]]).

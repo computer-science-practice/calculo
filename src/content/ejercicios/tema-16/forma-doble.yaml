@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- ecuacion-caracteristica
+enunciado:
+  es: La ecuación característica de una recurrencia de segundo orden tiene la raíz doble $5$. ¿Cuál es
+    la forma de la solución?
+  en: The characteristic equation of a second order recurrence has the double root $5$. What is the form
+    of the solution?
+opciones:
+- texto:
+    es: La forma $(A + Bn) \cdot 5^n$
+    en: The form $(A + Bn) \cdot 5^n$
+  correcta: true
+  porque:
+    es: Con dos constantes que hallar.
+    en: With two constants to find.
+- texto:
+    es: La forma $A \cdot 5^{2n}$
+    en: The form $A \cdot 5^{2n}$
+  porque:
+    es: Eso sería con la raíz $25$.
+    en: That would be with root $25$.
+- texto:
+    es: La forma $A \cdot 5^n + B \cdot 5^n$
+    en: The form $A \cdot 5^n + B \cdot 5^n$
+  porque:
+    es: 'Es $(A + B) \cdot 5^n$: una sola constante.'
+    en: 'It is $(A + B) \cdot 5^n$: a single constant.'
+- texto:
+    es: La forma $A \cdot 5^n + B$
+    en: The form $A \cdot 5^n + B$
+  porque:
+    es: Eso sería con las raíces $5$ y $1$.
+    en: That would be with roots $5$ and $1$.
+pistas:
+- es: Hacen falta dos constantes para cuadrar dos términos iniciales.
+  en: Two constants are needed to match two initial terms.
+explicacion:
+  es: Con raíz doble, la segunda solución es $n \cdot 5^n$ ([[ecuacion-caracteristica|raíz doble]]).
+  en: With a double root, the second solution is $n \cdot 5^n$ ([[ecuacion-caracteristica|double root]]).

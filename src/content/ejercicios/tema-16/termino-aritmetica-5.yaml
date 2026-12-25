@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- progresion-aritmetica
+enunciado:
+  es: Una progresión aritmética tiene $a_1 = 2$ y diferencia $d = \dfrac{1}{2}$. ¿Cuánto vale $a_{9}$?
+  en: An arithmetic progression has $a_1 = 2$ and common difference $d = \dfrac{1}{2}$. What is $a_{9}$?
+respuesta:
+  valor: '6'
+etiqueta:
+  es: $a_{9} =$
+  en: $a_{9} =$
+pistas:
+- es: La diferencia se suma $8$ veces.
+  en: The difference is added $8$ times.
+explicacion:
+  es: $a_{9} = a_1 + 8 \cdot d = 6$ ([[progresion-aritmetica|progresión aritmética]]).
+  en: $a_{9} = a_1 + 8 \cdot d = 6$ ([[progresion-aritmetica|arithmetic progression]]).

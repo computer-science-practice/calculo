@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- progresion-aritmetica
+enunciado:
+  es: Una progresión aritmética tiene $a_1 = -5$ y diferencia $d = 6$. ¿Cuánto vale $a_{21}$?
+  en: An arithmetic progression has $a_1 = -5$ and common difference $d = 6$. What is $a_{21}$?
+respuesta:
+  valor: '115'
+etiqueta:
+  es: $a_{21} =$
+  en: $a_{21} =$
+pistas:
+- es: La diferencia se suma $20$ veces.
+  en: The difference is added $20$ times.
+explicacion:
+  es: $a_{21} = a_1 + 20 \cdot d = 115$ ([[progresion-aritmetica|progresión aritmética]]).
+  en: $a_{21} = a_1 + 20 \cdot d = 115$ ([[progresion-aritmetica|arithmetic progression]]).

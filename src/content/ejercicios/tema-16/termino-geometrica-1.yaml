@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- progresion-geometrica
+enunciado:
+  es: Una progresión geométrica tiene $a_1 = 3$ y razón $r = 2$. ¿Cuánto vale $a_{8}$?
+  en: A geometric progression has $a_1 = 3$ and common ratio $r = 2$. What is $a_{8}$?
+respuesta:
+  valor: '384'
+etiqueta:
+  es: $a_{8} =$
+  en: $a_{8} =$
+pistas:
+- es: Se multiplica por $r$ $7$ veces.
+  en: It is multiplied by $r$ $7$ times.
+explicacion:
+  es: $a_{8} = a_1 r^{7} = 384$ ([[progresion-geometrica|progresión geométrica]]).
+  en: $a_{8} = a_1 r^{7} = 384$ ([[progresion-geometrica|geometric progression]]).

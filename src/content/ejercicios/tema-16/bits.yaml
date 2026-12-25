@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- progresion-geometrica
+enunciado:
+  es: ¿Cuál es el mayor número que se puede escribir en binario con $12$ bits?
+  en: What is the largest number that can be written in binary with $12$ bits?
+respuesta:
+  valor: '4095'
+pistas:
+- es: Es $1 + 2 + 4 + \dots + 2^{11}$.
+  en: It is $1 + 2 + 4 + \dots + 2^{11}$.
+explicacion:
+  es: La suma geométrica vale $2^{12} - 1 = 4095$ ([[progresion-geometrica|suma geométrica]]).
+  en: The geometric sum is $2^{12} - 1 = 4095$ ([[progresion-geometrica|geometric sum]]).

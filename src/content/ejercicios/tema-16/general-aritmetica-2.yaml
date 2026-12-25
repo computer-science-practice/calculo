@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- progresion-aritmetica
+enunciado:
+  es: Escribe el término general de la progresión aritmética $10, 8, 6, 4, \dots$, desde $n = 1$.
+  en: Write the general term of the arithmetic progression $10, 8, 6, 4, \dots$, from $n = 1$.
+respuesta:
+  valor: 12 - 2n
+etiqueta:
+  es: $a_n =$
+  en: $a_n =$
+naturales:
+- n
+variables:
+- n
+pistas:
+- es: $a_n = a_1 + (n - 1)d$.
+  en: $a_n = a_1 + (n - 1)d$.
+explicacion:
+  es: La diferencia es $-2$, y al simplificar $a_1 + (n - 1)d$ queda $12 - 2n$ ([[progresion-aritmetica|progresión
+    aritmética]]).
+  en: The common difference is $-2$, and simplifying $a_1 + (n - 1)d$ gives $12 - 2n$ ([[progresion-aritmetica|arithmetic
+    progression]]).

@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- progresion-geometrica
+enunciado:
+  es: Una progresión geométrica tiene $a_1 = 5$ y razón $r = -1$. ¿Cuánto vale $a_{20}$?
+  en: A geometric progression has $a_1 = 5$ and common ratio $r = -1$. What is $a_{20}$?
+respuesta:
+  valor: '-5'
+etiqueta:
+  es: $a_{20} =$
+  en: $a_{20} =$
+pistas:
+- es: Se multiplica por $r$ $19$ veces.
+  en: It is multiplied by $r$ $19$ times.
+explicacion:
+  es: $a_{20} = a_1 r^{19} = -5$ ([[progresion-geometrica|progresión geométrica]]).
+  en: $a_{20} = a_1 r^{19} = -5$ ([[progresion-geometrica|geometric progression]]).

@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- ecuacion-caracteristica
+enunciado:
+  es: Resuelve $a_{n+2} = a_{n+1} + 6a_n$ con $a_0 = 0$ y $a_1 = 5$.
+  en: Solve $a_{n+2} = a_{n+1} + 6a_n$ with $a_0 = 0$ and $a_1 = 5$.
+respuesta:
+  valor: 3^n - (-2)^n
+etiqueta:
+  es: $a_n =$
+  en: $a_n =$
+naturales:
+- n
+variables:
+- n
+pistas:
+- es: Halla las raíces de la ecuación característica y después las dos constantes.
+  en: Find the roots of the characteristic equation and then the two constants.
+explicacion:
+  es: 'Las raíces son $3$ y $-2$: $a_n = A \cdot 3^n + B \cdot (-2)^n$. Con $a_0$ y $a_1$ salen $A = 1$
+    y $B = -1$ ([[ecuacion-caracteristica|ecuación característica]]).'
+  en: 'The roots are $3$ and $-2$: $a_n = A \cdot 3^n + B \cdot (-2)^n$. With $a_0$ and $a_1$ we get $A
+    = 1$ and $B = -1$ ([[ecuacion-caracteristica|characteristic equation]]).'

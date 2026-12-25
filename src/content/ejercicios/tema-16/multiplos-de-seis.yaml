@@ -1,0 +1,16 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- progresion-aritmetica
+enunciado:
+  es: ¿Cuánto suman todos los múltiplos de $6$ entre $1$ y $500$?
+  en: What is the sum of all the multiples of $6$ between $1$ and $500$?
+respuesta:
+  valor: '20916'
+pistas:
+- es: El último es $498 = 6 \cdot 83$.
+  en: The last one is $498 = 6 \cdot 83$.
+explicacion:
+  es: 'Son $83$ términos: $\dfrac{(6 + 498) \cdot 83}{2} = 20916$ ([[progresion-aritmetica|suma aritmética]]).'
+  en: 'There are $83$ terms: $\dfrac{(6 + 498) \cdot 83}{2} = 20916$ ([[progresion-aritmetica|arithmetic
+    sum]]).'

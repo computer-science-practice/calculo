@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- progresion-aritmetica
+enunciado:
+  es: ¿Cuánto suman los $50$ primeros términos de $2, 4, 6, 8, \dots$, que es una progresión aritmética?
+  en: What is the sum of the first $50$ terms of $2, 4, 6, 8, \dots$, which is an arithmetic progression?
+respuesta:
+  valor: '2550'
+etiqueta:
+  es: $S_{50} =$
+  en: $S_{50} =$
+pistas:
+- es: Calcula primero el último término.
+  en: First find the last term.
+explicacion:
+  es: $a_{50} = 100$ y $S_{50} = \dfrac{(a_1 + a_{50}) \cdot 50}{2} = 2550$ ([[progresion-aritmetica|suma
+    aritmética]]).
+  en: $a_{50} = 100$ and $S_{50} = \dfrac{(a_1 + a_{50}) \cdot 50}{2} = 2550$ ([[progresion-aritmetica|arithmetic
+    sum]]).

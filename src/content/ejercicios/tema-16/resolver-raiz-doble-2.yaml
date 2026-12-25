@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- ecuacion-caracteristica
+enunciado:
+  es: Resuelve $a_{n+2} = 2a_{n+1} - a_n$ con $a_0 = 5$ y $a_1 = 8$.
+  en: Solve $a_{n+2} = 2a_{n+1} - a_n$ with $a_0 = 5$ and $a_1 = 8$.
+respuesta:
+  valor: 5 + 3n
+etiqueta:
+  es: $a_n =$
+  en: $a_n =$
+naturales:
+- n
+variables:
+- n
+pistas:
+- es: La ecuación característica tiene una raíz doble.
+  en: The characteristic equation has a double root.
+explicacion:
+  es: 'La raíz doble es $1$: $a_n = (A + Bn) \cdot 1^n$. $a_0$ da $A = 5$ y $a_1$, $B = 3$ ([[ecuacion-caracteristica|raíz
+    doble]]).'
+  en: 'The double root is $1$: $a_n = (A + Bn) \cdot 1^n$. $a_0$ gives $A = 5$ and $a_1$, $B = 3$ ([[ecuacion-caracteristica|double
+    root]]).'

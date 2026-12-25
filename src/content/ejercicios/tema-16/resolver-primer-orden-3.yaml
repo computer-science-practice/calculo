@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- recurrencia-de-primer-orden
+enunciado:
+  es: Resuelve $a_1 = 10$, $a_{n+1} = \dfrac{a_n}{2} + 3$.
+  en: Solve $a_1 = 10$, $a_{n+1} = \dfrac{a_n}{2} + 3$.
+respuesta:
+  valor: 6 + 8/2^n
+etiqueta:
+  es: $a_n =$
+  en: $a_n =$
+naturales:
+- n
+variables:
+- n
+pistas:
+- es: Busca primero la solución constante $c$.
+  en: First look for the constant solution $c$.
+explicacion:
+  es: La solución constante es $c = 6$ y $a_1 - c = 4$. Con $a_n = c + (a_1 - c)r^{n-1}$ queda $6 + \dfrac{8}{2^n}$
+    ([[recurrencia-de-primer-orden|primer orden]]).
+  en: The constant solution is $c = 6$ and $a_1 - c = 4$. With $a_n = c + (a_1 - c)r^{n-1}$ we get $6
+    + \dfrac{8}{2^n}$ ([[recurrencia-de-primer-orden|first order]]).

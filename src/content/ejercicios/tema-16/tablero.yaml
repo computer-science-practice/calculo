@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- progresion-geometrica
+enunciado:
+  es: En la primera casilla de un tablero se pone un grano, en la segunda dos, en la tercera cuatro… ¿En
+    qué casilla se pasa por primera vez de un millón de granos **en total**?
+  en: One grain is put on the first square of a board, two on the second, four on the third… On which
+    square does the **total** first exceed one million grains?
+respuesta:
+  valor: '20'
+pistas:
+- es: El total hasta la casilla $n$ es $2^n - 1$.
+  en: The total up to square $n$ is $2^n - 1$.
+explicacion:
+  es: $2^{19} - 1 = 524287$ y $2^{20} - 1 = 1048575$ ([[progresion-geometrica|suma geométrica]]).
+  en: $2^{19} - 1 = 524287$ and $2^{20} - 1 = 1048575$ ([[progresion-geometrica|geometric sum]]).

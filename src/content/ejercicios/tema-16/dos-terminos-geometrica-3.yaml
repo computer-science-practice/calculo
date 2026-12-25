@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- progresion-geometrica
+enunciado:
+  es: En una progresión geométrica de términos positivos, $a_{1} = 4$ y $a_{4} = 108$. ¿Cuánto vale $a_{3}$?
+  en: In a geometric progression with positive terms, $a_{1} = 4$ and $a_{4} = 108$. What is $a_{3}$?
+respuesta:
+  valor: '36'
+etiqueta:
+  es: $a_{3} =$
+  en: $a_{3} =$
+pistas:
+- es: $a_{4} = a_{1} \cdot r^{3}$.
+  en: $a_{4} = a_{1} \cdot r^{3}$.
+explicacion:
+  es: $r^{3} = 27$, así que $r = 3$ y $a_{3} = 36$ ([[progresion-geometrica|progresión geométrica]]).
+  en: $r^{3} = 27$, so $r = 3$ and $a_{3} = 36$ ([[progresion-geometrica|geometric progression]]).

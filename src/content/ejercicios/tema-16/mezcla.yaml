@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- recurrencia-de-un-algoritmo
+enunciado:
+  es: $T(n) = 2T\left(\dfrac{n}{2}\right) + n$ con $T(1) = 0$ y $n = 2^k$. ¿Cuánto vale $T(64)$?
+  en: $T(n) = 2T\left(\dfrac{n}{2}\right) + n$ with $T(1) = 0$ and $n = 2^k$. What is $T(64)$?
+respuesta:
+  valor: '384'
+pistas:
+- es: $T(n) = n\,T(1) + n\log_2 n$.
+  en: $T(n) = n\,T(1) + n\log_2 n$.
+explicacion:
+  es: $64 \cdot 0 + 64 \cdot 6 = 384$ ([[recurrencia-de-un-algoritmo|partir por la mitad]]).
+  en: $64 \cdot 0 + 64 \cdot 6 = 384$ ([[recurrencia-de-un-algoritmo|splitting in half]]).

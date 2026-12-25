@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- progresion-aritmetica
+enunciado:
+  es: ¿Cuánto suman los $10$ primeros términos de $3, 7, 11, 15, \dots$, que es una progresión aritmética?
+  en: What is the sum of the first $10$ terms of $3, 7, 11, 15, \dots$, which is an arithmetic progression?
+respuesta:
+  valor: '210'
+etiqueta:
+  es: $S_{10} =$
+  en: $S_{10} =$
+pistas:
+- es: Calcula primero el último término.
+  en: First find the last term.
+explicacion:
+  es: $a_{10} = 39$ y $S_{10} = \dfrac{(a_1 + a_{10}) \cdot 10}{2} = 210$ ([[progresion-aritmetica|suma
+    aritmética]]).
+  en: $a_{10} = 39$ and $S_{10} = \dfrac{(a_1 + a_{10}) \cdot 10}{2} = 210$ ([[progresion-aritmetica|arithmetic
+    sum]]).

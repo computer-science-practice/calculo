@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- progresion-geometrica
+enunciado:
+  es: Una progresión geométrica tiene $a_1 = 7$ y $r = 1$. ¿Cuánto vale $S_{50}$?
+  en: A geometric progression has $a_1 = 7$ and $r = 1$. What is $S_{50}$?
+respuesta:
+  valor: '350'
+etiqueta:
+  es: $S_{50} =$
+  en: $S_{50} =$
+pistas:
+- es: La fórmula con $r - 1$ en el denominador no vale.
+  en: The formula with $r - 1$ in the denominator does not work.
+explicacion:
+  es: 'Todos los términos son $7$: $50 \cdot 7 = 350$ ([[progresion-geometrica|suma geométrica]]).'
+  en: 'All the terms are $7$: $50 \cdot 7 = 350$ ([[progresion-geometrica|geometric sum]]).'

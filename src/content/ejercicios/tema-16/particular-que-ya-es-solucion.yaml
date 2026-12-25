@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- recurrencia-no-homogenea
+enunciado:
+  es: En $a_{n+1} = 3a_n + 3^n$, ¿qué solución particular hay que probar?
+  en: In $a_{n+1} = 3a_n + 3^n$, which particular solution must we try?
+opciones:
+- texto:
+    es: Una de la forma $C \cdot n \cdot 3^n$
+    en: One of the form $C \cdot n \cdot 3^n$
+  correcta: true
+  porque:
+    es: $3^n$ ya es solución de $a_{n+1} = 3a_n$.
+    en: $3^n$ is already a solution of $a_{n+1} = 3a_n$.
+- texto:
+    es: Una de la forma $Cn + D$
+    en: One of the form $Cn + D$
+  porque:
+    es: Eso es para $\alpha n + \beta$.
+    en: That is for $\alpha n + \beta$.
+- texto:
+    es: Una de la forma $C \cdot 3^{n+1}$
+    en: One of the form $C \cdot 3^{n+1}$
+  porque:
+    es: Es lo mismo que $C \cdot 3^n$ con otra constante.
+    en: It is the same as $C \cdot 3^n$ with another constant.
+- texto:
+    es: Una de la forma $C \cdot 3^n$
+    en: One of the form $C \cdot 3^n$
+  porque:
+    es: Al sustituir queda $0 = 3^n$.
+    en: Substituting gives $0 = 3^n$.
+pistas:
+- es: Prueba $C \cdot 3^n$ y mira qué pasa.
+  en: Try $C \cdot 3^n$ and see what happens.
+explicacion:
+  es: Con $C n 3^n$ queda $3C(n + 1)3^n = 3Cn3^n + 3^n$, así que $C = \dfrac{1}{3}$ ([[recurrencia-no-homogenea|solución
+    particular]]).
+  en: With $C n 3^n$ we get $3C(n + 1)3^n = 3Cn3^n + 3^n$, so $C = \dfrac{1}{3}$ ([[recurrencia-no-homogenea|particular
+    solution]]).

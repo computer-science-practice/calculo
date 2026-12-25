@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- recurrencia-de-primer-orden
+enunciado:
+  es: 'Se debe un préstamo de $6000$ € al $1\,\%$ mensual y se paga una cuota fija al final de cada mes:
+    $a_{n+1} = 1{,}01a_n - q$. ¿Qué cuota $q$ lo salda en $12$ meses? Redondea a dos decimales.'
+  en: 'A loan of $6000$ € at $1\,\%$ per month is repaid with a fixed instalment at the end of each month:
+    $a_{n+1} = 1{,}01a_n - q$. Which instalment $q$ pays it off in $12$ months? Round to two decimal places.'
+respuesta:
+  valor: 533,09
+etiqueta:
+  es: $q =$
+  en: $q =$
+decimales: 2
+pistas:
+- es: La solución constante es $c = 100q$, y $a_{12} = c + (6000 - c) \cdot 1{,}01^{12} = 0$.
+  en: The constant solution is $c = 100q$, and $a_{12} = c + (6000 - c) \cdot 1{,}01^{12} = 0$.
+explicacion:
+  es: $c = \dfrac{6000 \cdot 1{,}01^{12}}{1{,}01^{12} - 1} \approx 53309{,}27$ y $q = \dfrac{c}{100} \approx
+    533{,}09$ ([[recurrencia-de-primer-orden|primer orden]]).
+  en: $c = \dfrac{6000 \cdot 1{,}01^{12}}{1{,}01^{12} - 1} \approx 53309{,}27$ and $q = \dfrac{c}{100}
+    \approx 533{,}09$ ([[recurrencia-de-primer-orden|first order]]).

@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- progresion-aritmetica
+enunciado:
+  es: ¿Cuánto suman los $200$ primeros términos de $1, 2, 3, 4, \dots$, que es una progresión aritmética?
+  en: What is the sum of the first $200$ terms of $1, 2, 3, 4, \dots$, which is an arithmetic progression?
+respuesta:
+  valor: '20100'
+etiqueta:
+  es: $S_{200} =$
+  en: $S_{200} =$
+pistas:
+- es: Calcula primero el último término.
+  en: First find the last term.
+explicacion:
+  es: $a_{200} = 200$ y $S_{200} = \dfrac{(a_1 + a_{200}) \cdot 200}{2} = 20100$ ([[progresion-aritmetica|suma
+    aritmética]]).
+  en: $a_{200} = 200$ and $S_{200} = \dfrac{(a_1 + a_{200}) \cdot 200}{2} = 20100$ ([[progresion-aritmetica|arithmetic
+    sum]]).

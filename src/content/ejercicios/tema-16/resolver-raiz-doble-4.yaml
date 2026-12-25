@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- ecuacion-caracteristica
+enunciado:
+  es: Resuelve $a_{n+2} = 10a_{n+1} - 25a_n$ con $a_0 = 3$ y $a_1 = 5$.
+  en: Solve $a_{n+2} = 10a_{n+1} - 25a_n$ with $a_0 = 3$ and $a_1 = 5$.
+respuesta:
+  valor: (3 - 2n)*5^n
+etiqueta:
+  es: $a_n =$
+  en: $a_n =$
+naturales:
+- n
+variables:
+- n
+pistas:
+- es: La ecuación característica tiene una raíz doble.
+  en: The characteristic equation has a double root.
+explicacion:
+  es: 'La raíz doble es $5$: $a_n = (A + Bn) \cdot 5^n$. $a_0$ da $A = 3$ y $a_1$, $B = -2$ ([[ecuacion-caracteristica|raíz
+    doble]]).'
+  en: 'The double root is $5$: $a_n = (A + Bn) \cdot 5^n$. $a_0$ gives $A = 3$ and $a_1$, $B = -2$ ([[ecuacion-caracteristica|double
+    root]]).'

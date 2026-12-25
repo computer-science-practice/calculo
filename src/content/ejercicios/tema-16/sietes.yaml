@@ -1,0 +1,26 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- progresion-geometrica
+enunciado:
+  es: ¿Cuánto vale $7 + 77 + 777 + \dots$, con $n$ sumandos? Usa que el sumando de lugar $i$ es $\dfrac{7}{9}(10^i
+    - 1)$.
+  en: What is $7 + 77 + 777 + \dots$, with $n$ terms? Use that the $i$-th term is $\dfrac{7}{9}(10^i -
+    1)$.
+respuesta:
+  valor: 7/81*(10^(n + 1) - 9n - 10)
+etiqueta:
+  es: $S_n =$
+  en: $S_n =$
+naturales:
+- n
+variables:
+- n
+pistas:
+- es: Separa la suma geométrica de la suma de unos.
+  en: Separate the geometric sum from the sum of ones.
+explicacion:
+  es: $\dfrac{7}{9}\left(\dfrac{10(10^n - 1)}{9} - n\right) = \dfrac{7}{81}\left(10^{n+1} - 9n - 10\right)$
+    ([[progresion-geometrica|suma geométrica]]).
+  en: $\dfrac{7}{9}\left(\dfrac{10(10^n - 1)}{9} - n\right) = \dfrac{7}{81}\left(10^{n+1} - 9n - 10\right)$
+    ([[progresion-geometrica|geometric sum]]).

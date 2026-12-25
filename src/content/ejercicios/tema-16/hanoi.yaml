@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- recurrencia-de-un-algoritmo
+enunciado:
+  es: Las torres de Hanói con $n$ discos necesitan $a_n = 2a_{n-1} + 1$ movimientos, con $a_1 = 1$. ¿Cuántos
+    hacen falta con $8$ discos?
+  en: The Towers of Hanoi with $n$ discs need $a_n = 2a_{n-1} + 1$ moves, with $a_1 = 1$. How many are
+    needed with $8$ discs?
+respuesta:
+  valor: '255'
+pistas:
+- es: La solución es $a_n = 2^n - 1$.
+  en: The solution is $a_n = 2^n - 1$.
+explicacion:
+  es: $2^8 - 1 = 255$ ([[recurrencia-de-un-algoritmo|recurrencia de un algoritmo]]).
+  en: $2^8 - 1 = 255$ ([[recurrencia-de-un-algoritmo|recurrence of an algorithm]]).

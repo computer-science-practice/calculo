@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- progresion-geometrica
+enunciado:
+  es: En una progresión geométrica de términos positivos, $a_{2} = 6$ y $a_{5} = 48$. ¿Cuánto vale $a_{8}$?
+  en: In a geometric progression with positive terms, $a_{2} = 6$ and $a_{5} = 48$. What is $a_{8}$?
+respuesta:
+  valor: '384'
+etiqueta:
+  es: $a_{8} =$
+  en: $a_{8} =$
+pistas:
+- es: $a_{5} = a_{2} \cdot r^{3}$.
+  en: $a_{5} = a_{2} \cdot r^{3}$.
+explicacion:
+  es: $r^{3} = 8$, así que $r = 2$ y $a_{8} = 384$ ([[progresion-geometrica|progresión geométrica]]).
+  en: $r^{3} = 8$, so $r = 2$ and $a_{8} = 384$ ([[progresion-geometrica|geometric progression]]).

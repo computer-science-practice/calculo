@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- recurrencia-de-un-algoritmo
+enunciado:
+  es: Un algoritmo cumple $T(n) = 2T\left(\dfrac{n}{2}\right) + 1$ con $T(1) = 1$. ¿Cuánto vale $T(2^k)$
+    en función de $k$?
+  en: An algorithm satisfies $T(n) = 2T\left(\dfrac{n}{2}\right) + 1$ with $T(1) = 1$. What is $T(2^k)$
+    in terms of $k$?
+respuesta:
+  valor: 2*2^k - 1
+etiqueta:
+  es: $T(2^k) =$
+  en: $T(2^k) =$
+variables:
+- k
+pistas:
+- es: Llama $a_k = T(2^k)$ y escribe la recurrencia de $a_k$.
+  en: Write $a_k = T(2^k)$ and find the recurrence for $a_k$.
+explicacion:
+  es: 'Con $a_k = T(2^k)$, $a_k = 2 a_{k-1} + 1$ y $a_0 = 1$: sale $2 \cdot 2^k - 1$. Con $n = 2^k$, $T(n)
+    = 2n - 1$ ([[recurrencia-de-un-algoritmo|partir por la mitad]]).'
+  en: 'With $a_k = T(2^k)$, $a_k = 2 a_{k-1} + 1$ and $a_0 = 1$: we get $2 \cdot 2^k - 1$. With $n = 2^k$,
+    $T(n) = 2n - 1$ ([[recurrencia-de-un-algoritmo|splitting in half]]).'

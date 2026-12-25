@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- recurrencia-de-un-algoritmo
+enunciado:
+  es: Un algoritmo cumple $T(n) = 4T\left(\dfrac{n}{2}\right)$ y otro, $T(n) = 3T\left(\dfrac{n}{2}\right)$,
+    los dos con $T(1) = 1$. Con $n = 1024$, ¿cuántas veces más tarda el primero? Redondea a un decimal.
+  en: One algorithm satisfies $T(n) = 4T\left(\dfrac{n}{2}\right)$ and another, $T(n) = 3T\left(\dfrac{n}{2}\right)$,
+    both with $T(1) = 1$. With $n = 1024$, how many times longer does the first one take? Round to one
+    decimal place.
+respuesta:
+  valor: 17,8
+decimales: 1
+pistas:
+- es: '$1024 = 2^{10}$: son $4^{10}$ y $3^{10}$.'
+  en: '$1024 = 2^{10}$: they are $4^{10}$ and $3^{10}$.'
+explicacion:
+  es: $\left(\dfrac{4}{3}\right)^{10} \approx 17{,}8$. El primero crece como $n^2$ y el segundo, como
+    $n^{1{,}585}$ ([[recurrencia-de-un-algoritmo|partir por la mitad]]).
+  en: $\left(\dfrac{4}{3}\right)^{10} \approx 17{,}8$. The first grows like $n^2$ and the second, like
+    $n^{1{,}585}$ ([[recurrencia-de-un-algoritmo|splitting in half]]).

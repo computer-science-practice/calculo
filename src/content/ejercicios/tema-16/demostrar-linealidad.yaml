@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- ecuacion-caracteristica
+enunciado:
+  es: $(u_n)$ y $(v_n)$ cumplen $a_{n+2} = p\,a_{n+1} + q\,a_n + 5$. ¿Qué recurrencia cumple $w_n = u_n
+    - v_n$?
+  en: $(u_n)$ and $(v_n)$ satisfy $a_{n+2} = p\,a_{n+1} + q\,a_n + 5$. Which recurrence does $w_n = u_n
+    - v_n$ satisfy?
+opciones:
+- texto:
+    es: Ninguna, porque depende de los términos iniciales
+    en: None, because it depends on the initial terms
+  porque:
+    es: Resta las dos igualdades.
+    en: Subtract the two equalities.
+- texto:
+    es: La recurrencia $w_{n+2} = p\,w_{n+1} + q\,w_n$
+    en: The recurrence $w_{n+2} = p\,w_{n+1} + q\,w_n$
+  correcta: true
+  porque:
+    es: El $5$ se va al restar.
+    en: The $5$ cancels when subtracting.
+- texto:
+    es: La recurrencia $w_{n+2} = p\,w_{n+1} + q\,w_n + 5$
+    en: The recurrence $w_{n+2} = p\,w_{n+1} + q\,w_n + 5$
+  porque:
+    es: $5 - 5 = 0$.
+    en: $5 - 5 = 0$.
+- texto:
+    es: La recurrencia $w_{n+2} = p\,w_{n+1} + q\,w_n + 10$
+    en: The recurrence $w_{n+2} = p\,w_{n+1} + q\,w_n + 10$
+  porque:
+    es: Eso sale al sumarlas.
+    en: That comes from adding them.
+pistas:
+- es: Resta las dos igualdades.
+  en: Subtract the two equalities.
+explicacion:
+  es: Por eso la solución completa es una particular más las de la recurrencia sin el término añadido
+    ([[recurrencia-no-homogenea|recurrencia no homogénea]]).
+  en: That is why the full solution is a particular one plus those of the recurrence without the added
+    term ([[recurrencia-no-homogenea|non-homogeneous recurrence]]).

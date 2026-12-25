@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- progresion-geometrica
+enunciado:
+  es: En una progresión geométrica de términos positivos, $a_{2} = 12$ y $a_{4} = 3$. ¿Cuánto vale $a_{1}$?
+  en: In a geometric progression with positive terms, $a_{2} = 12$ and $a_{4} = 3$. What is $a_{1}$?
+respuesta:
+  valor: '24'
+etiqueta:
+  es: $a_{1} =$
+  en: $a_{1} =$
+pistas:
+- es: $a_{4} = a_{2} \cdot r^{2}$.
+  en: $a_{4} = a_{2} \cdot r^{2}$.
+explicacion:
+  es: $r^{2} = \dfrac{1}{4}$, así que $r = \dfrac{1}{2}$ y $a_{1} = 24$ ([[progresion-geometrica|progresión
+    geométrica]]).
+  en: $r^{2} = \dfrac{1}{4}$, so $r = \dfrac{1}{2}$ and $a_{1} = 24$ ([[progresion-geometrica|geometric
+    progression]]).

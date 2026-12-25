@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- progresion-aritmetica
+enunciado:
+  es: En una progresión aritmética, $a_{2} = 7$ y $a_{10} = 11$. ¿Cuánto vale $a_{6}$?
+  en: In an arithmetic progression, $a_{2} = 7$ and $a_{10} = 11$. What is $a_{6}$?
+respuesta:
+  valor: '9'
+etiqueta:
+  es: $a_{6} =$
+  en: $a_{6} =$
+pistas:
+- es: De $a_{2}$ a $a_{10}$ se suma $d$ $8$ veces.
+  en: From $a_{2}$ to $a_{10}$, $d$ is added $8$ times.
+explicacion:
+  es: $d = \dfrac{1}{2}$, y $a_{6} = a_{2} + 4\,d = 9$ ([[progresion-aritmetica|progresión aritmética]]).
+  en: $d = \dfrac{1}{2}$, and $a_{6} = a_{2} + 4\,d = 9$ ([[progresion-aritmetica|arithmetic progression]]).

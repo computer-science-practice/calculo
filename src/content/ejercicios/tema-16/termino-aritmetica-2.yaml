@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- progresion-aritmetica
+enunciado:
+  es: Una progresión aritmética tiene $a_1 = 20$ y diferencia $d = -3$. ¿Cuánto vale $a_{15}$?
+  en: An arithmetic progression has $a_1 = 20$ and common difference $d = -3$. What is $a_{15}$?
+respuesta:
+  valor: '-22'
+etiqueta:
+  es: $a_{15} =$
+  en: $a_{15} =$
+pistas:
+- es: La diferencia se suma $14$ veces.
+  en: The difference is added $14$ times.
+explicacion:
+  es: $a_{15} = a_1 + 14 \cdot d = -22$ ([[progresion-aritmetica|progresión aritmética]]).
+  en: $a_{15} = a_1 + 14 \cdot d = -22$ ([[progresion-aritmetica|arithmetic progression]]).

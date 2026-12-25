@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- recurrencia-de-primer-orden
+enunciado:
+  es: $a_{n+1} = k\,a_n + 6$ tiende a $10$ empiece donde empiece. ¿Cuánto vale $k$?
+  en: $a_{n+1} = k\,a_n + 6$ tends to $10$ wherever it starts. What is $k$?
+respuesta:
+  valor: 2/5
+etiqueta:
+  es: $k =$
+  en: $k =$
+pistas:
+- es: El límite es la solución constante.
+  en: The limit is the constant solution.
+explicacion:
+  es: $10 = 10k + 6$ da $k = \dfrac{2}{5}$, y como $|k| < 1$ converge siempre ([[recurrencia-de-primer-orden|primer
+    orden]]).
+  en: $10 = 10k + 6$ gives $k = \dfrac{2}{5}$, and as $|k| < 1$ it always converges ([[recurrencia-de-primer-orden|first
+    order]]).

@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- suma-telescopica
+enunciado:
+  es: Calcula $\displaystyle\sum_{i=1}^{n} \frac{1}{(i + 1)(i + 2)}$ en función de $n$.
+  en: Find $\displaystyle\sum_{i=1}^{n} \frac{1}{(i + 1)(i + 2)}$ in terms of $n$.
+respuesta:
+  valor: 1/2 - 1/(n + 2)
+etiqueta:
+  es: $S_n =$
+  en: $S_n =$
+naturales:
+- n
+variables:
+- n
+pistas:
+- es: Escribe cada sumando como una resta.
+  en: Write each term as a difference.
+explicacion:
+  es: 'Cada sumando es $\dfrac{1}{i + 1} - \dfrac{1}{i + 2}$, y se anulan los de en medio: queda $\dfrac{1}{2}
+    - \dfrac{1}{n + 2}$ ([[suma-telescopica|suma telescópica]]).'
+  en: 'Each term is $\dfrac{1}{i + 1} - \dfrac{1}{i + 2}$, and the middle ones cancel: we get $\dfrac{1}{2}
+    - \dfrac{1}{n + 2}$ ([[suma-telescopica|telescoping sum]]).'

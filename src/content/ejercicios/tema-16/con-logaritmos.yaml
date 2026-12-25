@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- recurrencia-de-primer-orden
+enunciado:
+  es: $a_1 = 10$ y $a_{n+1} = 10a_n^2$. Se escribe $a_n = 10^{b_n}$. ¿Cuál es $b_n$?
+  en: $a_1 = 10$ and $a_{n+1} = 10a_n^2$. We write $a_n = 10^{b_n}$. What is $b_n$?
+respuesta:
+  valor: 2^n - 1
+etiqueta:
+  es: $b_n =$
+  en: $b_n =$
+naturales:
+- n
+variables:
+- n
+pistas:
+- es: 'Toma logaritmos en base $10$: la recurrencia de $b_n$ es lineal.'
+  en: 'Take logarithms in base $10$: the recurrence for $b_n$ is linear.'
+explicacion:
+  es: $b_{n+1} = 2b_n + 1$ con $b_1 = 1$, cuya solución es $b_n = 2^n - 1$. Por ejemplo, $a_5 = 10^{31}$
+    ([[recurrencia-de-primer-orden|primer orden]]).
+  en: $b_{n+1} = 2b_n + 1$ with $b_1 = 1$, whose solution is $b_n = 2^n - 1$. For example, $a_5 = 10^{31}$
+    ([[recurrencia-de-primer-orden|first order]]).
