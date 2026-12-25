@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- serie-armonica
+enunciado:
+  es: Con un millón de términos, la suma de $\displaystyle\sum \frac{1}{n}$ es de unos $14{,}4$. ¿Qué
+    se puede decir de la serie?
+  en: With a million terms, the sum of $\displaystyle\sum \frac{1}{n}$ is about $14{,}4$. What can be
+    said about the series?
+opciones:
+- texto:
+    es: Que haría falta sumar más para saberlo
+    en: That more terms would be needed to know
+  porque:
+    es: Se sabe por la demostración, no por sumar.
+    en: It is known from the proof, not from adding.
+- texto:
+    es: Que converge a algo cercano a $14{,}4$
+    en: That it converges to something near $14{,}4$
+  porque:
+    es: Con un billón de términos ya va por unos $28$.
+    en: With $10^{12}$ terms it is already about $28$.
+- texto:
+    es: Que diverge, aunque muy despacio
+    en: That it diverges, although very slowly
+  correcta: true
+  porque:
+    es: Las sumas pasan de cualquier número.
+    en: The sums exceed any number.
+- texto:
+    es: Que converge, porque crece muy despacio
+    en: That it converges, because it grows very slowly
+  porque:
+    es: Crecer despacio no es estar acotada.
+    en: Growing slowly is not being bounded.
+pistas:
+- es: Recuerda los grupos que pasan de $\dfrac{1}{2}$.
+  en: Remember the groups that are at least $\dfrac{1}{2}$.
+explicacion:
+  es: 'Es la [[serie-armonica|serie armónica]]: sus sumas crecen como $\ln N$, sin cota.'
+  en: 'It is the [[serie-armonica|harmonic series]]: its sums grow like $\ln N$, without bound.'

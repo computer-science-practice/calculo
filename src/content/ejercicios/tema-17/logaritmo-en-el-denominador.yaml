@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- criterio-de-la-integral
+enunciado:
+  es: ¿Qué ocurre con $\displaystyle\sum_{n=2}^{\infty} \frac{1}{n\ln n}$?
+  en: What happens with $\displaystyle\sum_{n=2}^{\infty} \frac{1}{n\ln n}$?
+opciones:
+- texto:
+    es: Converge, porque el término general tiende a $0$
+    en: It converges, because the general term tends to $0$
+  porque:
+    es: Eso no basta.
+    en: That is not enough.
+- texto:
+    es: Converge, porque es menor que $\dfrac{1}{n}$
+    en: It converges, because it is smaller than $\dfrac{1}{n}$
+  porque:
+    es: Ser menor que una divergente no dice nada.
+    en: Being smaller than a divergent one says nothing.
+- texto:
+    es: Diverge, porque el cociente tiende a $1$
+    en: It diverges, because the ratio tends to $1$
+  porque:
+    es: Con $L = 1$ no se sabe nada.
+    en: With $L = 1$ nothing is known.
+- texto:
+    es: Diverge, porque una primitiva es $\ln(\ln x) \to +\infty$
+    en: It diverges, because an antiderivative is $\ln(\ln x) \to +\infty$
+  correcta: true
+  porque:
+    es: Por el criterio de la integral.
+    en: By the integral test.
+pistas:
+- es: $\dfrac{1}{x\ln x}$ es positiva y decreciente, y se sabe integrar.
+  en: $\dfrac{1}{x\ln x}$ is positive and decreasing, and we can integrate it.
+explicacion:
+  es: $\displaystyle\int_2^t \frac{dx}{x\ln x} = \ln(\ln t) - \ln(\ln 2) \to +\infty$ ([[criterio-de-la-integral|criterio
+    de la integral]]).
+  en: $\displaystyle\int_2^t \frac{dx}{x\ln x} = \ln(\ln t) - \ln(\ln 2) \to +\infty$ ([[criterio-de-la-integral|integral
+    test]]).

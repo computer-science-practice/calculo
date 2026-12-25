@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- convergencia-absoluta-de-series
+enunciado:
+  es: ¿Cómo converge $\displaystyle\sum_{n=1}^{\infty} \frac{(-1)^n}{\sqrt{n}}$?
+  en: How does $\displaystyle\sum_{n=1}^{\infty} \frac{(-1)^n}{\sqrt{n}}$ converge?
+opciones:
+- texto:
+    es: No converge, porque $\dfrac{1}{2} \leq 1$
+    en: It does not converge, because $\dfrac{1}{2} \leq 1$
+  porque:
+    es: Eso dice que no converge absolutamente.
+    en: That says it does not converge absolutely.
+- texto:
+    es: Absolutamente, porque el término tiende a $0$
+    en: Absolutely, because the term tends to $0$
+  porque:
+    es: Hay que mirar $\sum \frac{1}{\sqrt{n}}$, que diverge.
+    en: Look at $\sum \frac{1}{\sqrt{n}}$, which diverges.
+- texto:
+    es: Absolutamente, porque es alternada
+    en: Absolutely, because it is alternating
+  porque:
+    es: Alternada no quiere decir absoluta.
+    en: Alternating does not mean absolute.
+- texto:
+    es: Condicionalmente, pero no absolutamente
+    en: Conditionally, but not absolutely
+  correcta: true
+  porque:
+    es: Leibniz sí; $\sum \frac{1}{\sqrt{n}}$ diverge.
+    en: Leibniz works; $\sum \frac{1}{\sqrt{n}}$ diverges.
+pistas:
+- es: Estudia aparte $\sum |a_n|$.
+  en: Study $\sum |a_n|$ separately.
+explicacion:
+  es: Converge por Leibniz y $\displaystyle\sum \frac{1}{\sqrt{n}}$ diverge por ser $p = \dfrac{1}{2}$
+    ([[convergencia-absoluta-de-series|convergencia condicional]]).
+  en: It converges by Leibniz and $\displaystyle\sum \frac{1}{\sqrt{n}}$ diverges as $p = \dfrac{1}{2}$
+    ([[convergencia-absoluta-de-series|conditional convergence]]).

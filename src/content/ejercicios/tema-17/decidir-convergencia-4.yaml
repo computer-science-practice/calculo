@@ -1,0 +1,29 @@
+tipo: test
+dificultad: media
+conceptos:
+- comparacion-de-series
+enunciado:
+  es: ¿Verdadero o falso? La serie $\displaystyle\sum_{n=1}^{\infty} \dfrac{1}{\sqrt{4n + 3}}$ converge.
+  en: True or false? The series $\displaystyle\sum_{n=1}^{\infty} \dfrac{1}{\sqrt{4n + 3}}$ converges.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: Mira primero si $a_n \to 0$ y después elige el criterio.
+  en: First check whether $a_n \to 0$ and then choose the test.
+explicacion:
+  es: El cociente con $\dfrac{1}{n^{1/2}}$ tiende a $\dfrac{1}{2}$, y la serie $p$ con $p = \dfrac{1}{2}$
+    diverge ([[comparacion-de-series|comparación]]).
+  en: The quotient with $\dfrac{1}{n^{1/2}}$ tends to $\dfrac{1}{2}$, and the $p$-series with $p = \dfrac{1}{2}$
+    diverges ([[comparacion-de-series|comparison]]).

@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- serie
+enunciado:
+  es: Calcula $\displaystyle\sum_{n=1}^{\infty} \dfrac{n}{2^n}$.
+  en: Find $\displaystyle\sum_{n=1}^{\infty} \dfrac{n}{2^n}$.
+respuesta:
+  valor: '2'
+pistas:
+- es: Llama $S$ a la suma y resta la serie multiplicada por la razón.
+  en: Call the sum $S$ and subtract the series multiplied by the ratio.
+explicacion:
+  es: Con $S - \dfrac{S}{2}$ queda la geométrica $\dfrac{1}{2} + \dfrac{1}{4} + \dots = 1$. La suma es
+    $2$ ([[serie|suma de una serie]]).
+  en: With $S - \dfrac{S}{2}$ we get the geometric series $\dfrac{1}{2} + \dfrac{1}{4} + \dots = 1$. The
+    sum is $2$ ([[serie|sum of a series]]).

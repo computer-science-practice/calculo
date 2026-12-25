@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- criterio-de-la-integral
+enunciado:
+  es: Se aproxima $\displaystyle\sum_{n=1}^{\infty} \frac{1}{n^3}$ con los $10$ primeros términos. ¿Qué
+    cota del error da $\displaystyle\int_{10}^{+\infty} \frac{dx}{x^3}$?
+  en: $\displaystyle\sum_{n=1}^{\infty} \frac{1}{n^3}$ is approximated with the first $10$ terms. What
+    error bound does $\displaystyle\int_{10}^{+\infty} \frac{dx}{x^3}$ give?
+respuesta:
+  valor: 1/200
+pistas:
+- es: La integral vale $\dfrac{1}{2 \cdot 10^2}$.
+  en: The integral equals $\dfrac{1}{2 \cdot 10^2}$.
+explicacion:
+  es: $\left[-\dfrac{1}{2x^2}\right]_{10}^{+\infty} = \dfrac{1}{200}$ ([[criterio-de-la-integral|error
+    al cortar]]).
+  en: $\left[-\dfrac{1}{2x^2}\right]_{10}^{+\infty} = \dfrac{1}{200}$ ([[criterio-de-la-integral|error
+    when stopping]]).

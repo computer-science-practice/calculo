@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- criterio-del-cociente
+enunciado:
+  es: En $\displaystyle\sum_{n=1}^{\infty} \dfrac{1}{n!}$, ¿cuál es el límite de $\dfrac{a_{n+1}}{a_n}$?
+  en: In $\displaystyle\sum_{n=1}^{\infty} \dfrac{1}{n!}$, what is the limit of $\dfrac{a_{n+1}}{a_n}$?
+respuesta:
+  limite: '0'
+pistas:
+- es: Escribe $a_{n+1}$ y simplifica.
+  en: Write $a_{n+1}$ and simplify.
+explicacion:
+  es: '$\dfrac{a_{n+1}}{a_n} = \dfrac{1}{n + 1} \to 0$: la serie converge ([[criterio-del-cociente|criterio
+    del cociente]]).'
+  en: '$\dfrac{a_{n+1}}{a_n} = \dfrac{1}{n + 1} \to 0$: the series converges ([[criterio-del-cociente|ratio
+    test]]).'

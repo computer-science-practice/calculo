@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- criterio-de-leibniz
+enunciado:
+  es: En $1 - \dfrac{1}{2^2} + \dfrac{1}{3} - \dfrac{1}{4^2} + \dfrac{1}{5} - \dfrac{1}{6^2} + \dots$
+    los signos se turnan y los términos tienden a $0$. ¿Qué ocurre?
+  en: In $1 - \dfrac{1}{2^2} + \dfrac{1}{3} - \dfrac{1}{4^2} + \dfrac{1}{5} - \dfrac{1}{6^2} + \dots$
+    the signs take turns and the terms tend to $0$. What happens?
+opciones:
+- texto:
+    es: Converge absolutamente, porque tiene términos como $\dfrac{1}{n^2}$
+    en: It converges absolutely, because it has terms like $\dfrac{1}{n^2}$
+  porque:
+    es: También tiene los de $\frac{1}{n}$ impares.
+    en: It also has the odd $\frac{1}{n}$ ones.
+- texto:
+    es: 'Diverge: los positivos suman $+\infty$ y los negativos, un número finito'
+    en: 'It diverges: the positive ones add up to $+\infty$ and the negative ones to a finite number'
+  correcta: true
+  porque:
+    es: 'Leibniz no se aplica: $b_n$ no es decreciente.'
+    en: 'Leibniz does not apply: $b_n$ is not decreasing.'
+- texto:
+    es: Diverge, porque el término general no tiende a $0$
+    en: It diverges, because the general term does not tend to $0$
+  porque:
+    es: Sí tiende a $0$.
+    en: It does tend to $0$.
+- texto:
+    es: 'Converge por Leibniz: es alternada y sus términos tienden a $0$'
+    en: 'It converges by Leibniz: it is alternating and its terms tend to $0$'
+  porque:
+    es: Falta que $b_n$ sea decreciente.
+    en: $b_n$ must also be decreasing.
+pistas:
+- es: ¿Es decreciente $1, \dfrac{1}{4}, \dfrac{1}{3}, \dfrac{1}{16}, \dfrac{1}{5}, \dots$?
+  en: Is $1, \dfrac{1}{4}, \dfrac{1}{3}, \dfrac{1}{16}, \dfrac{1}{5}, \dots$ decreasing?
+explicacion:
+  es: '$1 + \dfrac{1}{3} + \dfrac{1}{5} + \dots$ diverge como la armónica, y $\dfrac{1}{4} + \dfrac{1}{16}
+    + \dfrac{1}{36} + \dots$ converge: la resta diverge ([[criterio-de-leibniz|condiciones de Leibniz]]).'
+  en: '$1 + \dfrac{1}{3} + \dfrac{1}{5} + \dots$ diverges like the harmonic series, and $\dfrac{1}{4}
+    + \dfrac{1}{16} + \dfrac{1}{36} + \dots$ converges: the difference diverges ([[criterio-de-leibniz|conditions
+    of the Leibniz test]]).'

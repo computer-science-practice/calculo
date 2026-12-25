@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- serie
+enunciado:
+  es: Las sumas parciales de una serie son $S_N = \dfrac{3N}{N + 1}$. ¿Cuál es la suma de la serie?
+  en: The partial sums of a series are $S_N = \dfrac{3N}{N + 1}$. What is the sum of the series?
+respuesta:
+  valor: '3'
+pistas:
+- es: La suma es el límite de $S_N$.
+  en: The sum is the limit of $S_N$.
+explicacion:
+  es: $\displaystyle\lim_{N \to \infty} \frac{3N}{N + 1} = 3$ ([[serie|suma de una serie]]).
+  en: $\displaystyle\lim_{N \to \infty} \frac{3N}{N + 1} = 3$ ([[serie|sum of a series]]).

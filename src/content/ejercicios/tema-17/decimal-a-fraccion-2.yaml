@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- serie-geometrica
+enunciado:
+  es: Escribe $0{,}1666\dots$ como fracción.
+  en: Write $0{,}1666\dots$ as a fraction.
+respuesta:
+  valor: 1/6
+pistas:
+- es: La parte que se repite es una serie geométrica.
+  en: The repeating part is a geometric series.
+explicacion:
+  es: 'La parte periódica empieza por $\dfrac{6}{100}$ y tiene razón $\dfrac{1}{10}$: suma $\dfrac{1}{15}$.
+    Con lo demás, sale $\dfrac{1}{6}$ ([[serie-geometrica|decimales periódicos]]).'
+  en: 'The repeating part starts with $\dfrac{6}{100}$ and has ratio $\dfrac{1}{10}$: its sum is $\dfrac{1}{15}$.
+    With the rest, we get $\dfrac{1}{6}$ ([[serie-geometrica|repeating decimals]]).'

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- condicion-necesaria-de-convergencia
+enunciado:
+  es: ¿Qué paso demuestra que, si $\displaystyle\sum a_n$ converge, $a_n \to 0$?
+  en: Which step proves that, if $\displaystyle\sum a_n$ converges, $a_n \to 0$?
+opciones:
+- texto:
+    es: $a_N = S_N - S_{N-1} < 0$, y por eso decrece
+    en: $a_N = S_N - S_{N-1} < 0$, so it decreases
+  porque:
+    es: El signo de $a_N$ puede ser cualquiera.
+    en: $a_N$ may have any sign.
+- texto:
+    es: $a_N = S_N - S_{N-1} \to S - S$, que es $0$
+    en: $a_N = S_N - S_{N-1} \to S - S$, which is $0$
+  correcta: true
+  porque:
+    es: Las dos sumas parciales tienden a la misma suma.
+    en: Both partial sums tend to the same sum.
+- texto:
+    es: $a_N \leq S_N \to S$, y por eso $a_N \to 0$
+    en: $a_N \leq S_N \to S$, so $a_N \to 0$
+  porque:
+    es: Eso solo daría una cota, y con términos positivos.
+    en: That would only give a bound, and for positive terms.
+- texto:
+    es: $\dfrac{a_{N+1}}{a_N} < 1$, y por eso $a_N \to 0$
+    en: $\dfrac{a_{N+1}}{a_N} < 1$, so $a_N \to 0$
+  porque:
+    es: No se sabe nada del cociente.
+    en: Nothing is known about the ratio.
+pistas:
+- es: Escribe un término con dos sumas parciales.
+  en: Write a term using two partial sums.
+explicacion:
+  es: Es la resta de dos sucesiones con el mismo límite $S$ ([[condicion-necesaria-de-convergencia|condición
+    necesaria]]).
+  en: It is the difference of two sequences with the same limit $S$ ([[condicion-necesaria-de-convergencia|necessary
+    condition]]).

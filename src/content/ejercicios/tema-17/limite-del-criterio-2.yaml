@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- criterio-del-cociente
+enunciado:
+  es: Para estudiar $\displaystyle\sum_{n=1}^{\infty} \dfrac{n!}{n^n}$, calcula el límite de $\dfrac{a_{n+1}}{a_n}$.
+  en: To study $\displaystyle\sum_{n=1}^{\infty} \dfrac{n!}{n^n}$, find the limit of $\dfrac{a_{n+1}}{a_n}$.
+respuesta:
+  valor: 1/e
+etiqueta:
+  es: $L =$
+  en: $L =$
+pistas:
+- es: Simplifica los factoriales y las potencias.
+  en: Simplify factorials and powers.
+explicacion:
+  es: '$L = \dfrac{1}{e}$, que es menor que $1$: la serie converge ([[criterio-del-cociente|criterio del
+    cociente]]).'
+  en: '$L = \dfrac{1}{e}$, which is less than $1$: the series converges ([[criterio-del-cociente|ratio
+    test]]).'

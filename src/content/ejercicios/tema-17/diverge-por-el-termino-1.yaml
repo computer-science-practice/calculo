@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- condicion-necesaria-de-convergencia
+enunciado:
+  es: ¿A qué número tiende el término general de $\displaystyle\sum_{n=1}^{\infty} \dfrac{3n + 1}{5n -
+    2}$? Por eso la serie diverge.
+  en: Which number does the general term of $\displaystyle\sum_{n=1}^{\infty} \dfrac{3n + 1}{5n - 2}$
+    tend to? That is why the series diverges.
+respuesta:
+  valor: 3/5
+pistas:
+- es: Es un límite de sucesiones.
+  en: It is a limit of sequences.
+explicacion:
+  es: $a_n \to \dfrac{3}{5} \neq 0$, así que la serie no puede converger ([[condicion-necesaria-de-convergencia|condición
+    necesaria]]).
+  en: $a_n \to \dfrac{3}{5} \neq 0$, so the series cannot converge ([[condicion-necesaria-de-convergencia|necessary
+    condition]]).

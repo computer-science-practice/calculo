@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- criterio-del-cociente
+enunciado:
+  es: Para estudiar $\displaystyle\sum_{n=1}^{\infty} \left(\dfrac{2n + 1}{3n - 1}\right)^n$, calcula
+    el límite de $\sqrt[n]{a_n}$.
+  en: To study $\displaystyle\sum_{n=1}^{\infty} \left(\dfrac{2n + 1}{3n - 1}\right)^n$, find the limit
+    of $\sqrt[n]{a_n}$.
+respuesta:
+  valor: 2/3
+etiqueta:
+  es: $L =$
+  en: $L =$
+pistas:
+- es: La raíz quita el exponente $n$.
+  en: The root removes the exponent $n$.
+explicacion:
+  es: '$L = \dfrac{2}{3}$, que es menor que $1$: la serie converge ([[criterio-del-cociente|criterio de
+    la raíz]]).'
+  en: '$L = \dfrac{2}{3}$, which is less than $1$: the series converges ([[criterio-del-cociente|root
+    test]]).'

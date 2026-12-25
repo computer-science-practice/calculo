@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- serie-geometrica
+enunciado:
+  es: ¿Cuál de estas series geométricas converge?
+  en: Which of these geometric series converges?
+opciones:
+- texto:
+    es: La serie $\displaystyle\sum \left(-\frac{3}{2}\right)^n$
+    en: The series $\displaystyle\sum \left(-\frac{3}{2}\right)^n$
+  porque:
+    es: $\left|-\frac{3}{2}\right| > 1$.
+    en: $\left|-\frac{3}{2}\right| > 1$.
+- texto:
+    es: La serie $\displaystyle\sum (-1)^n$
+    en: The series $\displaystyle\sum (-1)^n$
+  porque:
+    es: El término general no tiende a $0$.
+    en: The general term does not tend to $0$.
+- texto:
+    es: La serie $\displaystyle\sum \left(\frac{9}{8}\right)^n$
+    en: The series $\displaystyle\sum \left(\frac{9}{8}\right)^n$
+  porque:
+    es: $\frac{9}{8} > 1$.
+    en: $\frac{9}{8} > 1$.
+- texto:
+    es: La serie $\displaystyle\sum \left(-\frac{7}{8}\right)^n$
+    en: The series $\displaystyle\sum \left(-\frac{7}{8}\right)^n$
+  correcta: true
+  porque:
+    es: $\left|-\frac{7}{8}\right| < 1$.
+    en: $\left|-\frac{7}{8}\right| < 1$.
+pistas:
+- es: Mira el valor absoluto de la razón.
+  en: Look at the absolute value of the ratio.
+explicacion:
+  es: Una [[serie-geometrica|serie geométrica]] converge si y solo si $|r| < 1$.
+  en: A [[serie-geometrica|geometric series]] converges if and only if $|r| < 1$.

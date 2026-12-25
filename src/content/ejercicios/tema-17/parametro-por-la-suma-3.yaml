@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- serie-geometrica
+enunciado:
+  es: Halla $k > 0$ para que $\displaystyle\sum_{n=1}^{\infty} \frac{1}{(1 + k)^n} = \dfrac{1}{5}$.
+  en: Find $k > 0$ so that $\displaystyle\sum_{n=1}^{\infty} \frac{1}{(1 + k)^n} = \dfrac{1}{5}$.
+respuesta:
+  valor: '5'
+etiqueta:
+  es: $k =$
+  en: $k =$
+pistas:
+- es: Suma la serie dejando $k$ y después despeja.
+  en: Add up the series keeping $k$ and then solve.
+explicacion:
+  es: La suma es $\dfrac{1}{k}$. Igualada a $\dfrac{1}{5}$, $k = 5$ ([[serie-geometrica|series que se
+    pueden sumar]]).
+  en: The sum is $\dfrac{1}{k}$. Setting it equal to $\dfrac{1}{5}$, $k = 5$ ([[serie-geometrica|series
+    that can be added up]]).

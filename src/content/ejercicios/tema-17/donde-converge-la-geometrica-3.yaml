@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- serie-geometrica
+enunciado:
+  es: ¿Para qué $x$ converge $\displaystyle\sum_{n=1}^{\infty} \frac{2^n}{x^n}$? Escribe el conjunto.
+  en: For which $x$ does $\displaystyle\sum_{n=1}^{\infty} \frac{2^n}{x^n}$ converge? Write the set.
+respuesta:
+  intervalo: (-inf; -2) U (2; +inf)
+pistas:
+- es: Es geométrica, de razón $\dfrac{2}{x}$.
+  en: It is geometric, with ratio $\dfrac{2}{x}$.
+explicacion:
+  es: Hace falta $\left|\dfrac{2}{x}\right| < 1$. En ese conjunto, la suma es $\dfrac{2}{x - 2}$ ([[serie-geometrica|serie
+    geométrica]]).
+  en: We need $\left|\dfrac{2}{x}\right| < 1$. On that set, the sum is $\dfrac{2}{x - 2}$ ([[serie-geometrica|geometric
+    series]]).

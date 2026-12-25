@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- comparacion-de-series
+enunciado:
+  es: ¿Con qué $p$ se comporta $\displaystyle\sum_{n=1}^{\infty} \left(1 - \cos\left(\dfrac{1}{n}\right)\right)$
+    como $\displaystyle\sum_{n=1}^{\infty} \frac{1}{n^p}$?
+  en: For which $p$ does $\displaystyle\sum_{n=1}^{\infty} \left(1 - \cos\left(\dfrac{1}{n}\right)\right)$
+    behave like $\displaystyle\sum_{n=1}^{\infty} \frac{1}{n^p}$?
+respuesta:
+  valor: '2'
+etiqueta:
+  es: $p =$
+  en: $p =$
+pistas:
+- es: Quédate con lo que manda y simplifica las potencias de $n$.
+  en: Keep the dominant terms and simplify the powers of $n$.
+explicacion:
+  es: $n^{2} a_n \to \dfrac{1}{2}$, así que se compara con $p = 2$ y converge ([[comparacion-de-series|comparación
+    por cociente]]).
+  en: '$n^{2} a_n \to \dfrac{1}{2}$, so we compare with $p = 2$: it converges ([[comparacion-de-series|limit
+    comparison]]).'

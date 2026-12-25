@@ -1,0 +1,36 @@
+tipo: test
+dificultad: alta
+conceptos:
+- convergencia-absoluta-de-series
+enunciado:
+  es: ¿Cómo se comporta $\displaystyle\sum_{n=1}^{\infty} (-1)^n\,\dfrac{\operatorname{sen}\left(\dfrac{1}{n}\right)}{n}$?
+  en: How does $\displaystyle\sum_{n=1}^{\infty} (-1)^n\,\dfrac{\operatorname{sen}\left(\dfrac{1}{n}\right)}{n}$
+    behave?
+opciones:
+- texto:
+    es: Converge condicionalmente
+    en: It converges conditionally
+  porque:
+    es: La serie de los valores absolutos también converge.
+    en: The series of absolute values also converges.
+- texto:
+    es: Converge absolutamente
+    en: It converges absolutely
+  correcta: true
+  porque:
+    es: El cociente con $\dfrac{1}{n^{2}}$ tiende a $1$, y la serie $p$ con $p = 2$ converge.
+    en: The quotient with $\dfrac{1}{n^{2}}$ tends to $1$, and the $p$-series with $p = 2$ converges.
+- texto:
+    es: No es convergente
+    en: It is not convergent
+  porque:
+    es: La serie de los valores absolutos converge.
+    en: The series of absolute values converges.
+pistas:
+- es: Mira si $a_n \to 0$, después $\sum |a_n|$ y, si diverge, Leibniz.
+  en: Check whether $a_n \to 0$, then $\sum |a_n|$ and, if it diverges, Leibniz.
+explicacion:
+  es: 'Para $|a_n|$: el cociente con $\dfrac{1}{n^{2}}$ tiende a $1$, y la serie $p$ con $p = 2$ converge.
+    Así que $\sum |a_n|$ converge ([[convergencia-absoluta-de-series|convergencia absoluta]]).'
+  en: 'For $|a_n|$: the quotient with $\dfrac{1}{n^{2}}$ tends to $1$, and the $p$-series with $p = 2$
+    converges. So $\sum |a_n|$ converges ([[convergencia-absoluta-de-series|absolute convergence]]).'

@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- serie-geometrica
+enunciado:
+  es: Calcula $\displaystyle\sum_{n=2}^{\infty} \dfrac{1}{n^2 - n}$.
+  en: Find $\displaystyle\sum_{n=2}^{\infty} \dfrac{1}{n^2 - n}$.
+respuesta:
+  valor: '1'
+pistas:
+- es: Escribe el término como una resta para que se anulen los de en medio.
+  en: Write the term as a difference so that the middle ones cancel.
+explicacion:
+  es: '$a_n = \dfrac{1}{n - 1} - \dfrac{1}{n}$. Es telescópica: queda solo el primer trozo, porque el
+    último tiende a $0$, y suma $1$ ([[serie-geometrica|series telescópicas]]).'
+  en: '$a_n = \dfrac{1}{n - 1} - \dfrac{1}{n}$. It is telescoping: only the first piece remains, because
+    the last one tends to $0$, and the sum is $1$ ([[serie-geometrica|telescoping series]]).'

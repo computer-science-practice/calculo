@@ -1,0 +1,29 @@
+tipo: test
+dificultad: baja
+conceptos:
+- serie-geometrica
+enunciado:
+  es: ¿Verdadero o falso? $0{,}999\dots$ es menor que $1$.
+  en: True or false? $0{,}999\dots$ is less than $1$.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: Súmalo como una serie geométrica.
+  en: Add it up as a geometric series.
+explicacion:
+  es: '$\dfrac{9}{10} + \dfrac{9}{100} + \dots = \dfrac{9/10}{1 - 1/10} = 1$: son el mismo número ([[serie-geometrica|decimales
+    periódicos]]).'
+  en: '$\dfrac{9}{10} + \dfrac{9}{100} + \dots = \dfrac{9/10}{1 - 1/10} = 1$: they are the same number
+    ([[serie-geometrica|repeating decimals]]).'

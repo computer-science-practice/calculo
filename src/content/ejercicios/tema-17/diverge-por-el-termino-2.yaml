@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- condicion-necesaria-de-convergencia
+enunciado:
+  es: ¿A qué número tiende el término general de $\displaystyle\sum_{n=1}^{\infty} \left(1 + \dfrac{1}{n}\right)^n$?
+    Por eso la serie diverge.
+  en: Which number does the general term of $\displaystyle\sum_{n=1}^{\infty} \left(1 + \dfrac{1}{n}\right)^n$
+    tend to? That is why the series diverges.
+respuesta:
+  valor: e
+pistas:
+- es: Es un límite de sucesiones.
+  en: It is a limit of sequences.
+explicacion:
+  es: $a_n \to e \neq 0$, así que la serie no puede converger ([[condicion-necesaria-de-convergencia|condición
+    necesaria]]).
+  en: $a_n \to e \neq 0$, so the series cannot converge ([[condicion-necesaria-de-convergencia|necessary
+    condition]]).

@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- criterio-de-leibniz
+enunciado:
+  es: ¿Cuál es el menor número de términos de $\displaystyle\sum_{n=1}^{\infty} \dfrac{(-1)^n}{n!}$ con
+    el que la cota de Leibniz asegura un error que no pasa de $\dfrac{1}{10000}$?
+  en: What is the smallest number of terms of $\displaystyle\sum_{n=1}^{\infty} \dfrac{(-1)^n}{n!}$ for
+    which the Leibniz bound ensures an error not exceeding $\dfrac{1}{10000}$?
+respuesta:
+  valor: '7'
+etiqueta:
+  es: $N =$
+  en: $N =$
+pistas:
+- es: El error no pasa de $b_{N+1}$.
+  en: The error does not exceed $b_{N+1}$.
+explicacion:
+  es: Con $b_n = \dfrac{1}{n!}$, hace falta $b_{N+1} \leq \dfrac{1}{10000}$, y el menor $N$ que lo cumple
+    es $7$ ([[criterio-de-leibniz|error en una alternada]]).
+  en: With $b_n = \dfrac{1}{n!}$, we need $b_{N+1} \leq \dfrac{1}{10000}$, and the smallest $N$ satisfying
+    it is $7$ ([[criterio-de-leibniz|error in an alternating series]]).

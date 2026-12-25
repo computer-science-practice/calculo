@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- serie-geometrica
+enunciado:
+  es: Calcula $\displaystyle\sum_{n=0}^{\infty} \left(-\dfrac{1}{2}\right)^n$.
+  en: Find $\displaystyle\sum_{n=0}^{\infty} \left(-\dfrac{1}{2}\right)^n$.
+respuesta:
+  valor: 2/3
+pistas:
+- es: $\dfrac{\text{primer término}}{1 - \text{razón}}$.
+  en: $\dfrac{\text{first term}}{1 - \text{ratio}}$.
+explicacion:
+  es: 'El primer término es $1$ y la razón, $-\dfrac{1}{2}$: $\dfrac{1}{1 + \dfrac{1}{2}} = \dfrac{2}{3}$
+    ([[serie-geometrica|serie geométrica]]).'
+  en: 'The first term is $1$ and the ratio, $-\dfrac{1}{2}$: $\dfrac{1}{1 + \dfrac{1}{2}} = \dfrac{2}{3}$
+    ([[serie-geometrica|geometric series]]).'

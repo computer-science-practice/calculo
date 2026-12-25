@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- comparacion-de-series
+enunciado:
+  es: ¿Con qué $p$ se comporta $\displaystyle\sum_{n=1}^{\infty} \left(\dfrac{\sqrt{n} + 1}{3n^2 + n}\right)$
+    como $\displaystyle\sum_{n=1}^{\infty} \frac{1}{n^p}$?
+  en: For which $p$ does $\displaystyle\sum_{n=1}^{\infty} \left(\dfrac{\sqrt{n} + 1}{3n^2 + n}\right)$
+    behave like $\displaystyle\sum_{n=1}^{\infty} \frac{1}{n^p}$?
+respuesta:
+  valor: 3/2
+etiqueta:
+  es: $p =$
+  en: $p =$
+pistas:
+- es: Quédate con lo que manda y simplifica las potencias de $n$.
+  en: Keep the dominant terms and simplify the powers of $n$.
+explicacion:
+  es: $n^{3/2} a_n \to \dfrac{1}{3}$, así que se compara con $p = \dfrac{3}{2}$ y converge ([[comparacion-de-series|comparación
+    por cociente]]).
+  en: '$n^{3/2} a_n \to \dfrac{1}{3}$, so we compare with $p = \dfrac{3}{2}$: it converges ([[comparacion-de-series|limit
+    comparison]]).'

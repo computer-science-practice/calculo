@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- comparacion-de-series
+enunciado:
+  es: ¿Para qué valores de $p > 0$ converge $\displaystyle \sum_{n=2}^{\infty} \frac{1}{n(\ln n)^p}$?
+    Escribe el intervalo.
+  en: For which values of $p > 0$ does $\displaystyle \sum_{n=2}^{\infty} \frac{1}{n(\ln n)^p}$ converge?
+    Write the interval.
+respuesta:
+  intervalo: (1; +inf)
+pistas:
+- es: Estudia aparte el valor en el que el criterio no decide.
+  en: Study separately the value at which the test does not decide.
+explicacion:
+  es: Por el criterio de la integral, con $u = \ln x$ queda $\displaystyle\int \frac{du}{u^p}$ ([[comparacion-de-series|comparación]]
+    y otros criterios).
+  en: By the integral test, with $u = \ln x$ we get $\displaystyle\int \frac{du}{u^p}$ ([[comparacion-de-series|comparison]]
+    and other tests).

@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- serie
+enunciado:
+  es: Calcula $\displaystyle\sum_{n=1}^{\infty} \dfrac{3n + 1}{3^n}$.
+  en: Find $\displaystyle\sum_{n=1}^{\infty} \dfrac{3n + 1}{3^n}$.
+respuesta:
+  valor: 11/4
+pistas:
+- es: Llama $S$ a la suma y resta la serie multiplicada por la razón.
+  en: Call the sum $S$ and subtract the series multiplied by the ratio.
+explicacion:
+  es: Con $S - \dfrac{S}{3}$ queda $\dfrac{4}{3} + \dfrac{3}{9} + \dfrac{3}{27} + \dots = \dfrac{11}{6}$.
+    La suma es $\dfrac{11}{4}$ ([[serie|suma de una serie]]).
+  en: With $S - \dfrac{S}{3}$ we get $\dfrac{4}{3} + \dfrac{3}{9} + \dfrac{3}{27} + \dots = \dfrac{11}{6}$.
+    The sum is $\dfrac{11}{4}$ ([[serie|sum of a series]]).

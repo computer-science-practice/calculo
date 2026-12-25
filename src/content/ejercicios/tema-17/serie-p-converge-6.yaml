@@ -1,0 +1,28 @@
+tipo: test
+dificultad: baja
+conceptos:
+- serie-armonica
+enunciado:
+  es: ¿Verdadero o falso? La serie $\displaystyle\sum_{n=1}^{\infty} \dfrac{\sqrt{n}}{n}$ converge.
+  en: True or false? The series $\displaystyle\sum_{n=1}^{\infty} \dfrac{\sqrt{n}}{n}$ converges.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: Escríbela como $\dfrac{1}{n^p}$, quizá con un número delante.
+  en: Write it as $\dfrac{1}{n^p}$, maybe with a number in front.
+explicacion:
+  es: 'El exponente es $p = \dfrac{1}{2}$, y converge solo si $p > 1$: diverge ([[serie-armonica|series
+    p]]).'
+  en: 'The exponent is $p = \dfrac{1}{2}$, and it converges only if $p > 1$: it diverges ([[serie-armonica|p-series]]).'

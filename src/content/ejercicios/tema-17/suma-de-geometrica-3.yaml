@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- serie-geometrica
+enunciado:
+  es: Calcula $\displaystyle\sum_{n=1}^{\infty} \left(\dfrac{2}{5}\right)^n$.
+  en: Find $\displaystyle\sum_{n=1}^{\infty} \left(\dfrac{2}{5}\right)^n$.
+respuesta:
+  valor: 2/3
+pistas:
+- es: $\dfrac{\text{primer término}}{1 - \text{razón}}$.
+  en: $\dfrac{\text{first term}}{1 - \text{ratio}}$.
+explicacion:
+  es: 'El primer término es $\dfrac{2}{5}$ y la razón, $\dfrac{2}{5}$: $\dfrac{\dfrac{2}{5}}{1 - \dfrac{2}{5}}
+    = \dfrac{2}{3}$ ([[serie-geometrica|serie geométrica]]).'
+  en: 'The first term is $\dfrac{2}{5}$ and the ratio, $\dfrac{2}{5}$: $\dfrac{\dfrac{2}{5}}{1 - \dfrac{2}{5}}
+    = \dfrac{2}{3}$ ([[serie-geometrica|geometric series]]).'

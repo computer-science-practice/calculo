@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- criterio-del-cociente
+enunciado:
+  es: ¿Qué criterio es el más directo para $\displaystyle\sum_{n=1}^{\infty} \frac{(n!)^2 3^n}{(2n)!}$?
+  en: Which test is the most direct for $\displaystyle\sum_{n=1}^{\infty} \frac{(n!)^2 3^n}{(2n)!}$?
+opciones:
+- texto:
+    es: El del cociente, que da $L = \dfrac{3}{4}$
+    en: The ratio test, which gives $L = \dfrac{3}{4}$
+  correcta: true
+  porque:
+    es: Los factoriales se simplifican.
+    en: The factorials simplify.
+- texto:
+    es: El de Leibniz, porque los términos decrecen
+    en: The Leibniz test, because the terms decrease
+  porque:
+    es: No es alternada.
+    en: It is not alternating.
+- texto:
+    es: El de la integral, con $f(x) = \dfrac{(x!)^2 3^x}{(2x)!}$
+    en: The integral test, with $f(x) = \dfrac{(x!)^2 3^x}{(2x)!}$
+  porque:
+    es: No se sabe integrar.
+    en: We cannot integrate it.
+- texto:
+    es: El de comparación, con $\dfrac{1}{n^2}$
+    en: The comparison test, with $\dfrac{1}{n^2}$
+  porque:
+    es: Los factoriales no se comparan bien con potencias.
+    en: Factorials are hard to compare with powers.
+pistas:
+- es: Hay factoriales y potencias.
+  en: There are factorials and powers.
+explicacion:
+  es: '$\dfrac{a_{n+1}}{a_n} = \dfrac{3(n + 1)^2}{(2n + 2)(2n + 1)} \to \dfrac{3}{4}$: converge ([[criterio-del-cociente|criterio
+    del cociente]]).'
+  en: '$\dfrac{a_{n+1}}{a_n} = \dfrac{3(n + 1)^2}{(2n + 2)(2n + 1)} \to \dfrac{3}{4}$: it converges ([[criterio-del-cociente|ratio
+    test]]).'

@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- criterio-del-cociente
+enunciado:
+  es: En $\displaystyle\sum_{n=1}^{\infty} \dfrac{5^n}{n^2}$, ¿cuál es el límite de $\dfrac{a_{n+1}}{a_n}$?
+  en: In $\displaystyle\sum_{n=1}^{\infty} \dfrac{5^n}{n^2}$, what is the limit of $\dfrac{a_{n+1}}{a_n}$?
+respuesta:
+  limite: '5'
+pistas:
+- es: Escribe $a_{n+1}$ y simplifica.
+  en: Write $a_{n+1}$ and simplify.
+explicacion:
+  es: '$\dfrac{a_{n+1}}{a_n} = \dfrac{5n^2}{(n + 1)^2} \to 5$: la serie diverge ([[criterio-del-cociente|criterio
+    del cociente]]).'
+  en: '$\dfrac{a_{n+1}}{a_n} = \dfrac{5n^2}{(n + 1)^2} \to 5$: the series diverges ([[criterio-del-cociente|ratio
+    test]]).'

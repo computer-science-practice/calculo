@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- serie-geometrica
+enunciado:
+  es: En los mismos cuadrados encajados (el primero de lado $1$ y cada uno une los puntos medios del anterior),
+    ¿cuánto suman todos los perímetros?
+  en: In the same nested squares (the first of side $1$ and each joining the midpoints of the previous
+    one), what is the sum of all the perimeters?
+respuesta:
+  valor: 8 + 4raiz(2)
+pistas:
+- es: La razón de los perímetros es $\dfrac{\sqrt{2}}{2}$.
+  en: The ratio of the perimeters is $\dfrac{\sqrt{2}}{2}$.
+explicacion:
+  es: $\dfrac{4}{1 - \frac{\sqrt{2}}{2}} = \dfrac{8}{2 - \sqrt{2}} = 4(2 + \sqrt{2}) = 8 + 4\sqrt{2}$
+    ([[serie-geometrica|serie geométrica]]).
+  en: $\dfrac{4}{1 - \frac{\sqrt{2}}{2}} = \dfrac{8}{2 - \sqrt{2}} = 4(2 + \sqrt{2}) = 8 + 4\sqrt{2}$
+    ([[serie-geometrica|geometric series]]).

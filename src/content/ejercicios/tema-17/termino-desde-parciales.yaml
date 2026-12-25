@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- serie
+enunciado:
+  es: Las sumas parciales de una serie son $S_N = N^2$. ¿Cuánto vale el término $a_5$?
+  en: The partial sums of a series are $S_N = N^2$. What is the term $a_5$?
+respuesta:
+  valor: '9'
+etiqueta:
+  es: $a_5 =$
+  en: $a_5 =$
+pistas:
+- es: $a_5 = S_5 - S_4$.
+  en: $a_5 = S_5 - S_4$.
+explicacion:
+  es: $25 - 16 = 9$ ([[serie|sumas parciales]]).
+  en: $25 - 16 = 9$ ([[serie|partial sums]]).

@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- serie-geometrica
+enunciado:
+  es: Una pelota cae desde $6$ m y en cada bote sube a la mitad de la altura anterior. ¿Cuántos metros
+    recorre en total?
+  en: A ball falls from $6$ m and on each bounce rises to half of the previous height. How many metres
+    does it travel in total?
+respuesta:
+  valor: '18'
+pistas:
+- es: Baja $6$, y después sube y baja $3$, $1{,}5$…
+  en: It falls $6$, and then goes up and down $3$, $1{,}5$…
+explicacion:
+  es: $6 + 2(3 + 1{,}5 + \dots) = 6 + 2 \cdot \dfrac{3}{1 - 1/2} = 18$ ([[serie-geometrica|serie geométrica]]).
+  en: $6 + 2(3 + 1{,}5 + \dots) = 6 + 2 \cdot \dfrac{3}{1 - 1/2} = 18$ ([[serie-geometrica|geometric series]]).

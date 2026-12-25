@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- serie-geometrica
+enunciado:
+  es: Calcula $\displaystyle\sum_{n=0}^{\infty} \dfrac{2^n}{7^n}$.
+  en: Find $\displaystyle\sum_{n=0}^{\infty} \dfrac{2^n}{7^n}$.
+respuesta:
+  valor: 7/5
+pistas:
+- es: $\dfrac{\text{primer término}}{1 - \text{razón}}$.
+  en: $\dfrac{\text{first term}}{1 - \text{ratio}}$.
+explicacion:
+  es: 'El primer término es $1$ y la razón, $\dfrac{2}{7}$: $\dfrac{1}{1 - \dfrac{2}{7}} = \dfrac{7}{5}$
+    ([[serie-geometrica|serie geométrica]]).'
+  en: 'The first term is $1$ and the ratio, $\dfrac{2}{7}$: $\dfrac{1}{1 - \dfrac{2}{7}} = \dfrac{7}{5}$
+    ([[serie-geometrica|geometric series]]).'

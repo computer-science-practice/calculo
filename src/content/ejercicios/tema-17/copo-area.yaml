@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- serie-geometrica
+enunciado:
+  es: Un cuadrado de lado $1$ tiene dentro otro que une los puntos medios de sus lados, y así sin fin.
+    ¿Cuánto suman todas las áreas?
+  en: A square of side $1$ has inside another one joining the midpoints of its sides, and so on forever.
+    What is the sum of all the areas?
+respuesta:
+  valor: '2'
+pistas:
+- es: El lado de cada cuadrado es $\dfrac{\sqrt{2}}{2}$ del anterior.
+  en: The side of each square is $\dfrac{\sqrt{2}}{2}$ of the previous one.
+explicacion:
+  es: 'El área se divide entre $2$ en cada paso: $\dfrac{1}{1 - 1/2} = 2$ ([[serie-geometrica|serie geométrica]]).'
+  en: 'The area is divided by $2$ at each step: $\dfrac{1}{1 - 1/2} = 2$ ([[serie-geometrica|geometric
+    series]]).'

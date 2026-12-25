@@ -1,0 +1,29 @@
+tipo: test
+dificultad: baja
+conceptos:
+- criterio-de-leibniz
+enunciado:
+  es: ¿Verdadero o falso? La serie $\displaystyle\sum_{n=1}^{\infty} \frac{(-1)^n}{n}$ converge.
+  en: True or false? The series $\displaystyle\sum_{n=1}^{\infty} \frac{(-1)^n}{n}$ converges.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+pistas:
+- es: Es alternada. ¿Decrece $\dfrac{1}{n}$ hacia $0$?
+  en: It is alternating. Does $\dfrac{1}{n}$ decrease to $0$?
+explicacion:
+  es: '$\dfrac{1}{n}$ es decreciente y tiende a $0$: converge por el [[criterio-de-leibniz|criterio de
+    Leibniz]].'
+  en: '$\dfrac{1}{n}$ is decreasing and tends to $0$: it converges by the [[criterio-de-leibniz|Leibniz
+    test]].'

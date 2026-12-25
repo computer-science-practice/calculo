@@ -1,0 +1,31 @@
+tipo: test
+dificultad: media
+conceptos:
+- comparacion-de-series
+enunciado:
+  es: ¿Verdadero o falso? La serie $\displaystyle\sum_{n=1}^{\infty} \dfrac{\operatorname{arctg} n}{n^2}$
+    converge.
+  en: True or false? The series $\displaystyle\sum_{n=1}^{\infty} \dfrac{\operatorname{arctg} n}{n^2}$
+    converges.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+pistas:
+- es: Mira primero si $a_n \to 0$ y después elige el criterio.
+  en: First check whether $a_n \to 0$ and then choose the test.
+explicacion:
+  es: El cociente con $\dfrac{1}{n^{2}}$ tiende a $\dfrac{\pi}{2}$, y la serie $p$ con $p = 2$ converge
+    ([[comparacion-de-series|comparación]]).
+  en: The quotient with $\dfrac{1}{n^{2}}$ tends to $\dfrac{\pi}{2}$, and the $p$-series with $p = 2$
+    converges ([[comparacion-de-series|comparison]]).

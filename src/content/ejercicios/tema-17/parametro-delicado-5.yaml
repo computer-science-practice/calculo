@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- comparacion-de-series
+enunciado:
+  es: ¿Para qué valores de $p > 0$ converge $\displaystyle \sum_{n=1}^{\infty} \frac{n^n}{p^n\,n!}$? Escribe
+    el intervalo.
+  en: For which values of $p > 0$ does $\displaystyle \sum_{n=1}^{\infty} \frac{n^n}{p^n\,n!}$ converge?
+    Write the interval.
+respuesta:
+  intervalo: (e; +inf)
+pistas:
+- es: Estudia aparte el valor en el que el criterio no decide.
+  en: Study separately the value at which the test does not decide.
+explicacion:
+  es: El cociente es $\dfrac{1}{p}\left(1 + \dfrac{1}{n}\right)^n \to \dfrac{e}{p}$; con $p = e$, los
+    términos son como $\dfrac{1}{\sqrt{2\pi n}}$ ([[comparacion-de-series|comparación]] y otros criterios).
+  en: The ratio is $\dfrac{1}{p}\left(1 + \dfrac{1}{n}\right)^n \to \dfrac{e}{p}$; with $p = e$, the terms
+    are like $\dfrac{1}{\sqrt{2\pi n}}$ ([[comparacion-de-series|comparison]] and other tests).

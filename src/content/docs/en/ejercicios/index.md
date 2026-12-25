@@ -37,3 +37,4 @@ exact result is given ($\sqrt{2}$, not $1{,}41$).
 
 15. [Sequences and their limits](tema-15/) · [exam](tema-15/examen/)
 16. [Progressions and linear recurrences](tema-16/) · [exam](tema-16/examen/)
+17. [Series](tema-17/) · [exam](tema-17/examen/)

@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- serie-geometrica
+enunciado:
+  es: Calcula $\displaystyle\sum_{n=0}^{\infty} \dfrac{3^n - 2^n}{6^n}$.
+  en: Find $\displaystyle\sum_{n=0}^{\infty} \dfrac{3^n - 2^n}{6^n}$.
+respuesta:
+  valor: 1/2
+pistas:
+- es: Escríbela como suma de series geométricas y mira dónde empieza cada una.
+  en: Write it as a sum of geometric series and see where each one starts.
+explicacion:
+  es: 'Se separa en dos geométricas, que suman $2$ y $-\dfrac{3}{2}$: $\dfrac{1}{2}$ ([[serie-geometrica|serie
+    geométrica]]).'
+  en: 'It splits into two geometric ones, with sums $2$ and $-\dfrac{3}{2}$: $\dfrac{1}{2}$ ([[serie-geometrica|geometric
+    series]]).'

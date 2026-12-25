@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- comparacion-de-series
+enunciado:
+  es: ¿Para qué $k$ converge $\displaystyle\sum_{n=1}^{\infty} \left(\frac{3}{n} - \frac{k}{n + 1}\right)$?
+  en: For which $k$ does $\displaystyle\sum_{n=1}^{\infty} \left(\frac{3}{n} - \frac{k}{n + 1}\right)$
+    converge?
+respuesta:
+  valor: '3'
+etiqueta:
+  es: $k =$
+  en: $k =$
+pistas:
+- es: Junta las dos fracciones y mira el grado del numerador.
+  en: Join the two fractions and look at the degree of the numerator.
+explicacion:
+  es: Es $\dfrac{(3 - k)n + 3}{n(n + 1)}$. Si $k \neq 3$ se comporta como $\dfrac{3 - k}{n}$ y diverge;
+    con $k = 3$, como $\dfrac{3}{n^2}$ ([[comparacion-de-series|comparación por cociente]]).
+  en: It is $\dfrac{(3 - k)n + 3}{n(n + 1)}$. If $k \neq 3$ it behaves like $\dfrac{3 - k}{n}$ and diverges;
+    with $k = 3$, like $\dfrac{3}{n^2}$ ([[comparacion-de-series|limit comparison]]).

@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- serie
+enunciado:
+  es: ¿Cuánto vale la suma parcial $S_{9}$ de $\displaystyle\sum_{n=1}^{\infty} \dfrac{1}{n(n + 1)}$?
+  en: What is the partial sum $S_{9}$ of $\displaystyle\sum_{n=1}^{\infty} \dfrac{1}{n(n + 1)}$?
+respuesta:
+  valor: 9/10
+etiqueta:
+  es: $S_{9} =$
+  en: $S_{9} =$
+pistas:
+- es: Suma los $9$ primeros términos.
+  en: Add the first $9$ terms.
+explicacion:
+  es: Los $9$ primeros términos suman $\dfrac{9}{10}$ ([[serie|sumas parciales]]).
+  en: The first $9$ terms add up to $\dfrac{9}{10}$ ([[serie|partial sums]]).

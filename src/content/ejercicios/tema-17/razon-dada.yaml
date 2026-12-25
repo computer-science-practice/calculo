@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- serie-geometrica
+enunciado:
+  es: Una serie geométrica tiene primer término $6$ y suma $8$. ¿Cuál es su razón?
+  en: A geometric series has first term $6$ and sum $8$. What is its ratio?
+respuesta:
+  valor: 1/4
+etiqueta:
+  es: $r =$
+  en: $r =$
+pistas:
+- es: $\dfrac{6}{1 - r} = 8$.
+  en: $\dfrac{6}{1 - r} = 8$.
+explicacion:
+  es: $1 - r = \dfrac{6}{8}$, así que $r = \dfrac{1}{4}$ ([[serie-geometrica|serie geométrica]]).
+  en: $1 - r = \dfrac{6}{8}$, so $r = \dfrac{1}{4}$ ([[serie-geometrica|geometric series]]).

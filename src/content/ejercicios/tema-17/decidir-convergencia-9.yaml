@@ -1,0 +1,29 @@
+tipo: test
+dificultad: media
+conceptos:
+- comparacion-de-series
+enunciado:
+  es: ¿Verdadero o falso? La serie $\displaystyle\sum_{n=1}^{\infty} \cos\left(\dfrac{1}{n}\right)$ converge.
+  en: True or false? The series $\displaystyle\sum_{n=1}^{\infty} \cos\left(\dfrac{1}{n}\right)$ converges.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: Mira primero si $a_n \to 0$ y después elige el criterio.
+  en: First check whether $a_n \to 0$ and then choose the test.
+explicacion:
+  es: 'El término general tiende a $1$, no a $0$: diverge ([[condicion-necesaria-de-convergencia|condición
+    necesaria]]).'
+  en: 'The general term tends to $1$, not to $0$: it diverges ([[condicion-necesaria-de-convergencia|necessary
+    condition]]).'

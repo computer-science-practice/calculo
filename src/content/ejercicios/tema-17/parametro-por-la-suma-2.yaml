@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- serie-geometrica
+enunciado:
+  es: Halla $k > 0$ para que $\displaystyle\sum_{n=1}^{\infty} \frac{k}{(n + 1)(n + 2)} = 5$.
+  en: Find $k > 0$ so that $\displaystyle\sum_{n=1}^{\infty} \frac{k}{(n + 1)(n + 2)} = 5$.
+respuesta:
+  valor: '10'
+etiqueta:
+  es: $k =$
+  en: $k =$
+pistas:
+- es: Suma la serie dejando $k$ y después despeja.
+  en: Add up the series keeping $k$ and then solve.
+explicacion:
+  es: La suma es $\dfrac{k}{2}$. Igualada a $5$, $k = 10$ ([[serie-geometrica|series que se pueden sumar]]).
+  en: The sum is $\dfrac{k}{2}$. Setting it equal to $5$, $k = 10$ ([[serie-geometrica|series that can
+    be added up]]).

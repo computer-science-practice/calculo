@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- comparacion-de-series
+enunciado:
+  es: ¿Con qué $p$ se comporta $\displaystyle\sum_{n=1}^{\infty} \left(\dfrac{2n - 1}{n \sqrt{n + 1}}\right)$
+    como $\displaystyle\sum_{n=1}^{\infty} \frac{1}{n^p}$?
+  en: For which $p$ does $\displaystyle\sum_{n=1}^{\infty} \left(\dfrac{2n - 1}{n \sqrt{n + 1}}\right)$
+    behave like $\displaystyle\sum_{n=1}^{\infty} \frac{1}{n^p}$?
+respuesta:
+  valor: 1/2
+etiqueta:
+  es: $p =$
+  en: $p =$
+pistas:
+- es: Quédate con lo que manda y simplifica las potencias de $n$.
+  en: Keep the dominant terms and simplify the powers of $n$.
+explicacion:
+  es: $n^{1/2} a_n \to 2$, así que se compara con $p = \dfrac{1}{2}$ y diverge ([[comparacion-de-series|comparación
+    por cociente]]).
+  en: '$n^{1/2} a_n \to 2$, so we compare with $p = \dfrac{1}{2}$: it diverges ([[comparacion-de-series|limit
+    comparison]]).'

@@ -1,0 +1,27 @@
+tipo: test
+dificultad: media
+conceptos:
+- comparacion-de-series
+enunciado:
+  es: ¿Verdadero o falso? La serie $\displaystyle\sum_{n=1}^{\infty} \dfrac{4^n}{n!}$ converge.
+  en: True or false? The series $\displaystyle\sum_{n=1}^{\infty} \dfrac{4^n}{n!}$ converges.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+pistas:
+- es: Mira primero si $a_n \to 0$ y después elige el criterio.
+  en: First check whether $a_n \to 0$ and then choose the test.
+explicacion:
+  es: '$\dfrac{a_{n+1}}{a_n} \to 0$, menor que $1$: converge ([[criterio-del-cociente|criterio del cociente]]).'
+  en: '$\dfrac{a_{n+1}}{a_n} \to 0$, less than $1$: it converges ([[criterio-del-cociente|ratio test]]).'

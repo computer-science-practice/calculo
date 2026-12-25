@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- serie-geometrica
+enunciado:
+  es: Alguien escribe $\displaystyle\sum_{n=0}^{\infty} 2^n = \frac{1}{1 - 2} = -1$. ¿Cuál es el fallo?
+  en: Someone writes $\displaystyle\sum_{n=0}^{\infty} 2^n = \frac{1}{1 - 2} = -1$. What is the mistake?
+opciones:
+- texto:
+    es: Falta multiplicar por el número de términos
+    en: Multiplying by the number of terms is missing
+  porque:
+    es: Hay infinitos términos.
+    en: There are infinitely many terms.
+- texto:
+    es: La razón no es $2$, sino $\dfrac{1}{2}$
+    en: The ratio is not $2$, but $\dfrac{1}{2}$
+  porque:
+    es: Cada término es el doble del anterior.
+    en: Each term is twice the previous one.
+- texto:
+    es: El primer término no es $1$, sino $2$
+    en: The first term is not $1$, but $2$
+  porque:
+    es: $2^0 = 1$.
+    en: $2^0 = 1$.
+- texto:
+    es: La fórmula solo vale si $|r| < 1$, y aquí $r = 2$
+    en: The formula only holds if $|r| < 1$, and here $r = 2$
+  correcta: true
+  porque:
+    es: La serie diverge.
+    en: The series diverges.
+pistas:
+- es: Una suma de números positivos no puede ser negativa.
+  en: A sum of positive numbers cannot be negative.
+explicacion:
+  es: Las sumas parciales son $2^{N+1} - 1 \to +\infty$ ([[serie-geometrica|serie geométrica]]).
+  en: The partial sums are $2^{N+1} - 1 \to +\infty$ ([[serie-geometrica|geometric series]]).

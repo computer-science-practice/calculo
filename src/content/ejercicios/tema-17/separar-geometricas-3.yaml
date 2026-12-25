@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- serie-geometrica
+enunciado:
+  es: Calcula $\displaystyle\sum_{n=0}^{\infty} \dfrac{1 + (-1)^n}{4^n}$.
+  en: Find $\displaystyle\sum_{n=0}^{\infty} \dfrac{1 + (-1)^n}{4^n}$.
+respuesta:
+  valor: 32/15
+pistas:
+- es: Escríbela como suma de series geométricas y mira dónde empieza cada una.
+  en: Write it as a sum of geometric series and see where each one starts.
+explicacion:
+  es: 'Se separa en dos geométricas, que suman $\dfrac{4}{3}$ y $\dfrac{4}{5}$: $\dfrac{32}{15}$ ([[serie-geometrica|serie
+    geométrica]]).'
+  en: 'It splits into two geometric ones, with sums $\dfrac{4}{3}$ and $\dfrac{4}{5}$: $\dfrac{32}{15}$
+    ([[serie-geometrica|geometric series]]).'

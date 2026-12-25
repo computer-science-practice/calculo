@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- criterio-del-cociente
+enunciado:
+  es: Para estudiar $\displaystyle\sum_{n=1}^{\infty} \dfrac{3^nn!}{n^n}$, calcula el límite de $\dfrac{a_{n+1}}{a_n}$.
+  en: To study $\displaystyle\sum_{n=1}^{\infty} \dfrac{3^nn!}{n^n}$, find the limit of $\dfrac{a_{n+1}}{a_n}$.
+respuesta:
+  valor: 3/e
+etiqueta:
+  es: $L =$
+  en: $L =$
+pistas:
+- es: Simplifica los factoriales y las potencias.
+  en: Simplify factorials and powers.
+explicacion:
+  es: '$L = \dfrac{3}{e}$, que es mayor que $1$: la serie diverge ([[criterio-del-cociente|criterio del
+    cociente]]).'
+  en: '$L = \dfrac{3}{e}$, which is greater than $1$: the series diverges ([[criterio-del-cociente|ratio
+    test]]).'

@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- criterio-de-leibniz
+enunciado:
+  es: ¿Por qué no se puede aplicar Leibniz a $\displaystyle\sum_{n=1}^{\infty} (-1)^n\frac{n}{n + 1}$?
+  en: Why can the Leibniz test not be applied to $\displaystyle\sum_{n=1}^{\infty} (-1)^n\frac{n}{n +
+    1}$?
+opciones:
+- texto:
+    es: Porque empieza con signo menos, y hay que cambiarlo
+    en: Because it starts with a minus sign, and it must be changed
+  porque:
+    es: El primer signo no importa.
+    en: The first sign does not matter.
+- texto:
+    es: Porque $\dfrac{n}{n + 1}$ no tiende a $0$, y la serie diverge
+    en: Because $\dfrac{n}{n + 1}$ does not tend to $0$, and the series diverges
+  correcta: true
+  porque:
+    es: Falla la condición necesaria.
+    en: The necessary condition fails.
+- texto:
+    es: Porque no es alternada, y hay que usar el cociente
+    en: Because it is not alternating, and the ratio test is needed
+  porque:
+    es: Sí es alternada.
+    en: It is alternating.
+- texto:
+    es: Porque $\dfrac{n}{n + 1}$ es decreciente, y la serie diverge
+    en: Because $\dfrac{n}{n + 1}$ is decreasing, and the series diverges
+  porque:
+    es: Es creciente, y ser decreciente sería bueno.
+    en: It is increasing, and being decreasing would be good.
+pistas:
+- es: Comprueba las dos condiciones.
+  en: Check both conditions.
+explicacion:
+  es: El término general no tiende a $0$, así que diverge por la [[condicion-necesaria-de-convergencia|condición
+    necesaria]].
+  en: The general term does not tend to $0$, so it diverges by the [[condicion-necesaria-de-convergencia|necessary
+    condition]].

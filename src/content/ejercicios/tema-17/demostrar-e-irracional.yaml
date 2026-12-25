@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- serie
+enunciado:
+  es: Con $e = \displaystyle\sum_{n=0}^{\infty} \frac{1}{n!}$, se corta en $n = N$. ¿Qué cota del resto
+    sale al compararlo con una geométrica de razón $\dfrac{1}{N + 1}$?
+  en: With $e = \displaystyle\sum_{n=0}^{\infty} \frac{1}{n!}$, we stop at $n = N$. What bound for the
+    remainder comes from comparing it with a geometric series of ratio $\dfrac{1}{N + 1}$?
+opciones:
+- texto:
+    es: La cota $\dfrac{1}{N + 1}$
+    en: The bound $\dfrac{1}{N + 1}$
+  porque:
+    es: Vale, pero no es la que sale; es mucho peor.
+    en: It holds, but it is not the one we get; it is much worse.
+- texto:
+    es: La cota $\dfrac{1}{(N + 1)!}$
+    en: The bound $\dfrac{1}{(N + 1)!}$
+  porque:
+    es: Eso es solo el primer término del resto.
+    en: That is only the first term of the remainder.
+- texto:
+    es: La cota $\dfrac{1}{(N + 1) \cdot N!}$
+    en: The bound $\dfrac{1}{(N + 1) \cdot N!}$
+  porque:
+    es: Es lo mismo que $\frac{1}{(N + 1)!}$.
+    en: It is the same as $\frac{1}{(N + 1)!}$.
+- texto:
+    es: La cota $\dfrac{1}{N \cdot N!}$
+    en: The bound $\dfrac{1}{N \cdot N!}$
+  correcta: true
+  porque:
+    es: $\frac{1}{(N+1)!} \cdot \frac{1}{1 - \frac{1}{N+1}} = \frac{1}{N \cdot N!}$.
+    en: $\frac{1}{(N+1)!} \cdot \frac{1}{1 - \frac{1}{N+1}} = \frac{1}{N \cdot N!}$.
+pistas:
+- es: El primer término del resto es $\dfrac{1}{(N + 1)!}$.
+  en: The first term of the remainder is $\dfrac{1}{(N + 1)!}$.
+explicacion:
+  es: $\dfrac{1}{(N + 1)!}\left(1 + \dfrac{1}{N + 1} + \dfrac{1}{(N + 1)^2} + \dots\right) = \dfrac{1}{(N
+    + 1)!} \cdot \dfrac{N + 1}{N} = \dfrac{1}{N \cdot N!}$ ([[serie-geometrica|serie geométrica]]).
+  en: $\dfrac{1}{(N + 1)!}\left(1 + \dfrac{1}{N + 1} + \dfrac{1}{(N + 1)^2} + \dots\right) = \dfrac{1}{(N
+    + 1)!} \cdot \dfrac{N + 1}{N} = \dfrac{1}{N \cdot N!}$ ([[serie-geometrica|geometric series]]).

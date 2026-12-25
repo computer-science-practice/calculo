@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- convergencia-absoluta-de-series
+enunciado:
+  es: ¿Cómo se prueba que $\displaystyle\sum_{n=1}^{\infty} \frac{\cos n}{n^2}$ converge?
+  en: How do we prove that $\displaystyle\sum_{n=1}^{\infty} \frac{\cos n}{n^2}$ converges?
+opciones:
+- texto:
+    es: Con $\left|\dfrac{\cos n}{n^2}\right| \leq \dfrac{1}{n^2}$ y la convergencia absoluta
+    en: With $\left|\dfrac{\cos n}{n^2}\right| \leq \dfrac{1}{n^2}$ and absolute convergence
+  correcta: true
+  porque:
+    es: $\sum \frac{1}{n^2}$ converge.
+    en: $\sum \frac{1}{n^2}$ converges.
+- texto:
+    es: Con el criterio de Leibniz, porque cambia de signo
+    en: With the Leibniz test, because it changes sign
+  porque:
+    es: Los signos de $\cos n$ no se turnan.
+    en: The signs of $\cos n$ do not take turns.
+- texto:
+    es: Con el criterio del cociente, porque $L < 1$
+    en: With the ratio test, because $L < 1$
+  porque:
+    es: El cociente no tiene límite.
+    en: The ratio has no limit.
+- texto:
+    es: Con que $\dfrac{\cos n}{n^2} \to 0$ cuando $n \to \infty$
+    en: With $\dfrac{\cos n}{n^2} \to 0$ as $n \to \infty$
+  porque:
+    es: Eso no basta.
+    en: That is not enough.
+pistas:
+- es: Los signos no siguen un orden fijo.
+  en: The signs follow no fixed pattern.
+explicacion:
+  es: Se acota el valor absoluto por $\dfrac{1}{n^2}$ ([[convergencia-absoluta-de-series|convergencia
+    absoluta]]).
+  en: Bound the absolute value by $\dfrac{1}{n^2}$ ([[convergencia-absoluta-de-series|absolute convergence]]).

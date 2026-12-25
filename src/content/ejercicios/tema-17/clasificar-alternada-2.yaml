@@ -1,0 +1,35 @@
+tipo: test
+dificultad: alta
+conceptos:
+- convergencia-absoluta-de-series
+enunciado:
+  es: ¿Cómo se comporta $\displaystyle\sum_{n=1}^{\infty} (-1)^n\,\dfrac{n^3}{2^n}$?
+  en: How does $\displaystyle\sum_{n=1}^{\infty} (-1)^n\,\dfrac{n^3}{2^n}$ behave?
+opciones:
+- texto:
+    es: No es convergente
+    en: It is not convergent
+  porque:
+    es: La serie de los valores absolutos converge.
+    en: The series of absolute values converges.
+- texto:
+    es: Converge condicionalmente
+    en: It converges conditionally
+  porque:
+    es: La serie de los valores absolutos también converge.
+    en: The series of absolute values also converges.
+- texto:
+    es: Converge absolutamente
+    en: It converges absolutely
+  correcta: true
+  porque:
+    es: $\dfrac{a_{n+1}}{a_n} \to \dfrac{1}{2}$, menor que $1$.
+    en: $\dfrac{a_{n+1}}{a_n} \to \dfrac{1}{2}$, less than $1$.
+pistas:
+- es: Mira si $a_n \to 0$, después $\sum |a_n|$ y, si diverge, Leibniz.
+  en: Check whether $a_n \to 0$, then $\sum |a_n|$ and, if it diverges, Leibniz.
+explicacion:
+  es: 'Para $|a_n|$: $\dfrac{a_{n+1}}{a_n} \to \dfrac{1}{2}$, menor que $1$. Así que $\sum |a_n|$ converge
+    ([[convergencia-absoluta-de-series|convergencia absoluta]]).'
+  en: 'For $|a_n|$: $\dfrac{a_{n+1}}{a_n} \to \dfrac{1}{2}$, less than $1$. So $\sum |a_n|$ converges
+    ([[convergencia-absoluta-de-series|absolute convergence]]).'

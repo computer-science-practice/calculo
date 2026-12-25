@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- criterio-de-la-integral
+enunciado:
+  es: ¿Entre qué dos números enteros seguidos está $\displaystyle\sum_{n=1}^{\infty} \frac{1}{n\sqrt{n}}$,
+    si se suma el primer término y se acota el resto entre $\displaystyle\int_2^{+\infty} \frac{dx}{x^{3/2}}$
+    y $\displaystyle\int_1^{+\infty} \frac{dx}{x^{3/2}}$? Escribe el intervalo abierto.
+  en: Between which two consecutive integers does $\displaystyle\sum_{n=1}^{\infty} \frac{1}{n\sqrt{n}}$
+    lie, if we add the first term and bound the rest between $\displaystyle\int_2^{+\infty} \frac{dx}{x^{3/2}}$
+    and $\displaystyle\int_1^{+\infty} \frac{dx}{x^{3/2}}$? Write the open interval.
+respuesta:
+  intervalo: (2; 3)
+pistas:
+- es: Las integrales valen $\sqrt{2}$ y $2$.
+  en: The integrals equal $\sqrt{2}$ and $2$.
+explicacion:
+  es: $1 + \sqrt{2} < S < 1 + 2$, y $1 + \sqrt{2} \approx 2{,}41$. El valor es $2{,}612\dots$ ([[criterio-de-la-integral|criterio
+    de la integral]]).
+  en: $1 + \sqrt{2} < S < 1 + 2$, and $1 + \sqrt{2} \approx 2{,}41$. The value is $2{,}612\dots$ ([[criterio-de-la-integral|integral
+    test]]).

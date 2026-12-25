@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- serie
+enunciado:
+  es: ¿Cuánto vale la suma parcial $S_{4}$ de $\displaystyle\sum_{n=1}^{\infty} \dfrac{1}{2^n}$?
+  en: What is the partial sum $S_{4}$ of $\displaystyle\sum_{n=1}^{\infty} \dfrac{1}{2^n}$?
+respuesta:
+  valor: 15/16
+etiqueta:
+  es: $S_{4} =$
+  en: $S_{4} =$
+pistas:
+- es: Suma los $4$ primeros términos.
+  en: Add the first $4$ terms.
+explicacion:
+  es: Los $4$ primeros términos suman $\dfrac{15}{16}$ ([[serie|sumas parciales]]).
+  en: The first $4$ terms add up to $\dfrac{15}{16}$ ([[serie|partial sums]]).

@@ -1,0 +1,31 @@
+tipo: test
+dificultad: alta
+conceptos:
+- convergencia-absoluta-de-series
+enunciado:
+  es: ¿Verdadero o falso? Si $\displaystyle\sum a_n$ converge, con términos de cualquier signo, $\displaystyle\sum
+    a_n^2$ converge.
+  en: True or false? If $\displaystyle\sum a_n$ converges, with terms of any sign, $\displaystyle\sum
+    a_n^2$ converges.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: Busca una serie condicionalmente convergente.
+  en: Look for a conditionally convergent series.
+explicacion:
+  es: $\displaystyle\sum \frac{(-1)^n}{\sqrt{n}}$ converge por Leibniz, pero sus cuadrados son $\dfrac{1}{n}$,
+    la armónica ([[convergencia-absoluta-de-series|convergencia condicional]]).
+  en: $\displaystyle\sum \frac{(-1)^n}{\sqrt{n}}$ converges by Leibniz, but its squares are $\dfrac{1}{n}$,
+    the harmonic series ([[convergencia-absoluta-de-series|conditional convergence]]).

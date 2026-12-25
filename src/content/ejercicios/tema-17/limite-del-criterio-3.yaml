@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- criterio-del-cociente
+enunciado:
+  es: Para estudiar $\displaystyle\sum_{n=1}^{\infty} \dfrac{(2n)!}{(n!)^2}$, calcula el límite de $\dfrac{a_{n+1}}{a_n}$.
+  en: To study $\displaystyle\sum_{n=1}^{\infty} \dfrac{(2n)!}{(n!)^2}$, find the limit of $\dfrac{a_{n+1}}{a_n}$.
+respuesta:
+  valor: '4'
+etiqueta:
+  es: $L =$
+  en: $L =$
+pistas:
+- es: Simplifica los factoriales y las potencias.
+  en: Simplify factorials and powers.
+explicacion:
+  es: '$L = 4$, que es mayor que $1$: la serie diverge ([[criterio-del-cociente|criterio del cociente]]).'
+  en: '$L = 4$, which is greater than $1$: the series diverges ([[criterio-del-cociente|ratio test]]).'

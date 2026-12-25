@@ -1,0 +1,35 @@
+tipo: test
+dificultad: alta
+conceptos:
+- convergencia-absoluta-de-series
+enunciado:
+  es: ¿Cómo se comporta $\displaystyle\sum_{n=1}^{\infty} (-1)^n\,\dfrac{n!}{4^n}$?
+  en: How does $\displaystyle\sum_{n=1}^{\infty} (-1)^n\,\dfrac{n!}{4^n}$ behave?
+opciones:
+- texto:
+    es: No es convergente
+    en: It is not convergent
+  correcta: true
+  porque:
+    es: $\dfrac{a_{n+1}}{a_n} \to +\infty$, mayor que $1$.
+    en: $\dfrac{a_{n+1}}{a_n} \to +\infty$, greater than $1$.
+- texto:
+    es: Converge condicionalmente
+    en: It converges conditionally
+  porque:
+    es: El término general no tiende a $0$.
+    en: The general term does not tend to $0$.
+- texto:
+    es: Converge absolutamente
+    en: It converges absolutely
+  porque:
+    es: El término general no tiende a $0$.
+    en: The general term does not tend to $0$.
+pistas:
+- es: Mira si $a_n \to 0$, después $\sum |a_n|$ y, si diverge, Leibniz.
+  en: Check whether $a_n \to 0$, then $\sum |a_n|$ and, if it diverges, Leibniz.
+explicacion:
+  es: 'Para $|a_n|$: $\dfrac{a_{n+1}}{a_n} \to +\infty$, mayor que $1$. Así que la serie diverge ([[convergencia-absoluta-de-series|convergencia
+    absoluta]]).'
+  en: 'For $|a_n|$: $\dfrac{a_{n+1}}{a_n} \to +\infty$, greater than $1$. So the series diverges ([[convergencia-absoluta-de-series|absolute
+    convergence]]).'

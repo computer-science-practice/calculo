@@ -1,0 +1,39 @@
+tipo: test
+dificultad: alta
+conceptos:
+- convergencia-absoluta-de-series
+enunciado:
+  es: ¿Cómo se comporta $\displaystyle\sum_{n=1}^{\infty} (-1)^n\,(\sqrt{n + 1} - \sqrt{n})$?
+  en: How does $\displaystyle\sum_{n=1}^{\infty} (-1)^n\,(\sqrt{n + 1} - \sqrt{n})$ behave?
+opciones:
+- texto:
+    es: Converge absolutamente
+    en: It converges absolutely
+  porque:
+    es: La serie de los valores absolutos diverge.
+    en: The series of absolute values diverges.
+- texto:
+    es: No es convergente
+    en: It is not convergent
+  porque:
+    es: Cumple el criterio de Leibniz.
+    en: It satisfies the Leibniz test.
+- texto:
+    es: Converge condicionalmente
+    en: It converges conditionally
+  correcta: true
+  porque:
+    es: El cociente con $\dfrac{1}{n^{1/2}}$ tiende a $\dfrac{1}{2}$, y la serie $p$ con $p = \dfrac{1}{2}$
+      diverge.
+    en: The quotient with $\dfrac{1}{n^{1/2}}$ tends to $\dfrac{1}{2}$, and the $p$-series with $p = \dfrac{1}{2}$
+      diverges.
+pistas:
+- es: Mira si $a_n \to 0$, después $\sum |a_n|$ y, si diverge, Leibniz.
+  en: Check whether $a_n \to 0$, then $\sum |a_n|$ and, if it diverges, Leibniz.
+explicacion:
+  es: 'Para $|a_n|$: el cociente con $\dfrac{1}{n^{1/2}}$ tiende a $\dfrac{1}{2}$, y la serie $p$ con
+    $p = \dfrac{1}{2}$ diverge. Así que $\sum |a_n|$ diverge, pero $|a_n|$ decrece hacia $0$ y se cumple
+    Leibniz ([[convergencia-absoluta-de-series|convergencia absoluta]]).'
+  en: 'For $|a_n|$: the quotient with $\dfrac{1}{n^{1/2}}$ tends to $\dfrac{1}{2}$, and the $p$-series
+    with $p = \dfrac{1}{2}$ diverges. So $\sum |a_n|$ diverges, but $|a_n|$ decreases to $0$ and Leibniz
+    applies ([[convergencia-absoluta-de-series|absolute convergence]]).'

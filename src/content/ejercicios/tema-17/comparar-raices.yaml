@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- comparacion-de-series
+enunciado:
+  es: ¿Cuál de estas series converge?
+  en: Which of these series converges?
+opciones:
+- texto:
+    es: La serie $\displaystyle\sum \left(\sqrt{n^2 + n} - n\right)$
+    en: The series $\displaystyle\sum \left(\sqrt{n^2 + n} - n\right)$
+  porque:
+    es: El término tiende a $\frac{1}{2}$.
+    en: The term tends to $\frac{1}{2}$.
+- texto:
+    es: La serie $\displaystyle\sum \left(\sqrt{n^2 + 1} - n\right)^2$
+    en: The series $\displaystyle\sum \left(\sqrt{n^2 + 1} - n\right)^2$
+  correcta: true
+  porque:
+    es: Se comporta como $\frac{1}{4n^2}$.
+    en: It behaves like $\frac{1}{4n^2}$.
+- texto:
+    es: La serie $\displaystyle\sum \left(\sqrt{n + 1} - \sqrt{n}\right)^2$
+    en: The series $\displaystyle\sum \left(\sqrt{n + 1} - \sqrt{n}\right)^2$
+  porque:
+    es: Se comporta como $\frac{1}{4n}$.
+    en: It behaves like $\frac{1}{4n}$.
+- texto:
+    es: La serie $\displaystyle\sum \left(\sqrt{n^2 + 1} - n\right)$
+    en: The series $\displaystyle\sum \left(\sqrt{n^2 + 1} - n\right)$
+  porque:
+    es: Se comporta como $\frac{1}{2n}$.
+    en: It behaves like $\frac{1}{2n}$.
+pistas:
+- es: Usa el conjugado en cada una.
+  en: Use the conjugate in each one.
+explicacion:
+  es: $\sqrt{n^2 + 1} - n = \dfrac{1}{\sqrt{n^2 + 1} + n}$, que es como $\dfrac{1}{2n}$; al cuadrado,
+    como $\dfrac{1}{4n^2}$ ([[comparacion-de-series|comparación por cociente]]).
+  en: $\sqrt{n^2 + 1} - n = \dfrac{1}{\sqrt{n^2 + 1} + n}$, which is like $\dfrac{1}{2n}$; squared, like
+    $\dfrac{1}{4n^2}$ ([[comparacion-de-series|limit comparison]]).

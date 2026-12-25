@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- serie
+enunciado:
+  es: ¿Cuánto vale la suma parcial $S_{3}$ de $\displaystyle\sum_{n=1}^{\infty} \dfrac{(-1)^{n + 1}}{n}$?
+  en: What is the partial sum $S_{3}$ of $\displaystyle\sum_{n=1}^{\infty} \dfrac{(-1)^{n + 1}}{n}$?
+respuesta:
+  valor: 5/6
+etiqueta:
+  es: $S_{3} =$
+  en: $S_{3} =$
+pistas:
+- es: Suma los $3$ primeros términos.
+  en: Add the first $3$ terms.
+explicacion:
+  es: Los $3$ primeros términos suman $\dfrac{5}{6}$ ([[serie|sumas parciales]]).
+  en: The first $3$ terms add up to $\dfrac{5}{6}$ ([[serie|partial sums]]).

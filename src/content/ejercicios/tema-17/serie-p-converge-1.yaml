@@ -1,0 +1,27 @@
+tipo: test
+dificultad: baja
+conceptos:
+- serie-armonica
+enunciado:
+  es: ¿Verdadero o falso? La serie $\displaystyle\sum_{n=1}^{\infty} \dfrac{1}{n^3}$ converge.
+  en: True or false? The series $\displaystyle\sum_{n=1}^{\infty} \dfrac{1}{n^3}$ converges.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+pistas:
+- es: Escríbela como $\dfrac{1}{n^p}$, quizá con un número delante.
+  en: Write it as $\dfrac{1}{n^p}$, maybe with a number in front.
+explicacion:
+  es: 'El exponente es $p = 3$, y converge solo si $p > 1$: converge ([[serie-armonica|series p]]).'
+  en: 'The exponent is $p = 3$, and it converges only if $p > 1$: it converges ([[serie-armonica|p-series]]).'

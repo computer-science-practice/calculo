@@ -1,0 +1,29 @@
+tipo: test
+dificultad: baja
+conceptos:
+- condicion-necesaria-de-convergencia
+enunciado:
+  es: ¿Verdadero o falso? Si $a_n \to 0$, la serie $\displaystyle\sum a_n$ converge.
+  en: True or false? If $a_n \to 0$, the series $\displaystyle\sum a_n$ converges.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: Piensa en la serie armónica.
+  en: Think of the harmonic series.
+explicacion:
+  es: $\dfrac{1}{n} \to 0$ y $\displaystyle\sum \frac{1}{n}$ diverge. Es una [[condicion-necesaria-de-convergencia|condición
+    necesaria]], pero no suficiente.
+  en: $\dfrac{1}{n} \to 0$ and $\displaystyle\sum \frac{1}{n}$ diverges. It is a [[condicion-necesaria-de-convergencia|necessary
+    condition]], but not a sufficient one.

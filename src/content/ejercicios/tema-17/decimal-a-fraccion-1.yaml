@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- serie-geometrica
+enunciado:
+  es: Escribe $0{,}4545\dots$ como fracción.
+  en: Write $0{,}4545\dots$ as a fraction.
+respuesta:
+  valor: 5/11
+pistas:
+- es: La parte que se repite es una serie geométrica.
+  en: The repeating part is a geometric series.
+explicacion:
+  es: 'La parte periódica empieza por $\dfrac{45}{100}$ y tiene razón $\dfrac{1}{100}$: suma $\dfrac{5}{11}$
+    ([[serie-geometrica|decimales periódicos]]).'
+  en: 'The repeating part starts with $\dfrac{45}{100}$ and has ratio $\dfrac{1}{100}$: its sum is $\dfrac{5}{11}$
+    ([[serie-geometrica|repeating decimals]]).'

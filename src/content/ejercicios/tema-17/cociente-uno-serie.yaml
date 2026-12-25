@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- criterio-del-cociente
+enunciado:
+  es: Al aplicar el criterio del cociente sale $L = 1$. ¿Qué se concluye?
+  en: Applying the ratio test gives $L = 1$. What follows?
+opciones:
+- texto:
+    es: Que la serie diverge
+    en: That the series diverges
+  porque:
+    es: $\sum \frac{1}{n^2}$ da $L = 1$ y converge.
+    en: $\sum \frac{1}{n^2}$ gives $L = 1$ and converges.
+- texto:
+    es: Que la serie converge
+    en: That the series converges
+  porque:
+    es: $\sum \frac{1}{n}$ da $L = 1$ y diverge.
+    en: $\sum \frac{1}{n}$ gives $L = 1$ and diverges.
+- texto:
+    es: Que la suma de la serie es $1$
+    en: That the sum of the series is $1$
+  porque:
+    es: $L$ no es la suma.
+    en: $L$ is not the sum.
+- texto:
+    es: 'Nada: hay que usar otro criterio'
+    en: 'Nothing: another test must be used'
+  correcta: true
+  porque:
+    es: Pasa con $\frac{1}{n}$ y con $\frac{1}{n^2}$.
+    en: It happens with $\frac{1}{n}$ and with $\frac{1}{n^2}$.
+pistas:
+- es: Prueba con $\dfrac{1}{n}$ y con $\dfrac{1}{n^2}$.
+  en: Try $\dfrac{1}{n}$ and $\dfrac{1}{n^2}$.
+explicacion:
+  es: Con $L = 1$ el [[criterio-del-cociente|criterio del cociente]] no decide.
+  en: With $L = 1$ the [[criterio-del-cociente|ratio test]] does not decide.

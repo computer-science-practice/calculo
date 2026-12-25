@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- serie-geometrica
+enunciado:
+  es: Calcula $\displaystyle\sum_{n=1}^{\infty} \dfrac{2^n + 3}{5^n}$.
+  en: Find $\displaystyle\sum_{n=1}^{\infty} \dfrac{2^n + 3}{5^n}$.
+respuesta:
+  valor: 17/12
+pistas:
+- es: Escríbela como suma de series geométricas y mira dónde empieza cada una.
+  en: Write it as a sum of geometric series and see where each one starts.
+explicacion:
+  es: 'Se separa en dos geométricas, que suman $\dfrac{2}{3}$ y $\dfrac{3}{4}$: $\dfrac{17}{12}$ ([[serie-geometrica|serie
+    geométrica]]).'
+  en: 'It splits into two geometric ones, with sums $\dfrac{2}{3}$ and $\dfrac{3}{4}$: $\dfrac{17}{12}$
+    ([[serie-geometrica|geometric series]]).'

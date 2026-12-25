@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- convergencia-absoluta-de-series
+enunciado:
+  es: Con $\displaystyle\sum_{n=1}^{\infty} \frac{1}{n^2} = \frac{\pi^2}{6}$, calcula $\displaystyle\sum_{n=1}^{\infty}
+    \frac{(-1)^{n+1}}{n^2}$.
+  en: Using $\displaystyle\sum_{n=1}^{\infty} \frac{1}{n^2} = \frac{\pi^2}{6}$, find $\displaystyle\sum_{n=1}^{\infty}
+    \frac{(-1)^{n+1}}{n^2}$.
+respuesta:
+  valor: pi^2/12
+pistas:
+- es: Es la suma de todos menos dos veces la de los pares.
+  en: It is the sum of all minus twice the sum of the even ones.
+explicacion:
+  es: $\dfrac{\pi^2}{6} - 2 \cdot \dfrac{\pi^2}{24} = \dfrac{\pi^2}{12}$. Reordenar está permitido porque
+    converge [[convergencia-absoluta-de-series|absolutamente]].
+  en: $\dfrac{\pi^2}{6} - 2 \cdot \dfrac{\pi^2}{24} = \dfrac{\pi^2}{12}$. Reordering is allowed because
+    it converges [[convergencia-absoluta-de-series|absolutely]].

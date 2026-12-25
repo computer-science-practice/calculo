@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- serie
+enunciado:
+  es: Se cambian los $100$ primeros términos de una serie convergente. ¿Qué pasa?
+  en: The first $100$ terms of a convergent series are changed. What happens?
+opciones:
+- texto:
+    es: Sigue convergiendo, y a la misma suma
+    en: It still converges, and to the same sum
+  porque:
+    es: Esos términos también se suman.
+    en: Those terms are added too.
+- texto:
+    es: Diverge seguro
+    en: It certainly diverges
+  porque:
+    es: Cien términos suman un número finito.
+    en: A hundred terms add up to a finite number.
+- texto:
+    es: Sigue convergiendo, pero la suma puede cambiar
+    en: It still converges, but the sum may change
+  correcta: true
+  porque:
+    es: La suma cambia en lo que cambien esos términos.
+    en: The sum changes by as much as those terms change.
+- texto:
+    es: Puede dejar de converger
+    en: It may stop converging
+  porque:
+    es: La convergencia depende solo del final.
+    en: Convergence depends only on the tail.
+pistas:
+- es: Todas las sumas parciales, desde la $100$, cambian en la misma cantidad.
+  en: All the partial sums, from the $100$th on, change by the same amount.
+explicacion:
+  es: Si la diferencia es $d$, las sumas parciales pasan de tender a $S$ a tender a $S + d$ ([[serie|serie]]).
+  en: If the difference is $d$, the partial sums go from tending to $S$ to tending to $S + d$ ([[serie|series]]).

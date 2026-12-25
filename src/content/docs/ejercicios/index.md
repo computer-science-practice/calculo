@@ -37,3 +37,4 @@ resultado exacto ($\sqrt{2}$, no $1{,}41$).
 
 15. [Sucesiones y sus límites](tema-15/) · [examen](tema-15/examen/)
 16. [Progresiones y recurrencias lineales](tema-16/) · [examen](tema-16/examen/)
+17. [Series](tema-17/) · [examen](tema-17/examen/)

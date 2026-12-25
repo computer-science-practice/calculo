@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- comparacion-de-series
+enunciado:
+  es: $a_n > 0$ y $\displaystyle\sum a_n$ converge. ¿Qué se puede asegurar?
+  en: $a_n > 0$ and $\displaystyle\sum a_n$ converges. What can be guaranteed?
+opciones:
+- texto:
+    es: Que $\displaystyle\sum \sqrt{a_n}$ converge
+    en: That $\displaystyle\sum \sqrt{a_n}$ converges
+  porque:
+    es: Falla con $\frac{1}{n^2}$.
+    en: It fails with $\frac{1}{n^2}$.
+- texto:
+    es: Que $\displaystyle\sum a_n^2$ converge
+    en: That $\displaystyle\sum a_n^2$ converges
+  correcta: true
+  porque:
+    es: Desde un lugar, $a_n < 1$ y $a_n^2 < a_n$.
+    en: From some place on, $a_n < 1$ and $a_n^2 < a_n$.
+- texto:
+    es: Que $\displaystyle\sum \frac{1}{a_n}$ converge
+    en: That $\displaystyle\sum \frac{1}{a_n}$ converges
+  porque:
+    es: $\frac{1}{a_n} \to +\infty$.
+    en: $\frac{1}{a_n} \to +\infty$.
+- texto:
+    es: Que $\displaystyle\sum n\,a_n$ converge
+    en: That $\displaystyle\sum n\,a_n$ converges
+  porque:
+    es: Falla con $\frac{1}{n^2}$.
+    en: It fails with $\frac{1}{n^2}$.
+pistas:
+- es: Como converge, $a_n \to 0$.
+  en: As it converges, $a_n \to 0$.
+explicacion:
+  es: $a_n \to 0$, así que desde un lugar $0 < a_n^2 < a_n$, y se aplica la [[comparacion-de-series|comparación
+    directa]].
+  en: $a_n \to 0$, so from some place on $0 < a_n^2 < a_n$, and [[comparacion-de-series|direct comparison]]
+    applies.

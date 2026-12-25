@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- convergencia-absoluta-de-series
+enunciado:
+  es: ¿Qué se puede asegurar si $\displaystyle\sum |a_n|$ converge?
+  en: What can be guaranteed if $\displaystyle\sum |a_n|$ converges?
+opciones:
+- texto:
+    es: Que las dos tienen la misma suma
+    en: That both have the same sum
+  porque:
+    es: Solo si no hay términos negativos.
+    en: Only if there are no negative terms.
+- texto:
+    es: Que todos los $a_n$ son positivos
+    en: That all $a_n$ are positive
+  porque:
+    es: Pueden tener cualquier signo.
+    en: They may have any sign.
+- texto:
+    es: Que $\displaystyle\sum a_n$ converge
+    en: That $\displaystyle\sum a_n$ converges
+  correcta: true
+  porque:
+    es: La convergencia absoluta implica la convergencia.
+    en: Absolute convergence implies convergence.
+- texto:
+    es: Que $\displaystyle\sum a_n$ diverge
+    en: That $\displaystyle\sum a_n$ diverges
+  porque:
+    es: Los signos solo pueden ayudar.
+    en: The signs can only help.
+pistas:
+- es: Es el teorema de la convergencia absoluta.
+  en: It is the absolute convergence theorem.
+explicacion:
+  es: Si $\sum |a_n|$ converge, $\sum a_n$ [[convergencia-absoluta-de-series|converge absolutamente]].
+  en: If $\sum |a_n|$ converges, $\sum a_n$ [[convergencia-absoluta-de-series|converges absolutely]].

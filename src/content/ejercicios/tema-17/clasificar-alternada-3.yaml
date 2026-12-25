@@ -1,0 +1,35 @@
+tipo: test
+dificultad: alta
+conceptos:
+- convergencia-absoluta-de-series
+enunciado:
+  es: ¿Cómo se comporta $\displaystyle\sum_{n=1}^{\infty} (-1)^n\,\dfrac{n + 1}{3n - 1}$?
+  en: How does $\displaystyle\sum_{n=1}^{\infty} (-1)^n\,\dfrac{n + 1}{3n - 1}$ behave?
+opciones:
+- texto:
+    es: No es convergente
+    en: It is not convergent
+  correcta: true
+  porque:
+    es: El término general tiende a $\dfrac{1}{3}$, no a $0$.
+    en: The general term tends to $\dfrac{1}{3}$, not to $0$.
+- texto:
+    es: Converge condicionalmente
+    en: It converges conditionally
+  porque:
+    es: El término general no tiende a $0$.
+    en: The general term does not tend to $0$.
+- texto:
+    es: Converge absolutamente
+    en: It converges absolutely
+  porque:
+    es: El término general no tiende a $0$.
+    en: The general term does not tend to $0$.
+pistas:
+- es: Mira si $a_n \to 0$, después $\sum |a_n|$ y, si diverge, Leibniz.
+  en: Check whether $a_n \to 0$, then $\sum |a_n|$ and, if it diverges, Leibniz.
+explicacion:
+  es: 'Para $|a_n|$: el término general tiende a $\dfrac{1}{3}$, no a $0$. Así que la serie diverge ([[convergencia-absoluta-de-series|convergencia
+    absoluta]]).'
+  en: 'For $|a_n|$: the general term tends to $\dfrac{1}{3}$, not to $0$. So the series diverges ([[convergencia-absoluta-de-series|absolute
+    convergence]]).'

@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- criterio-del-cociente
+enunciado:
+  es: ¿Para qué valores de $k > 0$ asegura el criterio de la raíz que $\displaystyle\sum_{n=1}^{\infty}
+    \left(\frac{kn}{n + 4}\right)^n$ converge? Escribe el intervalo.
+  en: For which values of $k > 0$ does the root test ensure that $\displaystyle\sum_{n=1}^{\infty} \left(\frac{kn}{n
+    + 4}\right)^n$ converges? Write the interval.
+respuesta:
+  intervalo: (0; 1)
+pistas:
+- es: $\sqrt[n]{a_n} = \dfrac{kn}{n + 4}$.
+  en: $\sqrt[n]{a_n} = \dfrac{kn}{n + 4}$.
+explicacion:
+  es: $\sqrt[n]{a_n} \to k$, así que converge si $k < 1$. (Con $k = 1$ el criterio no decide, pero $a_n
+    \to e^{-4} \neq 0$ y diverge) ([[criterio-del-cociente|criterio de la raíz]]).
+  en: $\sqrt[n]{a_n} \to k$, so it converges if $k < 1$. (With $k = 1$ the test does not decide, but $a_n
+    \to e^{-4} \neq 0$ and it diverges) ([[criterio-del-cociente|root test]]).

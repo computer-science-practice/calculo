@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- criterio-de-leibniz
+enunciado:
+  es: Se aproxima $\displaystyle\sum_{n=1}^{\infty} \frac{(-1)^{n+1}}{n^2}$ con los $4$ primeros términos.
+    ¿De qué número seguro que no pasa el error?
+  en: $\displaystyle\sum_{n=1}^{\infty} \frac{(-1)^{n+1}}{n^2}$ is approximated with the first $4$ terms.
+    What bound for the error does the Leibniz test give?
+respuesta:
+  valor: 1/25
+pistas:
+- es: El error no pasa del primer término que se deja.
+  en: The error does not exceed the first term left out.
+explicacion:
+  es: El primero que se deja es el quinto, $\dfrac{1}{5^2}$ ([[criterio-de-leibniz|error en una alternada]]).
+  en: The first one left out is the fifth, $\dfrac{1}{5^2}$ ([[criterio-de-leibniz|error in an alternating
+    series]]).

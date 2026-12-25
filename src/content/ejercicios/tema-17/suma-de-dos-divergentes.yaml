@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- serie
+enunciado:
+  es: Si $\displaystyle\sum a_n$ converge y $\displaystyle\sum b_n$ diverge, ¿qué pasa con $\displaystyle\sum
+    (a_n + b_n)$?
+  en: If $\displaystyle\sum a_n$ converges and $\displaystyle\sum b_n$ diverges, what about $\displaystyle\sum
+    (a_n + b_n)$?
+opciones:
+- texto:
+    es: Diverge siempre
+    en: It always diverges
+  correcta: true
+  porque:
+    es: Si convergiera, $\sum b_n$ sería la resta de dos convergentes.
+    en: If it converged, $\sum b_n$ would be the difference of two convergent ones.
+- texto:
+    es: Converge siempre
+    en: It always converges
+  porque:
+    es: Prueba con $a_n = 0$.
+    en: Try $a_n = 0$.
+- texto:
+    es: Puede converger o divergir
+    en: It may converge or diverge
+  porque:
+    es: Eso pasa cuando divergen las dos.
+    en: That happens when both diverge.
+- texto:
+    es: Converge si $b_n \to 0$
+    en: It converges if $b_n \to 0$
+  porque:
+    es: Prueba con $a_n = 0$ y $b_n = \frac{1}{n}$.
+    en: Try $a_n = 0$ and $b_n = \frac{1}{n}$.
+pistas:
+- es: Escribe $b_n = (a_n + b_n) - a_n$.
+  en: Write $b_n = (a_n + b_n) - a_n$.
+explicacion:
+  es: Si convergiera, restándole $\sum a_n$ convergería también $\sum b_n$, y no lo hace ([[serie|reglas
+    de las series]]).
+  en: If it converged, subtracting $\sum a_n$ would make $\sum b_n$ converge too, and it does not ([[serie|rules
+    for series]]).

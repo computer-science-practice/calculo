@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- serie-geometrica
+enunciado:
+  es: Calcula $\displaystyle\sum_{n=1}^{\infty} \dfrac{2^{n + 1}}{3^n}$.
+  en: Find $\displaystyle\sum_{n=1}^{\infty} \dfrac{2^{n + 1}}{3^n}$.
+respuesta:
+  valor: '4'
+pistas:
+- es: Escríbela como suma de series geométricas y mira dónde empieza cada una.
+  en: Write it as a sum of geometric series and see where each one starts.
+explicacion:
+  es: 'Es una sola geométrica: el primer término entre $1$ menos la razón da $4$ ([[serie-geometrica|serie
+    geométrica]]).'
+  en: 'It is a single geometric one: the first term over $1$ minus the ratio gives $4$ ([[serie-geometrica|geometric
+    series]]).'
