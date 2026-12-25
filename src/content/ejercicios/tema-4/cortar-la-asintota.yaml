@@ -1,0 +1,29 @@
+tipo: test
+dificultad: baja
+conceptos:
+- asintota-horizontal
+enunciado:
+  es: ¿Verdadero o falso? La gráfica de una función no puede cortar a su asíntota horizontal.
+  en: True or false? The graph of a function cannot cross its horizontal asymptote.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: Prueba con $\dfrac{x}{x^2 + 1}$.
+  en: Try $\dfrac{x}{x^2 + 1}$.
+explicacion:
+  es: $\dfrac{x}{x^2 + 1}$ tiene la [[asintota-horizontal|asíntota horizontal]] $y = 0$ y pasa por el
+    origen. Solo cuenta lo que pasa muy lejos.
+  en: $\dfrac{x}{x^2 + 1}$ has the [[asintota-horizontal|horizontal asymptote]] $y = 0$ and passes through
+    the origin. Only what happens very far away counts.

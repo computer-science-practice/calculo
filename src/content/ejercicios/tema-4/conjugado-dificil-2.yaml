@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- infinito-menos-infinito
+enunciado:
+  es: Calcula $\displaystyle\lim_{x \to +\infty} (\sqrt{x^2 + 5x} - \sqrt{x^2 - x})$.
+  en: Find $\displaystyle\lim_{x \to +\infty} (\sqrt{x^2 + 5x} - \sqrt{x^2 - x})$.
+respuesta:
+  limite: '3'
+pistas:
+- es: Usa el conjugado para quitar la resta de raíces.
+  en: Use the conjugate to remove the difference of roots.
+- es: Después, mira qué manda arriba y abajo, con cuidado con los signos.
+  en: Then see what rules at the top and at the bottom, taking care with signs.
+explicacion:
+  es: Con el conjugado queda $\dfrac{6x}{\sqrt{x^2 + 5x} + \sqrt{x^2 - x}}$, y el denominador se comporta
+    como $2x$. El límite es $3$ ([[infinito-menos-infinito|infinito menos infinito]]).
+  en: With the conjugate we get $\dfrac{6x}{\sqrt{x^2 + 5x} + \sqrt{x^2 - x}}$, and the denominator behaves
+    like $2x$. The limit is $3$ ([[infinito-menos-infinito|infinity minus infinity]]).

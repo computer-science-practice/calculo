@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- comparacion-de-infinitos
+enunciado:
+  es: Calcula $\displaystyle\lim_{x \to +\infty} \dfrac{\ln x}{x}$.
+  en: Find $\displaystyle\lim_{x \to +\infty} \dfrac{\ln x}{x}$.
+respuesta:
+  limite: '0'
+pistas:
+- es: ¿Cuál de las dos funciones crece más deprisa?
+  en: Which of the two functions grows faster?
+explicacion:
+  es: En el orden de crecimiento, cualquier potencia crece más que el logaritmo ([[comparacion-de-infinitos|comparación
+    de infinitos]]).
+  en: In the order of growth, any power grows more than the logarithm ([[comparacion-de-infinitos|comparing
+    infinities]]).

@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- limite-infinito
+- asintota-vertical
+enunciado:
+  es: ¿Qué asíntota tiene $f(x) = \ln(x - 4)$?
+  en: Which asymptote does $f(x) = \ln(x - 4)$ have?
+opciones:
+- texto:
+    es: Una vertical en $x = 4$, por la derecha
+    en: A vertical one at $x = 4$, from the right
+  correcta: true
+  porque:
+    es: Ahí el logaritmo tiende a $-\infty$.
+    en: There the logarithm tends to $-\infty$.
+- texto:
+    es: Una vertical en $x = 5$, por la derecha
+    en: A vertical one at $x = 5$, from the right
+  porque:
+    es: Ahí vale $\ln 1 = 0$.
+    en: There it equals $\ln 1 = 0$.
+- texto:
+    es: Ninguna, porque el logaritmo no es un cociente
+    en: None, because the logarithm is not a quotient
+  porque:
+    es: También hay asíntotas sin cocientes.
+    en: There are asymptotes without quotients too.
+- texto:
+    es: Una horizontal en $y = 0$, por la derecha
+    en: A horizontal one at $y = 0$, on the right
+  porque:
+    es: Al crecer $x$, el logaritmo tiende a $+\infty$.
+    en: As $x$ grows, the logarithm tends to $+\infty$.
+pistas:
+- es: ¿Dónde recibe un cero el logaritmo?
+  en: Where does the logarithm receive a zero?
+explicacion:
+  es: 'Cuando $x \to 4^+$, $x - 4 \to 0^+$ y el logaritmo tiende a $-\infty$: [[asintota-vertical|asíntota
+    vertical]] $x = 4$.'
+  en: 'When $x \to 4^+$, $x - 4 \to 0^+$ and the logarithm tends to $-\infty$: [[asintota-vertical|vertical
+    asymptote]] $x = 4$.'

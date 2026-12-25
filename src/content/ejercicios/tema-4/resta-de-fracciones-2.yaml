@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- infinito-menos-infinito
+enunciado:
+  es: Calcula $\displaystyle\lim_{x \to +\infty} \left(\dfrac{x^2 + 1}{x} - \dfrac{x^2 - 3x}{x + 1}\right)$.
+  en: Find $\displaystyle\lim_{x \to +\infty} \left(\dfrac{x^2 + 1}{x} - \dfrac{x^2 - 3x}{x + 1}\right)$.
+respuesta:
+  limite: '4'
+pistas:
+- es: Haz la resta y simplifica antes de calcular el límite.
+  en: Subtract and simplify before finding the limit.
+explicacion:
+  es: Al restar y simplificar queda $\dfrac{4x^2 + x + 1}{x^2 + x}$, cuyo límite es $4$. Así se quita
+    la indeterminación [[infinito-menos-infinito|infinito menos infinito]].
+  en: Subtracting and simplifying gives $\dfrac{4x^2 + x + 1}{x^2 + x}$, whose limit is $4$. That removes
+    the indeterminate form [[infinito-menos-infinito|infinity minus infinity]].

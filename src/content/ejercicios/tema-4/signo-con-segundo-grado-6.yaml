@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- limite-infinito
+enunciado:
+  es: Calcula $\displaystyle\lim_{x \to 5^-} \dfrac{x - 6}{5x - x^2}$.
+  en: Find $\displaystyle\lim_{x \to 5^-} \dfrac{x - 6}{5x - x^2}$.
+respuesta:
+  limite: -inf
+pistas:
+- es: 'Sustituye: sale un número entre cero.'
+  en: 'Substitute: you get a number over zero.'
+- es: Prueba con un valor muy cercano, como $4{,}9$, para ver el signo de $5x - x^2$.
+  en: Try a very close value, such as $4{,}9$, to see the sign of $5x - x^2$.
+explicacion:
+  es: El numerador tiende a $-1$ y, por ese lado, $5x - x^2$ tiende a $0$ con valores positivos. El [[limite-infinito|límite]]
+    es $-\infty$.
+  en: The numerator tends to $-1$ and, on that side, $5x - x^2$ tends to $0$ with positive values. The
+    [[limite-infinito|limit]] is $-\infty$.

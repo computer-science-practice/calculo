@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- infinito-entre-infinito
+enunciado:
+  es: Calcula $\displaystyle\lim_{x \to +\infty} \dfrac{\sqrt{x^3 + 1}}{x^2}$.
+  en: Find $\displaystyle\lim_{x \to +\infty} \dfrac{\sqrt{x^3 + 1}}{x^2}$.
+respuesta:
+  limite: '0'
+pistas:
+- es: ¿Cómo se comporta la raíz cuando $x$ es enorme?
+  en: How does the root behave when $x$ is huge?
+explicacion:
+  es: 'La raíz se comporta como $x^{3/2}$, de grado menor que $2$: el límite es $0$ ([[infinito-entre-infinito|infinito
+    entre infinito]]).'
+  en: 'The root behaves like $x^{3/2}$, whose degree is less than $2$: the limit is $0$ ([[infinito-entre-infinito|infinity
+    over infinity]]).'

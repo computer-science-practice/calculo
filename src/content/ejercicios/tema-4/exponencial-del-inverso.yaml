@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- limite-infinito
+enunciado:
+  es: Calcula $\displaystyle\lim_{x \to 0^-} e^{1/x}$.
+  en: Find $\displaystyle\lim_{x \to 0^-} e^{1/x}$.
+respuesta:
+  limite: '0'
+pistas:
+- es: ¿A qué tiende el exponente por la izquierda?
+  en: What does the exponent tend to from the left?
+explicacion:
+  es: Por la izquierda, $\dfrac{1}{x} \to -\infty$ ([[limite-infinito|límite infinito]]), y $e$ elevado
+    a algo que tiende a $-\infty$ tiende a $0$. Por la derecha el límite es $+\infty$.
+  en: From the left, $\dfrac{1}{x} \to -\infty$ ([[limite-infinito|infinite limit]]), and $e$ to the power
+    of something tending to $-\infty$ tends to $0$. From the right the limit is $+\infty$.

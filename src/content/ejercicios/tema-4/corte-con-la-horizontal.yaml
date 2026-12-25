@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- asintota-horizontal
+enunciado:
+  es: ¿En qué valor de $x$ corta la gráfica de $f(x) = \dfrac{x^2 + 3x - 4}{x^2 + 1}$ a su asíntota horizontal?
+  en: At which value of $x$ does the graph of $f(x) = \dfrac{x^2 + 3x - 4}{x^2 + 1}$ cross its horizontal
+    asymptote?
+respuesta:
+  valor: 5/3
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: Primero halla la asíntota; después iguala.
+  en: First find the asymptote; then set them equal.
+explicacion:
+  es: La [[asintota-horizontal|asíntota]] es $y = 1$. $x^2 + 3x - 4 = x^2 + 1$ da $3x = 5$, es decir,
+    $x = \dfrac{5}{3}$.
+  en: The [[asintota-horizontal|asymptote]] is $y = 1$. $x^2 + 3x - 4 = x^2 + 1$ gives $3x = 5$, that
+    is, $x = \dfrac{5}{3}$.

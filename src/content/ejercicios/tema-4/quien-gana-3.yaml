@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- comparacion-de-infinitos
+enunciado:
+  es: Calcula $\displaystyle\lim_{x \to +\infty} \dfrac{3^x}{2^x}$.
+  en: Find $\displaystyle\lim_{x \to +\infty} \dfrac{3^x}{2^x}$.
+respuesta:
+  limite: +inf
+pistas:
+- es: ¿Cuál de las dos funciones crece más deprisa?
+  en: Which of the two functions grows faster?
+explicacion:
+  es: En el orden de crecimiento, entre dos exponenciales gana la de mayor base ([[comparacion-de-infinitos|comparación
+    de infinitos]]).
+  en: In the order of growth, between two exponentials the one with the larger base wins ([[comparacion-de-infinitos|comparing
+    infinities]]).

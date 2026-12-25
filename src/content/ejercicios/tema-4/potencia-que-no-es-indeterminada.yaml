@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- uno-elevado-a-infinito
+enunciado:
+  es: Calcula $\displaystyle\lim_{x \to +\infty} \left(\frac{x + 1}{2x + 3}\right)^x$.
+  en: Find $\displaystyle\lim_{x \to +\infty} \left(\frac{x + 1}{2x + 3}\right)^x$.
+respuesta:
+  limite: '0'
+pistas:
+- es: Mira primero a qué tiende la base.
+  en: First check what the base tends to.
+explicacion:
+  es: 'La base tiende a $\dfrac{1}{2}$, no a $1$: no es [[uno-elevado-a-infinito|uno elevado a infinito]].
+    Un número menor que $1$ elevado a algo que crece sin tope tiende a $0$.'
+  en: 'The base tends to $\dfrac{1}{2}$, not to $1$: it is not [[uno-elevado-a-infinito|one to the infinity]].
+    A number less than $1$ to a power growing without bound tends to $0$.'

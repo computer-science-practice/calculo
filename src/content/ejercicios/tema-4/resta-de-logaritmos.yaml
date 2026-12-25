@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- infinito-menos-infinito
+enunciado:
+  es: Calcula $\displaystyle\lim_{x \to +\infty} (\ln(3x^2 + 1) - 2\ln x)$.
+  en: Find $\displaystyle\lim_{x \to +\infty} (\ln(3x^2 + 1) - 2\ln x)$.
+respuesta:
+  limite: ln(3)
+pistas:
+- es: Junta los dos logaritmos en uno.
+  en: Join the two logarithms into one.
+explicacion:
+  es: 'Es $\ln\dfrac{3x^2 + 1}{x^2}$, y la fracción tiende a $3$: el límite es $\ln 3$. Juntar los logaritmos
+    quita el [[infinito-menos-infinito|infinito menos infinito]].'
+  en: 'It is $\ln\dfrac{3x^2 + 1}{x^2}$, and the fraction tends to $3$: the limit is $\ln 3$. Joining
+    the logarithms removes the [[infinito-menos-infinito|infinity minus infinity]].'

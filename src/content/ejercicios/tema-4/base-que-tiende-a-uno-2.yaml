@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- uno-elevado-a-infinito
+enunciado:
+  es: Calcula $\displaystyle\lim_{x \to +\infty} \left(\dfrac{x - 1}{x + 1}\right)^{2x}$.
+  en: Find $\displaystyle\lim_{x \to +\infty} \left(\dfrac{x - 1}{x + 1}\right)^{2x}$.
+respuesta:
+  limite: e^(-4)
+pistas:
+- es: La base tiende a $1$ y el exponente, a infinito.
+  en: The base tends to $1$ and the exponent, to infinity.
+- es: Calcula el límite del exponente por la base menos uno.
+  en: Find the limit of the exponent times the base minus one.
+explicacion:
+  es: 'Es [[uno-elevado-a-infinito|uno elevado a infinito]]. El exponente por la base menos uno es $\dfrac{-4x}{x
+    + 1}$, que tiende a $-4$: el límite es $e^{-4}$.'
+  en: 'It is [[uno-elevado-a-infinito|one to the infinity]]. The exponent times the base minus one is
+    $\dfrac{-4x}{x + 1}$, which tends to $-4$: the limit is $e^{-4}$.'

@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- infinito-entre-infinito
+enunciado:
+  es: Calcula $\displaystyle\lim_{x \to +\infty} \dfrac{1 - 3x}{x + 7}$.
+  en: Find $\displaystyle\lim_{x \to +\infty} \dfrac{1 - 3x}{x + 7}$.
+respuesta:
+  limite: '-3'
+pistas:
+- es: Compara el grado de arriba con el de abajo.
+  en: Compare the degree of the top with that of the bottom.
+explicacion:
+  es: 'Es la indeterminación [[infinito-entre-infinito|infinito entre infinito]]: los grados son iguales,
+    y el límite es el cociente de los coeficientes principales, $-3$ entre $1$.'
+  en: 'It is the indeterminate form [[infinito-entre-infinito|infinity over infinity]]: the degrees are
+    equal, and the limit is the quotient of the leading coefficients, $-3$ over $1$.'

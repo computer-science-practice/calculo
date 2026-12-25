@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- indeterminacion
+enunciado:
+  es: ¿Qué sale al sustituir en $\displaystyle\lim_{x \to 0^+} (1 + x)^{1/x}$?
+  en: What do we get on substituting in $\displaystyle\lim_{x \to 0^+} (1 + x)^{1/x}$?
+opciones:
+- texto:
+    es: La indeterminación $1^\infty$
+    en: The indeterminate form $1^\infty$
+  correcta: true
+  porque:
+    es: La base tiende a $1$ y el exponente, a $+\infty$.
+    en: The base tends to $1$ and the exponent, to $+\infty$.
+- texto:
+    es: La indeterminación $0^0$
+    en: The indeterminate form $0^0$
+  porque:
+    es: La base no tiende a $0$.
+    en: The base does not tend to $0$.
+- texto:
+    es: El número $1$, sin indeterminación
+    en: The number $1$, with no indeterminate form
+  porque:
+    es: El exponente crece sin tope.
+    en: The exponent grows without bound.
+- texto:
+    es: La indeterminación $\infty^0$
+    en: The indeterminate form $\infty^0$
+  porque:
+    es: La base no se hace infinita.
+    en: The base does not become infinite.
+pistas:
+- es: Mira por separado la base y el exponente.
+  en: Look at the base and the exponent separately.
+explicacion:
+  es: Con $u = \dfrac{1}{x}$ es el límite básico, y su valor es $e$. Es la [[indeterminacion|indeterminación]]
+    $1^\infty$.
+  en: With $u = \dfrac{1}{x}$ it is the basic limit, and its value is $e$. It is the [[indeterminacion|indeterminate
+    form]] $1^\infty$.

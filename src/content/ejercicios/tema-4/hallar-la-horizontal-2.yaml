@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- asintota-horizontal
+enunciado:
+  es: La asíntota horizontal de $f(x) = \dfrac{x^2 - 1}{4x^2 + x}$ es $y = L$. ¿Cuánto vale $L$?
+  en: The horizontal asymptote of $f(x) = \dfrac{x^2 - 1}{4x^2 + x}$ is $y = L$. What is $L$?
+respuesta:
+  valor: 1/4
+etiqueta:
+  es: $L =$
+  en: $L =$
+pistas:
+- es: Calcula el límite en el infinito.
+  en: Find the limit at infinity.
+explicacion:
+  es: El límite en $+\infty$ y en $-\infty$ es $\dfrac{1}{4}$, y esa es la altura de la [[asintota-horizontal|asíntota
+    horizontal]].
+  en: The limit at $+\infty$ and at $-\infty$ is $\dfrac{1}{4}$, and that is the height of the [[asintota-horizontal|horizontal
+    asymptote]].

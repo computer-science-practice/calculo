@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- infinito-menos-infinito
+enunciado:
+  es: Calcula $\displaystyle\lim_{x \to +\infty} (\sqrt{x^2 + 8x} - x)$.
+  en: Find $\displaystyle\lim_{x \to +\infty} (\sqrt{x^2 + 8x} - x)$.
+respuesta:
+  limite: '4'
+pistas:
+- es: Es infinito menos infinito, con raíces.
+  en: It is infinity minus infinity, with roots.
+- es: Multiplica y divide por el conjugado.
+  en: Multiply and divide by the conjugate.
+explicacion:
+  es: Al multiplicar y dividir por el conjugado queda $\dfrac{8x}{\sqrt{x^2 + 8x} + x}$, y al comparar
+    arriba y abajo el límite es $4$ ([[infinito-menos-infinito|infinito menos infinito]]).
+  en: Multiplying and dividing by the conjugate gives $\dfrac{8x}{\sqrt{x^2 + 8x} + x}$, and comparing
+    top and bottom the limit is $4$ ([[infinito-menos-infinito|infinity minus infinity]]).

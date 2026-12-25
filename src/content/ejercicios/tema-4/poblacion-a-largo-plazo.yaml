@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- asintota-horizontal
+enunciado:
+  es: La población de una colonia, en miles, es $P(t) = \dfrac{40t}{5t + 3}$, con $t$ en años. ¿A cuántos
+    miles se acerca con el tiempo?
+  en: The population of a colony, in thousands, is $P(t) = \dfrac{40t}{5t + 3}$, with $t$ in years. How
+    many thousands does it approach over time?
+respuesta:
+  limite: '8'
+pistas:
+- es: Es un límite cuando $t \to +\infty$.
+  en: It is a limit when $t \to +\infty$.
+explicacion:
+  es: 'Grados iguales: el límite es $\dfrac{40}{5} = 8$. La población crece, pero no pasa de $8$ mil:
+    es su [[asintota-horizontal|asíntota horizontal]].'
+  en: 'Equal degrees: the limit is $\dfrac{40}{5} = 8$. The population grows, but does not exceed $8$
+    thousand: that is its [[asintota-horizontal|horizontal asymptote]].'

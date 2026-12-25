@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- limite-infinito
+enunciado:
+  es: Si $\displaystyle\lim_{x \to a} f(x) = 0$ y $f(x) \neq 0$ cerca de $a$, ¿qué se puede asegurar de
+    $\dfrac{1}{f(x)}$ en $a$?
+  en: If $\displaystyle\lim_{x \to a} f(x) = 0$ and $f(x) \neq 0$ near $a$, what can be guaranteed about
+    $\dfrac{1}{f(x)}$ at $a$?
+opciones:
+- texto:
+    es: Que tiende a $+\infty$ por los dos lados
+    en: That it tends to $+\infty$ on both sides
+  porque:
+    es: Con $f(x) = x$ en $0$, por la izquierda es $-\infty$.
+    en: With $f(x) = x$ at $0$, on the left it is $-\infty$.
+- texto:
+    es: Que sus dos laterales son distintos
+    en: That its two one-sided limits are different
+  porque:
+    es: Con $f(x) = x^2$ los dos son $+\infty$.
+    en: With $f(x) = x^2$ both are $+\infty$.
+- texto:
+    es: Que tiende a $0$, igual que la función
+    en: That it tends to $0$, like the function
+  porque:
+    es: 'Al revés: cuanto menor es $f$, mayor es el inverso.'
+    en: 'The opposite: the smaller $f$ is, the larger the inverse.'
+- texto:
+    es: Que su valor absoluto tiende a $+\infty$
+    en: That its absolute value tends to $+\infty$
+  correcta: true
+  porque:
+    es: El signo puede cambiar, pero el tamaño crece sin tope.
+    en: The sign may change, but the size grows without bound.
+pistas:
+- es: Compara $f(x) = x$ con $f(x) = x^2$ en $0$.
+  en: Compare $f(x) = x$ with $f(x) = x^2$ at $0$.
+explicacion:
+  es: Si $|f(x)| < \dfrac{1}{M}$, entonces $\left|\dfrac{1}{f(x)}\right| > M$. Para saber si el [[limite-infinito|límite]]
+    es $+\infty$, $-\infty$ o no existe, falta el signo.
+  en: If $|f(x)| < \dfrac{1}{M}$, then $\left|\dfrac{1}{f(x)}\right| > M$. To know whether the [[limite-infinito|limit]]
+    is $+\infty$, $-\infty$ or does not exist, the sign is still needed.

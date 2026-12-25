@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- infinito-entre-infinito
+enunciado:
+  es: Calcula $\displaystyle\lim_{x \to +\infty} \dfrac{(1 - 2x)^3}{4x^3 + x}$.
+  en: Find $\displaystyle\lim_{x \to +\infty} \dfrac{(1 - 2x)^3}{4x^3 + x}$.
+respuesta:
+  limite: '-2'
+pistas:
+- es: 'No hace falta desarrollar todo: busca el término que manda arriba y abajo.'
+  en: 'There is no need to expand everything: find the ruling term at the top and at the bottom.'
+explicacion:
+  es: 'En [[infinito-entre-infinito|infinito entre infinito]] cuentan los términos de mayor grado: arriba
+    manda $(-2x)^3 = -8x^3$ y abajo, $4x^3$. El límite es $-2$.'
+  en: 'In [[infinito-entre-infinito|infinity over infinity]] the terms of highest degree count: at the
+    top $(-2x)^3 = -8x^3$ rules and at the bottom, $4x^3$. The limit is $-2$.'

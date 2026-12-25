@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- infinito-entre-infinito
+enunciado:
+  es: Calcula $\displaystyle\lim_{x \to +\infty} \dfrac{(3x - 1)^2}{x^2 + 4x}$.
+  en: Find $\displaystyle\lim_{x \to +\infty} \dfrac{(3x - 1)^2}{x^2 + 4x}$.
+respuesta:
+  limite: '9'
+pistas:
+- es: 'No hace falta desarrollar todo: busca el término que manda arriba y abajo.'
+  en: 'There is no need to expand everything: find the ruling term at the top and at the bottom.'
+explicacion:
+  es: 'En [[infinito-entre-infinito|infinito entre infinito]] cuentan los términos de mayor grado: arriba
+    manda $(3x)^2 = 9x^2$ y abajo, $x^2$. El límite es $9$.'
+  en: 'In [[infinito-entre-infinito|infinity over infinity]] the terms of highest degree count: at the
+    top $(3x)^2 = 9x^2$ rules and at the bottom, $x^2$. The limit is $9$.'

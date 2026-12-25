@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- asintota-vertical
+- asintota-horizontal
+enunciado:
+  es: ¿Cuántas asíntotas, entre verticales y horizontales, tiene $f(x) = \dfrac{\sqrt{4x^2 + 1}}{x - 3}$?
+  en: How many asymptotes, vertical and horizontal together, does $f(x) = \dfrac{\sqrt{4x^2 + 1}}{x -
+    3}$ have?
+respuesta:
+  valor: '3'
+pistas:
+- es: Calcula por separado los límites en $+\infty$ y en $-\infty$.
+  en: Find separately the limits at $+\infty$ and at $-\infty$.
+explicacion:
+  es: 'Una [[asintota-vertical|vertical]], $x = 3$, y dos [[asintota-horizontal|horizontales]]: $y = 2$
+    por la derecha e $y = -2$ por la izquierda, porque la raíz se comporta como $2|x|$.'
+  en: 'One [[asintota-vertical|vertical]], $x = 3$, and two [[asintota-horizontal|horizontal]]: $y = 2$
+    on the right and $y = -2$ on the left, because the root behaves like $2|x|$.'

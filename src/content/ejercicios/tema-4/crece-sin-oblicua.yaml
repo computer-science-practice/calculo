@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- asintota-oblicua
+enunciado:
+  es: ¿Tiene $f(x) = x + \ln x$ asíntota oblicua cuando $x \to +\infty$?
+  en: Does $f(x) = x + \ln x$ have an oblique asymptote when $x \to +\infty$?
+opciones:
+- texto:
+    es: No, porque $\dfrac{f(x)}{x}$ no tiende a un número
+    en: No, because $\dfrac{f(x)}{x}$ does not tend to a number
+  porque:
+    es: 'Sí: tiende a $1$.'
+    en: 'It does: it tends to $1$.'
+- texto:
+    es: Sí, la recta $y = x$, porque $m = 1$
+    en: Yes, the line $y = x$, because $m = 1$
+  porque:
+    es: Falta comprobar $n$, que no es un número.
+    en: $n$ remains to be checked, and it is not a number.
+- texto:
+    es: Sí, la recta $y = x + 1$, porque $m = 1$
+    en: Yes, the line $y = x + 1$, because $m = 1$
+  porque:
+    es: $f(x) - x$ no tiende a $1$.
+    en: $f(x) - x$ does not tend to $1$.
+- texto:
+    es: No, porque $f(x) - x$ no tiende a un número
+    en: No, because $f(x) - x$ does not tend to a number
+  correcta: true
+  porque:
+    es: Tiende a $+\infty$.
+    en: It tends to $+\infty$.
+pistas:
+- es: Calcula $m$ y después $n$.
+  en: Find $m$ and then $n$.
+explicacion:
+  es: $m = \lim \left(1 + \dfrac{\ln x}{x}\right) = 1$, pero $f(x) - x = \ln x \to +\infty$. Hacen falta
+    los dos límites para que haya [[asintota-oblicua|asíntota oblicua]].
+  en: $m = \lim \left(1 + \dfrac{\ln x}{x}\right) = 1$, but $f(x) - x = \ln x \to +\infty$. Both limits
+    are needed for an [[asintota-oblicua|oblique asymptote]].

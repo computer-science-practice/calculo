@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- asintota-oblicua
+- asintota-horizontal
+enunciado:
+  es: ¿Qué asíntotas tiene $f(x) = x + \sqrt{x^2 + 1}$ en $+\infty$ y en $-\infty$?
+  en: Which asymptotes does $f(x) = x + \sqrt{x^2 + 1}$ have at $+\infty$ and at $-\infty$?
+opciones:
+- texto:
+    es: Oblicua $y = x$ a la derecha y horizontal $y = 1$ a la izquierda
+    en: Oblique $y = x$ on the right and horizontal $y = 1$ on the left
+  porque:
+    es: La raíz aporta otra $x$, no solo un $1$.
+    en: The root contributes another $x$, not just a $1$.
+- texto:
+    es: Oblicua $y = 2x$ por los dos lados, a derecha e izquierda
+    en: Oblique $y = 2x$ on both sides, right and left
+  porque:
+    es: Por la izquierda, $x$ y la raíz se anulan casi del todo.
+    en: On the left, $x$ and the root almost cancel out.
+- texto:
+    es: Horizontal $y = 0$ por los dos lados, a derecha e izquierda
+    en: Horizontal $y = 0$ on both sides, right and left
+  porque:
+    es: Por la derecha la función crece sin tope.
+    en: On the right the function grows without bound.
+- texto:
+    es: Oblicua $y = 2x$ a la derecha y horizontal $y = 0$ a la izquierda
+    en: Oblique $y = 2x$ on the right and horizontal $y = 0$ on the left
+  correcta: true
+  porque:
+    es: Cada lado se calcula aparte.
+    en: Each side is calculated separately.
+pistas:
+- es: La raíz se comporta como $|x|$.
+  en: The root behaves like $|x|$.
+explicacion:
+  es: 'A la derecha, $\dfrac{f(x)}{x} \to 2$ y $f(x) - 2x = \sqrt{x^2 + 1} - x \to 0$: [[asintota-oblicua|oblicua]]
+    $y = 2x$. A la izquierda, con el conjugado, $f(x) = \dfrac{1}{\sqrt{x^2 + 1} - x} \to 0$: [[asintota-horizontal|horizontal]]
+    $y = 0$.'
+  en: 'On the right, $\dfrac{f(x)}{x} \to 2$ and $f(x) - 2x = \sqrt{x^2 + 1} - x \to 0$: [[asintota-oblicua|oblique]]
+    $y = 2x$. On the left, with the conjugate, $f(x) = \dfrac{1}{\sqrt{x^2 + 1} - x} \to 0$: [[asintota-horizontal|horizontal]]
+    $y = 0$.'

@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- limite-en-el-infinito
+enunciado:
+  es: Calcula $\displaystyle\lim_{x \to +\infty} \frac{x + \cos x}{2x}$.
+  en: Find $\displaystyle\lim_{x \to +\infty} \frac{x + \cos x}{2x}$.
+respuesta:
+  limite: 1/2
+pistas:
+- es: Sepáralo en dos fracciones.
+  en: Split it into two fractions.
+explicacion:
+  es: 'Es $\dfrac{1}{2} + \dfrac{\cos x}{2x}$. El segundo sumando es algo acotado entre algo que crece
+    sin tope: tiende a $0$ ([[limite-en-el-infinito|límite en el infinito]]).'
+  en: 'It is $\dfrac{1}{2} + \dfrac{\cos x}{2x}$. The second term is something bounded over something
+    growing without bound: it tends to $0$ ([[limite-en-el-infinito|limit at infinity]]).'

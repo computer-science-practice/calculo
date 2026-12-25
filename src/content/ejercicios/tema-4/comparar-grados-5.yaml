@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- infinito-entre-infinito
+enunciado:
+  es: Calcula $\displaystyle\lim_{x \to +\infty} \dfrac{6x^2}{1 - x}$.
+  en: Find $\displaystyle\lim_{x \to +\infty} \dfrac{6x^2}{1 - x}$.
+respuesta:
+  limite: -inf
+pistas:
+- es: Compara el grado de arriba con el de abajo.
+  en: Compare the degree of the top with that of the bottom.
+explicacion:
+  es: 'Es la indeterminación [[infinito-entre-infinito|infinito entre infinito]]: el grado de arriba es
+    mayor, y los coeficientes principales tienen signos distintos.'
+  en: 'It is the indeterminate form [[infinito-entre-infinito|infinity over infinity]]: the top degree
+    is larger, and the leading coefficients have different signs.'

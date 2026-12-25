@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- asintota-oblicua
+enunciado:
+  es: Halla el lado derecho de la asíntota oblicua $y = mx + n$ de $f(x) = \dfrac{2x^2 - x + 1}{x - 2}$.
+  en: Find the right-hand side of the oblique asymptote $y = mx + n$ of $f(x) = \dfrac{2x^2 - x + 1}{x
+    - 2}$.
+respuesta:
+  valor: 2x + 3
+etiqueta:
+  es: $y =$
+  en: $y =$
+variables:
+- x
+pistas:
+- es: $m$ es el límite de $\dfrac{f(x)}{x}$.
+  en: $m$ is the limit of $\dfrac{f(x)}{x}$.
+- es: $n$ es el límite de $f(x) - mx$.
+  en: $n$ is the limit of $f(x) - mx$.
+explicacion:
+  es: $m = \displaystyle\lim_{x \to \infty} \dfrac{f(x)}{x} = 2$ y $n = \displaystyle\lim_{x \to \infty}
+    (f(x) - mx) = 3$. La [[asintota-oblicua|asíntota oblicua]] es $y = 2x + 3$.
+  en: $m = \displaystyle\lim_{x \to \infty} \dfrac{f(x)}{x} = 2$ and $n = \displaystyle\lim_{x \to \infty}
+    (f(x) - mx) = 3$. The [[asintota-oblicua|oblique asymptote]] is $y = 2x + 3$.

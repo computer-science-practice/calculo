@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- infinito-entre-infinito
+enunciado:
+  es: Calcula $\displaystyle\lim_{x \to +\infty} \dfrac{\sqrt{9x^2 + 1}}{x + 2}$.
+  en: Find $\displaystyle\lim_{x \to +\infty} \dfrac{\sqrt{9x^2 + 1}}{x + 2}$.
+respuesta:
+  limite: '3'
+pistas:
+- es: ¿Cómo se comporta la raíz cuando $x$ es enorme?
+  en: How does the root behave when $x$ is huge?
+explicacion:
+  es: 'La raíz se comporta como $3x$ y el denominador, como $x$: el límite es $3$ ([[infinito-entre-infinito|infinito
+    entre infinito]]).'
+  en: 'The root behaves like $3x$ and the denominator, like $x$: the limit is $3$ ([[infinito-entre-infinito|infinity
+    over infinity]]).'

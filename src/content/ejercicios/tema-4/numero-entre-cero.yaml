@@ -1,0 +1,30 @@
+tipo: test
+dificultad: baja
+conceptos:
+- indeterminacion
+- limite-infinito
+enunciado:
+  es: ¿Verdadero o falso? $\dfrac{5}{0}$ es una indeterminación.
+  en: True or false? $\dfrac{5}{0}$ is an indeterminate form.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿Puede salir un número al hacer el límite?
+  en: Can the limit turn out to be a number?
+explicacion:
+  es: 'El cociente se hace infinito seguro: solo falta mirar el signo por cada lado. Es un [[limite-infinito|límite
+    infinito]], no una [[indeterminacion|indeterminación]].'
+  en: 'The quotient is certain to become infinite: only the sign on each side remains to be checked. It
+    is an [[limite-infinito|infinite limit]], not an [[indeterminacion|indeterminate form]].'

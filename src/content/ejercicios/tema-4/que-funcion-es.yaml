@@ -1,0 +1,61 @@
+tipo: test
+dificultad: media
+conceptos:
+- asintota-vertical
+- asintota-horizontal
+enunciado:
+  es: ¿De qué función puede ser esta gráfica?
+  en: Which function could this graph belong to?
+figura:
+  grafica:
+    descripcion:
+      es: Curva con asíntota vertical x = −1 y asíntota horizontal y = 2, que corta al eje horizontal
+        en x = 1.
+      en: Curve with vertical asymptote x = −1 and horizontal asymptote y = 2, crossing the horizontal
+        axis at x = 1.
+    x:
+    - -7
+    - 6
+    y:
+    - -5
+    - 9
+    curvas:
+    - f: (2x - 2)/(x + 1)
+    verticales:
+    - -1
+    horizontales:
+    - 2
+opciones:
+- texto:
+    es: De $\dfrac{2x^2 - 2}{x + 1}$
+    en: Of $\dfrac{2x^2 - 2}{x + 1}$
+  porque:
+    es: Se simplifica a una recta con un hueco.
+    en: It simplifies to a line with a hole.
+- texto:
+    es: De $\dfrac{2x - 2}{x + 1}$
+    en: Of $\dfrac{2x - 2}{x + 1}$
+  correcta: true
+  porque:
+    es: Tiene las dos asíntotas y se anula en $1$.
+    en: It has both asymptotes and vanishes at $1$.
+- texto:
+    es: De $\dfrac{x - 1}{2x + 2}$
+    en: Of $\dfrac{x - 1}{2x + 2}$
+  porque:
+    es: Su asíntota horizontal es $y = \frac{1}{2}$.
+    en: Its horizontal asymptote is $y = \frac{1}{2}$.
+- texto:
+    es: De $\dfrac{2x + 2}{x - 1}$
+    en: Of $\dfrac{2x + 2}{x - 1}$
+  porque:
+    es: Su asíntota vertical es $x = 1$.
+    en: Its vertical asymptote is $x = 1$.
+pistas:
+- es: Localiza las dos asíntotas y el corte con el eje.
+  en: Find both asymptotes and the crossing with the axis.
+explicacion:
+  es: '[[asintota-vertical|Vertical]] en $-1$: el denominador se anula ahí. [[asintota-horizontal|Horizontal]]
+    en $2$: grados iguales con cociente $2$. Y el numerador se anula en $1$.'
+  en: '[[asintota-vertical|Vertical]] at $-1$: the denominator vanishes there. [[asintota-horizontal|Horizontal]]
+    at $2$: equal degrees with quotient $2$. And the numerator vanishes at $1$.'

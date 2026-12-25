@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- asintota-vertical
+enunciado:
+  es: ¿En qué valor de $x$ tiene una asíntota vertical $f(x) = \dfrac{x^2 + 3}{x + 5}$?
+  en: At which value of $x$ does $f(x) = \dfrac{x^2 + 3}{x + 5}$ have a vertical asymptote?
+respuesta:
+  valor: '-5'
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: Mira dónde se anula el denominador.
+  en: See where the denominator vanishes.
+explicacion:
+  es: 'El denominador se anula en $-5$ y el numerador ahí vale $28$, que no es cero: el límite es infinito
+    y hay [[asintota-vertical|asíntota vertical]].'
+  en: 'The denominator vanishes at $-5$ and the numerator there is $28$, which is not zero: the limit
+    is infinite and there is a [[asintota-vertical|vertical asymptote]].'

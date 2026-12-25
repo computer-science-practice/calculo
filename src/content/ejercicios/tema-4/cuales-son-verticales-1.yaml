@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- asintota-vertical
+enunciado:
+  es: ¿En qué valores de $x$ tiene asíntota vertical $f(x) = \dfrac{x^2 - 4}{x^2 - 2x}$? Escríbelos todos.
+  en: At which values of $x$ does $f(x) = \dfrac{x^2 - 4}{x^2 - 2x}$ have a vertical asymptote? Write
+    them all.
+respuesta:
+  soluciones:
+  - '0'
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: Halla los ceros del denominador y calcula el límite en cada uno.
+  en: Find the zeros of the denominator and calculate the limit at each one.
+explicacion:
+  es: Simplificando, $f(x) = \dfrac{x + 2}{x}$. En $2$ el límite es un número, así que ahí no hay asíntota;
+    en $0$ es infinito y sí hay [[asintota-vertical|asíntota vertical]].
+  en: Simplifying, $f(x) = \dfrac{x + 2}{x}$. At $2$ the limit is a number, so there is no asymptote there;
+    at $0$ it is infinite and there is a [[asintota-vertical|vertical asymptote]].

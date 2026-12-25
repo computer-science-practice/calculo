@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- infinito-entre-infinito
+enunciado:
+  es: Halla $a$ para que $\displaystyle\lim_{x \to +\infty} \frac{ax^2 + 3x}{4x^2 - 1} = 2$.
+  en: Find $a$ so that $\displaystyle\lim_{x \to +\infty} \frac{ax^2 + 3x}{4x^2 - 1} = 2$.
+respuesta:
+  valor: '8'
+etiqueta:
+  es: $a =$
+  en: $a =$
+pistas:
+- es: Los grados son iguales.
+  en: The degrees are equal.
+explicacion:
+  es: El límite es $\dfrac{a}{4}$, así que $\dfrac{a}{4} = 2$ y $a = 8$ ([[infinito-entre-infinito|infinito
+    entre infinito]]).
+  en: The limit is $\dfrac{a}{4}$, so $\dfrac{a}{4} = 2$ and $a = 8$ ([[infinito-entre-infinito|infinity
+    over infinity]]).

@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- limite-infinito
+enunciado:
+  es: Para $\displaystyle\lim_{x \to 0} \frac{1}{x^2} = +\infty$, ¿cuál es el mayor $\delta$ que asegura
+    $\dfrac{1}{x^2} > 10\,000$ si $0 < |x| < \delta$?
+  en: For $\displaystyle\lim_{x \to 0} \frac{1}{x^2} = +\infty$, what is the largest $\delta$ that guarantees
+    $\dfrac{1}{x^2} > 10\,000$ if $0 < |x| < \delta$?
+respuesta:
+  valor: 1/100
+etiqueta:
+  es: $\delta =$
+  en: $\delta =$
+pistas:
+- es: Despeja $|x|$ en la desigualdad.
+  en: Solve the inequality for $|x|$.
+explicacion:
+  es: '$\dfrac{1}{x^2} > 10\,000$ equivale a $x^2 < 0{,}0001$, es decir, $|x| < 0{,}01$. Para cualquier
+    $M$ serviría $\delta = \dfrac{1}{\sqrt{M}}$: eso es un [[limite-infinito|límite infinito]].'
+  en: '$\dfrac{1}{x^2} > 10\,000$ is equivalent to $x^2 < 0{,}0001$, that is, $|x| < 0{,}01$. For any
+    $M$, $\delta = \dfrac{1}{\sqrt{M}}$ would work: that is an [[limite-infinito|infinite limit]].'

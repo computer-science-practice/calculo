@@ -1,0 +1,40 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- limite-infinito
+- asintota-horizontal
+enunciado:
+  es: Con la gráfica de $f$, ¿cuánto vale $\displaystyle\lim_{x \to 2^-} f(x)$?
+  en: Using the graph of $f$, what is $\displaystyle\lim_{x \to 2^-} f(x)$?
+figura:
+  grafica:
+    descripcion:
+      es: Curva con dos ramas separadas por la recta vertical x = 2; lejos del origen las dos se acercan
+        a la recta horizontal y = 1. A la izquierda de 2 la curva baja sin tope y a la derecha viene de
+        muy arriba.
+      en: Curve with two branches separated by the vertical line x = 2; far from the origin both approach
+        the horizontal line y = 1. To the left of 2 the curve falls without bound and to the right it
+        comes from very high up.
+    x:
+    - -4
+    - 8
+    y:
+    - -5
+    - 7
+    curvas:
+    - f: 1 + 2/(x - 2)
+    verticales:
+    - 2
+    horizontales:
+    - 1
+respuesta:
+  limite: -inf
+pistas:
+- es: Sigue la curva con el dedo en esa dirección.
+  en: Follow the curve with your finger in that direction.
+explicacion:
+  es: Al acercarse a $2$ la curva baja sin tope por la izquierda y sube sin tope por la derecha ([[limite-infinito|límites
+    infinitos]]). Muy lejos se acerca a la altura $1$, su [[asintota-horizontal|asíntota horizontal]].
+  en: Approaching $2$, the curve falls without bound on the left and rises without bound on the right
+    ([[limite-infinito|infinite limits]]). Very far away it approaches height $1$, its [[asintota-horizontal|horizontal
+    asymptote]].

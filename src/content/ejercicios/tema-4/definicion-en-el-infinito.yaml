@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- limite-en-el-infinito
+enunciado:
+  es: Para $\displaystyle\lim_{x \to +\infty} \frac{2x + 3}{x} = 2$, ¿a partir de qué número $K$ el error
+    es menor que $0{,}01$? Escribe el menor $K$ que sirve.
+  en: For $\displaystyle\lim_{x \to +\infty} \frac{2x + 3}{x} = 2$, beyond which number $K$ is the error
+    less than $0{,}01$? Write the smallest $K$ that works.
+respuesta:
+  valor: '300'
+etiqueta:
+  es: $K =$
+  en: $K =$
+pistas:
+- es: El error es la distancia entre la función y $2$.
+  en: The error is the distance between the function and $2$.
+explicacion:
+  es: El error es $\left|\dfrac{2x + 3}{x} - 2\right| = \dfrac{3}{x}$ si $x > 0$, y es menor que $0{,}01$
+    cuando $x > 300$ ([[limite-en-el-infinito|límite en el infinito]]).
+  en: The error is $\left|\dfrac{2x + 3}{x} - 2\right| = \dfrac{3}{x}$ if $x > 0$, and it is less than
+    $0{,}01$ when $x > 300$ ([[limite-en-el-infinito|limit at infinity]]).

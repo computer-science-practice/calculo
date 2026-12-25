@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- infinito-entre-infinito
+enunciado:
+  es: Calcula $\displaystyle\lim_{x \to -\infty} \dfrac{x^4 + 2x}{(1 - x)^3}$.
+  en: Find $\displaystyle\lim_{x \to -\infty} \dfrac{x^4 + 2x}{(1 - x)^3}$.
+respuesta:
+  limite: +inf
+pistas:
+- es: 'No hace falta desarrollar todo: busca el término que manda arriba y abajo.'
+  en: 'There is no need to expand everything: find the ruling term at the top and at the bottom.'
+explicacion:
+  es: 'En [[infinito-entre-infinito|infinito entre infinito]] cuentan los términos de mayor grado: arriba
+    manda $x^4$ y abajo, $(-x)^3 = -x^3$, así que el cociente se comporta como $-x$. El límite es $+\infty$.'
+  en: 'In [[infinito-entre-infinito|infinity over infinity]] the terms of highest degree count: at the
+    top $x^4$ rules and at the bottom, $(-x)^3 = -x^3$, so the quotient behaves like $-x$. The limit is
+    $+\infty$.'

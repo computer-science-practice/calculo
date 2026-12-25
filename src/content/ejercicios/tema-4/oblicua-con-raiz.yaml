@@ -1,0 +1,26 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- asintota-oblicua
+enunciado:
+  es: Halla el lado derecho de la asíntota oblicua de $f(x) = \sqrt{x^2 + 6x}$ cuando $x \to -\infty$.
+  en: Find the right-hand side of the oblique asymptote of $f(x) = \sqrt{x^2 + 6x}$ when $x \to -\infty$.
+respuesta:
+  valor: -x - 3
+etiqueta:
+  es: $y =$
+  en: $y =$
+variables:
+- x
+pistas:
+- es: Con $x$ negativa, $\sqrt{x^2}$ es $-x$.
+  en: With $x$ negative, $\sqrt{x^2}$ is $-x$.
+- es: Para $n$, usa el conjugado.
+  en: For $n$, use the conjugate.
+explicacion:
+  es: '$m = -1$, porque la raíz se comporta como $-x$. $n = \displaystyle\lim_{x \to -\infty} (\sqrt{x^2
+    + 6x} + x) = \lim_{x \to -\infty} \dfrac{6x}{\sqrt{x^2 + 6x} - x} = -3$. Por la derecha la [[asintota-oblicua|asíntota
+    oblicua]] es otra: $y = x + 3$.'
+  en: '$m = -1$, because the root behaves like $-x$. $n = \displaystyle\lim_{x \to -\infty} (\sqrt{x^2
+    + 6x} + x) = \lim_{x \to -\infty} \dfrac{6x}{\sqrt{x^2 + 6x} - x} = -3$. On the right the [[asintota-oblicua|oblique
+    asymptote]] is another one: $y = x + 3$.'

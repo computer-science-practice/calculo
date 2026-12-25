@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- asintota-horizontal
+enunciado:
+  es: ¿A qué alturas tiene asíntotas horizontales $f(x) = \dfrac{2e^x + 3}{e^x + 1}$? Escríbelas todas.
+  en: At which heights does $f(x) = \dfrac{2e^x + 3}{e^x + 1}$ have horizontal asymptotes? Write them
+    all.
+respuesta:
+  soluciones:
+  - '2'
+  - '3'
+etiqueta:
+  es: $y =$
+  en: $y =$
+pistas:
+- es: ¿A qué tiende $e^x$ por cada lado?
+  en: What does $e^x$ tend to on each side?
+explicacion:
+  es: Si $x \to -\infty$, $e^x \to 0$ y $f(x) \to 3$. Si $x \to +\infty$, manda $e^x$ y $f(x) \to 2$.
+    Las dos son [[asintota-horizontal|asíntotas horizontales]].
+  en: If $x \to -\infty$, $e^x \to 0$ and $f(x) \to 3$. If $x \to +\infty$, $e^x$ rules and $f(x) \to
+    2$. Both are [[asintota-horizontal|horizontal asymptotes]].

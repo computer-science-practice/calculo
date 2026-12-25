@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- indeterminacion
+enunciado:
+  es: ¿Cuál de estas cuentas **no** es una indeterminación?
+  en: Which of these calculations is **not** an indeterminate form?
+opciones:
+- texto:
+    es: La cuenta $1^\infty$
+    en: The calculation $1^\infty$
+  porque:
+    es: Es la del número $e$.
+    en: It is the one of the number $e$.
+- texto:
+    es: La cuenta $\infty + \infty$
+    en: The calculation $\infty + \infty$
+  correcta: true
+  porque:
+    es: Siempre da $\infty$.
+    en: It always gives $\infty$.
+- texto:
+    es: La cuenta $\infty - \infty$
+    en: The calculation $\infty - \infty$
+  porque:
+    es: Puede dar cualquier cosa.
+    en: It can give anything.
+- texto:
+    es: La cuenta $0 \cdot \infty$
+    en: The calculation $0 \cdot \infty$
+  porque:
+    es: Depende de quién gane.
+    en: It depends on which one wins.
+pistas:
+- es: ¿En cuál las dos partes empujan hacia el mismo lado?
+  en: In which one do both parts push the same way?
+explicacion:
+  es: 'En $\infty + \infty$ las dos partes crecen y la suma también. En las otras las dos partes tiran
+    en sentidos opuestos: son [[indeterminacion|indeterminaciones]].'
+  en: 'In $\infty + \infty$ both parts grow and so does the sum. In the others the two parts pull in opposite
+    ways: they are [[indeterminacion|indeterminate forms]].'

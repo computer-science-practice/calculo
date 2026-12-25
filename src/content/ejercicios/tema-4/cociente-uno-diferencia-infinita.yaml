@@ -1,0 +1,31 @@
+tipo: test
+dificultad: alta
+conceptos:
+- comparacion-de-infinitos
+enunciado:
+  es: ¿Verdadero o falso? Si $\displaystyle\lim_{x \to +\infty} \frac{f(x)}{g(x)} = 1$, con $f$ y $g$
+    tendiendo a $+\infty$, entonces $\displaystyle\lim_{x \to +\infty} (f(x) - g(x)) = 0$.
+  en: True or false? If $\displaystyle\lim_{x \to +\infty} \frac{f(x)}{g(x)} = 1$, with $f$ and $g$ tending
+    to $+\infty$, then $\displaystyle\lim_{x \to +\infty} (f(x) - g(x)) = 0$.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: Prueba con $x^2 + x$ y $x^2$.
+  en: Try $x^2 + x$ and $x^2$.
+explicacion:
+  es: $\dfrac{x^2 + x}{x^2} \to 1$, pero la resta es $x$, que tiende a $+\infty$. Crecer igual en la [[comparacion-de-infinitos|comparación]]
+    no es ser casi iguales.
+  en: $\dfrac{x^2 + x}{x^2} \to 1$, but the difference is $x$, which tends to $+\infty$. Growing equally
+    in the [[comparacion-de-infinitos|comparison]] does not mean being almost equal.

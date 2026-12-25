@@ -1,0 +1,29 @@
+tipo: test
+dificultad: baja
+conceptos:
+- infinito-menos-infinito
+enunciado:
+  es: ¿Verdadero o falso? Si $f$ y $g$ tienden a $+\infty$, entonces $f - g$ tiende a $0$.
+  en: True or false? If $f$ and $g$ tend to $+\infty$, then $f - g$ tends to $0$.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: Prueba con $x^2$ y $x$.
+  en: Try $x^2$ and $x$.
+explicacion:
+  es: $x^2 - x \to +\infty$ y $(x + 3) - x \to 3$. Es una indeterminación, [[infinito-menos-infinito|infinito
+    menos infinito]].
+  en: $x^2 - x \to +\infty$ and $(x + 3) - x \to 3$. It is an indeterminate form, [[infinito-menos-infinito|infinity
+    minus infinity]].

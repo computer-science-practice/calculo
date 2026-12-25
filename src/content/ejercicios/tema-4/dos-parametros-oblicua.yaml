@@ -1,0 +1,26 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- asintota-oblicua
+enunciado:
+  es: La recta $y = 2x + 5$ es asíntota oblicua de $f(x) = \dfrac{ax^2 + bx + 1}{x - 1}$. Halla $a$ y
+    $b$.
+  en: The line $y = 2x + 5$ is an oblique asymptote of $f(x) = \dfrac{ax^2 + bx + 1}{x - 1}$. Find $a$
+    and $b$.
+respuesta:
+  punto:
+  - '2'
+  - '3'
+etiqueta:
+  es: $(a, b) =$
+  en: $(a, b) =$
+pistas:
+- es: $m$ sale solo de $a$.
+  en: $m$ comes from $a$ alone.
+- es: Después calcula $f(x) - 2x$.
+  en: Then find $f(x) - 2x$.
+explicacion:
+  es: $m = a$, así que $a = 2$. Entonces $f(x) - 2x = \dfrac{(b + 2)x + 1}{x - 1}$, que tiende a $b +
+    2$. Como $n = 5$, $b = 3$ ([[asintota-oblicua|asíntota oblicua]]).
+  en: $m = a$, so $a = 2$. Then $f(x) - 2x = \dfrac{(b + 2)x + 1}{x - 1}$, which tends to $b + 2$. As
+    $n = 5$, $b = 3$ ([[asintota-oblicua|oblique asymptote]]).

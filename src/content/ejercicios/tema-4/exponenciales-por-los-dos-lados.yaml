@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- comparacion-de-infinitos
+enunciado:
+  es: Calcula $\displaystyle\lim_{x \to -\infty} \frac{3^x - 2^x}{3^x + 2^x}$.
+  en: Find $\displaystyle\lim_{x \to -\infty} \frac{3^x - 2^x}{3^x + 2^x}$.
+respuesta:
+  limite: '-1'
+pistas:
+- es: Con $x \to -\infty$ las dos tienden a $0$. ¿Cuál lo hace más despacio?
+  en: With $x \to -\infty$ both tend to $0$. Which one does so more slowly?
+- es: Divide arriba y abajo por $2^x$.
+  en: Divide top and bottom by $2^x$.
+explicacion:
+  es: 'Al dividir entre $2^x$ queda $\dfrac{(3/2)^x - 1}{(3/2)^x + 1}$ y, cuando $x \to -\infty$, $(3/2)^x
+    \to 0$: el límite es $-1$. En $+\infty$ sería $1$: la [[comparacion-de-infinitos|comparación]] cambia
+    con el lado.'
+  en: 'Dividing by $2^x$ gives $\dfrac{(3/2)^x - 1}{(3/2)^x + 1}$ and, when $x \to -\infty$, $(3/2)^x
+    \to 0$: the limit is $-1$. At $+\infty$ it would be $1$: the [[comparacion-de-infinitos|comparison]]
+    changes with the side.'

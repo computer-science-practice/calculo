@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- uno-elevado-a-infinito
+enunciado:
+  es: Calcula $\displaystyle\lim_{x \to 0} \left(1 + 3x\right)^{\frac{2}{x}}$.
+  en: Find $\displaystyle\lim_{x \to 0} \left(1 + 3x\right)^{\frac{2}{x}}$.
+respuesta:
+  limite: e^(6)
+pistas:
+- es: Comprueba que la base tiende a $1$ y el exponente se hace infinito.
+  en: Check that the base tends to $1$ and the exponent becomes infinite.
+- es: Calcula el límite del exponente por la base menos uno.
+  en: Find the limit of the exponent times the base minus one.
+explicacion:
+  es: Es [[uno-elevado-a-infinito|uno elevado a infinito]]. El exponente por la base menos uno, simplificado,
+    es $6$, y su límite es $6$. El resultado es $e^{6}$.
+  en: It is [[uno-elevado-a-infinito|one to the infinity]]. The exponent times the base minus one, simplified,
+    is $6$, and its limit is $6$. The result is $e^{6}$.

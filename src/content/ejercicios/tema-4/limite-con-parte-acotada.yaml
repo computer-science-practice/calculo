@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- limite-infinito
+enunciado:
+  es: ¿Existe $\displaystyle\lim_{x \to +\infty} x \operatorname{sen} x$?
+  en: Does $\displaystyle\lim_{x \to +\infty} x \operatorname{sen} x$ exist?
+opciones:
+- texto:
+    es: 'Sí: es $0$, porque el seno vale $0$ infinitas veces'
+    en: 'Yes: it is $0$, because the sine equals $0$ infinitely often'
+  porque:
+    es: También vale $1$ infinitas veces.
+    en: It also equals $1$ infinitely often.
+- texto:
+    es: 'Sí: es $1$, por el límite básico del seno'
+    en: 'Yes: it is $1$, by the basic limit of the sine'
+  porque:
+    es: Ese es $\frac{\operatorname{sen} x}{x}$ en $0$.
+    en: That one is $\frac{\operatorname{sen} x}{x}$ at $0$.
+- texto:
+    es: 'No: vale $0$ infinitas veces y también se hace enorme'
+    en: 'No: it equals $0$ infinitely often and also becomes huge'
+  correcta: true
+  porque:
+    es: No se queda cerca de nada ni por encima de todo.
+    en: It neither stays close to anything nor above everything.
+- texto:
+    es: 'Sí: es $+\infty$, porque $x$ crece y el seno está acotado'
+    en: 'Yes: it is $+\infty$, because $x$ grows and the sine is bounded'
+  porque:
+    es: El seno también es negativo y cero.
+    en: The sine is also negative and zero.
+pistas:
+- es: Prueba con $x = 2\pi k$ y con $x = \frac{\pi}{2} + 2\pi k$.
+  en: Try $x = 2\pi k$ and $x = \frac{\pi}{2} + 2\pi k$.
+explicacion:
+  es: Para tender a $+\infty$ tendría que quedarse por encima de cualquier número desde algún punto, y
+    vuelve a $0$ una y otra vez. No basta con no estar acotada para tener [[limite-infinito|límite infinito]].
+  en: To tend to $+\infty$ it would have to stay above any number from some point on, and it returns to
+    $0$ again and again. Being unbounded is not enough to have an [[limite-infinito|infinite limit]].

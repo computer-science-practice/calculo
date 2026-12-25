@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- limite-en-el-infinito
+enunciado:
+  es: Calcula $\displaystyle\lim_{x \to -\infty} (6x - x^2)$.
+  en: Find $\displaystyle\lim_{x \to -\infty} (6x - x^2)$.
+respuesta:
+  limite: -inf
+pistas:
+- es: ¿Qué término manda cuando $x$ es enorme?
+  en: Which term rules when $x$ is huge?
+explicacion:
+  es: Manda el término de mayor grado, $-x^2$, que tiende a $-\infty$ ([[limite-en-el-infinito|límite
+    en el infinito]]).
+  en: The term of highest degree rules, $-x^2$, which tends to $-\infty$ ([[limite-en-el-infinito|limit
+    at infinity]]).

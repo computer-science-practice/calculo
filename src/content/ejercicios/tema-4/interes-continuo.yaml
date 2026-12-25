@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- uno-elevado-a-infinito
+enunciado:
+  es: Un capital crece un 6 % al año repartido en $n$ pagos iguales, así que en un año se multiplica por
+    $\left(1 + \dfrac{0{,}06}{n}\right)^n$. ¿A qué tiende ese número cuando los pagos son cada vez más
+    frecuentes?
+  en: A sum grows by 6 % a year split into $n$ equal payments, so in one year it is multiplied by $\left(1
+    + \dfrac{0{,}06}{n}\right)^n$. What does that number tend to as payments become more and more frequent?
+respuesta:
+  limite: e^0,06
+pistas:
+- es: La base tiende a $1$ y el exponente crece sin tope.
+  en: The base tends to $1$ and the exponent grows without bound.
+explicacion:
+  es: 'Es [[uno-elevado-a-infinito|uno elevado a infinito]], con $n \cdot \dfrac{0{,}06}{n} = 0{,}06$:
+    el límite es $e^{0{,}06} \approx 1{,}0618$, un poco más que $1{,}06$.'
+  en: 'It is [[uno-elevado-a-infinito|one to the infinity]], with $n \cdot \dfrac{0{,}06}{n} = 0{,}06$:
+    the limit is $e^{0{,}06} \approx 1{,}0618$, slightly more than $1{,}06$.'

@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- infinito-menos-infinito
+enunciado:
+  es: Calcula $\displaystyle\lim_{x \to +\infty} (\sqrt{x + \sqrt{x}} - \sqrt{x})$.
+  en: Find $\displaystyle\lim_{x \to +\infty} (\sqrt{x + \sqrt{x}} - \sqrt{x})$.
+respuesta:
+  limite: 1/2
+pistas:
+- es: Usa el conjugado para quitar la resta de raíces.
+  en: Use the conjugate to remove the difference of roots.
+- es: Después, mira qué manda arriba y abajo, con cuidado con los signos.
+  en: Then see what rules at the top and at the bottom, taking care with signs.
+explicacion:
+  es: Con el conjugado queda $\dfrac{\sqrt{x}}{\sqrt{x + \sqrt{x}} + \sqrt{x}}$, y las dos raíces de abajo
+    se comportan como $\sqrt{x}$. El límite es $\dfrac{1}{2}$ ([[infinito-menos-infinito|infinito menos
+    infinito]]).
+  en: With the conjugate we get $\dfrac{\sqrt{x}}{\sqrt{x + \sqrt{x}} + \sqrt{x}}$, and both roots below
+    behave like $\sqrt{x}$. The limit is $\dfrac{1}{2}$ ([[infinito-menos-infinito|infinity minus infinity]]).

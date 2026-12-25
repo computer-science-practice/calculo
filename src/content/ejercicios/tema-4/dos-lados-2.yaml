@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- limite-infinito
+enunciado:
+  es: Calcula $\displaystyle\lim_{x \to 0} \dfrac{x - 1}{x^2}$. Si los laterales son distintos, escribe
+    "no existe".
+  en: Find $\displaystyle\lim_{x \to 0} \dfrac{x - 1}{x^2}$. If the one-sided limits are different, write
+    "no existe".
+respuesta:
+  limite: -inf
+pistas:
+- es: Mira el signo del denominador a cada lado.
+  en: Check the sign of the denominator on each side.
+explicacion:
+  es: El numerador tiende a $-1$ y $x^2$ es positivo por los dos lados ([[limite-infinito|límite infinito]]).
+  en: The numerator tends to $-1$ and $x^2$ is positive on both sides ([[limite-infinito|infinite limit]]).

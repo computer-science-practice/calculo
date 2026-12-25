@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- infinito-entre-infinito
+enunciado:
+  es: Calcula $\displaystyle\lim_{x \to +\infty} \dfrac{(2x - 1)(x + 3)}{5x^2 + 1}$.
+  en: Find $\displaystyle\lim_{x \to +\infty} \dfrac{(2x - 1)(x + 3)}{5x^2 + 1}$.
+respuesta:
+  limite: 2/5
+pistas:
+- es: 'No hace falta desarrollar todo: busca el término que manda arriba y abajo.'
+  en: 'There is no need to expand everything: find the ruling term at the top and at the bottom.'
+explicacion:
+  es: 'En [[infinito-entre-infinito|infinito entre infinito]] cuentan los términos de mayor grado: arriba
+    manda $2x \cdot x = 2x^2$ y abajo, $5x^2$. El límite es $\dfrac{2}{5}$.'
+  en: 'In [[infinito-entre-infinito|infinity over infinity]] the terms of highest degree count: at the
+    top $2x \cdot x = 2x^2$ rules and at the bottom, $5x^2$. The limit is $\dfrac{2}{5}$.'

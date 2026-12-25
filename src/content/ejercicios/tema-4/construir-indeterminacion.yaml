@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- indeterminacion
+enunciado:
+  es: ¿Qué par de funciones muestra que $0 \cdot \infty$ puede dar $7$, si $x \to +\infty$?
+  en: Which pair of functions shows that $0 \cdot \infty$ can give $7$, if $x \to +\infty$?
+opciones:
+- texto:
+    es: Las funciones $\dfrac{7}{x^2}$ y $x^2$
+    en: The functions $\dfrac{7}{x^2}$ and $x^2$
+  correcta: true
+  porque:
+    es: Una va a $0$, la otra a $+\infty$ y el producto es $7$.
+    en: One goes to $0$, the other to $+\infty$ and the product is $7$.
+- texto:
+    es: Las funciones $\dfrac{1}{x^7}$ y $x$
+    en: The functions $\dfrac{1}{x^7}$ and $x$
+  porque:
+    es: El producto tiende a $0$.
+    en: The product tends to $0$.
+- texto:
+    es: Las funciones $7$ y $x^0$
+    en: The functions $7$ and $x^0$
+  porque:
+    es: Ninguna tiende a $0$ ni a infinito.
+    en: Neither tends to $0$ nor to infinity.
+- texto:
+    es: Las funciones $\dfrac{7}{x}$ y $x^2$
+    en: The functions $\dfrac{7}{x}$ and $x^2$
+  porque:
+    es: El producto es $7x$, que tiende a $+\infty$.
+    en: The product is $7x$, which tends to $+\infty$.
+pistas:
+- es: Multiplica y mira qué queda.
+  en: Multiply and see what is left.
+explicacion:
+  es: '$\dfrac{7}{x^2} \cdot x^2 = 7$. Cambiando el $7$ por otro número sale cualquier resultado: por
+    eso es una [[indeterminacion|indeterminación]].'
+  en: '$\dfrac{7}{x^2} \cdot x^2 = 7$. Changing the $7$ for another number gives any result: that is why
+    it is an [[indeterminacion|indeterminate form]].'

@@ -1,0 +1,31 @@
+tipo: test
+dificultad: media
+conceptos:
+- asintota-oblicua
+enunciado:
+  es: ¿Verdadero o falso? Una función racional puede tener a la vez asíntota horizontal y oblicua.
+  en: True or false? A rational function can have a horizontal and an oblique asymptote at the same time.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿Puede el grado de arriba ser a la vez igual al de abajo y uno más?
+  en: Can the top degree be both equal to the bottom one and one more?
+explicacion:
+  es: 'En un cociente de polinomios lo que pasa en $+\infty$ y en $-\infty$ lo deciden los mismos grados:
+    o se acerca a un número o crece como $x$ ([[asintota-oblicua|asíntota oblicua]]). Con otras funciones
+    sí puede haber una por cada lado.'
+  en: 'In a quotient of polynomials what happens at $+\infty$ and at $-\infty$ is decided by the same
+    degrees: it either approaches a number or grows like $x$ ([[asintota-oblicua|oblique asymptote]]).
+    With other functions there can be one on each side.'

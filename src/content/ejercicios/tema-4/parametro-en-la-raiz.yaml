@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- infinito-menos-infinito
+enunciado:
+  es: Halla $a$ para que $\displaystyle\lim_{x \to +\infty} \left(\sqrt{x^2 + ax} - x\right) = 5$.
+  en: Find $a$ so that $\displaystyle\lim_{x \to +\infty} \left(\sqrt{x^2 + ax} - x\right) = 5$.
+respuesta:
+  valor: '10'
+etiqueta:
+  es: $a =$
+  en: $a =$
+pistas:
+- es: Multiplica y divide por el conjugado sin sustituir $a$.
+  en: Multiply and divide by the conjugate without substituting $a$.
+explicacion:
+  es: Queda $\dfrac{ax}{\sqrt{x^2 + ax} + x}$, que tiende a $\dfrac{a}{2}$. Entonces $\dfrac{a}{2} = 5$
+    y $a = 10$ ([[infinito-menos-infinito|infinito menos infinito]]).
+  en: We get $\dfrac{ax}{\sqrt{x^2 + ax} + x}$, which tends to $\dfrac{a}{2}$. So $\dfrac{a}{2} = 5$ and
+    $a = 10$ ([[infinito-menos-infinito|infinity minus infinity]]).

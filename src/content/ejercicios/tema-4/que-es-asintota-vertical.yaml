@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- asintota-vertical
+enunciado:
+  es: ¿Cuándo es $x = a$ una asíntota vertical de $f$?
+  en: When is $x = a$ a vertical asymptote of $f$?
+opciones:
+- texto:
+    es: Cuando los dos laterales en $a$ son distintos
+    en: When the two one-sided limits at $a$ are different
+  porque:
+    es: Podría ser un salto entre dos números.
+    en: It could be a jump between two numbers.
+- texto:
+    es: Cuando el denominador se anula en el punto $a$
+    en: When the denominator vanishes at the point $a$
+  porque:
+    es: Puede simplificarse, y entonces el límite es un número.
+    en: It may cancel, and then the limit is a number.
+- texto:
+    es: Cuando la función no está definida en el punto $a$
+    en: When the function is not defined at the point $a$
+  porque:
+    es: Puede faltar un solo punto.
+    en: A single point may be missing.
+- texto:
+    es: Cuando algún límite lateral en $a$ es infinito
+    en: When some one-sided limit at $a$ is infinite
+  correcta: true
+  porque:
+    es: Con un lado basta.
+    en: One side is enough.
+pistas:
+- es: Piensa en $\dfrac{x^2 - 1}{x - 1}$.
+  en: Think of $\dfrac{x^2 - 1}{x - 1}$.
+explicacion:
+  es: 'Lo decide el límite, no la fórmula: la [[asintota-vertical|asíntota vertical]] aparece cuando la
+    función se hace infinita por algún lado.'
+  en: 'The limit decides, not the formula: a [[asintota-vertical|vertical asymptote]] appears when the
+    function becomes infinite on some side.'

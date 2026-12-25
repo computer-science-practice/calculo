@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- asintota-vertical
+enunciado:
+  es: ¿En qué valores de $x$ tiene asíntota vertical $f(x) = \dfrac{x + 3}{x^2 - 9}$? Escríbelos todos.
+  en: At which values of $x$ does $f(x) = \dfrac{x + 3}{x^2 - 9}$ have a vertical asymptote? Write them
+    all.
+respuesta:
+  soluciones:
+  - '3'
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: Halla los ceros del denominador y calcula el límite en cada uno.
+  en: Find the zeros of the denominator and calculate the limit at each one.
+explicacion:
+  es: Simplificando, $f(x) = \dfrac{1}{x - 3}$. En $-3$ el límite es un número, así que ahí no hay asíntota;
+    en $3$ es infinito y sí hay [[asintota-vertical|asíntota vertical]].
+  en: Simplifying, $f(x) = \dfrac{1}{x - 3}$. At $-3$ the limit is a number, so there is no asymptote
+    there; at $3$ it is infinite and there is a [[asintota-vertical|vertical asymptote]].

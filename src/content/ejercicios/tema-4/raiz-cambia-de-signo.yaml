@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- infinito-entre-infinito
+enunciado:
+  es: ¿Dónde está el error? "$\displaystyle\lim_{x \to -\infty} \frac{\sqrt{x^2 + 1}}{x} = \lim_{x \to
+    -\infty} \frac{x}{x} = 1$".
+  en: Where is the mistake? "$\displaystyle\lim_{x \to -\infty} \frac{\sqrt{x^2 + 1}}{x} = \lim_{x \to
+    -\infty} \frac{x}{x} = 1$".
+opciones:
+- texto:
+    es: En no tener en cuenta el $1$ de dentro de la raíz
+    en: In ignoring the $1$ inside the root
+  porque:
+    es: Ese $1$ no influye cuando $x$ es enorme.
+    en: That $1$ has no effect when $x$ is huge.
+- texto:
+    es: En que el límite no existe porque sale infinito
+    en: In that the limit does not exist because it is infinite
+  porque:
+    es: El límite existe y es un número.
+    en: The limit exists and is a number.
+- texto:
+    es: En cambiar la raíz por $x$ con $x$ negativa
+    en: In replacing the root by $x$ with $x$ negative
+  correcta: true
+  porque:
+    es: 'La raíz es positiva: se comporta como $-x$.'
+    en: 'The root is positive: it behaves like $-x$.'
+- texto:
+    es: En simplificar $x$ entre $x$ cuando tiende a infinito
+    en: In cancelling $x$ over $x$ when it tends to infinity
+  porque:
+    es: Se puede simplificar, porque $x \neq 0$.
+    en: It can be cancelled, because $x \neq 0$.
+pistas:
+- es: ¿Qué signo tiene cada parte de la fracción?
+  en: What sign does each part of the fraction have?
+explicacion:
+  es: $\sqrt{x^2} = |x|$, que es $-x$ si $x < 0$. El límite es $-1$ ([[infinito-entre-infinito|infinito
+    entre infinito]]).
+  en: $\sqrt{x^2} = |x|$, which is $-x$ if $x < 0$. The limit is $-1$ ([[infinito-entre-infinito|infinity
+    over infinity]]).

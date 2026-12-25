@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- infinito-entre-infinito
+enunciado:
+  es: Calcula $\displaystyle\lim_{x \to -\infty} \dfrac{2x - 1}{\sqrt{x^2 + x}}$.
+  en: Find $\displaystyle\lim_{x \to -\infty} \dfrac{2x - 1}{\sqrt{x^2 + x}}$.
+respuesta:
+  limite: '-2'
+pistas:
+- es: ¿Cómo se comporta la raíz cuando $x$ es enorme?
+  en: How does the root behave when $x$ is huge?
+explicacion:
+  es: 'Con $x$ negativa la raíz se comporta como $-x$ y el numerador, como $2x$: el límite es $-2$ ([[infinito-entre-infinito|infinito
+    entre infinito]]).'
+  en: 'With $x$ negative the root behaves like $-x$ and the numerator, like $2x$: the limit is $-2$ ([[infinito-entre-infinito|infinity
+    over infinity]]).'

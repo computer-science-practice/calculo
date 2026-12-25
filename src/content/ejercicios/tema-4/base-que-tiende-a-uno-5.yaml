@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- uno-elevado-a-infinito
+enunciado:
+  es: Calcula $\displaystyle\lim_{x \to +\infty} \left(\dfrac{3x - 1}{3x + 2}\right)^{x}$.
+  en: Find $\displaystyle\lim_{x \to +\infty} \left(\dfrac{3x - 1}{3x + 2}\right)^{x}$.
+respuesta:
+  limite: e^(-1)
+pistas:
+- es: La base tiende a $1$ y el exponente, a infinito.
+  en: The base tends to $1$ and the exponent, to infinity.
+- es: Calcula el límite del exponente por la base menos uno.
+  en: Find the limit of the exponent times the base minus one.
+explicacion:
+  es: 'Es [[uno-elevado-a-infinito|uno elevado a infinito]]. El exponente por la base menos uno es $\dfrac{-3x}{3x
+    + 2}$, que tiende a $-1$: el límite es $e^{-1}$.'
+  en: 'It is [[uno-elevado-a-infinito|one to the infinity]]. The exponent times the base minus one is
+    $\dfrac{-3x}{3x + 2}$, which tends to $-1$: the limit is $e^{-1}$.'

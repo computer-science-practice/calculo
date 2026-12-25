@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- infinito-menos-infinito
+enunciado:
+  es: Calcula $\displaystyle\lim_{x \to 0} \left(\dfrac{1}{x} - \dfrac{1}{x^2 + x}\right)$.
+  en: Find $\displaystyle\lim_{x \to 0} \left(\dfrac{1}{x} - \dfrac{1}{x^2 + x}\right)$.
+respuesta:
+  limite: '1'
+pistas:
+- es: Haz la resta y simplifica antes de calcular el límite.
+  en: Subtract and simplify before finding the limit.
+explicacion:
+  es: Al restar y simplificar queda $\dfrac{1}{x + 1}$, cuyo límite es $1$. Así se quita la indeterminación
+    [[infinito-menos-infinito|infinito menos infinito]].
+  en: Subtracting and simplifying gives $\dfrac{1}{x + 1}$, whose limit is $1$. That removes the indeterminate
+    form [[infinito-menos-infinito|infinity minus infinity]].

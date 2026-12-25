@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- comparacion-de-infinitos
+enunciado:
+  es: Calcula $\displaystyle\lim_{x \to +\infty} \dfrac{\sqrt{x}}{\ln x}$.
+  en: Find $\displaystyle\lim_{x \to +\infty} \dfrac{\sqrt{x}}{\ln x}$.
+respuesta:
+  limite: +inf
+pistas:
+- es: ¿Cuál de las dos funciones crece más deprisa?
+  en: Which of the two functions grows faster?
+explicacion:
+  es: En el orden de crecimiento, la raíz es la potencia de exponente $\frac{1}{2}$, y crece más que el
+    logaritmo ([[comparacion-de-infinitos|comparación de infinitos]]).
+  en: In the order of growth, the root is the power with exponent $\frac{1}{2}$, and it grows more than
+    the logarithm ([[comparacion-de-infinitos|comparing infinities]]).

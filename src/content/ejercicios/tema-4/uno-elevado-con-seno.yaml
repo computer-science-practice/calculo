@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- uno-elevado-a-infinito
+enunciado:
+  es: Calcula $\displaystyle\lim_{x \to 0} (1 + \operatorname{sen}(2x))^{1/x}$.
+  en: Find $\displaystyle\lim_{x \to 0} (1 + \operatorname{sen}(2x))^{1/x}$.
+respuesta:
+  limite: e^2
+pistas:
+- es: 'Es $1^\infty$: usa el exponente por la base menos uno.'
+  en: 'It is $1^\infty$: use the exponent times the base minus one.'
+explicacion:
+  es: $\dfrac{1}{x} \cdot \operatorname{sen}(2x)$ tiende a $2$, por el límite del seno. El resultado es
+    $e^2$ ([[uno-elevado-a-infinito|uno elevado a infinito]]).
+  en: $\dfrac{1}{x} \cdot \operatorname{sen}(2x)$ tends to $2$, by the limit of the sine. The result is
+    $e^2$ ([[uno-elevado-a-infinito|one to the infinity]]).

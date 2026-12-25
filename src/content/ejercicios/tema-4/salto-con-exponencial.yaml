@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- limite-infinito
+enunciado:
+  es: Sea $f(x) = \dfrac{1}{1 + e^{1/x}}$. ¿Cuánto vale $\displaystyle\lim_{x \to 0^-} f(x) - \lim_{x
+    \to 0^+} f(x)$?
+  en: Let $f(x) = \dfrac{1}{1 + e^{1/x}}$. What is $\displaystyle\lim_{x \to 0^-} f(x) - \lim_{x \to 0^+}
+    f(x)$?
+respuesta:
+  valor: '1'
+pistas:
+- es: Calcula primero los laterales de $e^{1/x}$.
+  en: First find the one-sided limits of $e^{1/x}$.
+explicacion:
+  es: Por la izquierda $\dfrac{1}{x} \to -\infty$, $e^{1/x} \to 0$ y $f(x) \to 1$. Por la derecha $e^{1/x}
+    \to +\infty$ y $f(x) \to 0$. La resta es $1$ ([[limite-infinito|límites infinitos]]).
+  en: From the left $\dfrac{1}{x} \to -\infty$, $e^{1/x} \to 0$ and $f(x) \to 1$. From the right $e^{1/x}
+    \to +\infty$ and $f(x) \to 0$. The difference is $1$ ([[limite-infinito|infinite limits]]).

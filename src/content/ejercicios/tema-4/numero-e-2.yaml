@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- uno-elevado-a-infinito
+enunciado:
+  es: Calcula $\displaystyle\lim_{x \to +\infty} \left(1 + \frac{5}{x}\right)^x$.
+  en: Find $\displaystyle\lim_{x \to +\infty} \left(1 + \frac{5}{x}\right)^x$.
+respuesta:
+  limite: e^(5)
+pistas:
+- es: Es una potencia con base que tiende a $1$.
+  en: It is a power whose base tends to $1$.
+explicacion:
+  es: Es [[uno-elevado-a-infinito|uno elevado a infinito]]. El exponente por la base menos uno es $x \cdot
+    \dfrac{5}{x} = 5$, así que el límite es $e^{5}$.
+  en: It is [[uno-elevado-a-infinito|one to the infinity]]. The exponent times the base minus one is $x
+    \cdot \dfrac{5}{x} = 5$, so the limit is $e^{5}$.

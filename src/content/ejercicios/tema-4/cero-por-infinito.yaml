@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- indeterminacion
+enunciado:
+  es: Calcula $\displaystyle\lim_{x \to +\infty} x \operatorname{sen}\frac{1}{x}$.
+  en: Find $\displaystyle\lim_{x \to +\infty} x \operatorname{sen}\frac{1}{x}$.
+respuesta:
+  limite: '1'
+pistas:
+- es: 'Es infinito por cero: pásalo a cociente.'
+  en: 'It is infinity times zero: turn it into a quotient.'
+- es: Llama $u$ a $\dfrac{1}{x}$.
+  en: Call $\dfrac{1}{x}$ $u$.
+explicacion:
+  es: Se escribe como $\dfrac{\operatorname{sen}(1/x)}{1/x}$. Con $u = \dfrac{1}{x} \to 0$ es el límite
+    del seno, $1$. Así se resuelve la [[indeterminacion|indeterminación]] de cero por infinito.
+  en: Write it as $\dfrac{\operatorname{sen}(1/x)}{1/x}$. With $u = \dfrac{1}{x} \to 0$ it is the limit
+    of the sine, $1$. That resolves the [[indeterminacion|indeterminate form]] zero times infinity.

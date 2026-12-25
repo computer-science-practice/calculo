@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- uno-elevado-a-infinito
+enunciado:
+  es: Calcula $\displaystyle\lim_{x \to +\infty} \left(\dfrac{x^2 + 2x}{x^2 - 1}\right)^{x + 1}$.
+  en: Find $\displaystyle\lim_{x \to +\infty} \left(\dfrac{x^2 + 2x}{x^2 - 1}\right)^{x + 1}$.
+respuesta:
+  limite: e^(2)
+pistas:
+- es: Comprueba que la base tiende a $1$ y el exponente se hace infinito.
+  en: Check that the base tends to $1$ and the exponent becomes infinite.
+- es: Calcula el límite del exponente por la base menos uno.
+  en: Find the limit of the exponent times the base minus one.
+explicacion:
+  es: Es [[uno-elevado-a-infinito|uno elevado a infinito]]. El exponente por la base menos uno, simplificado,
+    es $\dfrac{2x + 1}{x - 1}$, y su límite es $2$. El resultado es $e^{2}$.
+  en: It is [[uno-elevado-a-infinito|one to the infinity]]. The exponent times the base minus one, simplified,
+    is $\dfrac{2x + 1}{x - 1}$, and its limit is $2$. The result is $e^{2}$.

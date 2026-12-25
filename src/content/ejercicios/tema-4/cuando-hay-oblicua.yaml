@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- asintota-oblicua
+enunciado:
+  es: ¿Cuál de estas funciones tiene una asíntota oblicua?
+  en: Which of these functions has an oblique asymptote?
+opciones:
+- texto:
+    es: La función $\dfrac{x + 1}{x^2 + 4}$
+    en: The function $\dfrac{x + 1}{x^2 + 4}$
+  porque:
+    es: 'Tiende a $0$: es horizontal.'
+    en: 'It tends to $0$: it is horizontal.'
+- texto:
+    es: La función $\dfrac{x^4 + 1}{x^2 + 4}$
+    en: The function $\dfrac{x^4 + 1}{x^2 + 4}$
+  porque:
+    es: Crece como $x^2$, no como una recta.
+    en: It grows like $x^2$, not like a line.
+- texto:
+    es: La función $\dfrac{x^2 + 1}{x^2 + 4}$
+    en: The function $\dfrac{x^2 + 1}{x^2 + 4}$
+  porque:
+    es: Con grados iguales es horizontal.
+    en: With equal degrees it is horizontal.
+- texto:
+    es: La función $\dfrac{x^3 + 1}{x^2 + 4}$
+    en: The function $\dfrac{x^3 + 1}{x^2 + 4}$
+  correcta: true
+  porque:
+    es: El grado de arriba es uno más.
+    en: The top degree is one more.
+pistas:
+- es: Compara los grados.
+  en: Compare the degrees.
+explicacion:
+  es: 'Para acercarse a una recta inclinada, el cociente tiene que crecer como $x$: el grado de arriba,
+    uno más que el de abajo ([[asintota-oblicua|asíntota oblicua]]).'
+  en: 'To approach a slanted line, the quotient has to grow like $x$: the top degree, one more than the
+    bottom one ([[asintota-oblicua|oblique asymptote]]).'

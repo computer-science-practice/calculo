@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- limite-en-el-infinito
+enunciado:
+  es: Calcula $\displaystyle\lim_{x \to +\infty} (3x^2 - 100x)$.
+  en: Find $\displaystyle\lim_{x \to +\infty} (3x^2 - 100x)$.
+respuesta:
+  limite: +inf
+pistas:
+- es: ¿Qué término manda cuando $x$ es enorme?
+  en: Which term rules when $x$ is huge?
+explicacion:
+  es: Manda el término de mayor grado, $3x^2$, que tiende a $+\infty$ ([[limite-en-el-infinito|límite
+    en el infinito]]).
+  en: The term of highest degree rules, $3x^2$, which tends to $+\infty$ ([[limite-en-el-infinito|limit
+    at infinity]]).

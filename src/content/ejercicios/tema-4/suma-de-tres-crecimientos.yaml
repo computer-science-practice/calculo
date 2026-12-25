@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- comparacion-de-infinitos
+enunciado:
+  es: Calcula $\displaystyle\lim_{x \to +\infty} \frac{3 \cdot 2^x + x^4}{2^x + \ln x}$.
+  en: Find $\displaystyle\lim_{x \to +\infty} \frac{3 \cdot 2^x + x^4}{2^x + \ln x}$.
+respuesta:
+  limite: '3'
+pistas:
+- es: ¿Quién manda arriba y quién abajo?
+  en: What rules at the top and at the bottom?
+explicacion:
+  es: Manda $2^x$ en los dos sitios. Al dividir entre $2^x$, $\dfrac{x^4}{2^x}$ y $\dfrac{\ln x}{2^x}$
+    tienden a $0$, y queda $3$ ([[comparacion-de-infinitos|comparación de infinitos]]).
+  en: $2^x$ rules in both places. Dividing by $2^x$, $\dfrac{x^4}{2^x}$ and $\dfrac{\ln x}{2^x}$ tend
+    to $0$, which leaves $3$ ([[comparacion-de-infinitos|comparing infinities]]).

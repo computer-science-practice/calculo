@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- infinito-entre-infinito
+enunciado:
+  es: Calcula $\displaystyle\lim_{x \to +\infty} \dfrac{x + 9}{x^2 + 1}$.
+  en: Find $\displaystyle\lim_{x \to +\infty} \dfrac{x + 9}{x^2 + 1}$.
+respuesta:
+  limite: '0'
+pistas:
+- es: Compara el grado de arriba con el de abajo.
+  en: Compare the degree of the top with that of the bottom.
+explicacion:
+  es: 'Es la indeterminación [[infinito-entre-infinito|infinito entre infinito]]: el grado de abajo es
+    mayor, así que gana el denominador.'
+  en: 'It is the indeterminate form [[infinito-entre-infinito|infinity over infinity]]: the bottom degree
+    is larger, so the denominator wins.'

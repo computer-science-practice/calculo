@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- limite-infinito
+enunciado:
+  es: Calcula $\displaystyle\lim_{x \to 2^+} \dfrac{x - 5}{x - 2}$.
+  en: Find $\displaystyle\lim_{x \to 2^+} \dfrac{x - 5}{x - 2}$.
+respuesta:
+  limite: -inf
+pistas:
+- es: ¿Qué signo tiene el denominador por ese lado?
+  en: What sign does the denominator have on that side?
+explicacion:
+  es: 'El numerador tiende a $-3$ y el denominador, a $0$ con signo positivo: es un [[limite-infinito|límite
+    infinito]], $-\infty$.'
+  en: 'The numerator tends to $-3$ and the denominator, to $0$ with a positive sign: it is an [[limite-infinito|infinite
+    limit]], $-\infty$.'

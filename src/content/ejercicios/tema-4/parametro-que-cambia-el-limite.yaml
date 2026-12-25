@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- comparacion-de-infinitos
+enunciado:
+  es: ¿Para qué valores de $k > 0$ se cumple $\displaystyle\lim_{x \to +\infty} \frac{k^x}{3^x + x^5}
+    = 0$? Escribe el intervalo.
+  en: For which values of $k > 0$ is $\displaystyle\lim_{x \to +\infty} \frac{k^x}{3^x + x^5} = 0$? Write
+    the interval.
+respuesta:
+  intervalo: (0; 3)
+pistas:
+- es: Abajo manda $3^x$.
+  en: At the bottom $3^x$ rules.
+explicacion:
+  es: 'El cociente se comporta como $\left(\dfrac{k}{3}\right)^x$: tiende a $0$ si $k < 3$, a $1$ si $k
+    = 3$ y a $+\infty$ si $k > 3$ ([[comparacion-de-infinitos|comparación de infinitos]]).'
+  en: 'The quotient behaves like $\left(\dfrac{k}{3}\right)^x$: it tends to $0$ if $k < 3$, to $1$ if
+    $k = 3$ and to $+\infty$ if $k > 3$ ([[comparacion-de-infinitos|comparing infinities]]).'

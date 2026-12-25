@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- asintota-vertical
+enunciado:
+  es: ¿Para qué valores de $k$ tiene $f(x) = \dfrac{1}{x^2 + kx + 9}$ **exactamente una** asíntota vertical?
+    Escríbelos todos.
+  en: For which values of $k$ does $f(x) = \dfrac{1}{x^2 + kx + 9}$ have **exactly one** vertical asymptote?
+    Write them all.
+respuesta:
+  soluciones:
+  - '6'
+  - '-6'
+etiqueta:
+  es: $k =$
+  en: $k =$
+pistas:
+- es: El denominador tiene que anularse en un solo punto.
+  en: The denominator must vanish at a single point.
+explicacion:
+  es: 'El denominador necesita una raíz doble: $k^2 - 36 = 0$, es decir, $k = 6$ o $k = -6$. Como arriba
+    hay un $1$, cada cero del denominador es una [[asintota-vertical|asíntota vertical]].'
+  en: 'The denominator needs a double root: $k^2 - 36 = 0$, that is, $k = 6$ or $k = -6$. As there is
+    a $1$ at the top, each zero of the denominator is a [[asintota-vertical|vertical asymptote]].'

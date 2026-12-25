@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- infinito-menos-infinito
+enunciado:
+  es: Calcula $\displaystyle\lim_{x \to 1} \left(\dfrac{1}{x - 1} - \dfrac{2}{x^2 - 1}\right)$.
+  en: Find $\displaystyle\lim_{x \to 1} \left(\dfrac{1}{x - 1} - \dfrac{2}{x^2 - 1}\right)$.
+respuesta:
+  limite: 1/2
+pistas:
+- es: Haz la resta y simplifica antes de calcular el límite.
+  en: Subtract and simplify before finding the limit.
+explicacion:
+  es: Al restar y simplificar queda $\dfrac{1}{x + 1}$, cuyo límite es $\dfrac{1}{2}$. Así se quita la
+    indeterminación [[infinito-menos-infinito|infinito menos infinito]].
+  en: Subtracting and simplifying gives $\dfrac{1}{x + 1}$, whose limit is $\dfrac{1}{2}$. That removes
+    the indeterminate form [[infinito-menos-infinito|infinity minus infinity]].

@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- asintota-horizontal
+enunciado:
+  es: ¿A qué alturas tiene asíntotas horizontales $f(x) = \dfrac{x}{\sqrt{x^2 + 1}}$? Escríbelas todas.
+  en: At which heights does $f(x) = \dfrac{x}{\sqrt{x^2 + 1}}$ have horizontal asymptotes? Write them
+    all.
+respuesta:
+  soluciones:
+  - '1'
+  - '-1'
+etiqueta:
+  es: $y =$
+  en: $y =$
+pistas:
+- es: Calcula los dos límites, en $+\infty$ y en $-\infty$.
+  en: Find both limits, at $+\infty$ and at $-\infty$.
+explicacion:
+  es: 'La raíz se comporta como $|x|$: el límite en $+\infty$ es $1$ y en $-\infty$, $-1$. Hay dos [[asintota-horizontal|asíntotas
+    horizontales]].'
+  en: 'The root behaves like $|x|$: the limit at $+\infty$ is $1$ and at $-\infty$, $-1$. There are two
+    [[asintota-horizontal|horizontal asymptotes]].'

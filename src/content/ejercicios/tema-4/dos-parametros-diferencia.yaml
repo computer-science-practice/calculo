@@ -1,0 +1,26 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- infinito-menos-infinito
+enunciado:
+  es: Halla $a$ y $b$ para que $\displaystyle\lim_{x \to +\infty} \left(\frac{x^2 + 1}{x + 1} - ax - b\right)
+    = 0$.
+  en: Find $a$ and $b$ so that $\displaystyle\lim_{x \to +\infty} \left(\frac{x^2 + 1}{x + 1} - ax - b\right)
+    = 0$.
+respuesta:
+  punto:
+  - '1'
+  - '-1'
+etiqueta:
+  es: $(a, b) =$
+  en: $(a, b) =$
+pistas:
+- es: ¿Qué recta se parece a la fracción muy lejos?
+  en: Which line resembles the fraction very far away?
+explicacion:
+  es: 'Es pedir que $y = ax + b$ sea la asíntota oblicua. $a = 1$, y $\dfrac{x^2 + 1}{x + 1} - x = \dfrac{1
+    - x}{x + 1}$, que tiende a $-1$: $b = -1$. Al restar se quita el [[infinito-menos-infinito|infinito
+    menos infinito]].'
+  en: 'It amounts to asking for $y = ax + b$ to be the oblique asymptote. $a = 1$, and $\dfrac{x^2 + 1}{x
+    + 1} - x = \dfrac{1 - x}{x + 1}$, which tends to $-1$: $b = -1$. Subtracting removes the [[infinito-menos-infinito|infinity
+    minus infinity]].'

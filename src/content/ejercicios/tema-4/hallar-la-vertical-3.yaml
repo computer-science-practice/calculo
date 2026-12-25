@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- asintota-vertical
+enunciado:
+  es: ¿En qué valor de $x$ tiene una asíntota vertical $f(x) = \dfrac{3x}{2x - 1}$?
+  en: At which value of $x$ does $f(x) = \dfrac{3x}{2x - 1}$ have a vertical asymptote?
+respuesta:
+  valor: 1/2
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: Mira dónde se anula el denominador.
+  en: See where the denominator vanishes.
+explicacion:
+  es: 'El denominador se anula en $\dfrac{1}{2}$ y el numerador ahí vale $\dfrac{3}{2}$, que no es cero:
+    el límite es infinito y hay [[asintota-vertical|asíntota vertical]].'
+  en: 'The denominator vanishes at $\dfrac{1}{2}$ and the numerator there is $\dfrac{3}{2}$, which is
+    not zero: the limit is infinite and there is a [[asintota-vertical|vertical asymptote]].'

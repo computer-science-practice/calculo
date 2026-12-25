@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- limite-en-el-infinito
+enunciado:
+  es: Calcula $\displaystyle\lim_{x \to +\infty} \operatorname{sen} x$.
+  en: Find $\displaystyle\lim_{x \to +\infty} \operatorname{sen} x$.
+respuesta:
+  limite: no existe
+pistas:
+- es: ¿Se acerca a algún número y se queda cerca?
+  en: Does it approach some number and stay close?
+explicacion:
+  es: 'Sigue oscilando entre $-1$ y $1$ para siempre, sin quedarse cerca de ningún número: no tiene [[limite-en-el-infinito|límite
+    en el infinito]].'
+  en: 'It keeps oscillating between $-1$ and $1$ forever, without staying close to any number: it has
+    no [[limite-en-el-infinito|limit at infinity]].'

@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- comparacion-de-infinitos
+enunciado:
+  es: Ordena $x^3$, $\ln x$, $1{,}1^x$ y $\sqrt{x}$ de la que crece más despacio a la que crece más deprisa
+    cuando $x \to +\infty$.
+  en: Order $x^3$, $\ln x$, $1{,}1^x$ and $\sqrt{x}$ from slowest to fastest growing when $x \to +\infty$.
+opciones:
+- texto:
+    es: Primero $\sqrt{x}$, luego $\ln x$, $x^3$ y $1{,}1^x$
+    en: First $\sqrt{x}$, then $\ln x$, $x^3$ and $1{,}1^x$
+  porque:
+    es: El logaritmo pierde también con las raíces.
+    en: The logarithm loses to roots as well.
+- texto:
+    es: Primero $1{,}1^x$, luego $\ln x$, $\sqrt{x}$ y $x^3$
+    en: First $1{,}1^x$, then $\ln x$, $\sqrt{x}$ and $x^3$
+  porque:
+    es: Parece lenta al principio, pero acaba ganando.
+    en: It looks slow at first, but it ends up winning.
+- texto:
+    es: Primero $\ln x$, luego $\sqrt{x}$, $x^3$ y $1{,}1^x$
+    en: First $\ln x$, then $\sqrt{x}$, $x^3$ and $1{,}1^x$
+  correcta: true
+  porque:
+    es: Logaritmo, potencias por su exponente y exponencial.
+    en: Logarithm, powers by exponent and exponential.
+- texto:
+    es: Primero $\ln x$, luego $\sqrt{x}$, $1{,}1^x$ y $x^3$
+    en: First $\ln x$, then $\sqrt{x}$, $1{,}1^x$ and $x^3$
+  porque:
+    es: La exponencial gana aunque su base sea $1{,}1$.
+    en: The exponential wins even if its base is $1{,}1$.
+pistas:
+- es: Una base mayor que $1$, aunque sea por poco, basta para que sea exponencial creciente.
+  en: A base greater than $1$, even slightly, is enough for a growing exponential.
+explicacion:
+  es: El orden es logaritmo, potencias y exponenciales. $1{,}1^x$ tarda en despegar, pero supera a $x^3$
+    ([[comparacion-de-infinitos|comparación de infinitos]]).
+  en: The order is logarithm, powers and exponentials. $1{,}1^x$ takes a while to take off, but it overtakes
+    $x^3$ ([[comparacion-de-infinitos|comparing infinities]]).

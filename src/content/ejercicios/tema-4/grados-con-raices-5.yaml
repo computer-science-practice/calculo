@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- infinito-entre-infinito
+enunciado:
+  es: Calcula $\displaystyle\lim_{x \to +\infty} \dfrac{x^2 - 3}{\sqrt{4x^4 + x}}$.
+  en: Find $\displaystyle\lim_{x \to +\infty} \dfrac{x^2 - 3}{\sqrt{4x^4 + x}}$.
+respuesta:
+  limite: 1/2
+pistas:
+- es: ¿Cómo se comporta la raíz cuando $x$ es enorme?
+  en: How does the root behave when $x$ is huge?
+explicacion:
+  es: 'La raíz se comporta como $2x^2$, del mismo grado que el numerador: el límite es $\dfrac{1}{2}$
+    ([[infinito-entre-infinito|infinito entre infinito]]).'
+  en: 'The root behaves like $2x^2$, of the same degree as the numerator: the limit is $\dfrac{1}{2}$
+    ([[infinito-entre-infinito|infinity over infinity]]).'

@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- uno-elevado-a-infinito
+enunciado:
+  es: Halla $a$ para que $\displaystyle\lim_{x \to +\infty} \left(\frac{x + a}{x - 1}\right)^{2x} = e^8$.
+  en: Find $a$ so that $\displaystyle\lim_{x \to +\infty} \left(\frac{x + a}{x - 1}\right)^{2x} = e^8$.
+respuesta:
+  valor: '3'
+etiqueta:
+  es: $a =$
+  en: $a =$
+pistas:
+- es: La base menos uno es $\dfrac{a + 1}{x - 1}$.
+  en: The base minus one is $\dfrac{a + 1}{x - 1}$.
+explicacion:
+  es: 'El exponente por la base menos uno es $\dfrac{2x(a + 1)}{x - 1}$, que tiende a $2(a + 1)$. Tiene
+    que ser $8$: $a = 3$ ([[uno-elevado-a-infinito|uno elevado a infinito]]).'
+  en: 'The exponent times the base minus one is $\dfrac{2x(a + 1)}{x - 1}$, which tends to $2(a + 1)$.
+    It must be $8$: $a = 3$ ([[uno-elevado-a-infinito|one to the infinity]]).'
