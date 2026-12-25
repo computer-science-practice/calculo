@@ -1,0 +1,14 @@
+nombre: { es: "Criterio de la integral", en: "Integral test" }
+tipo: teorema
+definicion:
+  es: "Una serie de términos $f(n)$, con $f$ positiva y decreciente, converge si y solo si converge la integral de $f$ hasta infinito."
+  en: "A series with terms $f(n)$, with $f$ positive and decreasing, converges if and only if the integral of $f$ up to infinity converges."
+formula: "$\\displaystyle\\sum_{n=1}^{\\infty} f(n)$ y $\\displaystyle\\int_1^{+\\infty} f(x)\\,dx$ se comportan igual || $\\displaystyle\\sum_{n=1}^{\\infty} f(n)$ and $\\displaystyle\\int_1^{+\\infty} f(x)\\,dx$ behave alike"
+ejemplo:
+  es: "$\\displaystyle\\sum_{n=2}^{\\infty} \\frac{1}{n\\ln n}$ diverge."
+  en: "$\\displaystyle\\sum_{n=2}^{\\infty} \\frac{1}{n\\ln n}$ diverges."
+alias: { es: ["resto de una serie", "error al cortar"], en: ["remainder of a series", "truncation error"] }
+relacionados: [integral-impropia, serie-armonica]
+errores:
+  - es: "Creer que la suma de la serie es el valor de la integral."
+    en: "Thinking the sum of the series is the value of the integral."

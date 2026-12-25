@@ -1,0 +1,14 @@
+nombre: { es: "Condición necesaria de convergencia", en: "Necessary condition for convergence" }
+tipo: teorema
+definicion:
+  es: "En una serie convergente, los términos tienden a $0$. Si no tienden a $0$, la serie diverge."
+  en: "In a convergent series, the terms tend to $0$. If they do not tend to $0$, the series diverges."
+formula: "$\\sum a_n$ converge $\\implies a_n \\to 0$ || $\\sum a_n$ converges $\\implies a_n \\to 0$"
+ejemplo:
+  es: "$\\displaystyle\\sum \\frac{n}{2n + 1}$ diverge."
+  en: "$\\displaystyle\\sum \\frac{n}{2n + 1}$ diverges."
+alias: { es: ["criterio del término general", "criterio de divergencia"], en: ["divergence test", "general term test"] }
+relacionados: [serie, serie-armonica]
+errores:
+  - es: "Deducir que converge porque $a_n \\to 0$."
+    en: "Concluding that it converges because $a_n \\to 0$."

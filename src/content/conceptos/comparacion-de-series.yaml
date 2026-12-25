@@ -1,0 +1,14 @@
+nombre: { es: "Comparación de series", en: "Comparison of series" }
+tipo: teorema
+definicion:
+  es: "Decide si converge una serie de términos no negativos comparándola con otra conocida, con una desigualdad o con el límite del cociente."
+  en: "It decides whether a series of non-negative terms converges by comparing it with a known one, through an inequality or the limit of the quotient."
+formula: "$\\dfrac{a_n}{b_n} \\to L \\in (0, +\\infty) \\implies$ mismo comportamiento || $\\dfrac{a_n}{b_n} \\to L \\in (0, +\\infty) \\implies$ same behaviour"
+ejemplo:
+  es: "$\\displaystyle\\sum \\operatorname{sen}\\frac{1}{n}$ diverge, como la armónica."
+  en: "$\\displaystyle\\sum \\operatorname{sen}\\frac{1}{n}$ diverges, like the harmonic series."
+alias: { es: ["comparación directa", "comparación por cociente"], en: ["direct comparison", "limit comparison"] }
+relacionados: [serie-armonica, comparacion-de-integrales]
+errores:
+  - es: "Usarla con series que tienen términos de los dos signos."
+    en: "Using it with series that have terms of both signs."

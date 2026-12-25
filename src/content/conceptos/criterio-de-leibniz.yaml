@@ -1,0 +1,14 @@
+nombre: { es: "Criterio de Leibniz", en: "Leibniz test" }
+tipo: teorema
+definicion:
+  es: "Una serie alternada converge si los valores absolutos de sus términos decrecen hacia $0$. El error al cortar no pasa del primer término que se deja."
+  en: "An alternating series converges if the absolute values of its terms decrease to $0$. The error when stopping does not exceed the first term left out."
+formula: "$|S - S_N| \\leq b_{N+1}$"
+ejemplo:
+  es: "$\\displaystyle\\sum_{n=1}^{\\infty} \\frac{(-1)^{n+1}}{n} = \\ln 2$"
+  en: "$\\displaystyle\\sum_{n=1}^{\\infty} \\frac{(-1)^{n+1}}{n} = \\ln 2$"
+alias: { es: ["serie alternada"], en: ["alternating series test"] }
+relacionados: [convergencia-absoluta-de-series, serie-armonica]
+errores:
+  - es: "No comprobar que $b_n$ es decreciente."
+    en: "Not checking that $b_n$ is decreasing."

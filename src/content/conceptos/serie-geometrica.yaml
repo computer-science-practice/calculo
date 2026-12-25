@@ -1,0 +1,14 @@
+nombre: { es: "Serie geométrica", en: "Geometric series" }
+tipo: definicion
+definicion:
+  es: "La suma de los infinitos términos de una progresión geométrica. Converge solo si la razón está entre $-1$ y $1$."
+  en: "The sum of the infinitely many terms of a geometric progression. It converges only if the ratio lies between $-1$ and $1$."
+formula: "$\\displaystyle\\sum_{n=0}^{\\infty} a\\,r^n = \\frac{a}{1 - r}$, con $|r| < 1$ || $\\displaystyle\\sum_{n=0}^{\\infty} a\\,r^n = \\frac{a}{1 - r}$, with $|r| < 1$"
+ejemplo:
+  es: "$0{,}2727\\dots = \\dfrac{3}{11}$"
+  en: "$0{,}2727\\dots = \\dfrac{3}{11}$"
+alias: { es: ["decimal periódico", "serie telescópica"], en: ["repeating decimal", "telescoping series"] }
+relacionados: [progresion-geometrica, serie]
+errores:
+  - es: "Olvidar en qué $n$ empieza: el numerador es el primer término."
+    en: "Forgetting at which $n$ it starts: the numerator is the first term."

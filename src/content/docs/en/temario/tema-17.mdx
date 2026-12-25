@@ -1,0 +1,187 @@
+---
+title: 'Topic 17. Series'
+description: 'Numerical series: what adding infinitely many numbers means, geometric and telescoping series, the harmonic series and p-series, convergence tests, alternating series and absolute convergence.'
+sidebar:
+  label: '17. Series'
+  order: 17
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Grafica from '@computer-science-practice/toolkit/components/Grafica.astro';
+
+Can we add infinitely many numbers? One by one, no. But we can add more and more and see where the result goes. This topic combines limits of sequences with the sums of the previous topic and with improper integrals,
+which behave almost the same.
+
+## What a series is
+
+<Explica concepto="serie">
+
+The **series** $\displaystyle\sum_{n=1}^{\infty} a_n$ is the limit of its **partial sums** $S_N = a_1 + a_2 + \dots + a_N$:
+
+$$
+\sum_{n=1}^{\infty} a_n = \lim_{N \to \infty} S_N.
+$$
+
+If the limit exists and is finite, the series **converges** and that is its **sum**. Otherwise, it **diverges**.
+
+Two different sequences are involved in each series: that of the terms, $a_n$, and that of the sums, $S_N$. What matters is the limit of the second one.
+
+**Rules.** Two convergent series can be added term by term and multiplied by a number. Removing, adding or changing a finite number of terms changes the sum, but not whether it converges.
+
+</Explica>
+
+<Explica concepto="condicion-necesaria-de-convergencia">
+
+If $\displaystyle\sum a_n$ converges, then $a_n \to 0$.
+
+**Where it comes from.** $a_N = S_N - S_{N-1}$, and both partial sums tend to the same number.
+
+It is useful for ruling out: **if $a_n$ does not tend to $0$, the series diverges**. For example, $\displaystyle\sum \frac{n}{2n + 1}$ diverges, because $a_n \to \dfrac{1}{2}$.
+
+**It does not prove convergence**: $\dfrac{1}{n} \to 0$, but $\displaystyle\sum \frac{1}{n}$ diverges.
+
+</Explica>
+
+## Series that can be added up
+
+<Explica concepto="serie-geometrica">
+
+$$
+\sum_{n=0}^{\infty} a\,r^n = \frac{a}{1 - r} \quad \text{if}\ |r| < 1,
+$$
+
+and it diverges if $|r| \geq 1$ (with $a \neq 0$).
+
+**Where it comes from.** The partial sum is $a\,\dfrac{1 - r^{N+1}}{1 - r}$ (topic 16) and $r^{N+1} \to 0$ if $|r| < 1$. If $|r| \geq 1$, the general term does not tend to $0$.
+
+The general formula is remembered as $\dfrac{\text{first term}}{1 - \text{ratio}}$, and this way it works wherever we start: $\displaystyle\sum_{n=2}^{\infty} \frac{3}{4^n} = \frac{3/16}{1 - 1/4} = \frac{1}{4}$.
+
+**Repeating decimals.** $0{,}2727\dots = \dfrac{27}{100} + \dfrac{27}{100^2} + \dots = \dfrac{27/100}{1 - 1/100} = \dfrac{27}{99} = \dfrac{3}{11}$.
+
+**Telescoping ones.** If $a_n = b_n - b_{n+1}$ and $b_n \to L$, the sum is $b_1 - L$. So $\displaystyle\sum_{n=1}^{\infty} \frac{1}{n(n + 1)} = 1$.
+
+</Explica>
+
+## Series of positive terms
+
+If $a_n \geq 0$, the partial sums increase, so there are only two possibilities: they are bounded and the series converges, or the sum is $+\infty$.
+
+<Explica concepto="serie-armonica">
+
+$$
+\sum_{n=1}^{\infty} \frac{1}{n^p} \ \text{converges if and only if}\ p > 1.
+$$
+
+With $p = 1$ it is the **harmonic series**, $1 + \dfrac{1}{2} + \dfrac{1}{3} + \dots = +\infty$.
+
+**Why the harmonic series diverges.** Group the terms so that each group is at least $\dfrac{1}{2}$:
+
+$$
+1 + \frac{1}{2} + \underbrace{\frac{1}{3} + \frac{1}{4}}_{\geq \frac{1}{2}} + \underbrace{\frac{1}{5} + \dots + \frac{1}{8}}_{\geq \frac{1}{2}} + \dots
+$$
+
+There are infinitely many groups. It diverges, but very slowly: more than $250$ million terms are needed to exceed $20$.
+
+</Explica>
+
+<Explica concepto="criterio-de-la-integral">
+
+If $f$ is continuous, positive and decreasing on $[1, +\infty)$ and $a_n = f(n)$, the series $\displaystyle\sum_{n=1}^{\infty} a_n$ and the integral $\displaystyle\int_1^{+\infty} f(x)\,dx$ both converge or both diverge.
+
+<Grafica
+	descripcion="The curve y = 1/x² from x = 1 with rectangles of base 1 taking their height at the right end: they lie below the curve."
+	x={[-0.3, 6.5]} y={[-0.15, 1.3]}
+	curvas={[{ f: '1/x^2', desde: 0.85, hasta: 6.5, etiqueta: '$y = \\dfrac{1}{x^2}$' }]}
+	sumas={[{ f: '1/x^2', desde: 1, hasta: 6, n: 5, punto: 'derecha' }]}
+/>
+
+**Where it comes from.** The rectangle with base $[n, n + 1]$ and height $f(n + 1)$ lies below the curve, and the one with height $f(n)$, above. Adding up,
+
+$$
+\sum_{n=2}^{\infty} a_n \leq \int_1^{+\infty} f(x)\,dx \leq \sum_{n=1}^{\infty} a_n.
+$$
+
+This gives the result for $\dfrac{1}{n^p}$ from that of the integrals (topic 14).
+
+**Error when stopping.** If we add the first $N$ terms, what is missing does not exceed $\displaystyle\int_N^{+\infty} f(x)\,dx$. In general, **the series and the integral are not equal**: $\displaystyle\sum \frac{1}{n^2} = \frac{\pi^2}{6} \approx 1{,}645$ and the integral is $1$.
+
+</Explica>
+
+<Explica concepto="comparacion-de-series">
+
+With $a_n, b_n \geq 0$, just as with integrals:
+
+- **Direct.** If $a_n \leq b_n$ from some place on: if $\sum b_n$ converges, $\sum a_n$ converges; if $\sum a_n$ diverges, $\sum b_n$ diverges.
+- **Limit.** If $b_n > 0$ and $\dfrac{a_n}{b_n} \to L$ with $0 < L < +\infty$, both converge or both diverge.
+
+We almost always compare with $\dfrac{1}{n^p}$, keeping the dominant terms.
+
+**Examples.** $\displaystyle\sum \frac{\sqrt{n} + 1}{n^2 + 3}$ behaves like $\displaystyle\sum \frac{1}{n^{3/2}}$: it converges. $\displaystyle\sum \operatorname{sen}\frac{1}{n}$, like $\displaystyle\sum \frac{1}{n}$: it diverges.
+
+</Explica>
+
+<Explica concepto="criterio-del-cociente">
+
+With $a_n > 0$, calculate
+
+$$
+L = \lim_{n \to \infty} \frac{a_{n+1}}{a_n} \qquad \text{or} \qquad L = \lim_{n \to \infty} \sqrt[n]{a_n}.
+$$
+
+- If $L < 1$, the series **converges**.
+- If $L > 1$, it **diverges**.
+- If $L = 1$, **nothing is known**: another test is needed.
+
+The first one is the **ratio test** (with factorials and powers) and the second, the **root test** (when everything is raised to $n$).
+
+**Where it comes from.** If $L < 1$, take $r$ between $L$ and $1$. From some place on, $a_{n+1} \leq r\,a_n$, so the series is smaller than a geometric one with ratio $r < 1$. If $L > 1$, the terms increase and do not tend to $0$.
+
+**Example.** $\displaystyle\sum \frac{2^n}{n!}$: $\dfrac{a_{n+1}}{a_n} = \dfrac{2}{n + 1} \to 0$. It converges.
+
+With $\dfrac{1}{n^p}$ we always get $L = 1$, so these tests do not tell $\sum \dfrac{1}{n}$ from $\sum \dfrac{1}{n^2}$.
+
+</Explica>
+
+## Series with signs
+
+<Explica concepto="criterio-de-leibniz">
+
+In an **alternating series** the signs take turns: $\displaystyle\sum_{n=1}^{\infty} (-1)^{n+1} b_n = b_1 - b_2 + b_3 - \dots$, with $b_n > 0$.
+
+**Leibniz test.** If $(b_n)$ is decreasing and $b_n \to 0$, the series converges. Moreover, stopping at $N$,
+
+$$
+|S - S_N| \leq b_{N+1}:
+$$
+
+the error does not exceed the first term left out.
+
+**Where it comes from.** The even sums increase, the odd ones decrease and the former always stay below the latter. Both converge, and their difference, $b_{2N+1}$, tends to $0$. The sum always lies between two consecutive partial sums.
+
+**Example.** $1 - \dfrac{1}{2} + \dfrac{1}{3} - \dfrac{1}{4} + \dots$ converges; its sum is $\ln 2$.
+
+</Explica>
+
+<Explica concepto="convergencia-absoluta-de-series">
+
+**Theorem.** If $\displaystyle\sum |a_n|$ converges, $\displaystyle\sum a_n$ converges. We say it converges **absolutely**.
+
+If $\sum a_n$ converges but $\sum |a_n|$ does not, the convergence is **conditional**. The alternating harmonic series is the typical example.
+
+The difference matters: in an absolutely convergent series the terms can be reordered without changing the sum; in a conditionally convergent one, they cannot.
+
+**How to study any series:**
+
+1. Does $a_n \to 0$? If not, it diverges.
+2. Is it geometric or telescoping? Add it up.
+3. Study $\sum |a_n|$: with factorials or powers, ratio or root; with powers of $n$, comparison.
+4. If $\sum |a_n|$ diverges and the signs take turns, Leibniz.
+
+</Explica>
+
+## Practice
+
+- Find $\displaystyle\sum_{n=1}^{\infty} \frac{2^n + 3}{5^n}$.
+- Study $\displaystyle\sum \frac{n + 1}{n^3 + 2}$, $\displaystyle\sum \frac{n^2}{3^n}$ and $\displaystyle\sum \frac{n!}{n^n}$.
+- Does $\displaystyle\sum \frac{(-1)^n}{\sqrt{n}}$ converge? Absolutely?
+- How many terms of $\displaystyle\sum_{n=1}^{\infty} \frac{(-1)^{n+1}}{n^2}$ are needed for the error not to exceed $0{,}001$?

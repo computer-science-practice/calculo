@@ -1,0 +1,14 @@
+nombre: { es: "Criterios del cociente y de la raíz", en: "Ratio and root tests" }
+tipo: teorema
+definicion:
+  es: "Comparan la serie con una geométrica: si el cociente de términos seguidos, o la raíz $n$-ésima, tiende a un número menor que $1$, converge."
+  en: "They compare the series with a geometric one: if the ratio of consecutive terms, or the $n$-th root, tends to a number less than $1$, it converges."
+formula: "$L = \\displaystyle\\lim \\frac{a_{n+1}}{a_n}$: $L < 1$ converge, $L > 1$ diverge || $L = \\displaystyle\\lim \\frac{a_{n+1}}{a_n}$: $L < 1$ converges, $L > 1$ diverges"
+ejemplo:
+  es: "$\\displaystyle\\sum \\frac{2^n}{n!}$ converge, con $L = 0$."
+  en: "$\\displaystyle\\sum \\frac{2^n}{n!}$ converges, with $L = 0$."
+alias: { es: ["criterio de D'Alembert", "criterio de Cauchy", "criterio de la raíz"], en: ["D'Alembert's test", "Cauchy's test", "root test"] }
+relacionados: [cociente-de-terminos, serie-geometrica]
+errores:
+  - es: "Concluir algo cuando $L = 1$."
+    en: "Concluding anything when $L = 1$."

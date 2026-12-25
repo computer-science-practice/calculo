@@ -1,0 +1,14 @@
+nombre: { es: "Serie", en: "Series" }
+tipo: definicion
+definicion:
+  es: "La suma de infinitos números, definida como el límite de las sumas de los primeros términos."
+  en: "The sum of infinitely many numbers, defined as the limit of the sums of the first terms."
+formula: "$\\displaystyle\\sum_{n=1}^{\\infty} a_n = \\lim_{N \\to \\infty} (a_1 + \\dots + a_N)$"
+ejemplo:
+  es: "$\\displaystyle\\sum_{n=1}^{\\infty} \\frac{1}{2^n} = 1$"
+  en: "$\\displaystyle\\sum_{n=1}^{\\infty} \\frac{1}{2^n} = 1$"
+alias: { es: ["suma parcial", "serie convergente", "serie divergente"], en: ["partial sum", "convergent series", "divergent series"] }
+relacionados: [limite-de-una-sucesion, condicion-necesaria-de-convergencia, serie-geometrica]
+errores:
+  - es: "Confundir el límite de los términos con el de las sumas parciales."
+    en: "Mixing up the limit of the terms and that of the partial sums."

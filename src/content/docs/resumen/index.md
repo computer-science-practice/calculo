@@ -35,4 +35,4 @@ Versión condensada de cada tema, pensada para repasar.
 
 15. [Sucesiones y sus límites](tema-15/)
 16. [Progresiones y recurrencias lineales](tema-16/)
-17. Series
+17. [Series](tema-17/)

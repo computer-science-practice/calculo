@@ -1,0 +1,14 @@
+nombre: { es: "Serie armónica y series p", en: "Harmonic series and p-series" }
+tipo: regla
+definicion:
+  es: "Las series de $\\dfrac{1}{n^p}$, con las que se comparan las demás. La armónica, con $p = 1$, diverge."
+  en: "The series of $\\dfrac{1}{n^p}$, with which the others are compared. The harmonic one, with $p = 1$, diverges."
+formula: "$\\displaystyle\\sum \\frac{1}{n^p}$ converge $\\iff p > 1$ || $\\displaystyle\\sum \\frac{1}{n^p}$ converges $\\iff p > 1$"
+ejemplo:
+  es: "$\\displaystyle\\sum \\frac{1}{n^2} = \\frac{\\pi^2}{6}$"
+  en: "$\\displaystyle\\sum \\frac{1}{n^2} = \\frac{\\pi^2}{6}$"
+alias: { es: ["serie p", "serie de Riemann"], en: ["p-series", "Riemann series"] }
+relacionados: [criterio-de-la-integral, comparacion-de-series, integrales-de-referencia]
+errores:
+  - es: "Creer que la armónica converge porque sus sumas crecen muy despacio."
+    en: "Thinking the harmonic series converges because its sums grow very slowly."

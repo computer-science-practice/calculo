@@ -1,0 +1,14 @@
+nombre: { es: "Convergencia absoluta y condicional", en: "Absolute and conditional convergence" }
+tipo: definicion
+definicion:
+  es: "Una serie converge absolutamente si converge la de los valores absolutos; entonces también converge ella. Si solo converge ella, la convergencia es condicional."
+  en: "A series converges absolutely if that of the absolute values converges; then it converges too. If only the series itself converges, the convergence is conditional."
+formula: "$\\sum |a_n|$ converge $\\implies \\sum a_n$ converge || $\\sum |a_n|$ converges $\\implies \\sum a_n$ converges"
+ejemplo:
+  es: "$\\displaystyle\\sum \\frac{(-1)^n}{n}$ converge condicionalmente."
+  en: "$\\displaystyle\\sum \\frac{(-1)^n}{n}$ converges conditionally."
+alias: { es: ["absolutamente convergente", "condicionalmente convergente"], en: ["absolutely convergent", "conditionally convergent"] }
+relacionados: [criterio-de-leibniz, comparacion-de-series, convergencia-absoluta-de-integrales]
+errores:
+  - es: "Creer que si $\\sum |a_n|$ diverge, $\\sum a_n$ también."
+    en: "Thinking that if $\\sum |a_n|$ diverges, so does $\\sum a_n$."

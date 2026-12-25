@@ -1,0 +1,187 @@
+---
+title: 'Tema 17. Series'
+description: 'Series numéricas: qué es sumar infinitos números, series geométricas y telescópicas, la armónica y las series p, los criterios de convergencia, las series alternadas y la convergencia absoluta.'
+sidebar:
+  label: '17. Series'
+  order: 17
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Grafica from '@computer-science-practice/toolkit/components/Grafica.astro';
+
+¿Se pueden sumar infinitos números? Uno a uno, no. Pero se puede sumar cada vez más y mirar hacia dónde va el resultado. Este tema junta los límites de sucesiones con las sumas del tema anterior y con las integrales
+impropias, que se comportan casi igual.
+
+## Qué es una serie
+
+<Explica concepto="serie">
+
+La **serie** $\displaystyle\sum_{n=1}^{\infty} a_n$ es el límite de sus **sumas parciales** $S_N = a_1 + a_2 + \dots + a_N$:
+
+$$
+\sum_{n=1}^{\infty} a_n = \lim_{N \to \infty} S_N.
+$$
+
+Si el límite existe y es finito, la serie **converge** y ese es su **suma**. Si no, **diverge**.
+
+Dos sucesiones distintas intervienen en cada serie: la de los términos, $a_n$, y la de las sumas, $S_N$. Lo que importa es el límite de la segunda.
+
+**Reglas.** Dos series convergentes se pueden sumar término a término y multiplicar por un número. Quitar, añadir o cambiar una cantidad finita de términos cambia la suma, pero no que converja o no.
+
+</Explica>
+
+<Explica concepto="condicion-necesaria-de-convergencia">
+
+Si $\displaystyle\sum a_n$ converge, entonces $a_n \to 0$.
+
+**De dónde sale.** $a_N = S_N - S_{N-1}$, y las dos sumas parciales tienden al mismo número.
+
+Sirve para descartar: **si $a_n$ no tiende a $0$, la serie diverge**. Por ejemplo, $\displaystyle\sum \frac{n}{2n + 1}$ diverge, porque $a_n \to \dfrac{1}{2}$.
+
+**No sirve para probar la convergencia**: $\dfrac{1}{n} \to 0$, pero $\displaystyle\sum \frac{1}{n}$ diverge.
+
+</Explica>
+
+## Series que se pueden sumar
+
+<Explica concepto="serie-geometrica">
+
+$$
+\sum_{n=0}^{\infty} a\,r^n = \frac{a}{1 - r} \quad \text{si}\ |r| < 1,
+$$
+
+y diverge si $|r| \geq 1$ (con $a \neq 0$).
+
+**De dónde sale.** La suma parcial es $a\,\dfrac{1 - r^{N+1}}{1 - r}$ (tema 16) y $r^{N+1} \to 0$ si $|r| < 1$. Si $|r| \geq 1$, el término general no tiende a $0$.
+
+La fórmula general se recuerda como $\dfrac{\text{primer término}}{1 - \text{razón}}$, y así vale empiece donde empiece: $\displaystyle\sum_{n=2}^{\infty} \frac{3}{4^n} = \frac{3/16}{1 - 1/4} = \frac{1}{4}$.
+
+**Decimales periódicos.** $0{,}2727\dots = \dfrac{27}{100} + \dfrac{27}{100^2} + \dots = \dfrac{27/100}{1 - 1/100} = \dfrac{27}{99} = \dfrac{3}{11}$.
+
+**Telescópicas.** Si $a_n = b_n - b_{n+1}$ y $b_n \to L$, la suma es $b_1 - L$. Así, $\displaystyle\sum_{n=1}^{\infty} \frac{1}{n(n + 1)} = 1$.
+
+</Explica>
+
+## Series de términos positivos
+
+Si $a_n \geq 0$, las sumas parciales crecen, así que solo hay dos posibilidades: están acotadas y la serie converge, o la suma es $+\infty$.
+
+<Explica concepto="serie-armonica">
+
+$$
+\sum_{n=1}^{\infty} \frac{1}{n^p} \ \text{converge si y solo si}\ p > 1.
+$$
+
+Con $p = 1$ es la **serie armónica**, $1 + \dfrac{1}{2} + \dfrac{1}{3} + \dots = +\infty$.
+
+**Por qué diverge la armónica.** Se agrupan los términos de forma que cada grupo pase de $\dfrac{1}{2}$:
+
+$$
+1 + \frac{1}{2} + \underbrace{\frac{1}{3} + \frac{1}{4}}_{\geq \frac{1}{2}} + \underbrace{\frac{1}{5} + \dots + \frac{1}{8}}_{\geq \frac{1}{2}} + \dots
+$$
+
+Hay infinitos grupos. Diverge, pero muy despacio: para pasar de $20$ hacen falta más de $250$ millones de términos.
+
+</Explica>
+
+<Explica concepto="criterio-de-la-integral">
+
+Si $f$ es continua, positiva y decreciente en $[1, +\infty)$ y $a_n = f(n)$, la serie $\displaystyle\sum_{n=1}^{\infty} a_n$ y la integral $\displaystyle\int_1^{+\infty} f(x)\,dx$ convergen las dos o divergen las dos.
+
+<Grafica
+	descripcion="La curva y = 1/x² desde x = 1 con rectángulos de base 1 que toman la altura en el extremo derecho: quedan por debajo de la curva."
+	x={[-0.3, 6.5]} y={[-0.15, 1.3]}
+	curvas={[{ f: '1/x^2', desde: 0.85, hasta: 6.5, etiqueta: '$y = \\dfrac{1}{x^2}$' }]}
+	sumas={[{ f: '1/x^2', desde: 1, hasta: 6, n: 5, punto: 'derecha' }]}
+/>
+
+**De dónde sale.** El rectángulo de base $[n, n + 1]$ y altura $f(n + 1)$ queda por debajo de la curva, y el de altura $f(n)$, por encima. Al sumar,
+
+$$
+\sum_{n=2}^{\infty} a_n \leq \int_1^{+\infty} f(x)\,dx \leq \sum_{n=1}^{\infty} a_n.
+$$
+
+De aquí sale el resultado de $\dfrac{1}{n^p}$, por el de las integrales (tema 14).
+
+**Error al cortar.** Si se suman los $N$ primeros, lo que falta no pasa de $\displaystyle\int_N^{+\infty} f(x)\,dx$. En general, **la serie y la integral no valen lo mismo**: $\displaystyle\sum \frac{1}{n^2} = \frac{\pi^2}{6} \approx 1{,}645$ y la integral vale $1$.
+
+</Explica>
+
+<Explica concepto="comparacion-de-series">
+
+Con $a_n, b_n \geq 0$, igual que en las integrales:
+
+- **Directa.** Si $a_n \leq b_n$ desde un lugar: si $\sum b_n$ converge, $\sum a_n$ converge; si $\sum a_n$ diverge, $\sum b_n$ diverge.
+- **Por cociente.** Si $b_n > 0$ y $\dfrac{a_n}{b_n} \to L$ con $0 < L < +\infty$, las dos convergen o las dos divergen.
+
+Casi siempre se compara con $\dfrac{1}{n^p}$, quedándose con los términos que mandan.
+
+**Ejemplos.** $\displaystyle\sum \frac{\sqrt{n} + 1}{n^2 + 3}$ se comporta como $\displaystyle\sum \frac{1}{n^{3/2}}$: converge. $\displaystyle\sum \operatorname{sen}\frac{1}{n}$, como $\displaystyle\sum \frac{1}{n}$: diverge.
+
+</Explica>
+
+<Explica concepto="criterio-del-cociente">
+
+Con $a_n > 0$, se calcula
+
+$$
+L = \lim_{n \to \infty} \frac{a_{n+1}}{a_n} \qquad \text{o} \qquad L = \lim_{n \to \infty} \sqrt[n]{a_n}.
+$$
+
+- Si $L < 1$, la serie **converge**.
+- Si $L > 1$, **diverge**.
+- Si $L = 1$, **no se sabe**: hay que usar otro criterio.
+
+El primero es el **criterio del cociente** (con factoriales y potencias) y el segundo, el **de la raíz** (cuando todo está elevado a $n$).
+
+**De dónde sale.** Si $L < 1$, se toma $r$ entre $L$ y $1$. Desde un lugar, $a_{n+1} \leq r\,a_n$, así que la serie es menor que una geométrica de razón $r < 1$. Si $L > 1$, los términos crecen y no tienden a $0$.
+
+**Ejemplo.** $\displaystyle\sum \frac{2^n}{n!}$: $\dfrac{a_{n+1}}{a_n} = \dfrac{2}{n + 1} \to 0$. Converge.
+
+Con $\dfrac{1}{n^p}$ siempre sale $L = 1$, así que estos criterios no distinguen $\sum \dfrac{1}{n}$ de $\sum \dfrac{1}{n^2}$.
+
+</Explica>
+
+## Series con signos
+
+<Explica concepto="criterio-de-leibniz">
+
+En una **serie alternada** los signos se turnan: $\displaystyle\sum_{n=1}^{\infty} (-1)^{n+1} b_n = b_1 - b_2 + b_3 - \dots$, con $b_n > 0$.
+
+**Criterio de Leibniz.** Si $(b_n)$ es decreciente y $b_n \to 0$, la serie converge. Además, al cortar en $N$,
+
+$$
+|S - S_N| \leq b_{N+1}:
+$$
+
+el error no pasa del primer término que se deja.
+
+**De dónde sale.** Las sumas pares crecen, las impares decrecen y las primeras quedan siempre por debajo de las segundas. Las dos convergen, y su diferencia, $b_{2N+1}$, tiende a $0$. La suma está siempre entre dos sumas parciales seguidas.
+
+**Ejemplo.** $1 - \dfrac{1}{2} + \dfrac{1}{3} - \dfrac{1}{4} + \dots$ converge; su suma es $\ln 2$.
+
+</Explica>
+
+<Explica concepto="convergencia-absoluta-de-series">
+
+**Teorema.** Si $\displaystyle\sum |a_n|$ converge, $\displaystyle\sum a_n$ converge. Se dice que converge **absolutamente**.
+
+Si $\sum a_n$ converge pero $\sum |a_n|$ no, la convergencia es **condicional**. La armónica alternada es el ejemplo típico.
+
+La diferencia importa: en una serie absolutamente convergente se puede cambiar el orden de los términos sin que cambie la suma; en una condicionalmente convergente, no.
+
+**Cómo estudiar una serie cualquiera:**
+
+1. ¿$a_n \to 0$? Si no, diverge.
+2. ¿Es geométrica o telescópica? Se suma.
+3. Se estudia $\sum |a_n|$: con factoriales o potencias, cociente o raíz; con potencias de $n$, comparación.
+4. Si $\sum |a_n|$ diverge y los signos se turnan, Leibniz.
+
+</Explica>
+
+## Practica
+
+- Calcula $\displaystyle\sum_{n=1}^{\infty} \frac{2^n + 3}{5^n}$.
+- Estudia $\displaystyle\sum \frac{n + 1}{n^3 + 2}$, $\displaystyle\sum \frac{n^2}{3^n}$ y $\displaystyle\sum \frac{n!}{n^n}$.
+- ¿Converge $\displaystyle\sum \frac{(-1)^n}{\sqrt{n}}$? ¿Absolutamente?
+- ¿Cuántos términos de $\displaystyle\sum_{n=1}^{\infty} \frac{(-1)^{n+1}}{n^2}$ hacen falta para que el error no pase de $0{,}001$?
