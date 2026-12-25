@@ -16,3 +16,4 @@ resultado exacto ($\sqrt{2}$, no $1{,}41$).
 2. [Funciones](tema-2/) · [examen](tema-2/examen/)
 3. [El límite de una función](tema-3/) · [examen](tema-3/examen/)
 4. [Límites infinitos, indeterminaciones y asíntotas](tema-4/) · [examen](tema-4/examen/)
+5. [Continuidad](tema-5/) · [examen](tema-5/examen/)

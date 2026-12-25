@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- teorema-de-bolzano
+enunciado:
+  es: $f$ es continua en $\mathbb{R}$, no se anula nunca y $f(3) = -1$. ¿Qué signo tiene $f(100)$?
+  en: $f$ is continuous on $\mathbb{R}$, never vanishes and $f(3) = -1$. What is the sign of $f(100)$?
+opciones:
+- texto:
+    es: Es positivo
+    en: It is positive
+  porque:
+    es: Entonces se anularía entre $3$ y $100$.
+    en: Then it would vanish between $3$ and $100$.
+- texto:
+    es: No se puede saber
+    en: It cannot be known
+  porque:
+    es: 'Sí: la continuidad y no anularse lo deciden.'
+    en: 'It can: continuity and never vanishing decide it.'
+- texto:
+    es: Es negativo
+    en: It is negative
+  correcta: true
+  porque:
+    es: Si no, cruzaría el eje en medio.
+    en: Otherwise it would cross the axis in between.
+- texto:
+    es: Es cero
+    en: It is zero
+  porque:
+    es: El enunciado dice que no se anula.
+    en: The statement says that it never vanishes.
+pistas:
+- es: ¿Qué pasaría si fuera positivo?
+  en: What would happen if it were positive?
+explicacion:
+  es: 'Si $f(100) > 0$, por [[teorema-de-bolzano|Bolzano]] se anularía entre $3$ y $100$. Una función
+    continua que no se anula tiene siempre el mismo signo: por eso basta con probar un punto en cada tramo.'
+  en: 'If $f(100) > 0$, by [[teorema-de-bolzano|Bolzano]] it would vanish between $3$ and $100$. A continuous
+    function that never vanishes always has the same sign: that is why testing one point in each stretch
+    is enough.'

@@ -1,0 +1,31 @@
+tipo: test
+dificultad: baja
+conceptos:
+- teorema-de-bolzano
+enunciado:
+  es: ¿Verdadero o falso? Si $f$ es continua en $[a, b]$ y $f(a)$ y $f(b)$ son positivos, entonces $f$
+    no se anula en $[a, b]$.
+  en: True or false? If $f$ is continuous on $[a, b]$ and $f(a)$ and $f(b)$ are positive, then $f$ does
+    not vanish on $[a, b]$.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: Piensa en una parábola que baja del eje y vuelve a subir.
+  en: Think of a parabola that dips below the axis and comes back up.
+explicacion:
+  es: $x^2 - 1$ es positiva en $-2$ y en $2$ y se anula dos veces en medio. Sin cambio de signo, el [[teorema-de-bolzano|teorema
+    de Bolzano]] no dice nada.
+  en: $x^2 - 1$ is positive at $-2$ and at $2$ and vanishes twice in between. With no change of sign,
+    [[teorema-de-bolzano|Bolzano's theorem]] says nothing.

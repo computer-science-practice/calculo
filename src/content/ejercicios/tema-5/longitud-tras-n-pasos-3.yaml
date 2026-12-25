@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- metodo-de-biseccion
+enunciado:
+  es: ¿Cuánto mide el intervalo después de $4$ pasos de bisección, si se empieza en $[-1; 2]$?
+  en: How long is the interval after $4$ bisection steps, starting from $[-1; 2]$?
+respuesta:
+  valor: 3/16
+pistas:
+- es: Cada paso lo divide entre dos.
+  en: Each step halves it.
+explicacion:
+  es: 'Al principio mide $3$ y se divide $4$ veces entre $2$: $\dfrac{3}{2^{4}} = \dfrac{3}{16}$ ([[metodo-de-biseccion|bisección]]).'
+  en: 'At first it measures $3$ and it is halved $4$ times: $\dfrac{3}{2^{4}} = \dfrac{3}{16}$ ([[metodo-de-biseccion|bisection]]).'

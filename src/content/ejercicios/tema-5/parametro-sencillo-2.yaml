@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- continuidad
+enunciado:
+  es: ¿Para qué valor de $a$ es continua en $1$ la función $f(x) = \begin{cases} 5 - x & \text{si } x
+    < 1 \\ x^2 + a & \text{si } x \geq 1 \end{cases}$?
+  en: For which value of $a$ is the function $f(x) = \begin{cases} 5 - x & \text{if } x < 1 \\ x^2 + a
+    & \text{if } x \geq 1 \end{cases}$ continuous at $1$?
+respuesta:
+  valor: '3'
+etiqueta:
+  es: $a =$
+  en: $a =$
+pistas:
+- es: Iguala los dos límites laterales.
+  en: Set the two one-sided limits equal.
+explicacion:
+  es: Por la izquierda el límite es $4$ y por la derecha, que es también $f(1)$, $a + 1$. Son iguales
+    si $a = 3$, y entonces hay [[continuidad|continuidad]].
+  en: From the left the limit is $4$ and from the right, which is also $f(1)$, $a + 1$. They are equal
+    if $a = 3$, and then there is [[continuidad|continuity]].

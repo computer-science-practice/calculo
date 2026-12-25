@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- metodo-de-biseccion
+enunciado:
+  es: Aplica tres pasos de bisección a $f(x) = x^2 - 11$ en $[3; 4]$. ¿Qué intervalo queda? Usa la calculadora.
+  en: Apply three bisection steps to $f(x) = x^2 - 11$ on $[3; 4]$. Which interval remains? Use a calculator.
+respuesta:
+  intervalo: '[13/4; 27/8]'
+pistas:
+- es: En cada paso, calcula el signo en el punto medio.
+  en: At each step, find the sign at the midpoint.
+- es: Quédate con la mitad en la que cambia el signo.
+  en: Keep the half on which the sign changes.
+explicacion:
+  es: 'Los intervalos son $[3; 4]$, luego $[3; 3{,}5]$, luego $[3{,}25; 3{,}5]$, luego $[3{,}25; 3{,}375]$:
+    siempre la mitad en la que cambia el signo ([[metodo-de-biseccion|bisección]]).'
+  en: 'The intervals are $[3; 4]$, then $[3; 3{,}5]$, then $[3{,}25; 3{,}5]$, then $[3{,}25; 3{,}375]$:
+    always the half on which the sign changes ([[metodo-de-biseccion|bisection]]).'

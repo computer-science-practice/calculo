@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- continuidad
+enunciado:
+  es: Halla $a$ para que sea continua en $0$ la función que vale $(1 + ax)^{2/x}$ si $x > 0$ y $e^{x +
+    6}$ si $x \leq 0$.
+  en: Find $a$ so that the function equal to $(1 + ax)^{2/x}$ if $x > 0$ and $e^{x + 6}$ if $x \leq 0$
+    is continuous at $0$.
+respuesta:
+  valor: '3'
+etiqueta:
+  es: $a =$
+  en: $a =$
+pistas:
+- es: Es uno elevado a infinito.
+  en: It is one to the infinity.
+explicacion:
+  es: 'Por la derecha es $e^{\lambda}$ con $\lambda = \lim \dfrac{2}{x} \cdot ax = 2a$. Por la izquierda
+    el límite y el valor son $e^6$. Hace falta $2a = 6$: $a = 3$ ([[continuidad|continuidad]]).'
+  en: 'From the right it is $e^{\lambda}$ with $\lambda = \lim \dfrac{2}{x} \cdot ax = 2a$. From the left
+    the limit and the value are $e^6$. We need $2a = 6$: $a = 3$ ([[continuidad|continuity]]).'

@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- teorema-de-bolzano
+enunciado:
+  es: ¿Entre qué dos enteros seguidos asegura el teorema de Bolzano que $f(x) = x^3 - 5$ se anula? Escribe
+    el intervalo cerrado.
+  en: Between which two consecutive integers does Bolzano's theorem guarantee that $f(x) = x^3 - 5$ vanishes?
+    Write the closed interval.
+respuesta:
+  intervalo: '[1; 2]'
+pistas:
+- es: Calcula $f$ en varios enteros y busca un cambio de signo.
+  en: Calculate $f$ at several integers and look for a change of sign.
+explicacion:
+  es: $f(1)$ es negativo y $f(2)$, positivo. Como $f$ es continua, se anula entre los dos ([[teorema-de-bolzano|Bolzano]]).
+  en: $f(1)$ is negative and $f(2)$, positive. As $f$ is continuous, it vanishes between them ([[teorema-de-bolzano|Bolzano]]).

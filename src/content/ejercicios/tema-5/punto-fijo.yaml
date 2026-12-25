@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- teorema-de-bolzano
+enunciado:
+  es: $f$ es continua en $[0, 1]$ y $0 \leq f(x) \leq 1$. ¿A qué función hay que aplicar Bolzano para
+    demostrar que $f(c) = c$ para algún $c$?
+  en: $f$ is continuous on $[0, 1]$ and $0 \leq f(x) \leq 1$. To which function must Bolzano be applied
+    to prove that $f(c) = c$ for some $c$?
+opciones:
+- texto:
+    es: A la función $h(x) = f(x) + x$
+    en: To the function $h(x) = f(x) + x$
+  porque:
+    es: 'Es positiva o cero siempre: no cambia de signo.'
+    en: 'It is always positive or zero: it does not change sign.'
+- texto:
+    es: A la función $h(x) = f(x) - x$
+    en: To the function $h(x) = f(x) - x$
+  correcta: true
+  porque:
+    es: $h(0) \geq 0$ y $h(1) \leq 0$.
+    en: $h(0) \geq 0$ and $h(1) \leq 0$.
+- texto:
+    es: A la función $h(x) = \dfrac{f(x)}{x}$
+    en: To the function $h(x) = \dfrac{f(x)}{x}$
+  porque:
+    es: No existe en $0$, y buscar un cero no es lo que se pide.
+    en: It does not exist at $0$, and finding a zero is not what is asked.
+- texto:
+    es: A la propia función $f(x)$
+    en: To the function $f(x)$ itself
+  porque:
+    es: Da un cero de $f$, si lo hay, no un punto con $f(c) = c$.
+    en: It gives a zero of $f$, if any, not a point with $f(c) = c$.
+pistas:
+- es: Escribe $f(c) = c$ como algo que vale cero.
+  en: Write $f(c) = c$ as something equal to zero.
+explicacion:
+  es: $h(0) = f(0) \geq 0$ y $h(1) = f(1) - 1 \leq 0$. Si alguna es $0$, ese extremo sirve; si no, hay
+    cambio de signo y [[teorema-de-bolzano|Bolzano]] da el punto.
+  en: $h(0) = f(0) \geq 0$ and $h(1) = f(1) - 1 \leq 0$. If one of them is $0$, that end works; otherwise
+    there is a change of sign and [[teorema-de-bolzano|Bolzano]] gives the point.

@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- discontinuidad-de-salto
+enunciado:
+  es: ¿Cuánto mide el salto en $2$ de $f(x) = \begin{cases} 3x - 1 & \text{si } x \leq 2 \\ 2 - x & \text{si
+    } x > 2 \end{cases}$?
+  en: How large is the jump at $2$ of $f(x) = \begin{cases} 3x - 1 & \text{if } x \leq 2 \\ 2 - x & \text{if
+    } x > 2 \end{cases}$?
+respuesta:
+  valor: '5'
+pistas:
+- es: Es la distancia entre los laterales.
+  en: It is the distance between the one-sided limits.
+explicacion:
+  es: 'Los laterales son $5$ y $0$: el [[discontinuidad-de-salto|salto]] mide $5$.'
+  en: 'The one-sided limits are $5$ and $0$: the [[discontinuidad-de-salto|jump]] measures $5$.'

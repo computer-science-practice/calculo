@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- continuidad
+enunciado:
+  es: ¿Cuál es la condición para que $f$ sea continua en $a$?
+  en: What is the condition for $f$ to be continuous at $a$?
+opciones:
+- texto:
+    es: Que exista $f(a)$ y sea un número
+    en: That $f(a)$ exists and is a number
+  porque:
+    es: Falta comparar con el límite.
+    en: The comparison with the limit is missing.
+- texto:
+    es: Que el límite en $a$ sea igual a $f(a)$
+    en: That the limit at $a$ equals $f(a)$
+  correcta: true
+  porque:
+    es: Reúne las tres condiciones.
+    en: It gathers the three conditions.
+- texto:
+    es: Que existan los dos límites laterales en $a$
+    en: That both one-sided limits at $a$ exist
+  porque:
+    es: Podrían ser distintos.
+    en: They might be different.
+- texto:
+    es: Que exista el límite en $a$ y sea un número
+    en: That the limit at $a$ exists and is a number
+  porque:
+    es: Podría no coincidir con $f(a)$.
+    en: It might not agree with $f(a)$.
+pistas:
+- es: Piensa en qué falla en un hueco y en un salto.
+  en: Think of what fails at a hole and at a jump.
+explicacion:
+  es: $\displaystyle\lim_{x \to a} f(x) = f(a)$ exige que existan el valor y el límite, y que coincidan
+    ([[continuidad|continuidad]]).
+  en: $\displaystyle\lim_{x \to a} f(x) = f(a)$ requires the value and the limit to exist, and to agree
+    ([[continuidad|continuity]]).

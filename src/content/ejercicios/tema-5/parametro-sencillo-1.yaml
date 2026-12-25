@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- continuidad
+enunciado:
+  es: ¿Para qué valor de $a$ es continua en $2$ la función $f(x) = \begin{cases} x + a & \text{si } x
+    < 2 \\ 4x & \text{si } x \geq 2 \end{cases}$?
+  en: For which value of $a$ is the function $f(x) = \begin{cases} x + a & \text{if } x < 2 \\ 4x & \text{if
+    } x \geq 2 \end{cases}$ continuous at $2$?
+respuesta:
+  valor: '6'
+etiqueta:
+  es: $a =$
+  en: $a =$
+pistas:
+- es: Iguala los dos límites laterales.
+  en: Set the two one-sided limits equal.
+explicacion:
+  es: Por la izquierda el límite es $a + 2$ y por la derecha, que es también $f(2)$, $8$. Son iguales
+    si $a = 6$, y entonces hay [[continuidad|continuidad]].
+  en: From the left the limit is $a + 2$ and from the right, which is also $f(2)$, $8$. They are equal
+    if $a = 6$, and then there is [[continuidad|continuity]].

@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- discontinuidad-evitable
+enunciado:
+  es: $f(x) = \dfrac{\operatorname{sen}(5x)}{3x}$ no existe en $0$. ¿Qué valor hay que darle ahí para
+    que sea continua?
+  en: $f(x) = \dfrac{\operatorname{sen}(5x)}{3x}$ does not exist at $0$. Which value must it be given
+    there to be continuous?
+respuesta:
+  valor: 5/3
+etiqueta:
+  es: $f(0) =$
+  en: $f(0) =$
+pistas:
+- es: 'Calcula el límite: es cero entre cero.'
+  en: 'Find the limit: it is zero over zero.'
+explicacion:
+  es: 'El límite es $\dfrac{5}{3}$: es $\dfrac{5}{3} \cdot \dfrac{\operatorname{sen}(5x)}{5x}$. Con ese
+    valor la [[discontinuidad-evitable|discontinuidad evitable]] desaparece.'
+  en: 'The limit is $\dfrac{5}{3}$: it is $\dfrac{5}{3} \cdot \dfrac{\operatorname{sen}(5x)}{5x}$. With
+    that value the [[discontinuidad-evitable|removable discontinuity]] disappears.'

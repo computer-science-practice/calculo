@@ -1,0 +1,29 @@
+tipo: test
+dificultad: alta
+conceptos:
+- operaciones-con-continuas
+enunciado:
+  es: ¿Verdadero o falso? Si $|f|$ es continua en $a$, entonces $f$ es continua en $a$.
+  en: True or false? If $|f|$ is continuous at $a$, then $f$ is continuous at $a$.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: Prueba con una función que valga $1$ o $-1$.
+  en: Try a function that equals $1$ or $-1$.
+explicacion:
+  es: Si $f$ vale $-1$ antes de $a$ y $1$ desde $a$, $|f| = 1$ es continua y $f$ no. Al revés sí es cierto,
+    por la [[operaciones-con-continuas|composición]] con el valor absoluto.
+  en: If $f$ equals $-1$ before $a$ and $1$ from $a$ on, $|f| = 1$ is continuous and $f$ is not. The converse
+    is true, by [[operaciones-con-continuas|composition]] with the absolute value.

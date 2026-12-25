@@ -1,0 +1,26 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- continuidad
+enunciado:
+  es: Halla $a$ y $b$ para que sea continua la función que vale $\dfrac{\operatorname{sen}(ax)}{x}$ si
+    $x < 0$, $4$ si $x = 0$ y $\dfrac{1 - \cos(bx)}{2x^2}$ si $x > 0$, con $b > 0$.
+  en: Find $a$ and $b$ that make continuous the function equal to $\dfrac{\operatorname{sen}(ax)}{x}$
+    if $x < 0$, $4$ if $x = 0$ and $\dfrac{1 - \cos(bx)}{2x^2}$ if $x > 0$, with $b > 0$.
+respuesta:
+  punto:
+  - '4'
+  - '4'
+etiqueta:
+  es: $(a, b) =$
+  en: $(a, b) =$
+pistas:
+- es: Cada lateral da un parámetro.
+  en: Each one-sided limit gives a parameter.
+- es: $\dfrac{1 - \cos u}{u^2} \to \dfrac{1}{2}$.
+  en: $\dfrac{1 - \cos u}{u^2} \to \dfrac{1}{2}$.
+explicacion:
+  es: Por la izquierda el límite es $a$, así que $a = 4$. Por la derecha es $\dfrac{b^2}{2} \cdot \dfrac{1}{2}
+    = \dfrac{b^2}{4}$, y $\dfrac{b^2}{4} = 4$ da $b = 4$ ([[continuidad|continuidad]]).
+  en: From the left the limit is $a$, so $a = 4$. From the right it is $\dfrac{b^2}{2} \cdot \dfrac{1}{2}
+    = \dfrac{b^2}{4}$, and $\dfrac{b^2}{4} = 4$ gives $b = 4$ ([[continuidad|continuity]]).

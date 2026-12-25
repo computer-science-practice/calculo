@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- continuidad
+enunciado:
+  es: ¿Qué discontinuidad tiene en $x = 1$ la función $f(x) = \begin{cases} x^2 + 1 & \text{si } x \leq
+    1 \\ 3x - 1 & \text{si } x > 1 \end{cases}$?
+  en: What discontinuity does the function $f(x) = \begin{cases} x^2 + 1 & \text{if } x \leq 1 \\ 3x -
+    1 & \text{if } x > 1 \end{cases}$ have at $x = 1$?
+opciones:
+- texto:
+    es: De salto
+    en: Jump
+  porque:
+    es: Los laterales tendrían que ser dos números distintos.
+    en: The one-sided limits would have to be two different numbers.
+- texto:
+    es: Evitable
+    en: Removable
+  porque:
+    es: El límite tendría que ser un número y no coincidir con el valor.
+    en: The limit would have to be a number and not agree with the value.
+- texto:
+    es: 'Ninguna: es continua'
+    en: 'None: it is continuous'
+  correcta: true
+  porque:
+    es: Los dos laterales y el valor en $1$ son $2$.
+    en: Both one-sided limits and the value at $1$ are $2$.
+- texto:
+    es: Infinita
+    en: Infinite
+  porque:
+    es: Algún lateral tendría que ser infinito.
+    en: Some one-sided limit would have to be infinite.
+pistas:
+- es: Cada lateral se calcula con su fórmula.
+  en: Each one-sided limit is calculated with its own formula.
+explicacion:
+  es: Los dos laterales y el valor en $1$ son $2$ ([[continuidad|continuidad]]).
+  en: Both one-sided limits and the value at $1$ are $2$ ([[continuidad|continuity]]).

@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- continuidad
+enunciado:
+  es: ¿Para qué valor de $a$ es continua en $0$ la función $f(x) = \begin{cases} \dfrac{x^2 + ax}{x} &
+    \text{si } x < 0 \\ \cos x + 2 & \text{si } x \geq 0 \end{cases}$?
+  en: For which value of $a$ is the function $f(x) = \begin{cases} \dfrac{x^2 + ax}{x} & \text{if } x
+    < 0 \\ \cos x + 2 & \text{if } x \geq 0 \end{cases}$ continuous at $0$?
+respuesta:
+  valor: '3'
+etiqueta:
+  es: $a =$
+  en: $a =$
+pistas:
+- es: El límite por la izquierda tiene que ser $f(0)$, que sale de la segunda fórmula.
+  en: The limit from the left must be $f(0)$, which comes from the second formula.
+explicacion:
+  es: Por la izquierda el límite es $a$ y $f(0) = 3$. Al igualarlos, $a = 3$ ([[continuidad|continuidad]]).
+  en: From the left the limit is $a$ and $f(0) = 3$. Setting them equal, $a = 3$ ([[continuidad|continuity]]).

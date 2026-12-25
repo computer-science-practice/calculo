@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- teorema-de-los-valores-intermedios
+- teorema-de-bolzano
+enunciado:
+  es: ¿En qué intervalo se puede asegurar que $\sqrt{x} = 4 - x$ tiene solución, mirando solo los signos
+    en los extremos?
+  en: On which interval can we guarantee that $\sqrt{x} = 4 - x$ has a solution, looking only at the signs
+    at the ends?
+opciones:
+- texto:
+    es: En el intervalo $[1, 2]$
+    en: On the interval $[1, 2]$
+  porque:
+    es: La resta de los dos lados tiene el mismo signo en los extremos.
+    en: The difference of the two sides has the same sign at the ends.
+- texto:
+    es: En el intervalo $[4, 5]$
+    en: On the interval $[4, 5]$
+  porque:
+    es: La resta de los dos lados tiene el mismo signo en los extremos.
+    en: The difference of the two sides has the same sign at the ends.
+- texto:
+    es: En el intervalo $[2, 3]$
+    en: On the interval $[2, 3]$
+  correcta: true
+  porque:
+    es: La resta de los dos lados cambia de signo.
+    en: The difference of the two sides changes sign.
+- texto:
+    es: En el intervalo $[3, 4]$
+    en: On the interval $[3, 4]$
+  porque:
+    es: La resta de los dos lados tiene el mismo signo en los extremos.
+    en: The difference of the two sides has the same sign at the ends.
+pistas:
+- es: Pásalo todo a un lado y llama $h(x)$ a esa función.
+  en: Move everything to one side and call that function $h(x)$.
+explicacion:
+  es: 'Con $h(x) = \sqrt{x} + x - 4$, continua en el intervalo, $h(2) \approx -0{,}59$ y $h(3) \approx
+    0{,}73$: cambia de signo, así que se anula entre $2$ y $3$ ([[teorema-de-bolzano|Bolzano]]).'
+  en: 'With $h(x) = \sqrt{x} + x - 4$, continuous on the interval, $h(2) \approx -0{,}59$ and $h(3) \approx
+    0{,}73$: it changes sign, so it vanishes between $2$ and $3$ ([[teorema-de-bolzano|Bolzano]]).'

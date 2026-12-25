@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- discontinuidad-evitable
+enunciado:
+  es: $f(x) = \dfrac{x - 4}{\sqrt{x} - 2}$ no existe en $4$. ¿Qué valor hay que darle ahí para que sea
+    continua?
+  en: $f(x) = \dfrac{x - 4}{\sqrt{x} - 2}$ does not exist at $4$. Which value must it be given there to
+    be continuous?
+respuesta:
+  valor: '4'
+etiqueta:
+  es: $f(4) =$
+  en: $f(4) =$
+pistas:
+- es: 'Calcula el límite: es cero entre cero.'
+  en: 'Find the limit: it is zero over zero.'
+explicacion:
+  es: 'El límite es $4$: como $x - 4 = (\sqrt{x} - 2)(\sqrt{x} + 2)$, queda $\sqrt{x} + 2$. Con ese valor
+    la [[discontinuidad-evitable|discontinuidad evitable]] desaparece.'
+  en: 'The limit is $4$: as $x - 4 = (\sqrt{x} - 2)(\sqrt{x} + 2)$, what remains is $\sqrt{x} + 2$. With
+    that value the [[discontinuidad-evitable|removable discontinuity]] disappears.'

@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- metodo-de-biseccion
+enunciado:
+  es: Aplica tres pasos de bisección a $f(x) = x^3 + x^2 - 1$ en $[0; 1]$. ¿Qué intervalo queda? Usa la
+    calculadora.
+  en: Apply three bisection steps to $f(x) = x^3 + x^2 - 1$ on $[0; 1]$. Which interval remains? Use a
+    calculator.
+respuesta:
+  intervalo: '[3/4; 7/8]'
+pistas:
+- es: En cada paso, calcula el signo en el punto medio.
+  en: At each step, find the sign at the midpoint.
+- es: Quédate con la mitad en la que cambia el signo.
+  en: Keep the half on which the sign changes.
+explicacion:
+  es: 'Los intervalos son $[0; 1]$, luego $[0{,}5; 1]$, luego $[0{,}75; 1]$, luego $[0{,}75; 0{,}875]$:
+    siempre la mitad en la que cambia el signo ([[metodo-de-biseccion|bisección]]).'
+  en: 'The intervals are $[0; 1]$, then $[0{,}5; 1]$, then $[0{,}75; 1]$, then $[0{,}75; 0{,}875]$: always
+    the half on which the sign changes ([[metodo-de-biseccion|bisection]]).'

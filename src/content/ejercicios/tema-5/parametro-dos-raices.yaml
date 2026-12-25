@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- teorema-de-los-valores-intermedios
+enunciado:
+  es: $f$ es continua en $[0, 4]$, $f(0) = 1$, $f(2) = 6$ y $f(4) = 3$. ¿Para qué valores de $k$ es seguro
+    que $f(x) = k$ tiene al menos **dos** soluciones? Escribe el intervalo mayor.
+  en: $f$ is continuous on $[0, 4]$, $f(0) = 1$, $f(2) = 6$ and $f(4) = 3$. For which values of $k$ is
+    it certain that $f(x) = k$ has at least **two** solutions? Write the largest interval.
+respuesta:
+  intervalo: '[3; 6)'
+pistas:
+- es: Aplica el teorema en $[0, 2]$ y en $[2, 4]$.
+  en: Apply the theorem on $[0, 2]$ and on $[2, 4]$.
+- es: ¿Qué pasa con $k = 6$ y con $k = 3$?
+  en: What happens with $k = 6$ and with $k = 3$?
+explicacion:
+  es: En $[0, 2]$ toma los valores de $1$ a $6$ y en $[2, 4]$, los de $3$ a $6$. Los comunes son $[3,
+    6]$, pero $6$ podría tomarse solo en $x = 2$, común a los dos tramos. Con $k = 3$ hay uno en $x =
+    4$ y otro antes de $2$ ([[teorema-de-los-valores-intermedios|valores intermedios]]).
+  en: On $[0, 2]$ it takes the values from $1$ to $6$ and on $[2, 4]$, those from $3$ to $6$. The common
+    ones are $[3, 6]$, but $6$ might be taken only at $x = 2$, shared by both stretches. With $k = 3$
+    there is one at $x = 4$ and another before $2$ ([[teorema-de-los-valores-intermedios|intermediate
+    values]]).

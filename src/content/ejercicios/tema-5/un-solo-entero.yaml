@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- teorema-de-los-valores-intermedios
+enunciado:
+  es: $f$ es continua en $\mathbb{R}$, solo toma valores enteros y $f(0) = 4$. ¿Cuánto vale $f(10)$?
+  en: $f$ is continuous on $\mathbb{R}$, takes only integer values and $f(0) = 4$. What is $f(10)$?
+respuesta:
+  valor: '4'
+pistas:
+- es: Si tomara dos valores distintos, ¿qué pasaría con los de en medio?
+  en: If it took two different values, what would happen with those in between?
+explicacion:
+  es: Si $f(10)$ fuera otro entero, $f$ tomaría todos los valores entre los dos, también los que no son
+    enteros ([[teorema-de-los-valores-intermedios|valores intermedios]]). Así que $f$ es constante.
+  en: If $f(10)$ were another integer, $f$ would take every value between them, including non-integers
+    ([[teorema-de-los-valores-intermedios|intermediate values]]). So $f$ is constant.

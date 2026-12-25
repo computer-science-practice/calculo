@@ -1,0 +1,16 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- metodo-de-biseccion
+enunciado:
+  es: Se aplica la bisección a $f(x) = 5 - x^2$ en $[2; 3]$. ¿Qué intervalo queda después del primer paso?
+  en: Bisection is applied to $f(x) = 5 - x^2$ on $[2; 3]$. Which interval remains after the first step?
+respuesta:
+  intervalo: '[2; 5/2]'
+pistas:
+- es: Mira el signo de $f$ en el punto medio.
+  en: Check the sign of $f$ at the midpoint.
+explicacion:
+  es: El punto medio es $2{,}5$ y $f(2{,}5) = -1{,}25$. El cambio de signo está en la mitad izquierda
+    ([[metodo-de-biseccion|bisección]]).
+  en: The midpoint is $2{,}5$ and $f(2{,}5) = -1{,}25$. The change of sign is in the left half ([[metodo-de-biseccion|bisection]]).

@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- discontinuidad-evitable
+- discontinuidad-esencial
+enunciado:
+  es: ¿En qué valor de $x$ tiene $f(x) = \dfrac{x^2 - 3x}{x^2 - 9}$ una discontinuidad **evitable**?
+  en: At which value of $x$ does $f(x) = \dfrac{x^2 - 3x}{x^2 - 9}$ have a **removable** discontinuity?
+respuesta:
+  valor: '3'
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: Factoriza arriba y abajo.
+  en: Factorise the top and the bottom.
+explicacion:
+  es: Al simplificar queda $\dfrac{x}{x + 3}$. En $3$ el límite es un número y la discontinuidad es [[discontinuidad-evitable|evitable]];
+    en $-3$ es [[discontinuidad-esencial|infinita]].
+  en: Simplifying gives $\dfrac{x}{x + 3}$. At $3$ the limit is a number and the discontinuity is [[discontinuidad-evitable|removable]];
+    at $-3$ it is [[discontinuidad-esencial|infinite]].

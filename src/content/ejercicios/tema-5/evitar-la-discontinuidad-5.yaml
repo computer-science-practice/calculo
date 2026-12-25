@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- discontinuidad-evitable
+enunciado:
+  es: $f(x) = \dfrac{x^2 - 2x - 8}{x^2 - 4x}$ no existe en $4$. ¿Qué valor hay que darle ahí para que
+    sea continua?
+  en: $f(x) = \dfrac{x^2 - 2x - 8}{x^2 - 4x}$ does not exist at $4$. Which value must it be given there
+    to be continuous?
+respuesta:
+  valor: 3/2
+etiqueta:
+  es: $f(4) =$
+  en: $f(4) =$
+pistas:
+- es: 'Calcula el límite: es cero entre cero.'
+  en: 'Find the limit: it is zero over zero.'
+explicacion:
+  es: 'El límite es $\dfrac{3}{2}$: al simplificar $x - 4$ queda $\dfrac{x + 2}{x}$. Con ese valor la
+    [[discontinuidad-evitable|discontinuidad evitable]] desaparece.'
+  en: 'The limit is $\dfrac{3}{2}$: cancelling $x - 4$ leaves $\dfrac{x + 2}{x}$. With that value the
+    [[discontinuidad-evitable|removable discontinuity]] disappears.'

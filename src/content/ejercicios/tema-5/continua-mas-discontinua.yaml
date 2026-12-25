@@ -1,0 +1,30 @@
+tipo: test
+dificultad: alta
+conceptos:
+- operaciones-con-continuas
+enunciado:
+  es: ¿Verdadero o falso? Si $f$ es continua en $a$ y $g$ no lo es, entonces $f + g$ no es continua en
+    $a$.
+  en: True or false? If $f$ is continuous at $a$ and $g$ is not, then $f + g$ is not continuous at $a$.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+pistas:
+- es: Supón que la suma es continua y despeja $g$.
+  en: Suppose the sum is continuous and solve for $g$.
+explicacion:
+  es: Si $s = f + g$ fuera continua, $g = s - f$ sería una resta de continuas, y por tanto continua, en
+    contra de lo que se dice ([[operaciones-con-continuas|operaciones con continuas]]).
+  en: If $s = f + g$ were continuous, $g = s - f$ would be a difference of continuous functions, and so
+    continuous, against what is stated ([[operaciones-con-continuas|operations with continuous functions]]).

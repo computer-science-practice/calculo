@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- continuidad
+enunciado:
+  es: ¿Para qué valor de $a$ es continua en $0$ la función $f(x) = \begin{cases} e^x & \text{si } x <
+    0 \\ x + a & \text{si } x \geq 0 \end{cases}$?
+  en: For which value of $a$ is the function $f(x) = \begin{cases} e^x & \text{if } x < 0 \\ x + a & \text{if
+    } x \geq 0 \end{cases}$ continuous at $0$?
+respuesta:
+  valor: '1'
+etiqueta:
+  es: $a =$
+  en: $a =$
+pistas:
+- es: Iguala los dos límites laterales.
+  en: Set the two one-sided limits equal.
+explicacion:
+  es: Por la izquierda el límite es $1$ y por la derecha, que es también $f(0)$, $a$. Son iguales si $a
+    = 1$, y entonces hay [[continuidad|continuidad]].
+  en: From the left the limit is $1$ and from the right, which is also $f(0)$, $a$. They are equal if
+    $a = 1$, and then there is [[continuidad|continuity]].

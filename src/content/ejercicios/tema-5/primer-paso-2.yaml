@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- metodo-de-biseccion
+enunciado:
+  es: Se aplica la bisección a $f(x) = x^3 + x - 5$ en $[1; 2]$. ¿Qué intervalo queda después del primer
+    paso?
+  en: Bisection is applied to $f(x) = x^3 + x - 5$ on $[1; 2]$. Which interval remains after the first
+    step?
+respuesta:
+  intervalo: '[3/2; 2]'
+pistas:
+- es: Mira el signo de $f$ en el punto medio.
+  en: Check the sign of $f$ at the midpoint.
+explicacion:
+  es: El punto medio es $1{,}5$ y $f(1{,}5) = -0{,}125$. El cambio de signo está en la mitad derecha ([[metodo-de-biseccion|bisección]]).
+  en: The midpoint is $1{,}5$ and $f(1{,}5) = -0{,}125$. The change of sign is in the right half ([[metodo-de-biseccion|bisection]]).

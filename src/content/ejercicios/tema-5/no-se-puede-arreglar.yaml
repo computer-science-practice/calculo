@@ -1,0 +1,31 @@
+tipo: test
+dificultad: media
+conceptos:
+- discontinuidad-esencial
+enunciado:
+  es: ¿Verdadero o falso? Se puede elegir $f(0)$ para que $f(x) = \operatorname{sen}\dfrac{1}{x}$ sea
+    continua en $0$.
+  en: True or false? We can choose $f(0)$ so that $f(x) = \operatorname{sen}\dfrac{1}{x}$ is continuous
+    at $0$.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿Existe el límite en $0$?
+  en: Does the limit at $0$ exist?
+explicacion:
+  es: 'Cerca de $0$ oscila entre $-1$ y $1$ y no tiene límite, así que ningún valor de $f(0)$ sirve: es
+    una [[discontinuidad-esencial|discontinuidad esencial]].'
+  en: 'Near $0$ it oscillates between $-1$ and $1$ and has no limit, so no value of $f(0)$ works: it is
+    an [[discontinuidad-esencial|essential discontinuity]].'

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- teorema-de-bolzano
+enunciado:
+  es: ¿Por qué todo polinomio de grado impar tiene al menos una raíz real?
+  en: Why does every polynomial of odd degree have at least one real root?
+opciones:
+- texto:
+    es: Porque siempre pasa por el origen de coordenadas en $0$
+    en: Because it always passes through the origin at $0$
+  porque:
+    es: $x^3 + 1$ no pasa por el origen.
+    en: $x^3 + 1$ does not pass through the origin.
+- texto:
+    es: Porque sus límites en $-\infty$ y $+\infty$ tienen signos opuestos
+    en: Because its limits at $-\infty$ and $+\infty$ have opposite signs
+  correcta: true
+  porque:
+    es: Muy lejos por un lado es positivo y por el otro, negativo.
+    en: Very far on one side it is positive and on the other, negative.
+- texto:
+    es: Porque tiene tantas raíces reales como indica su grado
+    en: Because it has as many real roots as its degree
+  porque:
+    es: $x^3 + x$ solo tiene una raíz real.
+    en: $x^3 + x$ has only one real root.
+- texto:
+    es: Porque es una función impar y se anula en el cero
+    en: Because it is an odd function and vanishes at zero
+  porque:
+    es: Grado impar no es lo mismo que función impar.
+    en: Odd degree is not the same as odd function.
+pistas:
+- es: ¿Qué signo tiene cuando $x$ es muy grande y muy negativa?
+  en: What sign does it have when $x$ is very large and very negative?
+explicacion:
+  es: El término de mayor grado manda, y con exponente impar cambia de signo entre $-\infty$ y $+\infty$.
+    Como es continuo, por [[teorema-de-bolzano|Bolzano]] se anula en medio.
+  en: The term of highest degree rules, and with an odd exponent it changes sign between $-\infty$ and
+    $+\infty$. As it is continuous, by [[teorema-de-bolzano|Bolzano]] it vanishes in between.

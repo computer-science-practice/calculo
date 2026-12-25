@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- discontinuidad-evitable
+enunciado:
+  es: $f(x) = \dfrac{x^3 - 1}{x^2 - 1}$ no existe en $1$. ¿Qué valor hay que darle ahí para que sea continua?
+  en: $f(x) = \dfrac{x^3 - 1}{x^2 - 1}$ does not exist at $1$. Which value must it be given there to be
+    continuous?
+respuesta:
+  valor: 3/2
+etiqueta:
+  es: $f(1) =$
+  en: $f(1) =$
+pistas:
+- es: 'Calcula el límite: es cero entre cero.'
+  en: 'Find the limit: it is zero over zero.'
+explicacion:
+  es: 'El límite es $\dfrac{3}{2}$: al simplificar $x - 1$ queda $\dfrac{x^2 + x + 1}{x + 1}$. Con ese
+    valor la [[discontinuidad-evitable|discontinuidad evitable]] desaparece.'
+  en: 'The limit is $\dfrac{3}{2}$: cancelling $x - 1$ leaves $\dfrac{x^2 + x + 1}{x + 1}$. With that
+    value the [[discontinuidad-evitable|removable discontinuity]] disappears.'

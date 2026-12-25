@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- continuidad
+enunciado:
+  es: Sea $f(x) = x^2$ si $x$ es racional y $f(x) = 2x - 1$ si es irracional. ¿En qué puntos es continua?
+    Escríbelos todos.
+  en: Let $f(x) = x^2$ if $x$ is rational and $f(x) = 2x - 1$ if it is irrational. At which points is
+    it continuous? Write them all.
+respuesta:
+  soluciones:
+  - '1'
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: Cerca de cualquier punto hay números de las dos clases.
+  en: Near any point there are numbers of both kinds.
+explicacion:
+  es: 'Para que haya límite en $a$, las dos fórmulas tienen que acercarse a lo mismo: $a^2 = 2a - 1$,
+    es decir, $(a - 1)^2 = 0$. Solo pasa en $1$, donde el límite y el valor son $1$ ([[continuidad|continuidad]]).'
+  en: 'For there to be a limit at $a$, both formulas must approach the same value: $a^2 = 2a - 1$, that
+    is, $(a - 1)^2 = 0$. This only happens at $1$, where the limit and the value are $1$ ([[continuidad|continuity]]).'

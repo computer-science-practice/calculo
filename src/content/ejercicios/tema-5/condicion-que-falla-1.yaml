@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- continuidad
+enunciado:
+  es: Se sabe que $\displaystyle\lim_{x \to 1} f(x) = 4$ y $f(1) = -2$. ¿Es continua $f$ en $1$?
+  en: We know that $\displaystyle\lim_{x \to 1} f(x) = 4$ and $f(1) = -2$. Is $f$ continuous at $1$?
+opciones:
+- texto:
+    es: No, porque el límite y el valor son distintos
+    en: No, because the limit and the value are different
+  correcta: true
+  porque:
+    es: Falla la tercera condición.
+    en: The third condition fails.
+- texto:
+    es: No se puede saber sin conocer la fórmula
+    en: It cannot be known without the formula
+  porque:
+    es: Con el límite y el valor basta.
+    en: The limit and the value are enough.
+- texto:
+    es: No, porque los laterales son distintos
+    en: No, because the one-sided limits are different
+  porque:
+    es: Si hay límite, los laterales son iguales.
+    en: If there is a limit, the one-sided limits are equal.
+- texto:
+    es: Sí, porque existen el límite y el valor
+    en: Yes, because the limit and the value exist
+  porque:
+    es: Falta que coincidan.
+    en: They must also agree.
+pistas:
+- es: Repasa las tres condiciones.
+  en: Go over the three conditions.
+explicacion:
+  es: 'Existen los dos, pero $4 \neq -2$: hay una discontinuidad evitable. Si $f(1)$ fuera $4$, sería
+    [[continuidad|continua]].'
+  en: 'Both exist, but $4 \neq -2$: there is a removable discontinuity. If $f(1)$ were $4$, it would be
+    [[continuidad|continuous]].'

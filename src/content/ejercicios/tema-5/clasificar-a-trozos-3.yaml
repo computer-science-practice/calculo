@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- continuidad
+enunciado:
+  es: ¿Qué discontinuidad tiene en $x = 0$ la función $f(x) = \begin{cases} \cos x & \text{si } x \leq
+    0 \\ e^x & \text{si } x > 0 \end{cases}$?
+  en: What discontinuity does the function $f(x) = \begin{cases} \cos x & \text{if } x \leq 0 \\ e^x &
+    \text{if } x > 0 \end{cases}$ have at $x = 0$?
+opciones:
+- texto:
+    es: Infinita
+    en: Infinite
+  porque:
+    es: Algún lateral tendría que ser infinito.
+    en: Some one-sided limit would have to be infinite.
+- texto:
+    es: 'Ninguna: es continua'
+    en: 'None: it is continuous'
+  correcta: true
+  porque:
+    es: Los dos laterales y el valor en $0$ son $1$.
+    en: Both one-sided limits and the value at $0$ are $1$.
+- texto:
+    es: Evitable
+    en: Removable
+  porque:
+    es: El límite tendría que ser un número y no coincidir con el valor.
+    en: The limit would have to be a number and not agree with the value.
+- texto:
+    es: De salto
+    en: Jump
+  porque:
+    es: Los laterales tendrían que ser dos números distintos.
+    en: The one-sided limits would have to be two different numbers.
+pistas:
+- es: Cada lateral se calcula con su fórmula.
+  en: Each one-sided limit is calculated with its own formula.
+explicacion:
+  es: Los dos laterales y el valor en $0$ son $1$ ([[continuidad|continuidad]]).
+  en: Both one-sided limits and the value at $0$ are $1$ ([[continuidad|continuity]]).

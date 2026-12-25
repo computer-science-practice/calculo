@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- metodo-de-biseccion
+enunciado:
+  es: ¿Cuántos pasos de bisección hacen falta como mínimo para pasar de $[0; 3]$ a un intervalo de longitud
+    menor que $0{,}02$?
+  en: How many bisection steps are needed at least to go from $[0; 3]$ to an interval of length less than
+    $0{,}02$?
+respuesta:
+  valor: '8'
+pistas:
+- es: Después de $n$ pasos mide $\dfrac{b - a}{2^n}$.
+  en: After $n$ steps it measures $\dfrac{b - a}{2^n}$.
+explicacion:
+  es: Hace falta $2^n > \dfrac{3}{0{,}02} = 150$. Como $2^{7} = 128$ no llega y $2^{8} = 256$ sí, son
+    $8$ pasos ([[metodo-de-biseccion|bisección]]).
+  en: We need $2^n > \dfrac{3}{0{,}02} = 150$. As $2^{7} = 128$ is not enough and $2^{8} = 256$ is, it
+    takes $8$ steps ([[metodo-de-biseccion|bisection]]).

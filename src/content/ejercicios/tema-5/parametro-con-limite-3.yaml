@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- continuidad
+enunciado:
+  es: ¿Para qué valor de $a$ es continua en $2$ la función $f(x) = \begin{cases} x^2 + ax & \text{si }
+    x < 2 \\ 3x - a & \text{si } x \geq 2 \end{cases}$?
+  en: For which value of $a$ is the function $f(x) = \begin{cases} x^2 + ax & \text{if } x < 2 \\ 3x -
+    a & \text{if } x \geq 2 \end{cases}$ continuous at $2$?
+respuesta:
+  valor: 2/3
+etiqueta:
+  es: $a =$
+  en: $a =$
+pistas:
+- es: El límite por la izquierda tiene que ser $f(2)$, que sale de la segunda fórmula.
+  en: The limit from the left must be $f(2)$, which comes from the second formula.
+explicacion:
+  es: Por la izquierda el límite es $2a + 4$ y $f(2) = 6 - a$. Al igualarlos, $a = \dfrac{2}{3}$ ([[continuidad|continuidad]]).
+  en: From the left the limit is $2a + 4$ and $f(2) = 6 - a$. Setting them equal, $a = \dfrac{2}{3}$ ([[continuidad|continuity]]).

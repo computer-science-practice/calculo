@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- teorema-de-bolzano
+enunciado:
+  es: $f(x) = x^3 - 4x + 1$. ¿Cuántas soluciones reales tiene $f(x) = 0$? Calcula $f$ en $-3$, $0$, $1$
+    y $2$.
+  en: $f(x) = x^3 - 4x + 1$. How many real solutions does $f(x) = 0$ have? Calculate $f$ at $-3$, $0$,
+    $1$ and $2$.
+respuesta:
+  valor: '3'
+pistas:
+- es: Cuenta los cambios de signo.
+  en: Count the changes of sign.
+- es: Un polinomio de grado $3$ no puede tener más de tres raíces.
+  en: A polynomial of degree $3$ cannot have more than three roots.
+explicacion:
+  es: '$f(-3) = -14$, $f(0) = 1$, $f(1) = -2$ y $f(2) = 1$: hay tres cambios de signo y, por [[teorema-de-bolzano|Bolzano]],
+    al menos tres soluciones. De grado $3$ no puede tener más.'
+  en: '$f(-3) = -14$, $f(0) = 1$, $f(1) = -2$ and $f(2) = 1$: there are three changes of sign and, by
+    [[teorema-de-bolzano|Bolzano]], at least three solutions. With degree $3$ it cannot have more.'

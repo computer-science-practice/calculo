@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- discontinuidad-de-salto
+enunciado:
+  es: ¿Cuánto mide el salto en $0$ de $f(x) = \begin{cases} \cos x & \text{si } x \leq 0 \\ x - 3 & \text{si
+    } x > 0 \end{cases}$?
+  en: How large is the jump at $0$ of $f(x) = \begin{cases} \cos x & \text{if } x \leq 0 \\ x - 3 & \text{if
+    } x > 0 \end{cases}$?
+respuesta:
+  valor: '4'
+pistas:
+- es: Es la distancia entre los laterales.
+  en: It is the distance between the one-sided limits.
+explicacion:
+  es: 'Los laterales son $1$ y $-3$: el [[discontinuidad-de-salto|salto]] mide $4$.'
+  en: 'The one-sided limits are $1$ and $-3$: the [[discontinuidad-de-salto|jump]] measures $4$.'

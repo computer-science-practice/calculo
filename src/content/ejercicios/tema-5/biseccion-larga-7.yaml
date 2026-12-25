@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- metodo-de-biseccion
+enunciado:
+  es: Aplica $5$ pasos de bisección a $f(x) = \cos x - x^2$ en $[0; 1]$ y da el punto medio exacto del
+    intervalo que queda.
+  en: Apply $5$ bisection steps to $f(x) = \cos x - x^2$ on $[0; 1]$ and give the exact midpoint of the
+    interval that remains.
+respuesta:
+  valor: 53/64
+etiqueta:
+  es: $x \approx$
+  en: $x \approx$
+pistas:
+- es: Haz una tabla con el intervalo, el punto medio y el signo.
+  en: Make a table with the interval, the midpoint and the sign.
+explicacion:
+  es: Después de $5$ pasos queda $[0{,}8125; 0{,}84375]$, y su punto medio es $0{,}828125$. El error es
+    menor que $0{,}015625$ ([[metodo-de-biseccion|bisección]]).
+  en: After $5$ steps we have $[0{,}8125; 0{,}84375]$, and its midpoint is $0{,}828125$. The error is
+    less than $0{,}015625$ ([[metodo-de-biseccion|bisection]]).

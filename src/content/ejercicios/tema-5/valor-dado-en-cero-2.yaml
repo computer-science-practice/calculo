@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- continuidad
+enunciado:
+  es: Sea $f(x) = \dfrac{x^2 + ax}{\operatorname{sen} x}$ si $x \neq 0$ y $f(0) = -2$. ¿Para qué valor
+    de $a$ es continua en $0$?
+  en: Let $f(x) = \dfrac{x^2 + ax}{\operatorname{sen} x}$ if $x \neq 0$ and $f(0) = -2$. For which value
+    of $a$ is it continuous at $0$?
+respuesta:
+  valor: '-2'
+etiqueta:
+  es: $a =$
+  en: $a =$
+pistas:
+- es: Calcula el límite en $0$ con la letra $a$.
+  en: Find the limit at $0$ with the letter $a$.
+explicacion:
+  es: En $0$, al dividir arriba y abajo entre $x$ el límite es $a$. Tiene que ser $-2$, así que $a = -2$
+    ([[continuidad|continuidad]]).
+  en: At $0$, dividing top and bottom by $x$ the limit is $a$. It must be $-2$, so $a = -2$ ([[continuidad|continuity]]).

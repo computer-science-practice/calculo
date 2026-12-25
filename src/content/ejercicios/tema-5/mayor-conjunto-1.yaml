@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- operaciones-con-continuas
+enunciado:
+  es: ¿En qué conjunto es continua $f(x) = \sqrt{x^2 - 4}$?
+  en: On which set is $f(x) = \sqrt{x^2 - 4}$ continuous?
+respuesta:
+  intervalo: (-inf; -2] U [2; +inf)
+pistas:
+- es: Es una función elemental.
+  en: It is an elementary function.
+explicacion:
+  es: Una función elemental es continua en su dominio, y lo de dentro de la raíz tiene que ser $x^2 -
+    4 \geq 0$ ([[operaciones-con-continuas|continuidad de las elementales]]).
+  en: An elementary function is continuous on its domain, and the inside of the root must satisfy $x^2
+    - 4 \geq 0$ ([[operaciones-con-continuas|continuity of elementary functions]]).

@@ -1,0 +1,49 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- continuidad
+enunciado:
+  es: La gráfica es la de $f(x) = x^2 - 3$ para $x < 2$ y $f(x) = kx + 5$ para $x > 2$, sin definir en
+    $2$. ¿Qué valor de $k$ cierra el salto?
+  en: The graph is that of $f(x) = x^2 - 3$ for $x < 2$ and $f(x) = kx + 5$ for $x > 2$, undefined at
+    $2$. Which value of $k$ closes the jump?
+figura:
+  grafica:
+    descripcion:
+      es: Una parábola que llega a un círculo vacío en (2, 1) y una recta horizontal a altura 5 que empieza
+        en un círculo vacío en (2, 5).
+      en: A parabola reaching an open circle at (2, 1) and a horizontal line at height 5 starting at an
+        open circle at (2, 5).
+    x:
+    - -4
+    - 7
+    y:
+    - -4
+    - 7
+    curvas:
+    - f: x^2 - 3
+      hasta: 2
+      color: 0
+    - f: '5'
+      desde: 2
+      color: 0
+    puntos:
+    - x: 2
+      y: 1
+      abierto: true
+    - x: 2
+      y: 5
+      abierto: true
+respuesta:
+  valor: '-2'
+etiqueta:
+  es: $k =$
+  en: $k =$
+pistas:
+- es: La figura es el caso $k = 0$. ¿A qué altura tiene que empezar la recta?
+  en: The figure is the case $k = 0$. At what height must the line start?
+explicacion:
+  es: 'La parábola llega a la altura $1$. La recta tiene que empezar ahí: $2k + 5 = 1$, así que $k = -2$.
+    Aún faltaría definir $f(2) = 1$ para que fuera [[continuidad|continua]].'
+  en: 'The parabola reaches height $1$. The line must start there: $2k + 5 = 1$, so $k = -2$. We would
+    still have to define $f(2) = 1$ for it to be [[continuidad|continuous]].'

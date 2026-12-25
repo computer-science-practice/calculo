@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- operaciones-con-continuas
+enunciado:
+  es: ¿En qué conjunto es continua $f(x) = \dfrac{1}{\ln x}$?
+  en: On which set is $f(x) = \dfrac{1}{\ln x}$ continuous?
+respuesta:
+  intervalo: (0; 1) U (1; +inf)
+pistas:
+- es: Es una función elemental.
+  en: It is an elementary function.
+explicacion:
+  es: Una función elemental es continua en su dominio, y hace falta $x > 0$ y que el logaritmo no sea
+    $0$, es decir, $x \neq 1$ ([[operaciones-con-continuas|continuidad de las elementales]]).
+  en: An elementary function is continuous on its domain, and we need $x > 0$ and the logarithm not to
+    be $0$, that is, $x \neq 1$ ([[operaciones-con-continuas|continuity of elementary functions]]).

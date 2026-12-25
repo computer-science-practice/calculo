@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- teorema-de-bolzano
+enunciado:
+  es: $f$ es continua en $[0, 5]$, $f(0) = -2$ y $f(5) = 3$. ¿Cuántas veces se anula en ese intervalo?
+  en: $f$ is continuous on $[0, 5]$, $f(0) = -2$ and $f(5) = 3$. How many times does it vanish on that
+    interval?
+opciones:
+- texto:
+    es: Al menos una vez
+    en: At least once
+  correcta: true
+  porque:
+    es: El teorema no dice cuántas.
+    en: The theorem does not say how many.
+- texto:
+    es: Como mucho una vez
+    en: At most once
+  porque:
+    es: Nada impide que cruce más.
+    en: Nothing prevents further crossings.
+- texto:
+    es: Cinco veces como mucho
+    en: At most five times
+  porque:
+    es: El número no depende de la longitud del intervalo.
+    en: The number does not depend on the length of the interval.
+- texto:
+    es: Exactamente una vez
+    en: Exactly once
+  porque:
+    es: Podría cruzar el eje tres veces.
+    en: It could cross the axis three times.
+pistas:
+- es: Dibuja varias curvas que vayan de $-2$ a $3$.
+  en: Sketch several curves going from $-2$ to $3$.
+explicacion:
+  es: El [[teorema-de-bolzano|teorema de Bolzano]] asegura que hay alguna, no cuántas.
+  en: '[[teorema-de-bolzano|Bolzano''s theorem]] guarantees that there is one, not how many.'

@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- discontinuidad-evitable
+- discontinuidad-esencial
+enunciado:
+  es: ¿Cuántas discontinuidades **no** evitables tiene $f(x) = \dfrac{x^2 - 1}{x^4 - 5x^2 + 4}$?
+  en: How many **non**-removable discontinuities does $f(x) = \dfrac{x^2 - 1}{x^4 - 5x^2 + 4}$ have?
+respuesta:
+  valor: '2'
+pistas:
+- es: Factoriza el denominador llamando $t$ a $x^2$.
+  en: Factorise the denominator by calling $x^2$ $t$.
+explicacion:
+  es: $x^4 - 5x^2 + 4 = (x^2 - 1)(x^2 - 4)$, así que $f(x) = \dfrac{1}{x^2 - 4}$ fuera de $\pm 1$. En
+    $1$ y $-1$ son [[discontinuidad-evitable|evitables]], y en $2$ y $-2$, [[discontinuidad-esencial|infinitas]].
+  en: $x^4 - 5x^2 + 4 = (x^2 - 1)(x^2 - 4)$, so $f(x) = \dfrac{1}{x^2 - 4}$ away from $\pm 1$. At $1$
+    and $-1$ they are [[discontinuidad-evitable|removable]], and at $2$ and $-2$, [[discontinuidad-esencial|infinite]].

@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- continuidad
+enunciado:
+  es: $f$ es continua en $3$ y $\displaystyle\lim_{x \to 3} (2f(x) + x) = 17$. ¿Cuánto vale $f(3)$?
+  en: $f$ is continuous at $3$ and $\displaystyle\lim_{x \to 3} (2f(x) + x) = 17$. What is $f(3)$?
+respuesta:
+  valor: '7'
+pistas:
+- es: El límite de $f$ en $3$ es $f(3)$.
+  en: The limit of $f$ at $3$ is $f(3)$.
+explicacion:
+  es: Como $f$ es [[continuidad|continua]], el límite es $2f(3) + 3$. De $2f(3) + 3 = 17$ sale $f(3) =
+    7$.
+  en: As $f$ is [[continuidad|continuous]], the limit is $2f(3) + 3$. From $2f(3) + 3 = 17$ we get $f(3)
+    = 7$.

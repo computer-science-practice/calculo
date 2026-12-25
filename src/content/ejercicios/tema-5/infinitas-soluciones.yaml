@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- teorema-de-los-valores-intermedios
+enunciado:
+  es: ¿Cuántas soluciones tiene $\operatorname{tg} x = x$ en $(0, +\infty)$?
+  en: How many solutions does $\operatorname{tg} x = x$ have on $(0, +\infty)$?
+opciones:
+- texto:
+    es: 'Dos: una con $x$ pequeña y otra con $x$ grande'
+    en: 'Two: one with small $x$ and one with large $x$'
+  porque:
+    es: Se cruzan una vez en cada rama.
+    en: They cross once on each branch.
+- texto:
+    es: 'Una sola: la primera vez que se cruzan'
+    en: 'Just one: the first time they cross'
+  porque:
+    es: La tangente se repite y se vuelve a cruzar.
+    en: The tangent repeats and they cross again.
+- texto:
+    es: 'Infinitas: hay una en cada rama a partir de la segunda'
+    en: 'Infinitely many: one on each branch from the second on'
+  correcta: true
+  porque:
+    es: En cada rama la tangente toma todos los valores.
+    en: On each branch the tangent takes every value.
+- texto:
+    es: 'Ninguna: la tangente siempre es mayor que $x$'
+    en: 'None: the tangent is always greater than $x$'
+  porque:
+    es: Solo es así entre $0$ y $\frac{\pi}{2}$.
+    en: That is only so between $0$ and $\frac{\pi}{2}$.
+pistas:
+- es: Dibuja la tangente y la recta $y = x$.
+  en: Sketch the tangent and the line $y = x$.
+explicacion:
+  es: En cada intervalo entre dos asíntotas seguidas, $\operatorname{tg} x - x$ va de $-\infty$ a $+\infty$
+    y es continua, así que se anula ([[teorema-de-los-valores-intermedios|valores intermedios]]).
+  en: On each interval between two consecutive asymptotes, $\operatorname{tg} x - x$ goes from $-\infty$
+    to $+\infty$ and is continuous, so it vanishes ([[teorema-de-los-valores-intermedios|intermediate
+    values]]).

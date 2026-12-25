@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- continuidad
+enunciado:
+  es: $f$ es continua en $-1$ y $\displaystyle\lim_{x \to -1} (2f(x) + x) = 3$. ¿Cuánto vale $f(-1)$?
+  en: $f$ is continuous at $-1$ and $\displaystyle\lim_{x \to -1} (2f(x) + x) = 3$. What is $f(-1)$?
+respuesta:
+  valor: '2'
+pistas:
+- es: El límite de $f$ en $-1$ es $f(-1)$.
+  en: The limit of $f$ at $-1$ is $f(-1)$.
+explicacion:
+  es: Como $f$ es [[continuidad|continua]], el límite es $2f(-1) - 1$. De $2f(-1) - 1 = 3$ sale $f(-1)
+    = 2$.
+  en: As $f$ is [[continuidad|continuous]], the limit is $2f(-1) - 1$. From $2f(-1) - 1 = 3$ we get $f(-1)
+    = 2$.

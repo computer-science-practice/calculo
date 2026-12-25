@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- teorema-de-weierstrass
+enunciado:
+  es: ¿Qué función definida en $[0, 1]$ **no** alcanza un máximo?
+  en: Which function defined on $[0, 1]$ does **not** attain a maximum?
+opciones:
+- texto:
+    es: La que vale $x$ si $x < 1$ y $2$ si $x = 1$
+    en: The one equal to $x$ if $x < 1$ and $2$ if $x = 1$
+  porque:
+    es: El máximo es $2$, en $1$, aunque no sea continua.
+    en: The maximum is $2$, at $1$, even though it is not continuous.
+- texto:
+    es: La que vale $x$ si $x < 1$ y $0$ si $x = 1$
+    en: The one equal to $x$ if $x < 1$ and $0$ if $x = 1$
+  correcta: true
+  porque:
+    es: Se acerca a $1$ sin llegar.
+    en: It gets close to $1$ without reaching it.
+- texto:
+    es: La que vale $1 - x$ en todo el intervalo
+    en: The one equal to $1 - x$ on the whole interval
+  porque:
+    es: 'Es continua: el máximo es $1$, en $0$.'
+    en: 'It is continuous: the maximum is $1$, at $0$.'
+- texto:
+    es: La que vale $0$ en todo el intervalo
+    en: The one equal to $0$ on the whole interval
+  porque:
+    es: El máximo es $0$, en todos los puntos.
+    en: The maximum is $0$, at every point.
+pistas:
+- es: Tiene que fallar alguna condición del teorema.
+  en: Some condition of the theorem must fail.
+explicacion:
+  es: 'Falla la continuidad en $1$: los valores se acercan a $1$ y ninguno llega. Pero sin continuidad
+    también puede haber máximo: el [[teorema-de-weierstrass|teorema]] solo dice cuándo es seguro.'
+  en: 'Continuity fails at $1$: the values get close to $1$ and none reaches it. But without continuity
+    there may still be a maximum: the [[teorema-de-weierstrass|theorem]] only says when it is certain.'

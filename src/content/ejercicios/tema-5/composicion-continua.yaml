@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- operaciones-con-continuas
+enunciado:
+  es: $f$ es continua en $2$ con $f(2) = 5$. ¿Dónde tiene que ser continua $g$ para asegurar que $g(f(x))$
+    lo es en $2$?
+  en: $f$ is continuous at $2$ with $f(2) = 5$. Where must $g$ be continuous to guarantee that $g(f(x))$
+    is continuous at $2$?
+opciones:
+- texto:
+    es: En el punto $0$
+    en: At the point $0$
+  porque:
+    es: Ese punto no interviene.
+    en: That point plays no part.
+- texto:
+    es: En el punto $2$
+    en: At the point $2$
+  porque:
+    es: $g$ no recibe $x$, sino $f(x)$.
+    en: $g$ does not receive $x$, but $f(x)$.
+- texto:
+    es: En el punto $10$
+    en: At the point $10$
+  porque:
+    es: 'No se multiplica: se compone.'
+    en: 'We do not multiply: we compose.'
+- texto:
+    es: En el punto $5$
+    en: At the point $5$
+  correcta: true
+  porque:
+    es: Es el valor que recibe $g$.
+    en: It is the value $g$ receives.
+pistas:
+- es: ¿Qué valor recibe $g$ cuando $x = 2$?
+  en: Which value does $g$ receive when $x = 2$?
+explicacion:
+  es: Cerca de $2$, $f(x)$ está cerca de $5$, y ahí actúa $g$ ([[operaciones-con-continuas|continuidad
+    de la composición]]).
+  en: Near $2$, $f(x)$ is near $5$, and that is where $g$ acts ([[operaciones-con-continuas|continuity
+    of the composition]]).

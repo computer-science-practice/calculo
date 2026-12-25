@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- operaciones-con-continuas
+enunciado:
+  es: ¿Cuál de estas funciones es continua en todos los números reales?
+  en: Which of these functions is continuous at every real number?
+opciones:
+- texto:
+    es: La función $\dfrac{x}{x^2 - 1}$
+    en: The function $\dfrac{x}{x^2 - 1}$
+  porque:
+    es: No existe en $1$ ni en $-1$.
+    en: It does not exist at $1$ or at $-1$.
+- texto:
+    es: La función $\dfrac{e^x}{x^2 + 1}$
+    en: The function $\dfrac{e^x}{x^2 + 1}$
+  correcta: true
+  porque:
+    es: El denominador no se anula nunca.
+    en: The denominator never vanishes.
+- texto:
+    es: La función $\operatorname{tg} x$
+    en: The function $\operatorname{tg} x$
+  porque:
+    es: No existe en $\frac{\pi}{2}$.
+    en: It does not exist at $\frac{\pi}{2}$.
+- texto:
+    es: La función $\ln |x|$
+    en: The function $\ln |x|$
+  porque:
+    es: No existe en $0$.
+    en: It does not exist at $0$.
+pistas:
+- es: Busca la que tiene por dominio todos los números.
+  en: Look for the one whose domain is all the numbers.
+explicacion:
+  es: Un cociente de continuas es continuo donde no se anula el denominador, y $x^2 + 1 \geq 1$ ([[operaciones-con-continuas|operaciones
+    con continuas]]).
+  en: A quotient of continuous functions is continuous where the denominator does not vanish, and $x^2
+    + 1 \geq 1$ ([[operaciones-con-continuas|operations with continuous functions]]).

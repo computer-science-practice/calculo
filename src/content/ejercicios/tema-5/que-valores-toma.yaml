@@ -1,0 +1,42 @@
+tipo: test
+dificultad: baja
+conceptos:
+- teorema-de-los-valores-intermedios
+enunciado:
+  es: $f$ es continua en $[1, 4]$, $f(1) = 3$ y $f(4) = 10$. ¿Cuál de estos valores toma seguro?
+  en: $f$ is continuous on $[1, 4]$, $f(1) = 3$ and $f(4) = 10$. Which of these values does it certainly
+    take?
+opciones:
+- texto:
+    es: El valor $7$
+    en: The value $7$
+  correcta: true
+  porque:
+    es: Está entre $3$ y $10$.
+    en: It is between $3$ and $10$.
+- texto:
+    es: El valor $11$
+    en: The value $11$
+  porque:
+    es: 'Está por encima de $10$: no es seguro.'
+    en: 'It is above $10$: it is not certain.'
+- texto:
+    es: El valor $2$
+    en: The value $2$
+  porque:
+    es: 'Está fuera: podría tomarlo o no.'
+    en: 'It is outside: it may or may not take it.'
+- texto:
+    es: El valor $0$
+    en: The value $0$
+  porque:
+    es: No hay cambio de signo que lo asegure.
+    en: No change of sign guarantees it.
+pistas:
+- es: ¿Cuál está entre los valores de los extremos?
+  en: Which one lies between the values at the ends?
+explicacion:
+  es: Toma todos los valores entre $3$ y $10$ ([[teorema-de-los-valores-intermedios|teorema de los valores
+    intermedios]]). Los demás puede que sí o puede que no.
+  en: It takes every value between $3$ and $10$ ([[teorema-de-los-valores-intermedios|intermediate value
+    theorem]]). The others, maybe or maybe not.

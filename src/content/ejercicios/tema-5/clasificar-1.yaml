@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- discontinuidad-evitable
+enunciado:
+  es: ¿Qué discontinuidad tiene $f(x) = \dfrac{x^2 - 4}{x - 2}$ en $x = 2$?
+  en: What discontinuity does $f(x) = \dfrac{x^2 - 4}{x - 2}$ have at $x = 2$?
+opciones:
+- texto:
+    es: 'Ninguna: es continua'
+    en: 'None: it is continuous'
+  porque:
+    es: Haría falta que existiera el valor y fuera igual al límite.
+    en: The value would have to exist and equal the limit.
+- texto:
+    es: Evitable
+    en: Removable
+  correcta: true
+  porque:
+    es: Al simplificar queda $x + 2$, con límite $4$, pero la función no existe en $2$.
+    en: Simplifying gives $x + 2$, with limit $4$, but the function does not exist at $2$.
+- texto:
+    es: De salto
+    en: Jump
+  porque:
+    es: Haría falta que los laterales fueran dos números distintos.
+    en: The one-sided limits would have to be two different numbers.
+- texto:
+    es: Infinita
+    en: Infinite
+  porque:
+    es: Haría falta que algún lateral fuera infinito.
+    en: Some one-sided limit would have to be infinite.
+pistas:
+- es: Calcula los límites laterales y el valor en el punto.
+  en: Find the one-sided limits and the value at the point.
+explicacion:
+  es: Al simplificar queda $x + 2$, con límite $4$, pero la función no existe en $2$ ([[discontinuidad-evitable|discontinuidad
+    evitable]]).
+  en: Simplifying gives $x + 2$, with limit $4$, but the function does not exist at $2$ ([[discontinuidad-evitable|removable
+    discontinuity]]).

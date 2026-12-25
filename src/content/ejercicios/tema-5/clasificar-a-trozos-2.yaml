@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- discontinuidad-esencial
+enunciado:
+  es: ¿Qué discontinuidad tiene en $x = 1$ la función $f(x) = \begin{cases} 2x & \text{si } x \leq 1 \\
+    \dfrac{1}{x - 1} & \text{si } x > 1 \end{cases}$?
+  en: What discontinuity does the function $f(x) = \begin{cases} 2x & \text{if } x \leq 1 \\ \dfrac{1}{x
+    - 1} & \text{if } x > 1 \end{cases}$ have at $x = 1$?
+opciones:
+- texto:
+    es: Evitable
+    en: Removable
+  porque:
+    es: El límite tendría que ser un número y no coincidir con el valor.
+    en: The limit would have to be a number and not agree with the value.
+- texto:
+    es: 'Ninguna: es continua'
+    en: 'None: it is continuous'
+  porque:
+    es: El valor tendría que existir y ser igual al límite.
+    en: The value would have to exist and equal the limit.
+- texto:
+    es: Infinita
+    en: Infinite
+  correcta: true
+  porque:
+    es: Por la izquierda el límite es $2$, pero por la derecha es $+\infty$.
+    en: From the left the limit is $2$, but from the right it is $+\infty$.
+- texto:
+    es: De salto
+    en: Jump
+  porque:
+    es: Los laterales tendrían que ser dos números distintos.
+    en: The one-sided limits would have to be two different numbers.
+pistas:
+- es: Cada lateral se calcula con su fórmula.
+  en: Each one-sided limit is calculated with its own formula.
+explicacion:
+  es: Por la izquierda el límite es $2$, pero por la derecha es $+\infty$ ([[discontinuidad-esencial|discontinuidad
+    esencial]]).
+  en: From the left the limit is $2$, but from the right it is $+\infty$ ([[discontinuidad-esencial|essential
+    discontinuity]]).

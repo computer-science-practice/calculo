@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- discontinuidad-evitable
+enunciado:
+  es: ¿Qué valor hay que dar a $f(2)$ para que $f(x) = \dfrac{2x^2 - 8}{x - 2}$ sea continua en $2$?
+  en: Which value must be given to $f(2)$ so that $f(x) = \dfrac{2x^2 - 8}{x - 2}$ is continuous at $2$?
+respuesta:
+  valor: '8'
+pistas:
+- es: Tiene que ser el límite.
+  en: It must be the limit.
+explicacion:
+  es: Al simplificar queda $2(x + 2)$, que en $2$ tiende a $8$. Con $f(2) = 8$ se quita la [[discontinuidad-evitable|discontinuidad
+    evitable]].
+  en: Simplifying gives $2(x + 2)$, which at $2$ tends to $8$. With $f(2) = 8$ the [[discontinuidad-evitable|removable
+    discontinuity]] disappears.

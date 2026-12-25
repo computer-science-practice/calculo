@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- discontinuidad-evitable
+- discontinuidad-esencial
+enunciado:
+  es: ¿En qué valor de $x$ tiene $f(x) = \dfrac{x^2 + x}{x^2 - 1}$ una discontinuidad **evitable**?
+  en: At which value of $x$ does $f(x) = \dfrac{x^2 + x}{x^2 - 1}$ have a **removable** discontinuity?
+respuesta:
+  valor: '-1'
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: Factoriza arriba y abajo.
+  en: Factorise the top and the bottom.
+explicacion:
+  es: Al simplificar queda $\dfrac{x}{x - 1}$. En $-1$ el límite es un número y la discontinuidad es [[discontinuidad-evitable|evitable]];
+    en $1$ es [[discontinuidad-esencial|infinita]].
+  en: Simplifying gives $\dfrac{x}{x - 1}$. At $-1$ the limit is a number and the discontinuity is [[discontinuidad-evitable|removable]];
+    at $1$ it is [[discontinuidad-esencial|infinite]].

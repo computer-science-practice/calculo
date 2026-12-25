@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- metodo-de-biseccion
+enunciado:
+  es: ¿Cuántos pasos de bisección hacen falta como mínimo para pasar de $[-2; 2]$ a un intervalo de longitud
+    menor que $0{,}0001$?
+  en: How many bisection steps are needed at least to go from $[-2; 2]$ to an interval of length less
+    than $0{,}0001$?
+respuesta:
+  valor: '16'
+pistas:
+- es: Después de $n$ pasos mide $\dfrac{b - a}{2^n}$.
+  en: After $n$ steps it measures $\dfrac{b - a}{2^n}$.
+explicacion:
+  es: Hace falta $2^n > \dfrac{4}{0{,}0001} = 40000$. Como $2^{15} = 32768$ no llega y $2^{16} = 65536$
+    sí, son $16$ pasos ([[metodo-de-biseccion|bisección]]).
+  en: We need $2^n > \dfrac{4}{0{,}0001} = 40000$. As $2^{15} = 32768$ is not enough and $2^{16} = 65536$
+    is, it takes $16$ steps ([[metodo-de-biseccion|bisection]]).

@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- metodo-de-biseccion
+enunciado:
+  es: Aplica dos pasos de bisección a $f(x) = x^3 - 3x + 1$ en $[1; 2]$. ¿Qué intervalo queda? Usa la
+    calculadora.
+  en: Apply two bisection steps to $f(x) = x^3 - 3x + 1$ on $[1; 2]$. Which interval remains? Use a calculator.
+respuesta:
+  intervalo: '[3/2; 7/4]'
+pistas:
+- es: En cada paso, calcula el signo en el punto medio.
+  en: At each step, find the sign at the midpoint.
+- es: Quédate con la mitad en la que cambia el signo.
+  en: Keep the half on which the sign changes.
+explicacion:
+  es: 'Los intervalos son $[1; 2]$, luego $[1{,}5; 2]$, luego $[1{,}5; 1{,}75]$: siempre la mitad en la
+    que cambia el signo ([[metodo-de-biseccion|bisección]]).'
+  en: 'The intervals are $[1; 2]$, then $[1{,}5; 2]$, then $[1{,}5; 1{,}75]$: always the half on which
+    the sign changes ([[metodo-de-biseccion|bisection]]).'

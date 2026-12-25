@@ -1,0 +1,42 @@
+tipo: test
+dificultad: baja
+conceptos:
+- teorema-de-weierstrass
+enunciado:
+  es: ¿En qué intervalo asegura el teorema de Weierstrass que $f(x) = \dfrac{1}{x}$ tiene máximo y mínimo?
+  en: On which interval does the Weierstrass theorem guarantee that $f(x) = \dfrac{1}{x}$ has a maximum
+    and a minimum?
+opciones:
+- texto:
+    es: En el intervalo $(0, 5]$
+    en: On the interval $(0, 5]$
+  porque:
+    es: Es abierto por la izquierda, y ahí crece sin tope.
+    en: It is open on the left, and there it grows without bound.
+- texto:
+    es: En el intervalo $[1, +\infty)$
+    en: On the interval $[1, +\infty)$
+  porque:
+    es: No está acotado, y no alcanza un mínimo.
+    en: It is not bounded, and it does not attain a minimum.
+- texto:
+    es: En el intervalo $[-1, 5]$
+    en: On the interval $[-1, 5]$
+  porque:
+    es: $f$ no es continua en $0$.
+    en: $f$ is not continuous at $0$.
+- texto:
+    es: En el intervalo $[1, 5]$
+    en: On the interval $[1, 5]$
+  correcta: true
+  porque:
+    es: Es cerrado y acotado, y $f$ es continua en él.
+    en: It is closed and bounded, and $f$ is continuous on it.
+pistas:
+- es: El intervalo tiene que ser cerrado y acotado, y la función, continua.
+  en: The interval must be closed and bounded, and the function, continuous.
+explicacion:
+  es: 'En $[1, 5]$ se cumplen las condiciones del [[teorema-de-weierstrass|teorema de Weierstrass]]: el
+    máximo es $1$ y el mínimo, $\dfrac{1}{5}$.'
+  en: 'On $[1, 5]$ the conditions of the [[teorema-de-weierstrass|Weierstrass theorem]] hold: the maximum
+    is $1$ and the minimum, $\dfrac{1}{5}$.'

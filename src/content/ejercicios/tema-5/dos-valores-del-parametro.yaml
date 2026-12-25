@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- continuidad
+enunciado:
+  es: ¿Para qué valores de $a$ es continua en $1$ la función que vale $a^2 x$ si $x < 1$ y $x + 3$ si
+    $x \geq 1$? Escríbelos todos.
+  en: For which values of $a$ is the function equal to $a^2 x$ if $x < 1$ and $x + 3$ if $x \geq 1$ continuous
+    at $1$? Write them all.
+respuesta:
+  soluciones:
+  - '2'
+  - '-2'
+etiqueta:
+  es: $a =$
+  en: $a =$
+pistas:
+- es: Iguala los laterales y resuelve la ecuación.
+  en: Set the one-sided limits equal and solve the equation.
+explicacion:
+  es: 'Los laterales son $a^2$ y $4$: $a^2 = 4$, así que $a = 2$ o $a = -2$ ([[continuidad|continuidad]]).'
+  en: 'The one-sided limits are $a^2$ and $4$: $a^2 = 4$, so $a = 2$ or $a = -2$ ([[continuidad|continuity]]).'

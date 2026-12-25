@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- continuidad
+enunciado:
+  es: Sea $f(x) = \dfrac{\operatorname{tg}(ax)}{2x}$ si $x \neq 0$ y $f(0) = 7$. ¿Para qué valor de $a$
+    es continua en $0$?
+  en: Let $f(x) = \dfrac{\operatorname{tg}(ax)}{2x}$ if $x \neq 0$ and $f(0) = 7$. For which value of
+    $a$ is it continuous at $0$?
+respuesta:
+  valor: '14'
+etiqueta:
+  es: $a =$
+  en: $a =$
+pistas:
+- es: Calcula el límite en $0$ con la letra $a$.
+  en: Find the limit at $0$ with the letter $a$.
+explicacion:
+  es: En $0$, el límite es $\dfrac{a}{2}$. Tiene que ser $7$, así que $a = 14$ ([[continuidad|continuidad]]).
+  en: At $0$, the limit is $\dfrac{a}{2}$. It must be $7$, so $a = 14$ ([[continuidad|continuity]]).

@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- discontinuidad-evitable
+enunciado:
+  es: ¿Qué valor hay que dar a $f(0)$ para que $f(x) = x \operatorname{sen}\dfrac{1}{x}$ sea continua
+    en $0$?
+  en: Which value must $f(0)$ be given so that $f(x) = x \operatorname{sen}\dfrac{1}{x}$ is continuous
+    at $0$?
+respuesta:
+  valor: '0'
+etiqueta:
+  es: $f(0) =$
+  en: $f(0) =$
+pistas:
+- es: Es algo que tiende a cero por algo acotado.
+  en: It is something tending to zero times something bounded.
+explicacion:
+  es: $\left|x \operatorname{sen}\dfrac{1}{x}\right| \leq |x|$, así que el límite es $0$. Con $f(0) =
+    0$ la [[discontinuidad-evitable|discontinuidad]] se evita.
+  en: $\left|x \operatorname{sen}\dfrac{1}{x}\right| \leq |x|$, so the limit is $0$. With $f(0) = 0$ the
+    [[discontinuidad-evitable|discontinuity]] is removed.

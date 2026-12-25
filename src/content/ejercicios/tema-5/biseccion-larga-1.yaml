@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- metodo-de-biseccion
+enunciado:
+  es: Aplica $4$ pasos de bisección a $f(x) = x^3 + x^2 - 3$ en $[1; 2]$ y da el punto medio exacto del
+    intervalo que queda.
+  en: Apply $4$ bisection steps to $f(x) = x^3 + x^2 - 3$ on $[1; 2]$ and give the exact midpoint of the
+    interval that remains.
+respuesta:
+  valor: 37/32
+etiqueta:
+  es: $x \approx$
+  en: $x \approx$
+pistas:
+- es: Haz una tabla con el intervalo, el punto medio y el signo.
+  en: Make a table with the interval, the midpoint and the sign.
+explicacion:
+  es: Después de $4$ pasos queda $[1{,}125; 1{,}1875]$, y su punto medio es $1{,}15625$. El error es menor
+    que $0{,}03125$ ([[metodo-de-biseccion|bisección]]).
+  en: After $4$ steps we have $[1{,}125; 1{,}1875]$, and its midpoint is $1{,}15625$. The error is less
+    than $0{,}03125$ ([[metodo-de-biseccion|bisection]]).

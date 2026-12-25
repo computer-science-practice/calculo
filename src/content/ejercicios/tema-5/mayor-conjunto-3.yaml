@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- operaciones-con-continuas
+enunciado:
+  es: ¿En qué conjunto es continua $f(x) = \dfrac{\sqrt{x + 1}}{x - 3}$?
+  en: On which set is $f(x) = \dfrac{\sqrt{x + 1}}{x - 3}$ continuous?
+respuesta:
+  intervalo: '[-1; 3) U (3; +inf)'
+pistas:
+- es: Es una función elemental.
+  en: It is an elementary function.
+explicacion:
+  es: Una función elemental es continua en su dominio, y hace falta $x + 1 \geq 0$ y $x \neq 3$ ([[operaciones-con-continuas|continuidad
+    de las elementales]]).
+  en: An elementary function is continuous on its domain, and we need $x + 1 \geq 0$ and $x \neq 3$ ([[operaciones-con-continuas|continuity
+    of elementary functions]]).

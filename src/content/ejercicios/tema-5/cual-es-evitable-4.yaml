@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- discontinuidad-evitable
+- discontinuidad-esencial
+enunciado:
+  es: ¿En qué valor de $x$ tiene $f(x) = \dfrac{x - 5}{x^2 - 5x}$ una discontinuidad **evitable**?
+  en: At which value of $x$ does $f(x) = \dfrac{x - 5}{x^2 - 5x}$ have a **removable** discontinuity?
+respuesta:
+  valor: '5'
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: Factoriza arriba y abajo.
+  en: Factorise the top and the bottom.
+explicacion:
+  es: Al simplificar queda $\dfrac{1}{x}$. En $5$ el límite es un número y la discontinuidad es [[discontinuidad-evitable|evitable]];
+    en $0$ es [[discontinuidad-esencial|infinita]].
+  en: Simplifying gives $\dfrac{1}{x}$. At $5$ the limit is a number and the discontinuity is [[discontinuidad-evitable|removable]];
+    at $0$ it is [[discontinuidad-esencial|infinite]].

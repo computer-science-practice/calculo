@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- discontinuidad-de-salto
+enunciado:
+  es: ¿Cuánto mide el salto de $f(x) = \operatorname{arctg}\dfrac{1}{x}$ en $0$?
+  en: How large is the jump of $f(x) = \operatorname{arctg}\dfrac{1}{x}$ at $0$?
+respuesta:
+  valor: pi
+pistas:
+- es: ¿A qué tiende $\dfrac{1}{x}$ por cada lado?
+  en: What does $\dfrac{1}{x}$ tend to on each side?
+explicacion:
+  es: Por la derecha $\dfrac{1}{x} \to +\infty$ y el arcotangente tiende a $\dfrac{\pi}{2}$; por la izquierda,
+    a $-\dfrac{\pi}{2}$. El [[discontinuidad-de-salto|salto]] mide $\pi$.
+  en: From the right $\dfrac{1}{x} \to +\infty$ and the arctangent tends to $\dfrac{\pi}{2}$; from the
+    left, to $-\dfrac{\pi}{2}$. The [[discontinuidad-de-salto|jump]] measures $\pi$.

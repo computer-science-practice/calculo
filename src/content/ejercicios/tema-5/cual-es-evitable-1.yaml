@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- discontinuidad-evitable
+- discontinuidad-esencial
+enunciado:
+  es: ¿En qué valor de $x$ tiene $f(x) = \dfrac{x^2 - x - 2}{x^2 - 4}$ una discontinuidad **evitable**?
+  en: At which value of $x$ does $f(x) = \dfrac{x^2 - x - 2}{x^2 - 4}$ have a **removable** discontinuity?
+respuesta:
+  valor: '2'
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: Factoriza arriba y abajo.
+  en: Factorise the top and the bottom.
+explicacion:
+  es: Al simplificar queda $\dfrac{x + 1}{x + 2}$. En $2$ el límite es un número y la discontinuidad es
+    [[discontinuidad-evitable|evitable]]; en $-2$ es [[discontinuidad-esencial|infinita]].
+  en: Simplifying gives $\dfrac{x + 1}{x + 2}$. At $2$ the limit is a number and the discontinuity is
+    [[discontinuidad-evitable|removable]]; at $-2$ it is [[discontinuidad-esencial|infinite]].

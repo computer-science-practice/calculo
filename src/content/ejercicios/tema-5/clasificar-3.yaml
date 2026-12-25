@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- discontinuidad-de-salto
+enunciado:
+  es: ¿Qué discontinuidad tiene $f(x) = \dfrac{|x - 5|}{x - 5}$ en $x = 5$?
+  en: What discontinuity does $f(x) = \dfrac{|x - 5|}{x - 5}$ have at $x = 5$?
+opciones:
+- texto:
+    es: De salto
+    en: Jump
+  correcta: true
+  porque:
+    es: Por la izquierda vale $-1$ y por la derecha, $1$.
+    en: On the left it equals $-1$ and on the right, $1$.
+- texto:
+    es: Evitable
+    en: Removable
+  porque:
+    es: El límite no es un número, o es igual al valor de la función.
+    en: The limit is not a number, or equals the value of the function.
+- texto:
+    es: 'Ninguna: es continua'
+    en: 'None: it is continuous'
+  porque:
+    es: Haría falta que existiera el valor y fuera igual al límite.
+    en: The value would have to exist and equal the limit.
+- texto:
+    es: Infinita
+    en: Infinite
+  porque:
+    es: Haría falta que algún lateral fuera infinito.
+    en: Some one-sided limit would have to be infinite.
+pistas:
+- es: Calcula los límites laterales y el valor en el punto.
+  en: Find the one-sided limits and the value at the point.
+explicacion:
+  es: Por la izquierda vale $-1$ y por la derecha, $1$ ([[discontinuidad-de-salto|discontinuidad de salto]]).
+  en: On the left it equals $-1$ and on the right, $1$ ([[discontinuidad-de-salto|jump discontinuity]]).

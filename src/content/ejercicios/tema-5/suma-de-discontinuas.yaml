@@ -1,0 +1,29 @@
+tipo: test
+dificultad: alta
+conceptos:
+- operaciones-con-continuas
+enunciado:
+  es: ¿Verdadero o falso? Si $f$ y $g$ son discontinuas en $a$, entonces $f + g$ también lo es.
+  en: True or false? If $f$ and $g$ are discontinuous at $a$, then so is $f + g$.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: Busca dos saltos que se compensen.
+  en: Look for two jumps that cancel out.
+explicacion:
+  es: Si $f$ salta de $0$ a $1$ y $g = -f$, la suma es $0$, que es continua. Las [[operaciones-con-continuas|operaciones]]
+    conservan la continuidad, no la discontinuidad.
+  en: If $f$ jumps from $0$ to $1$ and $g = -f$, the sum is $0$, which is continuous. [[operaciones-con-continuas|Operations]]
+    preserve continuity, not discontinuity.

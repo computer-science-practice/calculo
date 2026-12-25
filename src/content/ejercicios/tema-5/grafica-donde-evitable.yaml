@@ -1,0 +1,55 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- discontinuidad-evitable
+enunciado:
+  es: ¿En qué valor de $x$ tiene esta función una discontinuidad evitable?
+  en: At which value of $x$ does this function have a removable discontinuity?
+figura:
+  grafica:
+    descripcion:
+      es: 'Función a trozos con tres puntos especiales: en x = −1 hay un círculo vacío en (−1, 2) y uno
+        relleno en (−1, 4); en x = 2 la curva salta de la altura 5 a la altura 1; en x = 5 hay una asíntota
+        vertical.'
+      en: 'Piecewise function with three special points: at x = −1 there is an open circle at (−1, 2)
+        and a filled one at (−1, 4); at x = 2 the curve jumps from height 5 to height 1; at x = 5 there
+        is a vertical asymptote.'
+    x:
+    - -5
+    - 8
+    y:
+    - -4
+    - 7
+    curvas:
+    - f: x + 3
+      hasta: 2
+      color: 0
+    - f: 3/(5 - x)
+      desde: 2
+      color: 0
+    verticales:
+    - 5
+    puntos:
+    - x: -1
+      y: 2
+      abierto: true
+    - x: -1
+      y: 4
+    - x: 2
+      y: 5
+    - x: 2
+      y: 1
+      abierto: true
+respuesta:
+  valor: '-1'
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: Busca dónde la curva llega al mismo sitio por los dos lados, pero el punto no está ahí.
+  en: Look for where the curve reaches the same place from both sides, but the point is not there.
+explicacion:
+  es: 'En $-1$ los dos lados llegan a la altura $2$ y la función vale $4$: es una [[discontinuidad-evitable|discontinuidad
+    evitable]]. En $2$ hay un salto y en $5$, una asíntota.'
+  en: 'At $-1$ both sides reach height $2$ and the function equals $4$: it is a [[discontinuidad-evitable|removable
+    discontinuity]]. At $2$ there is a jump and at $5$, an asymptote.'

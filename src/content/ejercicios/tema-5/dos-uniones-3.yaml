@@ -1,0 +1,26 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- continuidad
+enunciado:
+  es: Halla $a$ y $b$ para que sea continua $f(x) = \begin{cases} e^x & \text{si } x \leq 0 \\ ax + b
+    & \text{si } 0 < x \leq 2 \\ \dfrac{x^2 - 4}{x - 2} & \text{si } x > 2 \end{cases}$
+  en: Find $a$ and $b$ that make $f(x) = \begin{cases} e^x & \text{if } x \leq 0 \\ ax + b & \text{if
+    } 0 < x \leq 2 \\ \dfrac{x^2 - 4}{x - 2} & \text{if } x > 2 \end{cases}$ continuous.
+respuesta:
+  punto:
+  - 3/2
+  - '1'
+etiqueta:
+  es: $(a, b) =$
+  en: $(a, b) =$
+pistas:
+- es: Sale una ecuación en cada unión.
+  en: Each join gives an equation.
+- es: Resuelve el sistema de dos ecuaciones.
+  en: Solve the system of two equations.
+explicacion:
+  es: En la primera unión, $b = 1$. En la segunda, $2a + b = 4$. La solución es $a = \dfrac{3}{2}$ y $b
+    = 1$ ([[continuidad|continuidad]]).
+  en: At the first join, $b = 1$. At the second, $2a + b = 4$. The solution is $a = \dfrac{3}{2}$ and
+    $b = 1$ ([[continuidad|continuity]]).

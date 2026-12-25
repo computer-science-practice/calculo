@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- teorema-de-bolzano
+- continuidad
+enunciado:
+  es: Sea $f(0) = -1$ y $f(x) = 1$ si $0 < x \leq 1$. ¿Qué hipótesis de Bolzano falla en $[0, 1]$?
+  en: Let $f(0) = -1$ and $f(x) = 1$ if $0 < x \leq 1$. Which hypothesis of Bolzano fails on $[0, 1]$?
+opciones:
+- texto:
+    es: La continuidad dentro del intervalo $(0, 1)$
+    en: Continuity inside the interval $(0, 1)$
+  porque:
+    es: 'Dentro es constante: es continua.'
+    en: 'Inside it is constant: it is continuous.'
+- texto:
+    es: Que el intervalo sea cerrado y acotado
+    en: That the interval is closed and bounded
+  porque:
+    es: $[0, 1]$ lo es.
+    en: $[0, 1]$ is.
+- texto:
+    es: Que los signos en los extremos sean distintos
+    en: That the signs at the ends are different
+  porque:
+    es: 'Lo son: $-1$ y $1$.'
+    en: 'They are: $-1$ and $1$.'
+- texto:
+    es: La continuidad por la derecha en $0$
+    en: Continuity from the right at $0$
+  correcta: true
+  porque:
+    es: El límite es $1$ y el valor, $-1$.
+    en: The limit is $1$ and the value, $-1$.
+pistas:
+- es: Mira los extremos, no solo el interior.
+  en: Look at the ends, not just the inside.
+explicacion:
+  es: Es continua en $(0, 1]$, pero en $0$ salta. [[teorema-de-bolzano|Bolzano]] pide continuidad en todo
+    el intervalo cerrado, y $f$ no se anula.
+  en: It is continuous on $(0, 1]$, but it jumps at $0$. [[teorema-de-bolzano|Bolzano]] requires continuity
+    on the whole closed interval, and $f$ never vanishes.

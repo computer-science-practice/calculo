@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- teorema-de-bolzano
+enunciado:
+  es: ¿A cuál de estas funciones se le puede aplicar el teorema de Bolzano en $[0, 2]$?
+  en: To which of these functions can Bolzano's theorem be applied on $[0, 2]$?
+opciones:
+- texto:
+    es: A la función $\dfrac{x - 1}{x - 1{,}5}$
+    en: To the function $\dfrac{x - 1}{x - 1{,}5}$
+  porque:
+    es: No es continua en $1{,}5$.
+    en: It is not continuous at $1{,}5$.
+- texto:
+    es: A la función $\dfrac{1}{x} - 1$
+    en: To the function $\dfrac{1}{x} - 1$
+  porque:
+    es: No existe en $0$.
+    en: It does not exist at $0$.
+- texto:
+    es: A la función $x^2 - 2x + 2$
+    en: To the function $x^2 - 2x + 2$
+  porque:
+    es: 'Vale $2$ en los dos extremos: no cambia de signo.'
+    en: 'It equals $2$ at both ends: it does not change sign.'
+- texto:
+    es: A la función $x^3 - 3x - 1$
+    en: To the function $x^3 - 3x - 1$
+  correcta: true
+  porque:
+    es: Es continua, con $f(0) = -1$ y $f(2) = 1$.
+    en: It is continuous, with $f(0) = -1$ and $f(2) = 1$.
+pistas:
+- es: Comprueba la continuidad y los signos en los extremos.
+  en: Check continuity and the signs at the ends.
+explicacion:
+  es: 'Hacen falta las dos condiciones: continuidad en todo $[0, 2]$ y signos distintos en $0$ y en $2$
+    ([[teorema-de-bolzano|Bolzano]]).'
+  en: 'Both conditions are needed: continuity on all of $[0, 2]$ and different signs at $0$ and at $2$
+    ([[teorema-de-bolzano|Bolzano]]).'

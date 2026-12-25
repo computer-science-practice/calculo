@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- teorema-de-los-valores-intermedios
+- teorema-de-weierstrass
+enunciado:
+  es: $f$ es continua en $[0, 3]$; su mínimo ahí es $-2$ y su máximo, $5$. ¿Qué conjunto forman todos
+    los valores que toma?
+  en: $f$ is continuous on $[0, 3]$; its minimum there is $-2$ and its maximum, $5$. Which set do all
+    the values it takes form?
+respuesta:
+  intervalo: '[-2; 5]'
+pistas:
+- es: Alcanza los dos extremos. ¿Y lo que hay en medio?
+  en: It attains both ends. And what is in between?
+explicacion:
+  es: 'Alcanza $-2$ y $5$ ([[teorema-de-weierstrass|Weierstrass]]) y todos los valores que hay entre los
+    dos ([[teorema-de-los-valores-intermedios|valores intermedios]]): $[-2; 5]$.'
+  en: 'It attains $-2$ and $5$ ([[teorema-de-weierstrass|Weierstrass]]) and every value between them ([[teorema-de-los-valores-intermedios|intermediate
+    values]]): $[-2; 5]$.'

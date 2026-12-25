@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- teorema-de-los-valores-intermedios
+enunciado:
+  es: ¿Qué teorema demuestra que hay un número positivo cuyo cuadrado es $2$?
+  en: Which theorem proves that there is a positive number whose square is $2$?
+opciones:
+- texto:
+    es: El de Weierstrass, con $x^2$ en el intervalo $[1, 2]$
+    en: The Weierstrass theorem, with $x^2$ on the interval $[1, 2]$
+  porque:
+    es: Da el máximo y el mínimo, no los valores de en medio.
+    en: It gives the maximum and the minimum, not the values in between.
+- texto:
+    es: El de los valores intermedios, con $x^2$ en $[1, 2]$
+    en: The intermediate value theorem, with $x^2$ on $[1, 2]$
+  correcta: true
+  porque:
+    es: $x^2$ va de $1$ a $4$ y es continua.
+    en: $x^2$ goes from $1$ to $4$ and is continuous.
+- texto:
+    es: El del sándwich, con $x^2$ entre $1$ y $4$
+    en: The squeeze theorem, with $x^2$ between $1$ and $4$
+  porque:
+    es: Ese calcula límites.
+    en: That one finds limits.
+- texto:
+    es: El de Bolzano, con $x^2$ en el intervalo $[1, 2]$
+    en: Bolzano's theorem, with $x^2$ on the interval $[1, 2]$
+  porque:
+    es: $x^2$ no cambia de signo ahí; habría que usar $x^2 - 2$.
+    en: $x^2$ does not change sign there; $x^2 - 2$ would be needed.
+pistas:
+- es: Hace falta que la función tome el valor $2$.
+  en: The function needs to take the value $2$.
+explicacion:
+  es: $x^2$ es continua y $2$ está entre $1$ y $4$, así que toma ese valor en algún punto de $[1, 2]$
+    ([[teorema-de-los-valores-intermedios|valores intermedios]]).
+  en: $x^2$ is continuous and $2$ is between $1$ and $4$, so it takes that value at some point of $[1,
+    2]$ ([[teorema-de-los-valores-intermedios|intermediate values]]).

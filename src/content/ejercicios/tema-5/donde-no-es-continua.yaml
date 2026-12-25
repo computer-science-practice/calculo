@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- operaciones-con-continuas
+enunciado:
+  es: ¿En qué valores de $x$ no es continua $f(x) = \dfrac{x + 1}{x^2 - 7x}$? Escríbelos todos.
+  en: At which values of $x$ is $f(x) = \dfrac{x + 1}{x^2 - 7x}$ not continuous? Write them all.
+respuesta:
+  soluciones:
+  - '0'
+  - '7'
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: 'Es un cociente de polinomios: ¿dónde no existe?'
+  en: 'It is a quotient of polynomials: where does it not exist?'
+explicacion:
+  es: 'Solo falla donde se anula el denominador, $x(x - 7)$: en $0$ y en $7$ ([[operaciones-con-continuas|operaciones
+    con continuas]]).'
+  en: 'It only fails where the denominator, $x(x - 7)$, vanishes: at $0$ and at $7$ ([[operaciones-con-continuas|operations
+    with continuous functions]]).'

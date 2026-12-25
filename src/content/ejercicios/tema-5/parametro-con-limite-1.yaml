@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- continuidad
+enunciado:
+  es: ¿Para qué valor de $a$ es continua en $3$ la función $f(x) = \begin{cases} \dfrac{x^2 - 9}{x - 3}
+    & \text{si } x < 3 \\ ax & \text{si } x \geq 3 \end{cases}$?
+  en: For which value of $a$ is the function $f(x) = \begin{cases} \dfrac{x^2 - 9}{x - 3} & \text{if }
+    x < 3 \\ ax & \text{if } x \geq 3 \end{cases}$ continuous at $3$?
+respuesta:
+  valor: '2'
+etiqueta:
+  es: $a =$
+  en: $a =$
+pistas:
+- es: El límite por la izquierda tiene que ser $f(3)$, que sale de la segunda fórmula.
+  en: The limit from the left must be $f(3)$, which comes from the second formula.
+explicacion:
+  es: Por la izquierda el límite es $6$ y $f(3) = 3a$. Al igualarlos, $a = 2$ ([[continuidad|continuidad]]).
+  en: From the left the limit is $6$ and $f(3) = 3a$. Setting them equal, $a = 2$ ([[continuidad|continuity]]).

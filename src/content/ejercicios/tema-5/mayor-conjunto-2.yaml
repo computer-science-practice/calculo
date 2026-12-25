@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- operaciones-con-continuas
+enunciado:
+  es: ¿En qué conjunto es continua $f(x) = \ln(9 - x^2)$?
+  en: On which set is $f(x) = \ln(9 - x^2)$ continuous?
+respuesta:
+  intervalo: (-3; 3)
+pistas:
+- es: Es una función elemental.
+  en: It is an elementary function.
+explicacion:
+  es: Una función elemental es continua en su dominio, y el logaritmo necesita $9 - x^2 > 0$ ([[operaciones-con-continuas|continuidad
+    de las elementales]]).
+  en: An elementary function is continuous on its domain, and the logarithm needs $9 - x^2 > 0$ ([[operaciones-con-continuas|continuity
+    of elementary functions]]).

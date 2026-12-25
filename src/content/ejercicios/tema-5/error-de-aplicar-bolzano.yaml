@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- teorema-de-bolzano
+enunciado:
+  es: ¿Dónde está el error? "$f(x) = \operatorname{tg} x$ cumple $f(1) > 0$ y $f(2) < 0$; por Bolzano,
+    se anula entre $1$ y $2$".
+  en: Where is the mistake? "$f(x) = \operatorname{tg} x$ satisfies $f(1) > 0$ and $f(2) < 0$; by Bolzano,
+    it vanishes between $1$ and $2$".
+opciones:
+- texto:
+    es: En que Bolzano solo sirve para polinomios
+    en: In that Bolzano only works for polynomials
+  porque:
+    es: Sirve para cualquier función continua.
+    en: It works for any continuous function.
+- texto:
+    es: En que hay que empezar por el signo negativo
+    en: In that we must start with the negative sign
+  porque:
+    es: Da igual el orden de los signos.
+    en: The order of the signs does not matter.
+- texto:
+    es: En que la tangente no es continua en $[1, 2]$
+    en: In that the tangent is not continuous on $[1, 2]$
+  correcta: true
+  porque:
+    es: No existe en $\frac{\pi}{2} \approx 1{,}57$.
+    en: It does not exist at $\frac{\pi}{2} \approx 1{,}57$.
+- texto:
+    es: En que los signos en los extremos son iguales
+    en: In that the signs at the ends are equal
+  porque:
+    es: $\operatorname{tg} 1 \approx 1{,}56$ y $\operatorname{tg} 2 \approx -2{,}19$.
+    en: $\operatorname{tg} 1 \approx 1{,}56$ and $\operatorname{tg} 2 \approx -2{,}19$.
+pistas:
+- es: ¿Existe la tangente en todo el intervalo?
+  en: Does the tangent exist on the whole interval?
+explicacion:
+  es: 'Entre $1$ y $2$ está $\dfrac{\pi}{2}$, donde la tangente tiene una asíntota: cambia de signo sin
+    pasar por $0$. Falta la hipótesis de continuidad de [[teorema-de-bolzano|Bolzano]].'
+  en: 'Between $1$ and $2$ lies $\dfrac{\pi}{2}$, where the tangent has an asymptote: it changes sign
+    without passing through $0$. The continuity hypothesis of [[teorema-de-bolzano|Bolzano]] is missing.'

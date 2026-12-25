@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- metodo-de-biseccion
+enunciado:
+  es: Con la bisección se sabe que la solución está en $[1{,}25; 1{,}5]$. Si se da como aproximación el
+    punto medio, ¿cuál es el mayor error posible?
+  en: Bisection tells us that the solution is in $[1{,}25; 1{,}5]$. If the midpoint is given as the approximation,
+    what is the largest possible error?
+respuesta:
+  valor: 0,125
+pistas:
+- es: ¿A qué distancia del punto medio están los extremos?
+  en: How far from the midpoint are the ends?
+explicacion:
+  es: 'El punto medio está a $0{,}125$ de cada extremo, la mitad de la longitud del intervalo: la solución
+    no puede estar más lejos ([[metodo-de-biseccion|bisección]]).'
+  en: 'The midpoint is $0{,}125$ from each end, half the length of the interval: the solution cannot be
+    further away ([[metodo-de-biseccion|bisection]]).'

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- continuidad
+enunciado:
+  es: Si $f$ es continua en $a$ y $f(a) > 0$, ¿qué se puede asegurar?
+  en: If $f$ is continuous at $a$ and $f(a) > 0$, what can be guaranteed?
+opciones:
+- texto:
+    es: Que $f$ es creciente en algún entorno de $a$
+    en: That $f$ is increasing on some neighbourhood of $a$
+  porque:
+    es: El signo no dice si crece.
+    en: The sign does not say whether it increases.
+- texto:
+    es: Que $f$ es positiva en todo su dominio
+    en: That $f$ is positive on its whole domain
+  porque:
+    es: Lejos de $a$ puede cambiar de signo.
+    en: Far from $a$ it can change sign.
+- texto:
+    es: Que $f$ es positiva en algún entorno de $a$
+    en: That $f$ is positive on some neighbourhood of $a$
+  correcta: true
+  porque:
+    es: Se toma $\varepsilon = f(a)$ en la definición.
+    en: Take $\varepsilon = f(a)$ in the definition.
+- texto:
+    es: Que $f$ es positiva solo en el punto $a$
+    en: That $f$ is positive only at the point $a$
+  porque:
+    es: Cerca de $a$ los valores son parecidos a $f(a)$.
+    en: Near $a$ the values are similar to $f(a)$.
+pistas:
+- es: Usa la definición de límite con un margen adecuado.
+  en: Use the definition of limit with a suitable margin.
+explicacion:
+  es: Con $\varepsilon = f(a)$ hay un $\delta$ tal que $|f(x) - f(a)| < f(a)$ si $|x - a| < \delta$, y
+    entonces $f(x) > 0$. Es la idea que hay detrás de Bolzano ([[continuidad|continuidad]]).
+  en: With $\varepsilon = f(a)$ there is a $\delta$ such that $|f(x) - f(a)| < f(a)$ if $|x - a| < \delta$,
+    and then $f(x) > 0$. It is the idea behind Bolzano ([[continuidad|continuity]]).

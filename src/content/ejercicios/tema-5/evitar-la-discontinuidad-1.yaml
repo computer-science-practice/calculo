@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- discontinuidad-evitable
+enunciado:
+  es: $f(x) = \dfrac{1 - \cos x}{x^2}$ no existe en $0$. ¿Qué valor hay que darle ahí para que sea continua?
+  en: $f(x) = \dfrac{1 - \cos x}{x^2}$ does not exist at $0$. Which value must it be given there to be
+    continuous?
+respuesta:
+  valor: 1/2
+etiqueta:
+  es: $f(0) =$
+  en: $f(0) =$
+pistas:
+- es: 'Calcula el límite: es cero entre cero.'
+  en: 'Find the limit: it is zero over zero.'
+explicacion:
+  es: 'El límite es $\dfrac{1}{2}$: es uno de los límites que salen del límite del seno. Con ese valor
+    la [[discontinuidad-evitable|discontinuidad evitable]] desaparece.'
+  en: 'The limit is $\dfrac{1}{2}$: it is one of the limits that follow from the limit of the sine. With
+    that value the [[discontinuidad-evitable|removable discontinuity]] disappears.'

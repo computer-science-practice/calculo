@@ -1,0 +1,52 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- discontinuidad-de-salto
+enunciado:
+  es: ¿Cuánto mide el salto que da esta función en $x = 2$?
+  en: How large is the jump of this function at $x = 2$?
+figura:
+  grafica:
+    descripcion:
+      es: 'Función a trozos con tres puntos especiales: en x = −1 hay un círculo vacío en (−1, 2) y uno
+        relleno en (−1, 4); en x = 2 la curva salta de la altura 5 a la altura 1; en x = 5 hay una asíntota
+        vertical.'
+      en: 'Piecewise function with three special points: at x = −1 there is an open circle at (−1, 2)
+        and a filled one at (−1, 4); at x = 2 the curve jumps from height 5 to height 1; at x = 5 there
+        is a vertical asymptote.'
+    x:
+    - -5
+    - 8
+    y:
+    - -4
+    - 7
+    curvas:
+    - f: x + 3
+      hasta: 2
+      color: 0
+    - f: 3/(5 - x)
+      desde: 2
+      color: 0
+    verticales:
+    - 5
+    puntos:
+    - x: -1
+      y: 2
+      abierto: true
+    - x: -1
+      y: 4
+    - x: 2
+      y: 5
+    - x: 2
+      y: 1
+      abierto: true
+respuesta:
+  valor: '4'
+pistas:
+- es: Lee la altura a la que llega cada lado.
+  en: Read the height each side reaches.
+explicacion:
+  es: 'Por la izquierda llega a $5$ y por la derecha, a $1$: el [[discontinuidad-de-salto|salto]] mide
+    $5 - 1 = 4$.'
+  en: 'From the left it reaches $5$ and from the right, $1$: the [[discontinuidad-de-salto|jump]] measures
+    $5 - 1 = 4$.'

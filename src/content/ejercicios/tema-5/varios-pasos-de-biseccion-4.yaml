@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- metodo-de-biseccion
+enunciado:
+  es: Aplica dos pasos de bisección a $f(x) = \cos x - x$ en $[0; 1]$. ¿Qué intervalo queda? Usa la calculadora.
+  en: Apply two bisection steps to $f(x) = \cos x - x$ on $[0; 1]$. Which interval remains? Use a calculator.
+respuesta:
+  intervalo: '[1/2; 3/4]'
+pistas:
+- es: En cada paso, calcula el signo en el punto medio.
+  en: At each step, find the sign at the midpoint.
+- es: Quédate con la mitad en la que cambia el signo.
+  en: Keep the half on which the sign changes.
+explicacion:
+  es: 'Los intervalos son $[0; 1]$, luego $[0{,}5; 1]$, luego $[0{,}5; 0{,}75]$: siempre la mitad en la
+    que cambia el signo ([[metodo-de-biseccion|bisección]]).'
+  en: 'The intervals are $[0; 1]$, then $[0{,}5; 1]$, then $[0{,}5; 0{,}75]$: always the half on which
+    the sign changes ([[metodo-de-biseccion|bisection]]).'

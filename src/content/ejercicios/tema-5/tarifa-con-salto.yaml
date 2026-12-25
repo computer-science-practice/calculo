@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- discontinuidad-de-salto
+enunciado:
+  es: Un aparcamiento cobra 2 € si se está hasta una hora y 5 € si se está más de una hora y hasta tres.
+    ¿Cuánto mide el salto del precio en $t = 1$ hora?
+  en: A car park charges €2 for up to one hour and €5 for more than one hour and up to three. How large
+    is the jump in the price at $t = 1$ hour?
+respuesta:
+  valor: '3'
+pistas:
+- es: Compara el precio justo antes y justo después de la hora.
+  en: Compare the price just before and just after one hour.
+explicacion:
+  es: 'Por la izquierda el precio es $2$ y por la derecha, $5$: el [[discontinuidad-de-salto|salto]] es
+    de $3$ euros.'
+  en: 'On the left the price is $2$ and on the right, $5$: the [[discontinuidad-de-salto|jump]] is $3$
+    euros.'

@@ -1,0 +1,31 @@
+tipo: test
+dificultad: media
+conceptos:
+- teorema-de-weierstrass
+enunciado:
+  es: ¿Verdadero o falso? Una función continua en el intervalo abierto $(a, b)$ siempre alcanza un máximo
+    en él.
+  en: True or false? A function that is continuous on the open interval $(a, b)$ always attains a maximum
+    on it.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: Prueba con $f(x) = x$ en $(0, 1)$.
+  en: Try $f(x) = x$ on $(0, 1)$.
+explicacion:
+  es: $x$ se acerca a $1$ en $(0, 1)$ sin llegar. El [[teorema-de-weierstrass|teorema de Weierstrass]]
+    pide un intervalo cerrado y acotado.
+  en: $x$ gets close to $1$ on $(0, 1)$ without reaching it. The [[teorema-de-weierstrass|Weierstrass
+    theorem]] requires a closed and bounded interval.

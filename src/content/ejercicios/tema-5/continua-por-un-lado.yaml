@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- continuidad
+enunciado:
+  es: Sea $f(x) = \begin{cases} x + 2 & \text{si } x \leq 1 \\ x^2 & \text{si } x > 1 \end{cases}$. ¿Qué
+    se puede decir de $f$ en $1$?
+  en: Let $f(x) = \begin{cases} x + 2 & \text{if } x \leq 1 \\ x^2 & \text{if } x > 1 \end{cases}$. What
+    can be said about $f$ at $1$?
+opciones:
+- texto:
+    es: Que es continua solo por la izquierda
+    en: That it is continuous only from the left
+  correcta: true
+  porque:
+    es: $f(1) = 3$ es el límite por ese lado.
+    en: $f(1) = 3$ is the limit on that side.
+- texto:
+    es: Que es continua solo por la derecha
+    en: That it is continuous only from the right
+  porque:
+    es: Por la derecha el límite es $1$, y $f(1) = 3$.
+    en: From the right the limit is $1$, and $f(1) = 3$.
+- texto:
+    es: Que es continua por los dos lados
+    en: That it is continuous from both sides
+  porque:
+    es: Los laterales son $3$ y $1$.
+    en: The one-sided limits are $3$ and $1$.
+- texto:
+    es: Que no es continua por ningún lado
+    en: That it is not continuous from either side
+  porque:
+    es: Por la izquierda el límite sí es $f(1)$.
+    en: From the left the limit is indeed $f(1)$.
+pistas:
+- es: ¿Con qué lateral coincide $f(1)$?
+  en: Which one-sided limit does $f(1)$ agree with?
+explicacion:
+  es: $f(1) = 3$ coincide con el límite por la izquierda, pero no con el de la derecha, $1$. Es continua
+    por la izquierda y tiene un salto ([[continuidad|continuidad]]).
+  en: $f(1) = 3$ agrees with the limit from the left, but not with the one from the right, $1$. It is
+    continuous from the left and has a jump ([[continuidad|continuity]]).

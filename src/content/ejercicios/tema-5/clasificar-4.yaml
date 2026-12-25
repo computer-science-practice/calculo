@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- discontinuidad-evitable
+enunciado:
+  es: ¿Qué discontinuidad tiene $f(x) = \dfrac{\operatorname{sen} x}{x}$ en $x = 0$?
+  en: What discontinuity does $f(x) = \dfrac{\operatorname{sen} x}{x}$ have at $x = 0$?
+opciones:
+- texto:
+    es: Evitable
+    en: Removable
+  correcta: true
+  porque:
+    es: El límite es $1$, pero la función no existe en $0$.
+    en: The limit is $1$, but the function does not exist at $0$.
+- texto:
+    es: De salto
+    en: Jump
+  porque:
+    es: Haría falta que los laterales fueran dos números distintos.
+    en: The one-sided limits would have to be two different numbers.
+- texto:
+    es: 'Ninguna: es continua'
+    en: 'None: it is continuous'
+  porque:
+    es: Haría falta que existiera el valor y fuera igual al límite.
+    en: The value would have to exist and equal the limit.
+- texto:
+    es: Infinita
+    en: Infinite
+  porque:
+    es: Haría falta que algún lateral fuera infinito.
+    en: Some one-sided limit would have to be infinite.
+pistas:
+- es: Calcula los límites laterales y el valor en el punto.
+  en: Find the one-sided limits and the value at the point.
+explicacion:
+  es: El límite es $1$, pero la función no existe en $0$ ([[discontinuidad-evitable|discontinuidad evitable]]).
+  en: The limit is $1$, but the function does not exist at $0$ ([[discontinuidad-evitable|removable discontinuity]]).

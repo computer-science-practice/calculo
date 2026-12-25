@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- teorema-de-bolzano
+enunciado:
+  es: $f$ es continua en $\mathbb{R}$ y solo se anula en $-2$ y en $5$. Además, $f(-3) = 4$, $f(0) = 1$
+    y $f(6) = -2$. Resuelve $f(x) < 0$.
+  en: $f$ is continuous on $\mathbb{R}$ and vanishes only at $-2$ and at $5$. Also, $f(-3) = 4$, $f(0)
+    = 1$ and $f(6) = -2$. Solve $f(x) < 0$.
+respuesta:
+  intervalo: (5; +inf)
+pistas:
+- es: Entre dos ceros seguidos el signo no cambia.
+  en: Between two consecutive zeros the sign does not change.
+explicacion:
+  es: En $(-\infty, -2)$ y en $(-2, 5)$ es positiva, por los valores en $-3$ y en $0$; en $(5, +\infty)$
+    es negativa. Si cambiara de signo dentro de un tramo, tendría otro cero, por [[teorema-de-bolzano|Bolzano]].
+  en: On $(-\infty, -2)$ and on $(-2, 5)$ it is positive, by the values at $-3$ and at $0$; on $(5, +\infty)$
+    it is negative. If it changed sign inside a stretch, it would have another zero, by [[teorema-de-bolzano|Bolzano]].

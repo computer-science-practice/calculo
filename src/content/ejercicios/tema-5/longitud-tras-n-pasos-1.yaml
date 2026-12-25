@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- metodo-de-biseccion
+enunciado:
+  es: ¿Cuánto mide el intervalo después de $3$ pasos de bisección, si se empieza en $[0; 1]$?
+  en: How long is the interval after $3$ bisection steps, starting from $[0; 1]$?
+respuesta:
+  valor: 1/8
+pistas:
+- es: Cada paso lo divide entre dos.
+  en: Each step halves it.
+explicacion:
+  es: 'Al principio mide $1$ y se divide $3$ veces entre $2$: $\dfrac{1}{2^{3}} = \dfrac{1}{8}$ ([[metodo-de-biseccion|bisección]]).'
+  en: 'At first it measures $1$ and it is halved $3$ times: $\dfrac{1}{2^{3}} = \dfrac{1}{8}$ ([[metodo-de-biseccion|bisection]]).'

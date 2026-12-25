@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- continuidad
+enunciado:
+  es: ¿Para qué valor de $a$ es continua en $-3$ la función $f(x) = \begin{cases} a & \text{si } x < -3
+    \\ x^2 - 1 & \text{si } x \geq -3 \end{cases}$?
+  en: For which value of $a$ is the function $f(x) = \begin{cases} a & \text{if } x < -3 \\ x^2 - 1 &
+    \text{if } x \geq -3 \end{cases}$ continuous at $-3$?
+respuesta:
+  valor: '8'
+etiqueta:
+  es: $a =$
+  en: $a =$
+pistas:
+- es: Iguala los dos límites laterales.
+  en: Set the two one-sided limits equal.
+explicacion:
+  es: Por la izquierda el límite es $a$ y por la derecha, que es también $f(-3)$, $8$. Son iguales si
+    $a = 8$, y entonces hay [[continuidad|continuidad]].
+  en: From the left the limit is $a$ and from the right, which is also $f(-3)$, $8$. They are equal if
+    $a = 8$, and then there is [[continuidad|continuity]].

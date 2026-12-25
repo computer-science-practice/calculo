@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- discontinuidad-esencial
+enunciado:
+  es: ¿Qué discontinuidad tiene $f(x) = \dfrac{3}{x + 1}$ en $x = -1$?
+  en: What discontinuity does $f(x) = \dfrac{3}{x + 1}$ have at $x = -1$?
+opciones:
+- texto:
+    es: Evitable
+    en: Removable
+  porque:
+    es: El límite no es un número, o es igual al valor de la función.
+    en: The limit is not a number, or equals the value of the function.
+- texto:
+    es: Infinita
+    en: Infinite
+  correcta: true
+  porque:
+    es: 'El denominador se anula y el numerador no: los laterales son $-\infty$ y $+\infty$.'
+    en: 'The denominator vanishes and the numerator does not: the one-sided limits are $-\infty$ and $+\infty$.'
+- texto:
+    es: 'Ninguna: es continua'
+    en: 'None: it is continuous'
+  porque:
+    es: Haría falta que existiera el valor y fuera igual al límite.
+    en: The value would have to exist and equal the limit.
+- texto:
+    es: De salto
+    en: Jump
+  porque:
+    es: Haría falta que los laterales fueran dos números distintos.
+    en: The one-sided limits would have to be two different numbers.
+pistas:
+- es: Calcula los límites laterales y el valor en el punto.
+  en: Find the one-sided limits and the value at the point.
+explicacion:
+  es: 'El denominador se anula y el numerador no: los laterales son $-\infty$ y $+\infty$ ([[discontinuidad-esencial|discontinuidad
+    infinita]]).'
+  en: 'The denominator vanishes and the numerator does not: the one-sided limits are $-\infty$ and $+\infty$
+    ([[discontinuidad-esencial|infinite discontinuity]]).'

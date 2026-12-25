@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- continuidad
+enunciado:
+  es: ¿Qué discontinuidad tiene $f(x) = \dfrac{x - 4}{x + 2}$ en $x = 4$?
+  en: What discontinuity does $f(x) = \dfrac{x - 4}{x + 2}$ have at $x = 4$?
+opciones:
+- texto:
+    es: 'Ninguna: es continua'
+    en: 'None: it is continuous'
+  correcta: true
+  porque:
+    es: 'En $4$ el denominador vale $6$: el límite y el valor son $0$.'
+    en: 'At $4$ the denominator is $6$: the limit and the value are $0$.'
+- texto:
+    es: Infinita
+    en: Infinite
+  porque:
+    es: Haría falta que algún lateral fuera infinito.
+    en: Some one-sided limit would have to be infinite.
+- texto:
+    es: Evitable
+    en: Removable
+  porque:
+    es: El límite no es un número, o es igual al valor de la función.
+    en: The limit is not a number, or equals the value of the function.
+- texto:
+    es: De salto
+    en: Jump
+  porque:
+    es: Haría falta que los laterales fueran dos números distintos.
+    en: The one-sided limits would have to be two different numbers.
+pistas:
+- es: Calcula los límites laterales y el valor en el punto.
+  en: Find the one-sided limits and the value at the point.
+explicacion:
+  es: 'En $4$ el denominador vale $6$: el límite y el valor son $0$ ([[continuidad|continuidad]]).'
+  en: 'At $4$ the denominator is $6$: the limit and the value are $0$ ([[continuidad|continuity]]).'

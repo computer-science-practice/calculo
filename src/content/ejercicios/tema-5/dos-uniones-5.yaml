@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- continuidad
+enunciado:
+  es: Halla $a$ y $b$ para que sea continua $f(x) = \begin{cases} 2 - x & \text{si } x \leq -1 \\ ax +
+    b & \text{si } -1 < x \leq 0 \\ \dfrac{\operatorname{sen}(4x)}{x} & \text{si } x > 0 \end{cases}$
+  en: Find $a$ and $b$ that make $f(x) = \begin{cases} 2 - x & \text{if } x \leq -1 \\ ax + b & \text{if
+    } -1 < x \leq 0 \\ \dfrac{\operatorname{sen}(4x)}{x} & \text{if } x > 0 \end{cases}$ continuous.
+respuesta:
+  punto:
+  - '1'
+  - '4'
+etiqueta:
+  es: $(a, b) =$
+  en: $(a, b) =$
+pistas:
+- es: Sale una ecuación en cada unión.
+  en: Each join gives an equation.
+- es: Resuelve el sistema de dos ecuaciones.
+  en: Solve the system of two equations.
+explicacion:
+  es: En la primera unión, $-a + b = 3$. En la segunda, $b = 4$. La solución es $a = 1$ y $b = 4$ ([[continuidad|continuidad]]).
+  en: At the first join, $-a + b = 3$. At the second, $b = 4$. The solution is $a = 1$ and $b = 4$ ([[continuidad|continuity]]).

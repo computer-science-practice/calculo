@@ -1,0 +1,31 @@
+tipo: test
+dificultad: baja
+conceptos:
+- teorema-de-bolzano
+enunciado:
+  es: ¿Verdadero o falso? $f(x) = \dfrac{1}{x}$ tiene signos distintos en $-1$ y en $1$. Por el teorema
+    de Bolzano, se anula entre los dos.
+  en: True or false? $f(x) = \dfrac{1}{x}$ has different signs at $-1$ and at $1$. By Bolzano's theorem,
+    it vanishes between them.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿Es continua en todo el intervalo?
+  en: Is it continuous on the whole interval?
+explicacion:
+  es: No es continua en $0$, así que el [[teorema-de-bolzano|teorema]] no se puede aplicar. De hecho,
+    $\dfrac{1}{x}$ no se anula nunca.
+  en: It is not continuous at $0$, so the [[teorema-de-bolzano|theorem]] cannot be applied. In fact, $\dfrac{1}{x}$
+    never vanishes.

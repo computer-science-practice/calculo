@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- teorema-de-bolzano
+enunciado:
+  es: $T$ es la temperatura en los puntos de una circunferencia, continua y con $T(\theta + 2\pi) = T(\theta)$.
+    ¿Qué demuestra que hay dos puntos opuestos a la misma temperatura?
+  en: $T$ is the temperature at the points of a circle, continuous and with $T(\theta + 2\pi) = T(\theta)$.
+    What proves that there are two opposite points at the same temperature?
+opciones:
+- texto:
+    es: Que $T$ alcanza un máximo y un mínimo en la circunferencia
+    en: That $T$ attains a maximum and a minimum on the circle
+  porque:
+    es: No tienen por qué estar en puntos opuestos.
+    en: They need not be at opposite points.
+- texto:
+    es: Que $T$ toma todos los valores entre $T(0)$ y $T(\pi)$
+    en: That $T$ takes every value between $T(0)$ and $T(\pi)$
+  porque:
+    es: Eso no compara puntos opuestos.
+    en: That does not compare opposite points.
+- texto:
+    es: Que $h(\theta) = T(\theta + \pi) - T(\theta)$ cumple $h(\pi) = -h(0)$
+    en: That $h(\theta) = T(\theta + \pi) - T(\theta)$ satisfies $h(\pi) = -h(0)$
+  correcta: true
+  porque:
+    es: Cambia de signo, o ya vale $0$.
+    en: It changes sign, or already equals $0$.
+- texto:
+    es: Que $h(\theta) = T(\theta) + T(\theta + \pi)$ se anula en algún ángulo
+    en: That $h(\theta) = T(\theta) + T(\theta + \pi)$ vanishes at some angle
+  porque:
+    es: Las dos temperaturas pueden ser positivas.
+    en: Both temperatures can be positive.
+pistas:
+- es: Estudia la diferencia entre un punto y su opuesto.
+  en: Study the difference between a point and its opposite.
+explicacion:
+  es: $h(\pi) = T(2\pi) - T(\pi) = T(0) - T(\pi) = -h(0)$. Si $h(0) = 0$, ya está; si no, $h$ cambia de
+    signo en $[0, \pi]$ y [[teorema-de-bolzano|Bolzano]] da un ángulo con $h = 0$.
+  en: $h(\pi) = T(2\pi) - T(\pi) = T(0) - T(\pi) = -h(0)$. If $h(0) = 0$, we are done; otherwise $h$ changes
+    sign on $[0, \pi]$ and [[teorema-de-bolzano|Bolzano]] gives an angle with $h = 0$.

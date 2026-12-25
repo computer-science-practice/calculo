@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- continuidad
+enunciado:
+  es: Halla $a$ y $b$ para que sea continua $f(x) = \begin{cases} x^2 + 1 & \text{si } x \leq 0 \\ ax
+    + b & \text{si } 0 < x < 2 \\ 7 - x & \text{si } x \geq 2 \end{cases}$
+  en: Find $a$ and $b$ that make $f(x) = \begin{cases} x^2 + 1 & \text{if } x \leq 0 \\ ax + b & \text{if
+    } 0 < x < 2 \\ 7 - x & \text{if } x \geq 2 \end{cases}$ continuous.
+respuesta:
+  punto:
+  - '2'
+  - '1'
+etiqueta:
+  es: $(a, b) =$
+  en: $(a, b) =$
+pistas:
+- es: 'Hay dos puntos que mirar: $0$ y $2$.'
+  en: 'There are two points to check: $0$ and $2$.'
+explicacion:
+  es: 'En $0$: $1 = b$. En $2$: $2a + b = 5$, así que $a = 2$. La recta $2x + 1$ une los otros dos trozos
+    ([[continuidad|continuidad]]).'
+  en: 'At $0$: $1 = b$. At $2$: $2a + b = 5$, so $a = 2$. The line $2x + 1$ joins the other two pieces
+    ([[continuidad|continuity]]).'
