@@ -1,0 +1,14 @@
+nombre: { es: "Sumas de Riemann", en: "Riemann sums" }
+tipo: definicion
+definicion:
+  es: "La suma de las áreas de los rectángulos que se ponen sobre los trozos de un intervalo, con la altura de la función en un punto de cada trozo."
+  en: "The sum of the areas of the rectangles placed on the pieces of an interval, with the height of the function at a point of each piece."
+formula: "$\\displaystyle\\sum_{i=1}^{n} f(c_i)\\,\\Delta x$, con $\\Delta x = \\dfrac{b - a}{n}$ || $\\displaystyle\\sum_{i=1}^{n} f(c_i)\\,\\Delta x$, with $\\Delta x = \\dfrac{b - a}{n}$"
+ejemplo:
+  es: "Para $x^2$ en $[0, 2]$ con $4$ trozos y extremos derechos, $3{,}75$."
+  en: "For $x^2$ on $[0, 2]$ with $4$ pieces and right ends, $3{,}75$."
+alias: { es: ["suma inferior", "suma superior", "partición"], en: ["lower sum", "upper sum", "partition"] }
+relacionados: [integral-definida]
+errores:
+  - es: "Usar $n + 1$ alturas: con $n$ trozos hay $n$ rectángulos."
+    en: "Using $n + 1$ heights: with $n$ pieces there are $n$ rectangles."

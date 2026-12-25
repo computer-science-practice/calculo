@@ -47,7 +47,7 @@ Cada tema se apoya en los anteriores, así que lo mejor es seguir el orden.
 
 10. [Primitivas](temario/tema-10/) · [resumen](resumen/tema-10/) · [ejercicios](ejercicios/tema-10/) · [examen](ejercicios/tema-10/examen/)
 11. [Primitivas de funciones racionales](temario/tema-11/) · [resumen](resumen/tema-11/) · [ejercicios](ejercicios/tema-11/) · [examen](ejercicios/tema-11/examen/)
-12. La integral de Riemann y el teorema fundamental del cálculo
+12. [La integral de Riemann y el teorema fundamental del cálculo](temario/tema-12/) · [resumen](resumen/tema-12/) · [ejercicios](ejercicios/tema-12/) · [examen](ejercicios/tema-12/examen/)
 13. Áreas, volúmenes e integración numérica
 14. Integrales impropias
 

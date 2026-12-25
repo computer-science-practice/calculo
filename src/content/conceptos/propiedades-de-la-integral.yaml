@@ -1,0 +1,14 @@
+nombre: { es: "Propiedades de la integral", en: "Properties of the integral" }
+tipo: teorema
+definicion:
+  es: "La integral respeta las sumas, los números que multiplican y el orden, se puede partir en trozos y cambia de signo al dar la vuelta a los límites."
+  en: "The integral respects sums, multiplying numbers and order, can be split into pieces, and changes sign when the limits are reversed."
+formula: "$\\displaystyle\\int_a^b f = \\int_a^c f + \\int_c^b f$"
+ejemplo:
+  es: "$\\displaystyle\\int_{-2}^{2} x^3 dx = 0$, porque $x^3$ es impar."
+  en: "$\\displaystyle\\int_{-2}^{2} x^3 dx = 0$, because $x^3$ is odd."
+alias: { es: ["linealidad", "aditividad", "función par", "función impar"], en: ["linearity", "additivity", "even function", "odd function"] }
+relacionados: [integral-definida, simetria-de-una-funcion]
+errores:
+  - es: "Separar un producto: $\\int fg$ no es $\\int f \\cdot \\int g$."
+    en: "Splitting a product: $\\int fg$ is not $\\int f \\cdot \\int g$."

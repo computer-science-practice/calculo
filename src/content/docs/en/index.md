@@ -47,7 +47,7 @@ Each topic builds on the previous ones, so it is best to follow the order.
 
 10. [Antiderivatives](temario/tema-10/) · [summary](resumen/tema-10/) · [exercises](ejercicios/tema-10/) · [exam](ejercicios/tema-10/examen/)
 11. [Antiderivatives of rational functions](temario/tema-11/) · [summary](resumen/tema-11/) · [exercises](ejercicios/tema-11/) · [exam](ejercicios/tema-11/examen/)
-12. The Riemann integral and the fundamental theorem of calculus
+12. [The Riemann integral and the fundamental theorem of calculus](temario/tema-12/) · [summary](resumen/tema-12/) · [exercises](ejercicios/tema-12/) · [exam](ejercicios/tema-12/examen/)
 13. Areas, volumes and numerical integration
 14. Improper integrals
 

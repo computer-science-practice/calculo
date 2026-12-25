@@ -1,0 +1,159 @@
+---
+title: 'Tema 12. La integral de Riemann y el teorema fundamental del cálculo'
+description: 'La integral como límite de sumas de áreas, sus propiedades, el valor medio, la función integral, el teorema fundamental del cálculo y la regla de Barrow.'
+sidebar:
+  label: '12. La integral de Riemann y el teorema fundamental del cálculo'
+  order: 12
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Grafica from '@computer-science-practice/toolkit/components/Grafica.astro';
+
+Hasta ahora, integrar era deshacer la derivada. Este tema define la integral de otra forma, como un área, y demuestra algo sorprendente: las dos cosas son la misma. Gracias a eso, un área con el borde curvo se
+calcula restando dos números.
+
+## Sumar rectángulos
+
+<Explica concepto="sumas-de-riemann">
+
+Para medir el área entre la gráfica de $f$ y el eje X en $[a, b]$ se parte el intervalo en trozos y en cada uno se pone un rectángulo. Con $n$ trozos iguales, cada base mide $\Delta x = \dfrac{b - a}{n}$ y los puntos
+son $x_i = a + i\,\Delta x$. La **suma de Riemann** es
+
+$$
+S_n = \sum_{i=1}^{n} f(c_i)\,\Delta x,
+$$
+
+con $c_i$ un punto cualquiera del trozo número $i$: el extremo izquierdo, el derecho, el punto medio…
+
+<Grafica
+	descripcion="La parábola y = x² entre 0 y 2 con cuatro rectángulos que toman la altura en el extremo derecho de cada trozo: sobresalen por encima de la curva."
+	x={[-0.5, 2.5]} y={[-0.5, 4.5]}
+	curvas={[{ f: 'x^2', etiqueta: '$y = x^2$' }]}
+	sumas={[{ f: 'x^2', desde: 0, hasta: 2, n: 4, punto: 'derecha' }]}
+/>
+
+**Ejemplo.** Con $f(x) = x^2$ en $[0, 2]$ y $n = 4$, $\Delta x = 0{,}5$. Con los extremos derechos,
+
+$$
+S_4 = 0{,}5\,(0{,}5^2 + 1^2 + 1{,}5^2 + 2^2) = 0{,}5 \cdot 7{,}5 = 3{,}75,
+$$
+
+y con los izquierdos, $0{,}5\,(0 + 0{,}25 + 1 + 2{,}25) = 1{,}75$. Como $f$ es creciente, el área está entre los dos valores.
+
+**Suma inferior y superior.** Si en cada trozo se toma el valor más pequeño de $f$ sale la suma inferior y si se toma el más grande, la superior. En una función creciente, son las de los extremos izquierdos y derechos.
+
+</Explica>
+
+## La integral definida
+
+<Explica concepto="integral-definida">
+
+Si al hacer los trozos cada vez más pequeños las sumas de Riemann se acercan a un mismo número, sin que importe qué puntos $c_i$ se elijan, $f$ es **integrable** en $[a, b]$ y ese número es su **integral definida**:
+
+$$
+\int_a^b f(x)\,dx = \lim_{n \to \infty} \sum_{i=1}^{n} f(c_i)\,\Delta x.
+$$
+
+**¿Qué funciones son integrables?** Todas las continuas en $[a, b]$ y también las acotadas con un número finito de discontinuidades. La función que vale $1$ en los racionales y $0$ en los irracionales no lo es: según los puntos que se elijan, las sumas dan $1$ o $0$.
+
+**Áreas con signo.** Donde $f$ es negativa, los rectángulos cuentan en negativo. La integral es el área que queda por encima del eje menos la que queda por debajo. Por eso $\displaystyle\int_0^{2\pi} \operatorname{sen} x\,dx = 0$.
+
+**Con la definición.** Para $\displaystyle\int_0^1 x^2 dx$, con los extremos derechos,
+
+$$
+S_n = \sum_{i=1}^{n} \left(\frac{i}{n}\right)^2 \frac{1}{n} = \frac{1}{n^3} \cdot \frac{n(n + 1)(2n + 1)}{6} \to \frac{2}{6} = \frac{1}{3}.
+$$
+
+</Explica>
+
+<Explica concepto="propiedades-de-la-integral">
+
+Con $f$ y $g$ integrables:
+
+- **Sumas y números**: $\displaystyle\int_a^b (kf + mg) = k\int_a^b f + m\int_a^b g$.
+- **Partir el intervalo**: $\displaystyle\int_a^b f = \int_a^c f + \int_c^b f$. Sirve para las funciones a trozos.
+- **Dar la vuelta**: $\displaystyle\int_b^a f = -\int_a^b f$, y $\displaystyle\int_a^a f = 0$.
+- **Orden**: si $f \leq g$ en $[a, b]$, $\displaystyle\int_a^b f \leq \int_a^b g$. En particular, si $m \leq f \leq M$, $\ m(b - a) \leq \displaystyle\int_a^b f \leq M(b - a)$.
+- **Simetría**: en $[-a, a]$, si $f$ es impar la integral es $0$ y si es par, $2\displaystyle\int_0^a f$.
+
+No hay ninguna propiedad para el producto: $\displaystyle\int_a^b fg$ **no** es el producto de las integrales.
+
+</Explica>
+
+<Explica concepto="valor-medio-de-una-funcion">
+
+El **valor medio** de $f$ en $[a, b]$ es la altura del rectángulo que tiene la misma base y la misma área:
+
+$$
+\bar{f} = \frac{1}{b - a}\int_a^b f(x)\,dx.
+$$
+
+**Teorema del valor medio integral.** Si $f$ es continua en $[a, b]$, hay un $c$ en el intervalo con $f(c) = \bar{f}$. La razón: $\bar{f}$ está entre el mínimo y el máximo de $f$ (propiedad del orden), y una función continua toma todos los valores
+intermedios (tema 5).
+
+**Ejemplo.** El valor medio de $x^2$ en $[0, 3]$ es $\dfrac{1}{3} \cdot 9 = 3$, y se alcanza en $c = \sqrt{3}$.
+
+</Explica>
+
+## El teorema fundamental del cálculo
+
+<Explica concepto="teorema-fundamental-del-calculo">
+
+Con $f$ integrable en $[a, b]$ se define la **función integral**, que mide el área acumulada desde $a$ hasta $x$:
+
+$$
+F(x) = \int_a^x f(t)\,dt.
+$$
+
+**Teorema.** Si $f$ es continua, $F$ es derivable y $F'(x) = f(x)$.
+
+**De dónde sale.**
+
+1. $F(x + h) - F(x) = \displaystyle\int_x^{x+h} f(t)\,dt$: es el trozo nuevo.
+2. Por el valor medio integral, ese trozo es $f(c)\,h$, con $c$ entre $x$ y $x + h$.
+3. Al dividir por $h$ queda $f(c)$. Cuando $h \to 0$, $c \to x$ y, como $f$ es continua, $f(c) \to f(x)$.
+
+En consecuencia, **toda función continua tiene una primitiva**, aunque no se pueda escribir con las funciones de siempre: $\displaystyle\int_0^x e^{-t^2}dt$ es una primitiva de $e^{-x^2}$.
+
+**Con otros límites** se usa la regla de la cadena:
+
+$$
+\left(\int_{u(x)}^{v(x)} f(t)\,dt\right)' = f(v(x))\,v'(x) - f(u(x))\,u'(x).
+$$
+
+**Ejemplo.** La derivada de $\displaystyle\int_0^{x^2} \cos(t^2)\,dt$ es $\cos(x^4) \cdot 2x$.
+
+Con esto se pueden estudiar funciones definidas por una integral (dónde crecen, sus extremos, su convexidad) y hacer límites con L'Hôpital sin calcular ninguna integral.
+
+</Explica>
+
+<Explica concepto="regla-de-barrow">
+
+Si $f$ es continua en $[a, b]$ y $G$ es **cualquier** primitiva suya,
+
+$$
+\int_a^b f(x)\,dx = \Big[G(x)\Big]_a^b = G(b) - G(a).
+$$
+
+**De dónde sale.** La función integral $F$ y $G$ tienen la misma derivada, así que $F = G + C$. Como $F(a) = 0$, $C = -G(a)$, y entonces $F(b) = G(b) - G(a)$. Da igual qué primitiva se use: la constante se va al restar.
+
+**Ejemplo.** $\displaystyle\int_0^1 x^2 dx = \left[\frac{x^3}{3}\right]_0^1 = \frac{1}{3}$, lo mismo que con el límite de sumas.
+
+**Por partes:** $\displaystyle\int_a^b u\,dv = \Big[uv\Big]_a^b - \int_a^b v\,du$.
+
+**Con cambio de variable** se cambian también los límites, y ya no hay que deshacer el cambio. En $\displaystyle\int_0^2 x e^{x^2}dx$, con $t = x^2$ los límites pasan a ser $0$ y $4$:
+
+$$
+\int_0^4 \frac{e^t}{2}\,dt = \frac{e^4 - 1}{2}.
+$$
+
+**Cuidado:** $f$ tiene que ser continua en todo $[a, b]$. $\displaystyle\int_{-1}^1 \frac{dx}{x^2}$ no es $\left[-\dfrac{1}{x}\right]_{-1}^1 = -2$: la función es positiva y no está acotada cerca de $0$ (tema 14).
+
+</Explica>
+
+## Practica
+
+- Calcula las sumas inferior y superior de $f(x) = \dfrac{1}{x}$ en $[1, 3]$ con $4$ trozos y compara con $\ln 3$.
+- Calcula $\displaystyle\int_{-1}^3 |x - 1|\,dx$ partiendo el intervalo.
+- Halla los extremos relativos de $F(x) = \displaystyle\int_0^x (t^2 - 4)e^{t}dt$ sin calcular la integral.
+- Calcula $\displaystyle\lim_{x \to 0} \frac{1}{x^3}\int_0^x \operatorname{sen}(t^2)\,dt$.

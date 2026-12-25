@@ -1,0 +1,14 @@
+nombre: { es: "Teorema fundamental del cálculo", en: "Fundamental theorem of calculus" }
+tipo: teorema
+definicion:
+  es: "Si una función es continua, la función que mide el área acumulada desde un punto fijo es derivable y su derivada es la función de partida."
+  en: "If a function is continuous, the function measuring the area accumulated from a fixed point is differentiable, and its derivative is the original function."
+formula: "$\\left(\\displaystyle\\int_a^x f(t)\\,dt\\right)' = f(x)$"
+ejemplo:
+  es: "La derivada de $\\displaystyle\\int_0^{x^2} \\cos(t^2)\\,dt$ es $2x\\cos(x^4)$."
+  en: "The derivative of $\\displaystyle\\int_0^{x^2} \\cos(t^2)\\,dt$ is $2x\\cos(x^4)$."
+alias: { es: ["función integral", "TFC"], en: ["integral function", "FTC"] }
+relacionados: [integral-definida, regla-de-barrow, regla-de-la-cadena, primitiva]
+errores:
+  - es: "Olvidar la derivada del límite cuando arriba hay una función de $x$."
+    en: "Forgetting the derivative of the limit when there is a function of $x$ at the top."

@@ -1,0 +1,14 @@
+nombre: { es: "Valor medio de una función", en: "Mean value of a function" }
+tipo: definicion
+definicion:
+  es: "La altura del rectángulo que tiene la misma base y la misma área que la función en el intervalo. Si la función es continua, ese valor se alcanza en algún punto."
+  en: "The height of the rectangle with the same base and the same area as the function on the interval. If the function is continuous, that value is attained at some point."
+formula: "$\\bar{f} = \\dfrac{1}{b - a}\\displaystyle\\int_a^b f(x)\\,dx$"
+ejemplo:
+  es: "El de $x^2$ en $[0, 3]$ es $3$, y se alcanza en $\\sqrt{3}$."
+  en: "That of $x^2$ on $[0, 3]$ is $3$, and it is attained at $\\sqrt{3}$."
+alias: { es: ["teorema del valor medio integral", "media de una función"], en: ["mean value theorem for integrals", "average value"] }
+relacionados: [integral-definida, teorema-de-los-valores-intermedios]
+errores:
+  - es: "Hacer la media de los valores en los extremos, $\\dfrac{f(a) + f(b)}{2}$."
+    en: "Averaging the values at the ends, $\\dfrac{f(a) + f(b)}{2}$."

@@ -1,0 +1,159 @@
+---
+title: 'Topic 12. The Riemann integral and the fundamental theorem of calculus'
+description: 'The integral as a limit of sums of areas, its properties, the mean value, the integral function, the fundamental theorem of calculus and Barrow''s rule.'
+sidebar:
+  label: '12. The Riemann integral and the fundamental theorem of calculus'
+  order: 12
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Grafica from '@computer-science-practice/toolkit/components/Grafica.astro';
+
+So far, integrating meant undoing the derivative. This topic defines the integral in another way, as an area, and proves something surprising: both are the same thing. Thanks to that, an area with a curved edge is
+calculated by subtracting two numbers.
+
+## Adding rectangles
+
+<Explica concepto="sumas-de-riemann">
+
+To measure the area between the graph of $f$ and the X axis on $[a, b]$, split the interval into pieces and put a rectangle on each one. With $n$ equal pieces, each base measures $\Delta x = \dfrac{b - a}{n}$ and the points
+are $x_i = a + i\,\Delta x$. The **Riemann sum** is
+
+$$
+S_n = \sum_{i=1}^{n} f(c_i)\,\Delta x,
+$$
+
+with $c_i$ any point of piece number $i$: the left end, the right end, the midpoint…
+
+<Grafica
+	descripcion="The parabola y = x² between 0 and 2 with four rectangles taking their height at the right end of each piece: they stick out above the curve."
+	x={[-0.5, 2.5]} y={[-0.5, 4.5]}
+	curvas={[{ f: 'x^2', etiqueta: '$y = x^2$' }]}
+	sumas={[{ f: 'x^2', desde: 0, hasta: 2, n: 4, punto: 'derecha' }]}
+/>
+
+**Example.** With $f(x) = x^2$ on $[0, 2]$ and $n = 4$, $\Delta x = 0{,}5$. With the right ends,
+
+$$
+S_4 = 0{,}5\,(0{,}5^2 + 1^2 + 1{,}5^2 + 2^2) = 0{,}5 \cdot 7{,}5 = 3{,}75,
+$$
+
+and with the left ones, $0{,}5\,(0 + 0{,}25 + 1 + 2{,}25) = 1{,}75$. As $f$ is increasing, the area lies between the two values.
+
+**Lower and upper sum.** Taking the smallest value of $f$ on each piece gives the lower sum, and taking the largest one, the upper sum. For an increasing function, they are those of the left and right ends.
+
+</Explica>
+
+## The definite integral
+
+<Explica concepto="integral-definida">
+
+If, as the pieces get smaller and smaller, the Riemann sums approach the same number, no matter which points $c_i$ are chosen, $f$ is **integrable** on $[a, b]$ and that number is its **definite integral**:
+
+$$
+\int_a^b f(x)\,dx = \lim_{n \to \infty} \sum_{i=1}^{n} f(c_i)\,\Delta x.
+$$
+
+**Which functions are integrable?** All those continuous on $[a, b]$, and also bounded ones with a finite number of discontinuities. The function that equals $1$ on the rationals and $0$ on the irrationals is not: depending on the points chosen, the sums give $1$ or $0$.
+
+**Signed areas.** Where $f$ is negative, rectangles count as negative. The integral is the area above the axis minus the area below it. That is why $\displaystyle\int_0^{2\pi} \operatorname{sen} x\,dx = 0$.
+
+**From the definition.** For $\displaystyle\int_0^1 x^2 dx$, with the right ends,
+
+$$
+S_n = \sum_{i=1}^{n} \left(\frac{i}{n}\right)^2 \frac{1}{n} = \frac{1}{n^3} \cdot \frac{n(n + 1)(2n + 1)}{6} \to \frac{2}{6} = \frac{1}{3}.
+$$
+
+</Explica>
+
+<Explica concepto="propiedades-de-la-integral">
+
+With $f$ and $g$ integrable:
+
+- **Sums and numbers**: $\displaystyle\int_a^b (kf + mg) = k\int_a^b f + m\int_a^b g$.
+- **Splitting the interval**: $\displaystyle\int_a^b f = \int_a^c f + \int_c^b f$. It is useful for piecewise functions.
+- **Reversing**: $\displaystyle\int_b^a f = -\int_a^b f$, and $\displaystyle\int_a^a f = 0$.
+- **Order**: if $f \leq g$ on $[a, b]$, $\displaystyle\int_a^b f \leq \int_a^b g$. In particular, if $m \leq f \leq M$, $\ m(b - a) \leq \displaystyle\int_a^b f \leq M(b - a)$.
+- **Symmetry**: on $[-a, a]$, if $f$ is odd the integral is $0$ and if it is even, $2\displaystyle\int_0^a f$.
+
+There is no property for the product: $\displaystyle\int_a^b fg$ is **not** the product of the integrals.
+
+</Explica>
+
+<Explica concepto="valor-medio-de-una-funcion">
+
+The **mean value** of $f$ on $[a, b]$ is the height of the rectangle with the same base and the same area:
+
+$$
+\bar{f} = \frac{1}{b - a}\int_a^b f(x)\,dx.
+$$
+
+**Mean value theorem for integrals.** If $f$ is continuous on $[a, b]$, there is a $c$ in the interval with $f(c) = \bar{f}$. The reason: $\bar{f}$ lies between the minimum and the maximum of $f$ (order property), and a continuous function takes every
+intermediate value (topic 5).
+
+**Example.** The mean value of $x^2$ on $[0, 3]$ is $\dfrac{1}{3} \cdot 9 = 3$, and it is attained at $c = \sqrt{3}$.
+
+</Explica>
+
+## The fundamental theorem of calculus
+
+<Explica concepto="teorema-fundamental-del-calculo">
+
+With $f$ integrable on $[a, b]$ we define the **integral function**, which measures the area accumulated from $a$ to $x$:
+
+$$
+F(x) = \int_a^x f(t)\,dt.
+$$
+
+**Theorem.** If $f$ is continuous, $F$ is differentiable and $F'(x) = f(x)$.
+
+**Where it comes from.**
+
+1. $F(x + h) - F(x) = \displaystyle\int_x^{x+h} f(t)\,dt$: it is the new piece.
+2. By the mean value theorem for integrals, that piece is $f(c)\,h$, with $c$ between $x$ and $x + h$.
+3. Dividing by $h$ leaves $f(c)$. When $h \to 0$, $c \to x$ and, as $f$ is continuous, $f(c) \to f(x)$.
+
+As a consequence, **every continuous function has an antiderivative**, even if it cannot be written with the usual functions: $\displaystyle\int_0^x e^{-t^2}dt$ is an antiderivative of $e^{-x^2}$.
+
+**With other limits** we use the chain rule:
+
+$$
+\left(\int_{u(x)}^{v(x)} f(t)\,dt\right)' = f(v(x))\,v'(x) - f(u(x))\,u'(x).
+$$
+
+**Example.** The derivative of $\displaystyle\int_0^{x^2} \cos(t^2)\,dt$ is $\cos(x^4) \cdot 2x$.
+
+With this we can study functions defined by an integral (where they increase, their extrema, their convexity) and find limits with L'Hôpital without calculating any integral.
+
+</Explica>
+
+<Explica concepto="regla-de-barrow">
+
+If $f$ is continuous on $[a, b]$ and $G$ is **any** antiderivative of it,
+
+$$
+\int_a^b f(x)\,dx = \Big[G(x)\Big]_a^b = G(b) - G(a).
+$$
+
+**Where it comes from.** The integral function $F$ and $G$ have the same derivative, so $F = G + C$. As $F(a) = 0$, $C = -G(a)$, and then $F(b) = G(b) - G(a)$. It does not matter which antiderivative we use: the constant cancels when subtracting.
+
+**Example.** $\displaystyle\int_0^1 x^2 dx = \left[\frac{x^3}{3}\right]_0^1 = \frac{1}{3}$, the same as with the limit of sums.
+
+**By parts:** $\displaystyle\int_a^b u\,dv = \Big[uv\Big]_a^b - \int_a^b v\,du$.
+
+**With a substitution** the limits change too, and there is no need to undo it. In $\displaystyle\int_0^2 x e^{x^2}dx$, with $t = x^2$ the limits become $0$ and $4$:
+
+$$
+\int_0^4 \frac{e^t}{2}\,dt = \frac{e^4 - 1}{2}.
+$$
+
+**Careful:** $f$ must be continuous on the whole of $[a, b]$. $\displaystyle\int_{-1}^1 \frac{dx}{x^2}$ is not $\left[-\dfrac{1}{x}\right]_{-1}^1 = -2$: the function is positive and is not bounded near $0$ (topic 14).
+
+</Explica>
+
+## Practice
+
+- Find the lower and upper sums of $f(x) = \dfrac{1}{x}$ on $[1, 3]$ with $4$ pieces and compare them with $\ln 3$.
+- Find $\displaystyle\int_{-1}^3 |x - 1|\,dx$ by splitting the interval.
+- Find the relative extrema of $F(x) = \displaystyle\int_0^x (t^2 - 4)e^{t}dt$ without calculating the integral.
+- Find $\displaystyle\lim_{x \to 0} \frac{1}{x^3}\int_0^x \operatorname{sen}(t^2)\,dt$.

@@ -1,0 +1,14 @@
+nombre: { es: "Regla de Barrow", en: "Barrow's rule" }
+tipo: teorema
+definicion:
+  es: "La integral de una función continua en un intervalo es la diferencia de los valores de cualquier primitiva en los extremos."
+  en: "The integral of a continuous function on an interval is the difference between the values of any antiderivative at the ends."
+formula: "$\\displaystyle\\int_a^b f(x)\\,dx = G(b) - G(a)$, con $G' = f$ || $\\displaystyle\\int_a^b f(x)\\,dx = G(b) - G(a)$, with $G' = f$"
+ejemplo:
+  es: "$\\displaystyle\\int_0^1 x^2 dx = \\frac{1}{3}$"
+  en: "$\\displaystyle\\int_0^1 x^2 dx = \\frac{1}{3}$"
+alias: { es: ["segundo teorema fundamental", "Barrow", "Newton-Leibniz"], en: ["second fundamental theorem", "Newton-Leibniz formula"] }
+relacionados: [teorema-fundamental-del-calculo, primitiva, cambio-de-variable]
+errores:
+  - es: "Usarla con una función que no es continua en todo el intervalo, como $\\dfrac{1}{x^2}$ en $[-1, 1]$."
+    en: "Using it with a function that is not continuous on the whole interval, such as $\\dfrac{1}{x^2}$ on $[-1, 1]$."

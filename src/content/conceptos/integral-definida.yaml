@@ -1,0 +1,14 @@
+nombre: { es: "Integral definida", en: "Definite integral" }
+tipo: definicion
+definicion:
+  es: "El número al que se acercan las sumas de Riemann cuando los trozos se hacen cada vez más pequeños. Es el área por encima del eje menos el área por debajo."
+  en: "The number the Riemann sums approach as the pieces get smaller and smaller. It is the area above the axis minus the area below it."
+formula: "$\\displaystyle\\int_a^b f(x)\\,dx = \\lim_{n \\to \\infty} \\sum_{i=1}^{n} f(c_i)\\,\\Delta x$"
+ejemplo:
+  es: "$\\displaystyle\\int_0^{2\\pi} \\operatorname{sen} x\\,dx = 0$"
+  en: "$\\displaystyle\\int_0^{2\\pi} \\operatorname{sen} x\\,dx = 0$"
+alias: { es: ["integral de Riemann", "función integrable", "área con signo"], en: ["Riemann integral", "integrable function", "signed area"] }
+relacionados: [sumas-de-riemann, propiedades-de-la-integral, regla-de-barrow]
+errores:
+  - es: "Tomarla siempre como un área: si la función es negativa, la integral también."
+    en: "Always taking it as an area: if the function is negative, so is the integral."
