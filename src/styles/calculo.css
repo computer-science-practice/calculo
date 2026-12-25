@@ -1,0 +1,14 @@
+/* Estilos propios de Cálculo. */
+
+/* Paleta: el cobre de su logo (tono 25). Más claro en modo oscuro y más oscuro en modo claro, para que el texto de acento tenga contraste. Los grises son los de Starlight. */
+:root {
+	--sl-color-accent-low: hsl(24, 45%, 14%);
+	--sl-color-accent: hsl(25, 62%, 60%);
+	--sl-color-accent-high: hsl(27, 75%, 82%);
+}
+
+:root[data-theme='light'] {
+	--sl-color-accent-low: hsl(27, 65%, 92%);
+	--sl-color-accent: hsl(23, 62%, 34%);
+	--sl-color-accent-high: hsl(22, 60%, 21%);
+}
