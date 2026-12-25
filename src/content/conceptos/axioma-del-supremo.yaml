@@ -1,0 +1,10 @@
+nombre: { es: "Axioma del supremo", en: "Supremum axiom" }
+tipo: ley
+definicion:
+  es: "Todo conjunto de números reales no vacío y acotado superiormente tiene supremo. Es lo que dice que en la recta no hay huecos."
+  en: "Every non-empty set of real numbers that is bounded above has a supremum. It is what says that the line has no gaps."
+ejemplo:
+  es: "Los racionales positivos con $x^2 < 2$ no tienen supremo racional: sería $\\sqrt{2}$."
+  en: "The positive rationals with $x^2 < 2$ have no rational supremum: it would be $\\sqrt{2}$."
+alias: { es: ["completitud"], en: ["completeness", "least upper bound property"] }
+relacionados: [supremo-e-infimo, numero-real]

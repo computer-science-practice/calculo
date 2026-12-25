@@ -1,0 +1,13 @@
+nombre: { es: "Intervalo", en: "Interval" }
+tipo: definicion
+definicion:
+  es: "Trozo de la recta sin huecos, de un extremo a otro o hasta el infinito. El paréntesis deja fuera el extremo; el corchete lo incluye."
+  en: "A piece of the line with no gaps, from one endpoint to another or up to infinity. A round bracket leaves the endpoint out; a square bracket includes it."
+ejemplo:
+  es: "$[2, 5)$ son los números con $2 \\leq x < 5$."
+  en: "$[2, 5)$ are the numbers with $2 \\leq x < 5$."
+alias: { es: ["intervalo abierto", "intervalo cerrado", "semirrecta"], en: ["open interval", "closed interval", "half-line"] }
+relacionados: [entorno, numero-real, conjunto-acotado]
+errores:
+  - es: "Poner un corchete en el infinito: siempre lleva paréntesis."
+    en: "Putting a square bracket at infinity: it always takes a round one."

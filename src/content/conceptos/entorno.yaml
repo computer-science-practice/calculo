@@ -1,0 +1,11 @@
+nombre: { es: "Entorno", en: "Neighbourhood" }
+tipo: definicion
+definicion:
+  es: "Intervalo abierto con un punto en el centro: los números que están a menos de una distancia $r$ de él. Sin el centro, es un entorno reducido."
+  en: "An open interval with a point at its centre: the numbers less than a distance $r$ away from it. Without the centre, it is a punctured neighbourhood."
+formula: "$(a - r,\\ a + r)$"
+ejemplo:
+  es: "$(3, 10)$ es el entorno de centro $6{,}5$ y radio $3{,}5$."
+  en: "$(3, 10)$ is the neighbourhood with centre $6{,}5$ and radius $3{,}5$."
+alias: { es: ["entorno reducido", "radio"], en: ["punctured neighbourhood", "radius"] }
+relacionados: [intervalo, valor-absoluto, inecuaciones-con-valor-absoluto]

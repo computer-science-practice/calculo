@@ -1,0 +1,247 @@
+---
+title: 'Topic 1. The real numbers'
+description: 'Rationals and irrationals, order and inequalities, intervals and neighbourhoods, absolute value, triangle inequality, bounds, supremum and infimum.'
+sidebar:
+  label: '1. The real numbers'
+  order: 1
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+Calculus studies what happens when some quantities get close to others: a speed at an instant, an area with a curved edge, a sum
+that never ends. To talk about "getting close" we need numbers with no gaps between them and a way of measuring distances. Those are the
+real numbers and the absolute value, and the subject starts with them.
+
+Operations with fractions, powers and roots are taken for granted. If you need to review them, they are in
+[Mathematics for Engineering](https://computer-science-practice.github.io/matematicas/en/temario/tema-1/).
+
+## Rational and irrational numbers
+
+<Explica concepto="numero-real">
+
+A **rational** number is one that can be written as a fraction of integers, $\dfrac{p}{q}$ with $q \neq 0$. Its decimal expansion either
+ends ($\frac{3}{4} = 0{,}75$) or repeats ($\frac{1}{3} = 0{,}333\ldots$).
+
+An **irrational** number is one that cannot be written that way: its decimals neither end nor repeat. $\sqrt{2}$, $\pi$ and $e$ are irrational.
+
+The **real** numbers, $\mathbb{R}$, are the rationals and the irrationals together. Each point on a line corresponds to a real number
+and each real number to a point: that is why we speak of the **real line**. The sets of numbers sit one inside another:
+
+$$
+\mathbb{N} \subset \mathbb{Z} \subset \mathbb{Q} \subset \mathbb{R}
+$$
+
+naturals, integers, rationals and reals. Between two different real numbers there is always a rational and also an irrational, however
+close together they are.
+
+</Explica>
+
+### Why the square root of 2 is not a fraction
+
+It is proved **by contradiction**: we assume the opposite and reach something impossible.
+
+1. Suppose that $\sqrt{2} = \dfrac{p}{q}$, with the fraction already simplified.
+2. Squaring, $p^2 = 2q^2$, so $p^2$ is even. Then $p$ is even too, because the square of an odd number is odd.
+3. Write $p = 2m$. This gives $4m^2 = 2q^2$, that is, $q^2 = 2m^2$: now $q$ is even as well.
+4. If both are even, the fraction could be simplified, and we had said it could not. It is a contradiction: $\sqrt{2}$ is not rational.
+
+## Order and inequalities
+
+<Explica concepto="propiedades-de-las-desigualdades">
+
+Given two real numbers $a$ and $b$, exactly one of these three things holds: $a < b$, $a = b$ or $a > b$. When working with an
+inequality:
+
+- **Adding or subtracting** the same number on both sides does not change it: if $a < b$, then $a + c < b + c$.
+- **Multiplying or dividing** by a **positive** number does not either: if $a < b$ and $c > 0$, then $ac < bc$.
+- Multiplying or dividing by a **negative** number reverses it: if $a < b$ and $c < 0$, then $ac > bc$.
+- If $a$ and $b$ are **positive** and $a < b$, then $a^2 < b^2$, $\sqrt{a} < \sqrt{b}$ and $\dfrac{1}{a} > \dfrac{1}{b}$.
+
+The last one does not hold for numbers of any sign: $-3 < 2$, but $(-3)^2 > 2^2$.
+
+</Explica>
+
+<Explica concepto="estudio-del-signo">
+
+An inequality such as $x^2 - x - 6 > 0$ or $\dfrac{x - 1}{x + 2} \leq 0$ is solved with a **sign chart**:
+
+1. Move everything to one side, to compare with zero, and factorise.
+2. Find the points where each factor vanishes. In a quotient, those of the denominator are never part of the solution.
+3. Those points split the line into pieces. On each one the sign does not change: testing one number is enough.
+4. Keep the pieces that satisfy the inequality and check whether the endpoints are included.
+
+**Example.** $x^2 - x - 6 = (x - 3)(x + 2)$ vanishes at $-2$ and at $3$.
+
+| | $x < -2$ | $-2 < x < 3$ | $x > 3$ |
+|---|---|---|---|
+| $x + 2$ | $-$ | $+$ | $+$ |
+| $x - 3$ | $-$ | $-$ | $+$ |
+| $(x - 3)(x + 2)$ | $+$ | $-$ | $+$ |
+
+It is positive when $x < -2$ or $x > 3$.
+
+Do not multiply both sides by a denominator containing $x$: it may be negative, and then the inequality would be reversed.
+
+</Explica>
+
+## Intervals and neighbourhoods
+
+<Explica concepto="intervalo">
+
+An **interval** is a piece of the line with no gaps. A round bracket leaves the endpoint out and a square bracket includes it:
+
+| Interval | Numbers it contains | Name |
+|---|---|---|
+| $(a, b)$ | $a < x < b$ | open |
+| $[a, b]$ | $a \leq x \leq b$ | closed |
+| $[a, b)$ | $a \leq x < b$ | half-open |
+| $(a, +\infty)$ | $x > a$ | half-line |
+| $(-\infty, b]$ | $x \leq b$ | half-line |
+
+Infinity is not a number, so it always takes a round bracket. To join separate pieces we use the **union**, $\cup$, and to keep what they
+have in common, the **intersection**, $\cap$:
+
+$$
+[-1, 4) \cap (2, 7] = (2, 4), \qquad [-1, 4) \cup (2, 7] = [-1, 7].
+$$
+
+The solution of the inequality above is $(-\infty, -2) \cup (3, +\infty)$.
+
+</Explica>
+
+<Explica concepto="entorno">
+
+The **neighbourhood** with centre $a$ and radius $r > 0$ is the open interval of the numbers that are less than $r$ away from $a$:
+
+$$
+(a - r,\ a + r).
+$$
+
+If the centre is removed, it is a **punctured neighbourhood**. When we say that something happens "near $a$", we mean that it happens in some
+neighbourhood of $a$, perhaps a very small one.
+
+Any bounded open interval is a neighbourhood: its centre is the midpoint and its radius is half its length. The
+interval $(3, 10)$ has centre $\frac{3 + 10}{2} = 6{,}5$ and radius $\frac{10 - 3}{2} = 3{,}5$.
+
+</Explica>
+
+## Absolute value
+
+<Explica concepto="valor-absoluto">
+
+The **absolute value** of a number is its distance from zero:
+
+$$
+|x| = \begin{cases} x & \text{if } x \geq 0 \\ -x & \text{if } x < 0 \end{cases}
+$$
+
+So $|5| = 5$ and $|-5| = 5$. In general, $|a - b|$ is the **distance** between $a$ and $b$: from $-2$ to $5$ there are $|-2 - 5| = 7$ units.
+
+It behaves well with products and quotients:
+
+$$
+|a \cdot b| = |a| \cdot |b|, \qquad \left|\frac{a}{b}\right| = \frac{|a|}{|b|}, \qquad \sqrt{a^2} = |a|.
+$$
+
+The last one is often forgotten: $\sqrt{(-3)^2} = 3$, not $-3$.
+
+To write an expression **without bars**, look at when the inside is negative. For example, $|x - 2|$ is $x - 2$ if
+$x \geq 2$ and $2 - x$ if $x < 2$.
+
+</Explica>
+
+<Explica concepto="desigualdad-triangular">
+
+With sums, on the other hand, there is only an inequality, the **triangle inequality**:
+
+$$
+|a + b| \leq |a| + |b|.
+$$
+
+They are equal when $a$ and $b$ have the same sign (or one of them is zero). If their signs differ they partly cancel, and the sum ends up closer
+to zero: $|5 + (-3)| = 2$, but $|5| + |-3| = 8$.
+
+**Why it holds.** Every number lies between minus its absolute value and its absolute value: $-|a| \leq a \leq |a|$ and $-|b| \leq b \leq |b|$.
+Adding both,
+
+$$
+-(|a| + |b|) \leq a + b \leq |a| + |b|,
+$$
+
+that is, $a + b$ is at a distance from zero of at most $|a| + |b|$.
+
+It is used to bound errors: if one measurement is off by at most $0{,}1$ and another by at most $0{,}2$, their sum is off by at most $0{,}3$.
+
+</Explica>
+
+<Explica concepto="inecuaciones-con-valor-absoluto">
+
+For $r > 0$, thinking in terms of distances gives the solution directly:
+
+$$
+|x - a| < r \iff a - r < x < a + r
+$$
+
+$$
+|x - a| > r \iff x < a - r \ \text{ or } \ x > a + r
+$$
+
+The first means being **inside** the neighbourhood with centre $a$ and radius $r$; the second, being **outside** it and not on the edge. With $\leq$ and $\geq$ the
+endpoints are included as well.
+
+**Example.** $|2x - 3| \leq 5$ means $-5 \leq 2x - 3 \leq 5$. Add $3$ and divide by $2$: $-1 \leq x \leq 4$, the interval $[-1, 4]$.
+
+**Example.** $|x + 1| > 4$ splits into two: $x + 1 < -4$ or $x + 1 > 4$. The solution is $(-\infty, -5) \cup (3, +\infty)$.
+
+An equation such as $|2x - 3| = 5$ also splits into two: $2x - 3 = 5$ or $2x - 3 = -5$, with solutions $4$ and $-1$.
+
+</Explica>
+
+## Bounds, supremum and infimum
+
+<Explica concepto="conjunto-acotado">
+
+A number $M$ is an **upper bound** of a set $A$ if no element of $A$ exceeds it: $x \leq M$ for every $x \in A$. A **lower
+bound** is a number $m$ with $m \leq x$ for every $x \in A$. A set is **bounded** if it has bounds of both kinds.
+
+If there is one upper bound, there are infinitely many: any larger number is one too. The upper bounds of $[0, 3)$ are $3$, $4$, $100$…
+
+The interval $(2, +\infty)$ is bounded below, but not above.
+
+</Explica>
+
+<Explica concepto="supremo-e-infimo">
+
+The **supremum** of a set is the **smallest** of its upper bounds, and the **infimum**, the **largest** of its lower bounds. If the supremum
+belongs to the set, it is its **maximum**; if the infimum belongs to the set, it is its **minimum**.
+
+| Set | Infimum | Minimum? | Supremum | Maximum? |
+|---|---|---|---|---|
+| $[0, 3)$ | $0$ | yes, $0$ | $3$ | no |
+| $(-1, 2]$ | $-1$ | no | $2$ | yes, $2$ |
+| $\left\lbrace 1, \frac{1}{2}, \frac{1}{3}, \ldots\right\rbrace $ | $0$ | no | $1$ | yes, $1$ |
+
+In $[0, 3)$ there is no number that is the largest: after $2{,}9$ comes $2{,}99$, and then $2{,}999$. That is why it has no maximum, although
+it does have a supremum.
+
+</Explica>
+
+<Explica concepto="axioma-del-supremo">
+
+**Every non-empty set of real numbers that is bounded above has a supremum**, and that supremum is a real number. This property
+(**completeness**) is what says that the line has no gaps.
+
+It fails for the rationals. The positive rationals with $x^2 < 2$ are bounded, for example by $1{,}5$, but the smallest of their bounds
+would be $\sqrt{2}$, which is not rational: that very point is missing from $\mathbb{Q}$.
+
+It is the property behind the important theorems of the coming topics, which guarantee that something **exists**: the point where a
+function vanishes, its maximum, or the limit of a sequence that increases without exceeding a bound.
+
+</Explica>
+
+## Practice
+
+- Solve $\dfrac{2x - 1}{x + 3} \geq 1$ by moving everything to one side. Why can you not simply multiply by $x + 3$?
+- Write as a condition with an absolute value that $x$ lies in the interval $(4, 10)$.
+- Find the supremum, infimum, maximum and minimum of the numbers of the form $\dfrac{n}{n + 1}$, with $n = 1, 2, 3, \ldots$
+- Adapt the proof for $\sqrt{2}$ to show that $\sqrt{3}$ is not rational either.

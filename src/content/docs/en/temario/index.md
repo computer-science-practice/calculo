@@ -1,0 +1,38 @@
+---
+title: Lessons
+description: Calculus lessons, topic by topic.
+sidebar:
+  order: 0
+tableOfContents: false
+---
+
+A full explanation of each topic in the subject.
+
+## Functions and limits
+
+1. [The real numbers](tema-1/)
+2. Functions
+3. The limit of a function
+4. Infinite limits, indeterminate forms and asymptotes
+5. Continuity
+
+## Derivatives
+
+6. The derivative
+7. Mean value theorem and L'Hôpital's rule
+8. Extrema, optimisation and curve sketching
+9. Taylor polynomials and Newton's method
+
+## Integrals
+
+10. Antiderivatives
+11. Antiderivatives of rational functions
+12. The Riemann integral and the fundamental theorem of calculus
+13. Areas, volumes and numerical integration
+14. Improper integrals
+
+## Sequences and series
+
+15. Sequences and their limits
+16. Progressions and linear recurrences
+17. Series

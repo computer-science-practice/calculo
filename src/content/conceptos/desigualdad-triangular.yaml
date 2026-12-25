@@ -1,0 +1,13 @@
+nombre: { es: "Desigualdad triangular", en: "Triangle inequality" }
+tipo: teorema
+definicion:
+  es: "El valor absoluto de una suma no pasa de la suma de los valores absolutos. Son iguales si los dos números tienen el mismo signo o alguno es cero."
+  en: "The absolute value of a sum is at most the sum of the absolute values. They are equal if both numbers have the same sign or one of them is zero."
+formula: "$|a + b| \\leq |a| + |b|$"
+ejemplo:
+  es: "$|5 + (-3)| = 2 \\leq 5 + 3$."
+  en: "$|5 + (-3)| = 2 \\leq 5 + 3$."
+relacionados: [valor-absoluto]
+errores:
+  - es: "Repartir el valor absoluto en una suma como si fuera un producto."
+    en: "Splitting the absolute value over a sum as if it were a product."

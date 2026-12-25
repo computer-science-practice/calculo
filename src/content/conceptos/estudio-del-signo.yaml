@@ -1,0 +1,15 @@
+nombre: { es: "Estudio del signo", en: "Sign chart" }
+tipo: metodo
+definicion:
+  es: "Forma de resolver una inecuación: todo a un lado, factorizar, partir la recta en los puntos donde se anula cada factor y mirar el signo en cada trozo."
+  en: "A way of solving an inequality: everything to one side, factorise, split the line at the points where each factor vanishes and look at the sign on each piece."
+ejemplo:
+  es: "$x^2 - x - 6 = (x - 3)(x + 2)$ es positivo en $(-\\infty, -2) \\cup (3, +\\infty)$."
+  en: "$x^2 - x - 6 = (x - 3)(x + 2)$ is positive on $(-\\infty, -2) \\cup (3, +\\infty)$."
+alias: { es: ["tabla de signos", "inecuación"], en: ["sign table", "solving inequalities"] }
+relacionados: [propiedades-de-las-desigualdades, intervalo, { id: matematicas/inecuacion, nombre: { es: "Inecuación", en: "Inequality" } }]
+errores:
+  - es: "Multiplicar por un denominador que puede ser negativo."
+    en: "Multiplying by a denominator that may be negative."
+  - es: "Incluir en la solución un punto que anula el denominador."
+    en: "Including in the solution a point where the denominator vanishes."

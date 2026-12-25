@@ -1,0 +1,10 @@
+nombre: { es: "Conjunto acotado", en: "Bounded set" }
+tipo: definicion
+definicion:
+  es: "El que tiene una cota superior (un número que ningún elemento pasa) y una cota inferior (un número por debajo del que no hay ninguno)."
+  en: "One that has an upper bound (a number that no element exceeds) and a lower bound (a number with no element below it)."
+ejemplo:
+  es: "$[0, 3)$ está acotado; $(2, +\\infty)$ solo lo está inferiormente."
+  en: "$[0, 3)$ is bounded; $(2, +\\infty)$ is only bounded below."
+alias: { es: ["cota", "cota superior", "cota inferior"], en: ["bound", "upper bound", "lower bound"] }
+relacionados: [supremo-e-infimo, intervalo]

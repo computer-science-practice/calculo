@@ -1,0 +1,14 @@
+nombre: { es: "Valor absoluto", en: "Absolute value" }
+tipo: definicion
+definicion:
+  es: "La distancia de un número al cero: el mismo número si es positivo o cero, y su opuesto si es negativo."
+  en: "The distance from a number to zero: the number itself if it is positive or zero, and its opposite if it is negative."
+formula: "$\\lvert a - b \\rvert$"
+ejemplo:
+  es: "$|-5| = 5$; la distancia entre $-2$ y $5$ es $|-2 - 5| = 7$."
+  en: "$|-5| = 5$; the distance between $-2$ and $5$ is $|-2 - 5| = 7$."
+alias: { es: ["módulo", "distancia"], en: ["modulus", "distance"] }
+relacionados: [desigualdad-triangular, inecuaciones-con-valor-absoluto, entorno]
+errores:
+  - es: "Escribir $\\sqrt{x^2} = x$: es $|x|$, que no coincide si $x$ es negativo."
+    en: "Writing $\\sqrt{x^2} = x$: it is $|x|$, which is different if $x$ is negative."

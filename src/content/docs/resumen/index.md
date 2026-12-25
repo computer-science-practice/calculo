@@ -1,0 +1,38 @@
+---
+title: Resumen
+description: Resúmenes de Cálculo para repasar.
+sidebar:
+  order: 0
+tableOfContents: false
+---
+
+Versión condensada de cada tema, pensada para repasar.
+
+## Funciones y límites
+
+1. [Los números reales](tema-1/)
+2. Funciones
+3. El límite de una función
+4. Límites infinitos, indeterminaciones y asíntotas
+5. Continuidad
+
+## Derivadas
+
+6. La derivada
+7. Teorema del valor medio y regla de L'Hôpital
+8. Extremos, optimización y representación de funciones
+9. Polinomio de Taylor y método de Newton
+
+## Integrales
+
+10. Primitivas
+11. Primitivas de funciones racionales
+12. La integral de Riemann y el teorema fundamental del cálculo
+13. Áreas, volúmenes e integración numérica
+14. Integrales impropias
+
+## Sucesiones y series
+
+15. Sucesiones y sus límites
+16. Progresiones y recurrencias lineales
+17. Series

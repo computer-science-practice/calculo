@@ -1,0 +1,59 @@
+---
+title: Cálculo
+description: Material de refuerzo para aprender cálculo en una variable (límites, continuidad, derivadas, Taylor, integrales, sucesiones y series), para el Grado en Ingeniería Informática.
+tableOfContents: false
+---
+
+El cálculo responde a preguntas en las que algo cambia sin parar: a qué velocidad va un coche en un instante, qué medidas
+gastan menos material, qué superficie encierra una curva o cuánto suman infinitos números. En informática está detrás de los
+gráficos, de la inteligencia artificial, de las simulaciones y del análisis de algoritmos.
+
+Todas esas preguntas se resuelven con una sola idea, el **límite**. La asignatura empieza por ella y con ella construye las
+derivadas, las integrales y las series.
+
+Cada concepto se explica desde el principio, aunque hayas visto parte en el instituto. Si te falta soltura con las ecuaciones o
+las funciones, repásalas en [Matemáticas para la Ingeniería](https://computer-science-practice.github.io/matematicas/).
+
+Según la universidad, esta materia tiene otros nombres, como "Análisis Matemático", "Cálculo Infinitesimal" o "Fundamentos
+Matemáticos". El contenido también puede variar: compáralo con la guía docente de tu asignatura.
+
+## Qué vas a encontrar
+
+- **Temario**: la explicación completa de cada tema, con ejemplos resueltos, gráficas y las demostraciones que ayudan a entender.
+- **Conceptos**: una ficha por definición, teorema o método. Los términos enlazados del texto abren
+  una ventanita con la definición, sin salir de la página.
+- **Resumen**: cada tema en una página, para repasar.
+
+Cada tema se apoya en los anteriores, así que lo mejor es seguir el orden.
+
+## Los temas
+
+### Funciones y límites
+
+1. [Los números reales](temario/tema-1/) · [resumen](resumen/tema-1/) · [ejercicios](ejercicios/tema-1/) · [examen](ejercicios/tema-1/examen/)
+2. Funciones
+3. El límite de una función
+4. Límites infinitos, indeterminaciones y asíntotas
+5. Continuidad
+
+### Derivadas
+
+6. La derivada
+7. Teorema del valor medio y regla de L'Hôpital
+8. Extremos, optimización y representación de funciones
+9. Polinomio de Taylor y método de Newton
+
+### Integrales
+
+10. Primitivas
+11. Primitivas de funciones racionales
+12. La integral de Riemann y el teorema fundamental del cálculo
+13. Áreas, volúmenes e integración numérica
+14. Integrales impropias
+
+### Sucesiones y series
+
+15. Sucesiones y sus límites
+16. Progresiones y recurrencias lineales
+17. Series
+

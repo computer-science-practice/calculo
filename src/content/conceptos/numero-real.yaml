@@ -1,0 +1,14 @@
+nombre: { es: "Número real", en: "Real number" }
+tipo: definicion
+definicion:
+  es: "Cualquier número racional (una fracción de enteros) o irracional (con infinitos decimales que no se repiten). Cada punto de la recta es un número real."
+  en: "Any rational number (a fraction of integers) or irrational number (with infinitely many non-repeating decimals). Each point on the line is a real number."
+formula: "$\\mathbb{N} \\subset \\mathbb{Z} \\subset \\mathbb{Q} \\subset \\mathbb{R}$"
+ejemplo:
+  es: "$\\frac{3}{4}$ y $0{,}333\\ldots$ son racionales; $\\sqrt{2}$, $\\pi$ y $e$, irracionales."
+  en: "$\\frac{3}{4}$ and $0{,}333\\ldots$ are rational; $\\sqrt{2}$, $\\pi$ and $e$ are irrational."
+alias: { es: ["recta real", "número racional", "número irracional"], en: ["real line", "rational number", "irrational number"] }
+relacionados: [intervalo, axioma-del-supremo, { id: matematicas/numero-irracional, nombre: { es: "Número irracional", en: "Irrational number" } }]
+errores:
+  - es: "Creer que toda raíz es irracional: $\\sqrt{9} = 3$ es un número natural."
+    en: "Believing that every root is irrational: $\\sqrt{9} = 3$ is a natural number."

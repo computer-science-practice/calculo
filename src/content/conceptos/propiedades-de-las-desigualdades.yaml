@@ -1,0 +1,14 @@
+nombre: { es: "Propiedades de las desigualdades", en: "Properties of inequalities" }
+tipo: regla
+definicion:
+  es: "Sumar lo mismo o multiplicar por un número positivo conserva una desigualdad; multiplicar o dividir por uno negativo le da la vuelta."
+  en: "Adding the same number or multiplying by a positive one keeps an inequality; multiplying or dividing by a negative one reverses it."
+formula: "$a < b,\\ c < 0 \\implies ac > bc$"
+ejemplo:
+  es: "De $-2x < 6$ sale $x > -3$."
+  en: "From $-2x < 6$ we get $x > -3$."
+alias: { es: ["orden", "desigualdad"], en: ["order", "inequality"] }
+relacionados: [estudio-del-signo, intervalo]
+errores:
+  - es: "Elevar al cuadrado sin mirar los signos: $-3 < 2$, pero $9 > 4$."
+    en: "Squaring without checking the signs: $-3 < 2$, but $9 > 4$."

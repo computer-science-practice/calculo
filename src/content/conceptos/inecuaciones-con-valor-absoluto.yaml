@@ -1,0 +1,14 @@
+nombre: { es: "Inecuaciones con valor absoluto", en: "Inequalities with absolute value" }
+tipo: metodo
+definicion:
+  es: "Se leen como distancias: menor que $r$ es estar dentro de un entorno, y mayor que $r$, estar fuera de él."
+  en: "They are read as distances: less than $r$ means being inside a neighbourhood, and greater than $r$, being outside it."
+formula: "$|x - a| < r \\iff a - r < x < a + r$"
+ejemplo:
+  es: "$|2x - 3| \\leq 5$ da $-1 \\leq x \\leq 4$."
+  en: "$|2x - 3| \\leq 5$ gives $-1 \\leq x \\leq 4$."
+alias: { es: ["ecuaciones con valor absoluto"], en: ["equations with absolute value"] }
+relacionados: [valor-absoluto, entorno, estudio-del-signo]
+errores:
+  - es: "Escribir $|x| > 3$ como $-3 > x > 3$: son dos trozos separados, $x < -3$ o $x > 3$."
+    en: "Writing $|x| > 3$ as $-3 > x > 3$: they are two separate pieces, $x < -3$ or $x > 3$."

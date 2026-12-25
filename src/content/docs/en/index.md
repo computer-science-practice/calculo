@@ -1,0 +1,59 @@
+---
+title: Calculus
+description: Study material for learning single-variable calculus (limits, continuity, derivatives, Taylor, integrals, sequences and series), for Computer Science degree students.
+tableOfContents: false
+---
+
+Calculus answers questions in which something keeps changing: how fast a car is going at an instant, which dimensions
+use the least material, what area a curve encloses or how much infinitely many numbers add up to. In computing it is behind
+graphics, artificial intelligence, simulations and the analysis of algorithms.
+
+All those questions are solved with a single idea, the **limit**. The subject starts with it, and uses it to build
+derivatives, integrals and series.
+
+Each concept is explained from the beginning, even if you saw part of it at school. If you are not comfortable with equations or
+functions, review them in [Mathematics for Engineering](https://computer-science-practice.github.io/matematicas/en/).
+
+Depending on the university, this subject has other names, such as "Análisis Matemático", "Cálculo Infinitesimal" or
+"Fundamentos Matemáticos" in Spanish. The content may also vary: compare it with the syllabus of your own course.
+
+## What you will find
+
+- **Lessons**: the full explanation of each topic, with worked examples, graphs and the proofs that help you understand.
+- **Concepts**: one card per definition, theorem or method. Linked terms in the text open a small window
+  with the definition, without leaving the page.
+- **Summary**: each topic on one page, for revision.
+
+Each topic builds on the previous ones, so it is best to follow the order.
+
+## The topics
+
+### Functions and limits
+
+1. [The real numbers](temario/tema-1/) · [summary](resumen/tema-1/) · [exercises](ejercicios/tema-1/) · [exam](ejercicios/tema-1/examen/)
+2. Functions
+3. The limit of a function
+4. Infinite limits, indeterminate forms and asymptotes
+5. Continuity
+
+### Derivatives
+
+6. The derivative
+7. Mean value theorem and L'Hôpital's rule
+8. Extrema, optimisation and curve sketching
+9. Taylor polynomials and Newton's method
+
+### Integrals
+
+10. Antiderivatives
+11. Antiderivatives of rational functions
+12. The Riemann integral and the fundamental theorem of calculus
+13. Areas, volumes and numerical integration
+14. Improper integrals
+
+### Sequences and series
+
+15. Sequences and their limits
+16. Progressions and linear recurrences
+17. Series
+

@@ -1,0 +1,13 @@
+nombre: { es: "Supremo e ínfimo", en: "Supremum and infimum" }
+tipo: definicion
+definicion:
+  es: "El supremo es la menor de las cotas superiores y el ínfimo, la mayor de las inferiores. Si están en el conjunto, son su máximo y su mínimo."
+  en: "The supremum is the smallest of the upper bounds and the infimum the largest of the lower ones. If they belong to the set, they are its maximum and its minimum."
+ejemplo:
+  es: "$[0, 3)$ tiene mínimo $0$ y supremo $3$, pero no tiene máximo."
+  en: "$[0, 3)$ has minimum $0$ and supremum $3$, but it has no maximum."
+alias: { es: ["máximo de un conjunto", "mínimo de un conjunto"], en: ["maximum of a set", "minimum of a set"] }
+relacionados: [conjunto-acotado, axioma-del-supremo]
+errores:
+  - es: "Decir que un intervalo abierto tiene máximo: el extremo no está en él."
+    en: "Saying that an open interval has a maximum: the endpoint does not belong to it."
