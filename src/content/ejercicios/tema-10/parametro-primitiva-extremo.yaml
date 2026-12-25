@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- primitiva
+enunciado:
+  es: ¿Para qué valor de $a$ la primitiva de $f(x) = e^{ax}$ que vale $0$ en $x = 0$ tiende a $\dfrac{1}{5}$
+    cuando $x \to +\infty$?
+  en: For which value of $a$ does the antiderivative of $f(x) = e^{ax}$ that equals $0$ at $x = 0$ tend
+    to $\dfrac{1}{5}$ when $x \to +\infty$?
+respuesta:
+  valor: '-5'
+etiqueta:
+  es: $a =$
+  en: $a =$
+pistas:
+- es: La primitiva es $\dfrac{e^{ax} - 1}{a}$.
+  en: The antiderivative is $\dfrac{e^{ax} - 1}{a}$.
+explicacion:
+  es: Solo tiene límite si $a < 0$, y entonces es $-\dfrac{1}{a}$. De $-\dfrac{1}{a} = \dfrac{1}{5}$ sale
+    $a = -5$ ([[primitiva|primitiva]]).
+  en: It only has a limit if $a < 0$, and then it is $-\dfrac{1}{a}$. From $-\dfrac{1}{a} = \dfrac{1}{5}$
+    we get $a = -5$ ([[primitiva|antiderivative]]).

@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- integracion-por-partes
+enunciado:
+  es: Calcula $\displaystyle\int \dfrac{x}{\cos^2 x}\,dx$.
+  en: Find $\displaystyle\int \dfrac{x}{\cos^2 x}\,dx$.
+respuesta:
+  valor: x tg(x) + ln(abs(cos(x)))
+variables:
+- x
+constante: true
+pistas:
+- es: Por partes, con $u = x$.
+  en: By parts, with $u = x$.
+explicacion:
+  es: Con $u = x$ y $v = \operatorname{tg} x$, la integral que queda es $\displaystyle\int \operatorname{tg}
+    x\,dx$. El resultado es $x \operatorname{tg} x + \ln |\cos x| + C$ ([[integracion-por-partes|por partes]]).
+  en: With $u = x$ and $v = \operatorname{tg} x$, the remaining integral is $\displaystyle\int \operatorname{tg}
+    x\,dx$. The result is $x \operatorname{tg} x + \ln |\cos x| + C$ ([[integracion-por-partes|by parts]]).

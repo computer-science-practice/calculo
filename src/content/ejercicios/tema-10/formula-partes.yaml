@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- integracion-por-partes
+enunciado:
+  es: ¿De qué regla de derivación sale la integración por partes?
+  en: Which differentiation rule does integration by parts come from?
+opciones:
+- texto:
+    es: De la derivada de un cociente
+    en: The derivative of a quotient
+  porque:
+    es: No hay ningún cociente en la fórmula.
+    en: There is no quotient in the formula.
+- texto:
+    es: De la derivada de la inversa
+    en: The derivative of the inverse
+  porque:
+    es: No aparece ninguna inversa.
+    en: No inverse appears.
+- texto:
+    es: De la regla de la cadena
+    en: The chain rule
+  porque:
+    es: De ahí salen las casi inmediatas y el cambio de variable.
+    en: That gives almost immediate integrals and substitution.
+- texto:
+    es: De la derivada de un producto
+    en: The derivative of a product
+  correcta: true
+  porque:
+    es: $(uv)' = u'v + uv'$.
+    en: $(uv)' = u'v + uv'$.
+pistas:
+- es: Mira la fórmula $\int u\,dv = uv - \int v\,du$.
+  en: Look at the formula $\int u\,dv = uv - \int v\,du$.
+explicacion:
+  es: Al integrar $(uv)' = u'v + uv'$ y despejar sale la fórmula ([[integracion-por-partes|por partes]]).
+  en: Integrating $(uv)' = u'v + uv'$ and rearranging gives the formula ([[integracion-por-partes|by parts]]).

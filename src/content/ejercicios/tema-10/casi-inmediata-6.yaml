@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- primitivas-casi-inmediatas
+enunciado:
+  es: Calcula $\displaystyle\int \operatorname{sen} x \cos^3 x\,dx$.
+  en: Find $\displaystyle\int \operatorname{sen} x \cos^3 x\,dx$.
+respuesta:
+  valor: -cos(x)^4/4
+variables:
+- x
+constante: true
+pistas:
+- es: Llama $u$ a $\cos x$.
+  en: Call $\cos x$ $u$.
+explicacion:
+  es: Con $u = \cos x$, $u' = -\operatorname{sen} x$, que está en la función salvo, como mucho, un número.
+    Queda $-\dfrac{\cos^4 x}{4} + C$ ([[primitivas-casi-inmediatas|casi inmediata]]).
+  en: With $u = \cos x$, $u' = -\operatorname{sen} x$, which is in the function except, at most, for a
+    number. We get $-\dfrac{\cos^4 x}{4} + C$ ([[primitivas-casi-inmediatas|almost immediate]]).

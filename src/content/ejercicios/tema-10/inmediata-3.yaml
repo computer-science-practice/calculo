@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- tabla-de-primitivas
+enunciado:
+  es: Calcula $\displaystyle\int \sqrt{x}\,dx$.
+  en: Find $\displaystyle\int \sqrt{x}\,dx$.
+respuesta:
+  valor: 2x raiz(x)/3
+variables:
+- x
+constante: true
+pistas:
+- es: Usa la tabla de primitivas.
+  en: Use the table of antiderivatives.
+explicacion:
+  es: 'Es $x^{1/2}$, y su primitiva es $\frac{x^{3/2}}{3/2}$: queda $\dfrac{2x \sqrt{x}}{3} + C$ ([[tabla-de-primitivas|tabla
+    de primitivas]]).'
+  en: 'It is $x^{1/2}$, and its antiderivative is $\frac{x^{3/2}}{3/2}$: we get $\dfrac{2x \sqrt{x}}{3}
+    + C$ ([[tabla-de-primitivas|table of antiderivatives]]).'

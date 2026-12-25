@@ -1,0 +1,29 @@
+tipo: test
+dificultad: baja
+conceptos:
+- tabla-de-primitivas
+enunciado:
+  es: ¿Verdadero o falso? $\displaystyle\int x e^x dx = \frac{x^2}{2}e^x + C$.
+  en: True or false? $\displaystyle\int x e^x dx = \frac{x^2}{2}e^x + C$.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: Deriva la expresión de la derecha.
+  en: Differentiate the expression on the right.
+explicacion:
+  es: La derivada de $\dfrac{x^2}{2}e^x$ es $xe^x + \dfrac{x^2}{2}e^x$, no $xe^x$. No hay regla del producto
+    para integrar ([[tabla-de-primitivas|tabla de primitivas]]).
+  en: The derivative of $\dfrac{x^2}{2}e^x$ is $xe^x + \dfrac{x^2}{2}e^x$, not $xe^x$. There is no product
+    rule for integration ([[tabla-de-primitivas|table of antiderivatives]]).

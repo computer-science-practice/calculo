@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- integrales-trigonometricas
+enunciado:
+  es: Calcula $\displaystyle\int \operatorname{tg}^2 x\,dx$.
+  en: Find $\displaystyle\int \operatorname{tg}^2 x\,dx$.
+respuesta:
+  valor: tg(x) - x
+variables:
+- x
+constante: true
+pistas:
+- es: Mira si los exponentes son pares o impares.
+  en: Check whether the exponents are even or odd.
+explicacion:
+  es: 'La función es igual a $\dfrac{1}{\cos^2 x} - 1$, que ya se integra directamente: $\operatorname{tg}
+    x - x + C$ ([[integrales-trigonometricas|senos y cosenos]]).'
+  en: 'The function equals $\dfrac{1}{\cos^2 x} - 1$, which can now be integrated directly: $\operatorname{tg}
+    x - x + C$ ([[integrales-trigonometricas|sines and cosines]]).'

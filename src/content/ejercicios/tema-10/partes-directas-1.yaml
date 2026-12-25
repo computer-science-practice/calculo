@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- integracion-por-partes
+enunciado:
+  es: Calcula por partes $\displaystyle\int xe^x\,dx$.
+  en: Integrate by parts $\displaystyle\int xe^x\,dx$.
+respuesta:
+  valor: (x - 1)e^x
+variables:
+- x
+constante: true
+pistas:
+- es: Toma $u = x$.
+  en: Take $u = x$.
+explicacion:
+  es: Con $u = x$ y $v = e^x$, queda $uv - \displaystyle\int e^x\,dx = (x - 1)e^x + C$ ([[integracion-por-partes|por
+    partes]]).
+  en: With $u = x$ and $v = e^x$, we get $uv - \displaystyle\int e^x\,dx = (x - 1)e^x + C$ ([[integracion-por-partes|by
+    parts]]).

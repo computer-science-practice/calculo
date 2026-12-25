@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- primitivas-casi-inmediatas
+enunciado:
+  es: Calcula $\displaystyle\int \dfrac{x}{\sqrt{x^2 + 1}}\,dx$.
+  en: Find $\displaystyle\int \dfrac{x}{\sqrt{x^2 + 1}}\,dx$.
+respuesta:
+  valor: raiz(x^2 + 1)
+variables:
+- x
+constante: true
+pistas:
+- es: Llama $u$ a $x^2 + 1$.
+  en: Call $x^2 + 1$ $u$.
+explicacion:
+  es: Con $u = x^2 + 1$, $u' = 2x$, que está en la función salvo, como mucho, un número. Queda $\sqrt{x^2
+    + 1} + C$ ([[primitivas-casi-inmediatas|casi inmediata]]).
+  en: With $u = x^2 + 1$, $u' = 2x$, which is in the function except, at most, for a number. We get $\sqrt{x^2
+    + 1} + C$ ([[primitivas-casi-inmediatas|almost immediate]]).

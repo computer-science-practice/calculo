@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- integrales-trigonometricas
+enunciado:
+  es: Calcula $\displaystyle\int \operatorname{sen}^2 x \cos^2 x\,dx$.
+  en: Find $\displaystyle\int \operatorname{sen}^2 x \cos^2 x\,dx$.
+respuesta:
+  valor: x/8 - sen(4x)/32
+variables:
+- x
+constante: true
+pistas:
+- es: Mira si los exponentes son pares o impares.
+  en: Check whether the exponents are even or odd.
+explicacion:
+  es: 'La función es igual a $\dfrac{\operatorname{sen}^2(2x)}{4} = \dfrac{1 - \cos(4x)}{8}$, que ya se
+    integra directamente: $\dfrac{x}{8} - \dfrac{\operatorname{sen}(4x)}{32} + C$ ([[integrales-trigonometricas|senos
+    y cosenos]]).'
+  en: 'The function equals $\dfrac{\operatorname{sen}^2(2x)}{4} = \dfrac{1 - \cos(4x)}{8}$, which can
+    now be integrated directly: $\dfrac{x}{8} - \dfrac{\operatorname{sen}(4x)}{32} + C$ ([[integrales-trigonometricas|sines
+    and cosines]]).'

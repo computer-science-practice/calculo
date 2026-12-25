@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- integrales-trigonometricas
+enunciado:
+  es: Calcula $\displaystyle\int \dfrac{1}{\operatorname{sen}^2 x \cos^2 x}\,dx$.
+  en: Find $\displaystyle\int \dfrac{1}{\operatorname{sen}^2 x \cos^2 x}\,dx$.
+respuesta:
+  valor: tg(x) - 1/tg(x)
+variables:
+- x
+constante: true
+pistas:
+- es: Transforma antes la función con una igualdad trigonométrica.
+  en: First transform the function with a trigonometric identity.
+explicacion:
+  es: '$\frac{\operatorname{sen}^2 x + \cos^2 x}{\operatorname{sen}^2 x\cos^2 x} = \frac{1}{\cos^2 x}
+    + \frac{1}{\operatorname{sen}^2 x}$, y ahora cada trozo es inmediato o casi: $\operatorname{tg} x
+    - \dfrac{1}{\operatorname{tg} x} + C$ ([[integrales-trigonometricas|senos y cosenos]]).'
+  en: '$\frac{\operatorname{sen}^2 x + \cos^2 x}{\operatorname{sen}^2 x\cos^2 x} = \frac{1}{\cos^2 x}
+    + \frac{1}{\operatorname{sen}^2 x}$, and now each piece is immediate or almost: $\operatorname{tg}
+    x - \dfrac{1}{\operatorname{tg} x} + C$ ([[integrales-trigonometricas|sines and cosines]]).'

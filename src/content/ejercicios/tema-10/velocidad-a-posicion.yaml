@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- primitiva
+enunciado:
+  es: Un tren tiene velocidad $v(t) = 6t$ y en $t = 0$ está en la posición $10$. ¿En qué posición está
+    en $t = 5$?
+  en: A train has velocity $v(t) = 6t$ and at $t = 0$ it is at position $10$. At which position is it
+    at $t = 5$?
+respuesta:
+  valor: '85'
+pistas:
+- es: La posición es una primitiva de la velocidad.
+  en: The position is an antiderivative of the velocity.
+explicacion:
+  es: '$s(t) = 3t^2 + C$ y $s(0) = 10$ da $C = 10$: $s(5) = 75 + 10 = 85$ ([[primitiva|primitiva]]).'
+  en: '$s(t) = 3t^2 + C$ and $s(0) = 10$ gives $C = 10$: $s(5) = 75 + 10 = 85$ ([[primitiva|antiderivative]]).'

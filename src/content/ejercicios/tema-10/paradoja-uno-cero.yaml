@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- integracion-por-partes
+enunciado:
+  es: Por partes con $u = \dfrac{1}{x}$ y $dv = dx$ sale $\displaystyle\int \frac{dx}{x} = 1 + \int \frac{dx}{x}$.
+    ¿Se deduce que $0 = 1$?
+  en: By parts with $u = \dfrac{1}{x}$ and $dv = dx$ we get $\displaystyle\int \frac{dx}{x} = 1 + \int
+    \frac{dx}{x}$. Does it follow that $0 = 1$?
+opciones:
+- texto:
+    es: 'Sí: la integral de $\dfrac{1}{x}$ no existe'
+    en: 'Yes: the integral of $\dfrac{1}{x}$ does not exist'
+  porque:
+    es: Es $\ln|x| + C$.
+    en: It is $\ln|x| + C$.
+- texto:
+    es: 'No: hay un error, porque con $u = \dfrac{1}{x}$ no se puede integrar por partes'
+    en: 'No: there is an error, because we cannot integrate by parts with $u = \dfrac{1}{x}$'
+  porque:
+    es: El cálculo es correcto.
+    en: The calculation is right.
+- texto:
+    es: 'No: hay un error de signo en $du$'
+    en: 'No: there is a sign error in $du$'
+  porque:
+    es: $du = -\frac{1}{x^2}dx$, y sale lo que dice.
+    en: $du = -\frac{1}{x^2}dx$, and it gives what it says.
+- texto:
+    es: 'No: cada integral lleva su constante, y el $1$ se puede meter en ella'
+    en: 'No: each integral has its own constant, and the $1$ can be absorbed into it'
+  correcta: true
+  porque:
+    es: Las integrales indefinidas no se cancelan como números.
+    en: Indefinite integrals do not cancel like numbers.
+pistas:
+- es: '¿Qué es una integral indefinida: una función o muchas?'
+  en: 'What is an indefinite integral: one function or many?'
+explicacion:
+  es: 'La igualdad es entre conjuntos de funciones: $\ln|x| + C_1 = 1 + \ln|x| + C_2$, con constantes
+    distintas ([[primitiva|primitiva]]).'
+  en: 'The equality is between sets of functions: $\ln|x| + C_1 = 1 + \ln|x| + C_2$, with different constants
+    ([[primitiva|antiderivative]]).'

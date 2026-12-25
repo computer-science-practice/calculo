@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- primitivas-casi-inmediatas
+enunciado:
+  es: Calcula $\displaystyle\int \dfrac{x^2}{x^3 + 5}\,dx$.
+  en: Find $\displaystyle\int \dfrac{x^2}{x^3 + 5}\,dx$.
+respuesta:
+  valor: ln(abs(x^3 + 5))/3
+variables:
+- x
+constante: true
+pistas:
+- es: Llama $u$ a $x^3 + 5$.
+  en: Call $x^3 + 5$ $u$.
+explicacion:
+  es: Con $u = x^3 + 5$, $u' = 3x^2$, que está en la función salvo, como mucho, un número. Queda $\dfrac{\ln
+    |x^3 + 5|}{3} + C$ ([[primitivas-casi-inmediatas|casi inmediata]]).
+  en: With $u = x^3 + 5$, $u' = 3x^2$, which is in the function except, at most, for a number. We get
+    $\dfrac{\ln |x^3 + 5|}{3} + C$ ([[primitivas-casi-inmediatas|almost immediate]]).

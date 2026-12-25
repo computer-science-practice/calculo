@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- integracion-por-partes
+enunciado:
+  es: En $\displaystyle\int x^2 \ln x\,dx$, ¿qué conviene tomar como $u$?
+  en: In $\displaystyle\int x^2 \ln x\,dx$, what should we take as $u$?
+opciones:
+- texto:
+    es: El factor $\ln x$
+    en: The factor $\ln x$
+  correcta: true
+  porque:
+    es: Al derivarlo queda $\frac{1}{x}$, que se simplifica con el polinomio.
+    en: Its derivative is $\frac{1}{x}$, which simplifies with the polynomial.
+- texto:
+    es: El factor $x$, y $dv = x \ln x\,dx$
+    en: The factor $x$, and $dv = x \ln x\,dx$
+  porque:
+    es: Habría que integrar ya un producto parecido.
+    en: We would already have to integrate a similar product.
+- texto:
+    es: Todo el producto $x^2 \ln x$
+    en: The whole product $x^2 \ln x$
+  porque:
+    es: Entonces $dv = dx$ y no se simplifica.
+    en: Then $dv = dx$ and it does not simplify.
+- texto:
+    es: El factor $x^2$
+    en: The factor $x^2$
+  porque:
+    es: Habría que integrar $\ln x$, y queda algo más largo.
+    en: We would have to integrate $\ln x$, and it gets longer.
+pistas:
+- es: ¿Cuál se vuelve más fácil al derivarlo?
+  en: Which one becomes easier when differentiated?
+explicacion:
+  es: El logaritmo va antes que el polinomio en la lista. Queda $\dfrac{x^3}{3}\ln x - \displaystyle\int
+    \dfrac{x^2}{3}\,dx$ ([[integracion-por-partes|por partes]]).
+  en: The logarithm comes before the polynomial in the list. We get $\dfrac{x^3}{3}\ln x - \displaystyle\int
+    \dfrac{x^2}{3}\,dx$ ([[integracion-por-partes|by parts]]).

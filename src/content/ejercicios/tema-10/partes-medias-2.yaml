@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- integracion-por-partes
+enunciado:
+  es: Calcula $\displaystyle\int \operatorname{arctg} x\,dx$.
+  en: Find $\displaystyle\int \operatorname{arctg} x\,dx$.
+respuesta:
+  valor: x arctg(x) - ln(1 + x^2)/2
+variables:
+- x
+constante: true
+pistas:
+- es: Por partes, con $u = \operatorname{arctg} x$.
+  en: By parts, with $u = \operatorname{arctg} x$.
+explicacion:
+  es: Con $u = \operatorname{arctg} x$ y $v = x$, la integral que queda es $\displaystyle\int \dfrac{x}{x^2
+    + 1}\,dx$. El resultado es $x \operatorname{arctg} x - \dfrac{\ln(1 + x^2)}{2} + C$ ([[integracion-por-partes|por
+    partes]]).
+  en: With $u = \operatorname{arctg} x$ and $v = x$, the remaining integral is $\displaystyle\int \dfrac{x}{x^2
+    + 1}\,dx$. The result is $x \operatorname{arctg} x - \dfrac{\ln(1 + x^2)}{2} + C$ ([[integracion-por-partes|by
+    parts]]).

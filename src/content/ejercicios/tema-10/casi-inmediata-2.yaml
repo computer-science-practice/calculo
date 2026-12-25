@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- primitivas-casi-inmediatas
+enunciado:
+  es: Calcula $\displaystyle\int \dfrac{\ln^2 x}{x}\,dx$.
+  en: Find $\displaystyle\int \dfrac{\ln^2 x}{x}\,dx$.
+respuesta:
+  valor: ln(x)^3/3
+variables:
+- x
+constante: true
+pistas:
+- es: Llama $u$ a $\ln x$.
+  en: Call $\ln x$ $u$.
+explicacion:
+  es: Con $u = \ln x$, $u' = \dfrac{1}{x}$, que está en la función salvo, como mucho, un número. Queda
+    $\dfrac{\ln^3 x}{3} + C$ ([[primitivas-casi-inmediatas|casi inmediata]]).
+  en: With $u = \ln x$, $u' = \dfrac{1}{x}$, which is in the function except, at most, for a number. We
+    get $\dfrac{\ln^3 x}{3} + C$ ([[primitivas-casi-inmediatas|almost immediate]]).

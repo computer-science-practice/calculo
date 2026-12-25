@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- primitivas-casi-inmediatas
+enunciado:
+  es: Calcula $\displaystyle\int \dfrac{1}{\sqrt{4 - x^2}}\,dx$.
+  en: Find $\displaystyle\int \dfrac{1}{\sqrt{4 - x^2}}\,dx$.
+respuesta:
+  valor: arcsen(x/2)
+variables:
+- x
+constante: true
+pistas:
+- es: Llama $u$ a $\dfrac{x}{2}$.
+  en: Call $\dfrac{x}{2}$ $u$.
+explicacion:
+  es: Con $u = \dfrac{x}{2}$, $u' = \dfrac{1}{2}$, que está en la función salvo, como mucho, un número.
+    Queda $\operatorname{arcsen}\left(\dfrac{x}{2}\right) + C$ ([[primitivas-casi-inmediatas|casi inmediata]]).
+  en: With $u = \dfrac{x}{2}$, $u' = \dfrac{1}{2}$, which is in the function except, at most, for a number.
+    We get $\operatorname{arcsen}\left(\dfrac{x}{2}\right) + C$ ([[primitivas-casi-inmediatas|almost immediate]]).

@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- integracion-por-partes
+enunciado:
+  es: Calcula $\displaystyle\int x \cos^2 x\,dx$.
+  en: Find $\displaystyle\int x \cos^2 x\,dx$.
+respuesta:
+  valor: x^2/4 + x sen(2x)/4 + cos(2x)/8
+variables:
+- x
+constante: true
+pistas:
+- es: 'Hace falta más de un paso: mira qué se simplifica al derivar.'
+  en: 'More than one step is needed: see what becomes simpler when differentiated.'
+explicacion:
+  es: Con el ángulo doble queda $\int \left(\frac{x}{2} + \frac{x\cos(2x)}{2}\right) dx$, y el segundo
+    trozo va por partes. El resultado es $\dfrac{x^2}{4} + \dfrac{x \operatorname{sen}(2x)}{4} + \dfrac{\cos(2x)}{8}
+    + C$ ([[integracion-por-partes|por partes]]).
+  en: With the double angle we get $\int \left(\frac{x}{2} + \frac{x\cos(2x)}{2}\right) dx$, and the second
+    piece is by parts. The result is $\dfrac{x^2}{4} + \dfrac{x \operatorname{sen}(2x)}{4} + \dfrac{\cos(2x)}{8}
+    + C$ ([[integracion-por-partes|by parts]]).

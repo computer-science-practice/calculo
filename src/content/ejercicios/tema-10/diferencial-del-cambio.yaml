@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- cambio-de-variable
+enunciado:
+  es: Con el cambio $t = \sqrt{x}$, ¿a qué equivale $dx$?
+  en: With the substitution $t = \sqrt{x}$, what is $dx$ equal to?
+opciones:
+- texto:
+    es: A $dt$, porque solo cambia la letra
+    en: To $dt$, because only the letter changes
+  porque:
+    es: Hay que tener en cuenta la derivada.
+    en: The derivative must be taken into account.
+- texto:
+    es: A $\dfrac{dt}{2t}$, porque $t = \sqrt{x}$
+    en: To $\dfrac{dt}{2t}$, because $t = \sqrt{x}$
+  porque:
+    es: 'Es al revés: $dt = \frac{dx}{2t}$.'
+    en: 'It is the other way round: $dt = \frac{dx}{2t}$.'
+- texto:
+    es: A $2t\,dt$, porque $x = t^2$
+    en: To $2t\,dt$, because $x = t^2$
+  correcta: true
+  porque:
+    es: Se deriva $x = t^2$.
+    en: Differentiate $x = t^2$.
+- texto:
+    es: A $\sqrt{t}\,dt$, porque hay una raíz
+    en: To $\sqrt{t}\,dt$, because there is a root
+  porque:
+    es: Se deriva, no se copia la forma.
+    en: We differentiate, not copy the shape.
+pistas:
+- es: Despeja $x$ y deriva.
+  en: Solve for $x$ and differentiate.
+explicacion:
+  es: $x = t^2$ da $dx = 2t\,dt$ ([[cambio-de-variable|cambio de variable]]).
+  en: $x = t^2$ gives $dx = 2t\,dt$ ([[cambio-de-variable|substitution]]).

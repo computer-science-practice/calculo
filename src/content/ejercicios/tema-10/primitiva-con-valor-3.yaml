@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- primitiva
+enunciado:
+  es: Halla la primitiva $F$ de $f(x) = \cos x$ que cumple $F(0) = 2$.
+  en: Find the antiderivative $F$ of $f(x) = \cos x$ with $F(0) = 2$.
+respuesta:
+  valor: sen(x) + 2
+etiqueta:
+  es: $F(x) =$
+  en: $F(x) =$
+variables:
+- x
+pistas:
+- es: Primero todas las primitivas; después, el valor de $C$.
+  en: First all the antiderivatives; then, the value of $C$.
+explicacion:
+  es: Las primitivas son $\operatorname{sen} x + C$. De $F(0) = 0 + C = 2$ sale $C = 2$ ([[primitiva|primitiva]]).
+  en: The antiderivatives are $\operatorname{sen} x + C$. From $F(0) = 0 + C = 2$ we get $C = 2$ ([[primitiva|antiderivative]]).

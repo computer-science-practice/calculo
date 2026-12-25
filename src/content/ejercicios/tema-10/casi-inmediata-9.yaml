@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- primitivas-casi-inmediatas
+enunciado:
+  es: Calcula $\displaystyle\int \dfrac{\operatorname{arctg} x}{1 + x^2}\,dx$.
+  en: Find $\displaystyle\int \dfrac{\operatorname{arctg} x}{1 + x^2}\,dx$.
+respuesta:
+  valor: arctg(x)^2/2
+variables:
+- x
+constante: true
+pistas:
+- es: Llama $u$ a $\operatorname{arctg} x$.
+  en: Call $\operatorname{arctg} x$ $u$.
+explicacion:
+  es: Con $u = \operatorname{arctg} x$, $u' = \dfrac{1}{x^2 + 1}$, que está en la función salvo, como
+    mucho, un número. Queda $\dfrac{\operatorname{arctg}^2 x}{2} + C$ ([[primitivas-casi-inmediatas|casi
+    inmediata]]).
+  en: With $u = \operatorname{arctg} x$, $u' = \dfrac{1}{x^2 + 1}$, which is in the function except, at
+    most, for a number. We get $\dfrac{\operatorname{arctg}^2 x}{2} + C$ ([[primitivas-casi-inmediatas|almost
+    immediate]]).

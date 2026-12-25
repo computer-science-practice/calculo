@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- integracion-por-partes
+enunciado:
+  es: Calcula $\displaystyle\int \operatorname{arcsen} x\,dx$.
+  en: Find $\displaystyle\int \operatorname{arcsen} x\,dx$.
+respuesta:
+  valor: x arcsen(x) + raiz(1 - x^2)
+variables:
+- x
+constante: true
+pistas:
+- es: 'Hace falta más de un paso: mira qué se simplifica al derivar.'
+  en: 'More than one step is needed: see what becomes simpler when differentiated.'
+explicacion:
+  es: Con $u = \operatorname{arcsen} x$ queda $-\int \frac{x}{\sqrt{1 - x^2}}\,dx$, casi inmediata. El
+    resultado es $x \operatorname{arcsen} x + \sqrt{1 - x^2} + C$ ([[integracion-por-partes|por partes]]).
+  en: With $u = \operatorname{arcsen} x$ we get $-\int \frac{x}{\sqrt{1 - x^2}}\,dx$, almost immediate.
+    The result is $x \operatorname{arcsen} x + \sqrt{1 - x^2} + C$ ([[integracion-por-partes|by parts]]).

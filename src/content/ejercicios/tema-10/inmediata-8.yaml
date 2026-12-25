@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- tabla-de-primitivas
+enunciado:
+  es: Calcula $\displaystyle\int 2^x\,dx$.
+  en: Find $\displaystyle\int 2^x\,dx$.
+respuesta:
+  valor: 2^x/ln(2)
+variables:
+- x
+constante: true
+pistas:
+- es: Usa la tabla de primitivas.
+  en: Use the table of antiderivatives.
+explicacion:
+  es: 'Es la primitiva de $a^x$ con $a = 2$: queda $\dfrac{2^x}{\ln 2} + C$ ([[tabla-de-primitivas|tabla
+    de primitivas]]).'
+  en: 'It is the antiderivative of $a^x$ with $a = 2$: we get $\dfrac{2^x}{\ln 2} + C$ ([[tabla-de-primitivas|table
+    of antiderivatives]]).'

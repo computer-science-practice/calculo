@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- integracion-por-partes
+- cambio-de-variable
+enunciado:
+  es: ¿Qué método va mejor en $\displaystyle\int x^3 e^{x^4} dx$?
+  en: Which method works best for $\displaystyle\int x^3 e^{x^4} dx$?
+opciones:
+- texto:
+    es: Por partes, con $u = e^{x^4}$
+    en: By parts, with $u = e^{x^4}$
+  porque:
+    es: El grado del polinomio aumenta.
+    en: The degree of the polynomial goes up.
+- texto:
+    es: Casi inmediata, con $u = x^4$
+    en: Almost immediate, with $u = x^4$
+  correcta: true
+  porque:
+    es: $u' = 4x^3$ está dentro.
+    en: $u' = 4x^3$ is inside.
+- texto:
+    es: Fórmulas del ángulo doble
+    en: Double-angle formulas
+  porque:
+    es: No hay senos ni cosenos.
+    en: There are no sines or cosines.
+- texto:
+    es: Por partes, con $u = x^3$
+    en: By parts, with $u = x^3$
+  porque:
+    es: Habría que integrar $e^{x^4}$, que no se puede.
+    en: We would have to integrate $e^{x^4}$, which is impossible.
+pistas:
+- es: Deriva el exponente.
+  en: Differentiate the exponent.
+explicacion:
+  es: $\displaystyle\int x^3 e^{x^4} dx = \frac{e^{x^4}}{4} + C$ ([[primitivas-casi-inmediatas|casi inmediata]]).
+  en: $\displaystyle\int x^3 e^{x^4} dx = \frac{e^{x^4}}{4} + C$ ([[primitivas-casi-inmediatas|almost
+    immediate]]).

@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- primitivas-casi-inmediatas
+enunciado:
+  es: Calcula $\displaystyle\int (x + 4)^5\,dx$.
+  en: Find $\displaystyle\int (x + 4)^5\,dx$.
+respuesta:
+  valor: (x + 4)^6/6
+variables:
+- x
+constante: true
+pistas:
+- es: Llama $u$ a $x + 4$ y mira si $u'$ está multiplicando.
+  en: Call $x + 4$ $u$ and check whether $u'$ appears as a factor.
+explicacion:
+  es: Con $u = x + 4$, $u' = 1$. Queda $\dfrac{(x + 4)^6}{6} + C$ ([[primitivas-casi-inmediatas|casi inmediata]]).
+  en: With $u = x + 4$, $u' = 1$. We get $\dfrac{(x + 4)^6}{6} + C$ ([[primitivas-casi-inmediatas|almost
+    immediate]]).

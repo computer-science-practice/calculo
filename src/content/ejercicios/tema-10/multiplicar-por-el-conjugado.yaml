@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- cambio-de-variable
+enunciado:
+  es: Calcula $\displaystyle\int \frac{dx}{\sqrt{x + 1} - \sqrt{x}}$.
+  en: Find $\displaystyle\int \frac{dx}{\sqrt{x + 1} - \sqrt{x}}$.
+respuesta:
+  valor: 2(x + 1)^(3/2)/3 + 2x raiz(x)/3
+variables:
+- x
+constante: true
+pistas:
+- es: Multiplica arriba y abajo por el conjugado.
+  en: Multiply top and bottom by the conjugate.
+explicacion:
+  es: 'Al multiplicar por $\sqrt{x + 1} + \sqrt{x}$, abajo queda $1$: $\displaystyle\int \left(\sqrt{x
+    + 1} + \sqrt{x}\right) dx$, inmediata ([[tabla-de-primitivas|tabla de primitivas]]).'
+  en: 'Multiplying by $\sqrt{x + 1} + \sqrt{x}$, the bottom becomes $1$: $\displaystyle\int \left(\sqrt{x
+    + 1} + \sqrt{x}\right) dx$, immediate ([[tabla-de-primitivas|table of antiderivatives]]).'

@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- integracion-por-partes
+enunciado:
+  es: Calcula $\displaystyle\int xe^{2x}\,dx$.
+  en: Find $\displaystyle\int xe^{2x}\,dx$.
+respuesta:
+  valor: x e^(2x)/2 - e^(2x)/4
+variables:
+- x
+constante: true
+pistas:
+- es: Por partes, con $u = x$.
+  en: By parts, with $u = x$.
+explicacion:
+  es: Con $u = x$ y $v = \dfrac{e^{2x}}{2}$, la integral que queda es $\displaystyle\int \dfrac{e^{2x}}{2}\,dx$.
+    El resultado es $\dfrac{xe^{2x}}{2} - \dfrac{e^{2x}}{4} + C$ ([[integracion-por-partes|por partes]]).
+  en: With $u = x$ and $v = \dfrac{e^{2x}}{2}$, the remaining integral is $\displaystyle\int \dfrac{e^{2x}}{2}\,dx$.
+    The result is $\dfrac{xe^{2x}}{2} - \dfrac{e^{2x}}{4} + C$ ([[integracion-por-partes|by parts]]).

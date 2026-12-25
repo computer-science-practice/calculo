@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- integrales-trigonometricas
+enunciado:
+  es: Calcula $\displaystyle\int \operatorname{sen}^3 x \cos^2 x\,dx$.
+  en: Find $\displaystyle\int \operatorname{sen}^3 x \cos^2 x\,dx$.
+respuesta:
+  valor: cos(x)^5/5 - cos(x)^3/3
+variables:
+- x
+constante: true
+pistas:
+- es: Mira si los exponentes son pares o impares.
+  en: Check whether the exponents are even or odd.
+explicacion:
+  es: 'La función es igual a $(1 - \cos^2 x)\cos^2 x \operatorname{sen} x$, que ya se integra directamente:
+    $\dfrac{\cos^5 x}{5} - \dfrac{\cos^3 x}{3} + C$ ([[integrales-trigonometricas|senos y cosenos]]).'
+  en: 'The function equals $(1 - \cos^2 x)\cos^2 x \operatorname{sen} x$, which can now be integrated
+    directly: $\dfrac{\cos^5 x}{5} - \dfrac{\cos^3 x}{3} + C$ ([[integrales-trigonometricas|sines and
+    cosines]]).'

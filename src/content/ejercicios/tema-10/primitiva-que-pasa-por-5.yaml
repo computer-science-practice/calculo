@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- primitiva
+enunciado:
+  es: Halla la primitiva $F$ de $f(x) = \operatorname{sen}(2x)$ con $F(0) = 3$.
+  en: Find the antiderivative $F$ of $f(x) = \operatorname{sen}(2x)$ with $F(0) = 3$.
+respuesta:
+  valor: (7 - cos(2x))/2
+etiqueta:
+  es: $F(x) =$
+  en: $F(x) =$
+variables:
+- x
+pistas:
+- es: Integra y usa el valor para hallar $C$.
+  en: Integrate and use the value to find $C$.
+explicacion:
+  es: Una primitiva es $-\dfrac{\cos(2x)}{2}$; al pedir que valga $3$ en $0$ sale $F(x) = \dfrac{7 - \cos(2x)}{2}$
+    ([[primitiva|primitiva]]).
+  en: One antiderivative is $-\dfrac{\cos(2x)}{2}$; asking for the value $3$ at $0$ gives $F(x) = \dfrac{7
+    - \cos(2x)}{2}$ ([[primitiva|antiderivative]]).

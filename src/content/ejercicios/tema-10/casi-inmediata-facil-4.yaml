@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- primitivas-casi-inmediatas
+enunciado:
+  es: Calcula $\displaystyle\int \dfrac{2x}{x^2 + 7}\,dx$.
+  en: Find $\displaystyle\int \dfrac{2x}{x^2 + 7}\,dx$.
+respuesta:
+  valor: ln(x^2 + 7)
+variables:
+- x
+constante: true
+pistas:
+- es: Llama $u$ a $x^2 + 7$ y mira si $u'$ está multiplicando.
+  en: Call $x^2 + 7$ $u$ and check whether $u'$ appears as a factor.
+explicacion:
+  es: Con $u = x^2 + 7$, $u' = 2x$. Queda $\ln(x^2 + 7) + C$ ([[primitivas-casi-inmediatas|casi inmediata]]).
+  en: With $u = x^2 + 7$, $u' = 2x$. We get $\ln(x^2 + 7) + C$ ([[primitivas-casi-inmediatas|almost immediate]]).

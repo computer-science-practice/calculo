@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- primitivas-casi-inmediatas
+enunciado:
+  es: Calcula $\displaystyle\int 3x^2e^{x^3}\,dx$.
+  en: Find $\displaystyle\int 3x^2e^{x^3}\,dx$.
+respuesta:
+  valor: e^(x^3)
+variables:
+- x
+constante: true
+pistas:
+- es: Llama $u$ a $x^3$ y mira si $u'$ está multiplicando.
+  en: Call $x^3$ $u$ and check whether $u'$ appears as a factor.
+explicacion:
+  es: Con $u = x^3$, $u' = 3x^2$. Queda $e^{x^3} + C$ ([[primitivas-casi-inmediatas|casi inmediata]]).
+  en: With $u = x^3$, $u' = 3x^2$. We get $e^{x^3} + C$ ([[primitivas-casi-inmediatas|almost immediate]]).

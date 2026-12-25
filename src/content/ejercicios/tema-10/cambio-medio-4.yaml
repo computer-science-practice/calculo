@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- cambio-de-variable
+enunciado:
+  es: Calcula $\displaystyle\int \dfrac{e^{2x}}{1 + e^x}\,dx$ con el cambio $t = e^x$.
+  en: Find $\displaystyle\int \dfrac{e^{2x}}{1 + e^x}\,dx$ with the substitution $t = e^x$.
+respuesta:
+  valor: e^x - ln(1 + e^x)
+variables:
+- x
+constante: true
+pistas:
+- es: Cambia también $dx$ y, al final, deshaz el cambio.
+  en: Change $dx$ too and, at the end, undo the substitution.
+explicacion:
+  es: Queda $\displaystyle\int \dfrac{t}{1 + t}\,dt$, y al volver a $x$ sale $e^x - \ln(1 + e^x) + C$
+    ([[cambio-de-variable|cambio de variable]]).
+  en: We get $\displaystyle\int \dfrac{t}{1 + t}\,dt$, and going back to $x$ gives $e^x - \ln(1 + e^x)
+    + C$ ([[cambio-de-variable|substitution]]).

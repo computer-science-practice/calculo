@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- primitiva
+enunciado:
+  es: Halla la primitiva $F$ de $f(x) = x \cos x$ con $F(0) = 1$.
+  en: Find the antiderivative $F$ of $f(x) = x \cos x$ with $F(0) = 1$.
+respuesta:
+  valor: x sen(x) + cos(x)
+etiqueta:
+  es: $F(x) =$
+  en: $F(x) =$
+variables:
+- x
+pistas:
+- es: Integra y usa el valor para hallar $C$.
+  en: Integrate and use the value to find $C$.
+explicacion:
+  es: Una primitiva es $x \operatorname{sen} x + \cos x$; al pedir que valga $1$ en $0$ sale $F(x) = x
+    \operatorname{sen} x + \cos x$ ([[primitiva|primitiva]]).
+  en: One antiderivative is $x \operatorname{sen} x + \cos x$; asking for the value $1$ at $0$ gives $F(x)
+    = x \operatorname{sen} x + \cos x$ ([[primitiva|antiderivative]]).

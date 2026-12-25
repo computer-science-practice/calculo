@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- primitiva
+enunciado:
+  es: Halla la primitiva $F$ de $f(x) = \ln x$ con $F(1) = 0$.
+  en: Find the antiderivative $F$ of $f(x) = \ln x$ with $F(1) = 0$.
+respuesta:
+  valor: x ln(x) - x + 1
+etiqueta:
+  es: $F(x) =$
+  en: $F(x) =$
+variables:
+- x
+pistas:
+- es: Integra y usa el valor para hallar $C$.
+  en: Integrate and use the value to find $C$.
+explicacion:
+  es: Una primitiva es $x \ln x - x$; al pedir que valga $0$ en $1$ sale $F(x) = x \ln x - x + 1$ ([[primitiva|primitiva]]).
+  en: One antiderivative is $x \ln x - x$; asking for the value $0$ at $1$ gives $F(x) = x \ln x - x +
+    1$ ([[primitiva|antiderivative]]).

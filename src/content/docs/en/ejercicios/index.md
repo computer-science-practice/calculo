@@ -24,3 +24,7 @@ exact result is given ($\sqrt{2}$, not $1{,}41$).
 7. [Mean value theorem and L'Hôpital's rule](tema-7/) · [exam](tema-7/examen/)
 8. [Extrema, optimisation and curve sketching](tema-8/) · [exam](tema-8/examen/)
 9. [Taylor polynomials and Newton's method](tema-9/) · [exam](tema-9/examen/)
+
+## Integrals
+
+10. [Antiderivatives](tema-10/) · [exam](tema-10/examen/)

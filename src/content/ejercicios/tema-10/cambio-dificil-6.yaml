@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- cambio-de-variable
+enunciado:
+  es: Calcula $\displaystyle\int \cos(\sqrt{x})\,dx$.
+  en: Find $\displaystyle\int \cos(\sqrt{x})\,dx$.
+respuesta:
+  valor: 2raiz(x)sen(raiz(x)) + 2cos(raiz(x))
+variables:
+- x
+constante: true
+pistas:
+- es: Busca un cambio que quite $\sqrt{x}$.
+  en: Look for a substitution that removes $\sqrt{x}$.
+explicacion:
+  es: Con $t = \sqrt{x}$ queda $\int 2t\cos t\,dt$, por partes. Al deshacer el cambio, $2 \sqrt{x} \operatorname{sen}(\sqrt{x})
+    + 2 \cos(\sqrt{x}) + C$ ([[cambio-de-variable|cambio de variable]]).
+  en: With $t = \sqrt{x}$ we get $\int 2t\cos t\,dt$, by parts. Undoing the substitution, $2 \sqrt{x}
+    \operatorname{sen}(\sqrt{x}) + 2 \cos(\sqrt{x}) + C$ ([[cambio-de-variable|substitution]]).

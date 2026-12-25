@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- primitiva
+enunciado:
+  es: Halla la primitiva $F$ de $f(x) = \dfrac{1}{x}$ que cumple $F(1) = 6$ (con $x > 0$).
+  en: Find the antiderivative $F$ of $f(x) = \dfrac{1}{x}$ with $F(1) = 6$ (with $x > 0$).
+respuesta:
+  valor: ln(x) + 6
+etiqueta:
+  es: $F(x) =$
+  en: $F(x) =$
+variables:
+- x
+pistas:
+- es: Primero todas las primitivas; después, el valor de $C$.
+  en: First all the antiderivatives; then, the value of $C$.
+explicacion:
+  es: Las primitivas son $\ln x + C$. De $F(1) = 0 + C = 6$ sale $C = 6$ ([[primitiva|primitiva]]).
+  en: The antiderivatives are $\ln x + C$. From $F(1) = 0 + C = 6$ we get $C = 6$ ([[primitiva|antiderivative]]).

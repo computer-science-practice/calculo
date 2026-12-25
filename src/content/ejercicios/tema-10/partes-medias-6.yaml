@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- integracion-por-partes
+enunciado:
+  es: Calcula $\displaystyle\int (2x + 1)e^x\,dx$.
+  en: Find $\displaystyle\int (2x + 1)e^x\,dx$.
+respuesta:
+  valor: (2x - 1)e^x
+variables:
+- x
+constante: true
+pistas:
+- es: Por partes, con $u = 2x + 1$.
+  en: By parts, with $u = 2x + 1$.
+explicacion:
+  es: Con $u = 2x + 1$ y $v = e^x$, la integral que queda es $\displaystyle\int 2e^x\,dx$. El resultado
+    es $(2x - 1)e^x + C$ ([[integracion-por-partes|por partes]]).
+  en: With $u = 2x + 1$ and $v = e^x$, the remaining integral is $\displaystyle\int 2e^x\,dx$. The result
+    is $(2x - 1)e^x + C$ ([[integracion-por-partes|by parts]]).

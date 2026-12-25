@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- integrales-trigonometricas
+enunciado:
+  es: Calcula $\displaystyle\int \cos^4 x\,dx$.
+  en: Find $\displaystyle\int \cos^4 x\,dx$.
+respuesta:
+  valor: 3x/8 + sen(2x)/4 + sen(4x)/32
+variables:
+- x
+constante: true
+pistas:
+- es: Transforma antes la función con una igualdad trigonométrica.
+  en: First transform the function with a trigonometric identity.
+explicacion:
+  es: '$\cos^4 x = \left(\frac{1 + \cos(2x)}{2}\right)^2 = \frac{1}{4} + \frac{\cos(2x)}{2} + \frac{1
+    + \cos(4x)}{8}$, y ahora cada trozo es inmediato o casi: $\dfrac{3x}{8} + \dfrac{\operatorname{sen}(2x)}{4}
+    + \dfrac{\operatorname{sen}(4x)}{32} + C$ ([[integrales-trigonometricas|senos y cosenos]]).'
+  en: '$\cos^4 x = \left(\frac{1 + \cos(2x)}{2}\right)^2 = \frac{1}{4} + \frac{\cos(2x)}{2} + \frac{1
+    + \cos(4x)}{8}$, and now each piece is immediate or almost: $\dfrac{3x}{8} + \dfrac{\operatorname{sen}(2x)}{4}
+    + \dfrac{\operatorname{sen}(4x)}{32} + C$ ([[integrales-trigonometricas|sines and cosines]]).'

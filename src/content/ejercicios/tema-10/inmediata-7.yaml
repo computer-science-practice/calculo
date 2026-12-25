@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- tabla-de-primitivas
+enunciado:
+  es: Calcula $\displaystyle\int \left(\dfrac{4}{1 + x^2}\right)\,dx$.
+  en: Find $\displaystyle\int \left(\dfrac{4}{1 + x^2}\right)\,dx$.
+respuesta:
+  valor: 4arctg(x)
+variables:
+- x
+constante: true
+pistas:
+- es: Usa la tabla de primitivas.
+  en: Use the table of antiderivatives.
+explicacion:
+  es: 'El $4$ sale fuera y queda la derivada del arcotangente: queda $4 \operatorname{arctg} x + C$ ([[tabla-de-primitivas|tabla
+    de primitivas]]).'
+  en: 'The $4$ comes out, leaving the derivative of the arctangent: we get $4 \operatorname{arctg} x +
+    C$ ([[tabla-de-primitivas|table of antiderivatives]]).'

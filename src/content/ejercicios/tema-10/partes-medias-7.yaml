@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- integracion-por-partes
+enunciado:
+  es: Calcula $\displaystyle\int \sqrt{x} \ln x\,dx$.
+  en: Find $\displaystyle\int \sqrt{x} \ln x\,dx$.
+respuesta:
+  valor: 2x raiz(x)ln(x)/3 - 4x raiz(x)/9
+variables:
+- x
+constante: true
+pistas:
+- es: Por partes, con $u = \ln x$.
+  en: By parts, with $u = \ln x$.
+explicacion:
+  es: Con $u = \ln x$ y $v = \dfrac{2x \sqrt{x}}{3}$, la integral que queda es $\displaystyle\int \dfrac{2
+    \sqrt{x}}{3}\,dx$. El resultado es $\dfrac{2x \sqrt{x} \ln x}{3} - \dfrac{4x \sqrt{x}}{9} + C$ ([[integracion-por-partes|por
+    partes]]).
+  en: With $u = \ln x$ and $v = \dfrac{2x \sqrt{x}}{3}$, the remaining integral is $\displaystyle\int
+    \dfrac{2 \sqrt{x}}{3}\,dx$. The result is $\dfrac{2x \sqrt{x} \ln x}{3} - \dfrac{4x \sqrt{x}}{9} +
+    C$ ([[integracion-por-partes|by parts]]).

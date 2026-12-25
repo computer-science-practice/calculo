@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- primitiva
+enunciado:
+  es: Halla la primitiva $F$ de $f(x) = 2|x|$ con $F(0) = 0$.
+  en: Find the antiderivative $F$ of $f(x) = 2|x|$ with $F(0) = 0$.
+respuesta:
+  valor: x abs(x)
+etiqueta:
+  es: $F(x) =$
+  en: $F(x) =$
+variables:
+- x
+pistas:
+- es: Hazlo aparte para $x > 0$ y para $x < 0$, y une los dos trozos en $0$.
+  en: Do it separately for $x > 0$ and $x < 0$, and join the two pieces at $0$.
+explicacion:
+  es: Para $x \geq 0$ es $x^2$ y para $x < 0$, $-x^2$; las dos valen $0$ en $0$. Se escribe todo junto
+    como $x|x|$ ([[primitiva|primitiva]]).
+  en: For $x \geq 0$ it is $x^2$ and for $x < 0$, $-x^2$; both equal $0$ at $0$. It can all be written
+    as $x|x|$ ([[primitiva|antiderivative]]).

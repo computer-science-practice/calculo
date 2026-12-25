@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- integrales-trigonometricas
+enunciado:
+  es: ¿Cómo se empieza $\displaystyle\int \operatorname{sen}^2 x\,dx$?
+  en: How do we start $\displaystyle\int \operatorname{sen}^2 x\,dx$?
+opciones:
+- texto:
+    es: Con el cambio $t = \operatorname{sen} x$
+    en: With the substitution $t = \operatorname{sen} x$
+  porque:
+    es: Aparece una raíz que complica.
+    en: A root appears that makes it harder.
+- texto:
+    es: Cambiando $\operatorname{sen}^2 x$ por $\dfrac{1 - \cos(2x)}{2}$
+    en: Replacing $\operatorname{sen}^2 x$ with $\dfrac{1 - \cos(2x)}{2}$
+  correcta: true
+  porque:
+    es: Baja el grado y queda inmediata.
+    en: It lowers the degree and becomes immediate.
+- texto:
+    es: Escribiendo directamente $\dfrac{\operatorname{sen}^3 x}{3}$
+    en: Writing $\dfrac{\operatorname{sen}^3 x}{3}$ directly
+  porque:
+    es: Falta la derivada, $\cos x$.
+    en: The derivative, $\cos x$, is missing.
+- texto:
+    es: Separando un factor $\operatorname{sen} x$
+    en: Taking out one factor $\operatorname{sen} x$
+  porque:
+    es: Eso va bien con exponentes impares.
+    en: That works well with odd exponents.
+pistas:
+- es: El exponente es par.
+  en: The exponent is even.
+explicacion:
+  es: Queda $\dfrac{x}{2} - \dfrac{\operatorname{sen}(2x)}{4} + C$ ([[integrales-trigonometricas|senos
+    y cosenos]]).
+  en: We get $\dfrac{x}{2} - \dfrac{\operatorname{sen}(2x)}{4} + C$ ([[integrales-trigonometricas|sines
+    and cosines]]).

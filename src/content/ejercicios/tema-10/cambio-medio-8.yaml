@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- cambio-de-variable
+enunciado:
+  es: Calcula $\displaystyle\int \dfrac{1}{x(1 + \ln^2 x)}\,dx$ con el cambio $t = \ln x$.
+  en: Find $\displaystyle\int \dfrac{1}{x(1 + \ln^2 x)}\,dx$ with the substitution $t = \ln x$.
+respuesta:
+  valor: arctg(ln(x))
+variables:
+- x
+constante: true
+pistas:
+- es: Cambia también $dx$ y, al final, deshaz el cambio.
+  en: Change $dx$ too and, at the end, undo the substitution.
+explicacion:
+  es: Queda $\displaystyle\int \dfrac{1}{1 + t^2}\,dt$, y al volver a $x$ sale $\operatorname{arctg}(\ln
+    x) + C$ ([[cambio-de-variable|cambio de variable]]).
+  en: We get $\displaystyle\int \dfrac{1}{1 + t^2}\,dt$, and going back to $x$ gives $\operatorname{arctg}(\ln
+    x) + C$ ([[cambio-de-variable|substitution]]).

@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- integracion-por-partes
+enunciado:
+  es: Calcula por partes $\displaystyle\int x \operatorname{sen} x\,dx$.
+  en: Integrate by parts $\displaystyle\int x \operatorname{sen} x\,dx$.
+respuesta:
+  valor: sen(x) - x cos(x)
+variables:
+- x
+constante: true
+pistas:
+- es: Toma $u = x$.
+  en: Take $u = x$.
+explicacion:
+  es: Con $u = x$ y $v = -\cos x$, queda $uv - \displaystyle\int -\cos x\,dx = \operatorname{sen} x -
+    x \cos x + C$ ([[integracion-por-partes|por partes]]).
+  en: With $u = x$ and $v = -\cos x$, we get $uv - \displaystyle\int -\cos x\,dx = \operatorname{sen}
+    x - x \cos x + C$ ([[integracion-por-partes|by parts]]).

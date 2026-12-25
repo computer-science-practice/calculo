@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- tabla-de-primitivas
+enunciado:
+  es: ¿Por qué la primitiva de $\dfrac{1}{x}$ es $\ln|x|$ y no solo $\ln x$?
+  en: Why is the antiderivative of $\dfrac{1}{x}$ equal to $\ln|x|$ and not just $\ln x$?
+opciones:
+- texto:
+    es: Porque la derivada de $\ln x$ es $\dfrac{1}{|x|}$ para todo $x$
+    en: Because the derivative of $\ln x$ is $\dfrac{1}{|x|}$ for every $x$
+  porque:
+    es: $\ln x$ no existe si $x < 0$.
+    en: $\ln x$ does not exist if $x < 0$.
+- texto:
+    es: Porque así se puede quitar la constante $C$
+    en: Because that way the constant $C$ can be dropped
+  porque:
+    es: La constante hace falta igual.
+    en: The constant is still needed.
+- texto:
+    es: Porque las primitivas tienen que ser siempre positivas
+    en: Because antiderivatives must always be positive
+  porque:
+    es: $\ln|x|$ es negativo entre $-1$ y $1$.
+    en: $\ln|x|$ is negative between $-1$ and $1$.
+- texto:
+    es: Porque $\dfrac{1}{x}$ también existe para $x < 0$, y ahí sirve $\ln(-x)$
+    en: Because $\dfrac{1}{x}$ also exists for $x < 0$, where $\ln(-x)$ works
+  correcta: true
+  porque:
+    es: $(\ln(-x))' = \frac{-1}{-x} = \frac{1}{x}$.
+    en: $(\ln(-x))' = \frac{-1}{-x} = \frac{1}{x}$.
+pistas:
+- es: Mira el dominio de las dos funciones.
+  en: Look at the domain of both functions.
+explicacion:
+  es: Con $|x|$ la primitiva vale en los dos trozos del dominio ([[tabla-de-primitivas|tabla de primitivas]]).
+  en: With $|x|$ the antiderivative works on both pieces of the domain ([[tabla-de-primitivas|table of
+    antiderivatives]]).

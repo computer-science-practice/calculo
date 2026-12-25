@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- primitivas-casi-inmediatas
+enunciado:
+  es: $f$ es positiva, $f(0) = 2$ y $\dfrac{f'(x)}{f(x)} = 2x$ para todo $x$. Halla $f(x)$.
+  en: $f$ is positive, $f(0) = 2$ and $\dfrac{f'(x)}{f(x)} = 2x$ for every $x$. Find $f(x)$.
+respuesta:
+  valor: 2e^(x^2)
+etiqueta:
+  es: $f(x) =$
+  en: $f(x) =$
+variables:
+- x
+pistas:
+- es: 'Integra los dos lados: a la izquierda sale un logaritmo.'
+  en: 'Integrate both sides: the left gives a logarithm.'
+explicacion:
+  es: $\ln f(x) = x^2 + C$, y $f(0) = 2$ da $C = \ln 2$. Entonces $f(x) = e^{x^2 + \ln 2} = 2e^{x^2}$
+    ([[primitivas-casi-inmediatas|tipo derivada entre función]]).
+  en: $\ln f(x) = x^2 + C$, and $f(0) = 2$ gives $C = \ln 2$. So $f(x) = e^{x^2 + \ln 2} = 2e^{x^2}$ ([[primitivas-casi-inmediatas|derivative
+    over function type]]).

@@ -1,0 +1,31 @@
+tipo: test
+dificultad: media
+conceptos:
+- primitiva
+enunciado:
+  es: ¿Verdadero o falso? Toda función continua tiene una primitiva que se puede escribir con las funciones
+    de siempre (potencias, exponenciales, logaritmos, senos…).
+  en: True or false? Every continuous function has an antiderivative that can be written with the usual
+    functions (powers, exponentials, logarithms, sines…).
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: Piensa en $e^{x^2}$.
+  en: Think of $e^{x^2}$.
+explicacion:
+  es: $e^{x^2}$ y $e^{-x^2}$ son continuas y tienen primitivas (tema 12), pero no se pueden escribir con
+    las funciones de siempre ([[primitivas-casi-inmediatas|casi inmediatas]]).
+  en: $e^{x^2}$ and $e^{-x^2}$ are continuous and have antiderivatives (topic 12), but they cannot be
+    written with the usual functions ([[primitivas-casi-inmediatas|almost immediate]]).

@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- primitiva
+enunciado:
+  es: Un coche frena con aceleración $-6$ m/s² desde $24$ m/s. ¿Cuántos metros recorre hasta pararse?
+  en: A car brakes with acceleration $-6$ m/s² from $24$ m/s. How many metres does it cover before stopping?
+respuesta:
+  valor: '48'
+pistas:
+- es: 'Integra dos veces: de aceleración a velocidad y a posición.'
+  en: 'Integrate twice: from acceleration to velocity and to position.'
+explicacion:
+  es: $v(t) = 24 - 6t$, que es $0$ en $t = 4$. $s(t) = 24t - 3t^2$ y $s(4) = 96 - 48 = 48$ ([[primitiva|primitiva]]).
+  en: $v(t) = 24 - 6t$, which is $0$ at $t = 4$. $s(t) = 24t - 3t^2$ and $s(4) = 96 - 48 = 48$ ([[primitiva|antiderivative]]).

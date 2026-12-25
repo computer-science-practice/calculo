@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- integracion-por-partes
+enunciado:
+  es: Alguien escribe $\displaystyle\int x\cos x\,dx = x\operatorname{sen} x - \cos x + C$. ¿Qué ha fallado?
+  en: Someone writes $\displaystyle\int x\cos x\,dx = x\operatorname{sen} x - \cos x + C$. What went wrong?
+opciones:
+- texto:
+    es: Falta un $2$ en $x\operatorname{sen} x$
+    en: A $2$ is missing in $x\operatorname{sen} x$
+  porque:
+    es: Ese término está bien.
+    en: That term is right.
+- texto:
+    es: 'La elección de $u$: tenía que ser $\cos x$'
+    en: 'The choice of $u$: it had to be $\cos x$'
+  porque:
+    es: Con $u = x$ la integral se simplifica.
+    en: With $u = x$ the integral becomes simpler.
+- texto:
+    es: 'Nada: el resultado es correcto'
+    en: 'Nothing: the result is right'
+  porque:
+    es: Al derivar sale $x\cos x + 2\operatorname{sen} x$.
+    en: Differentiating gives $x\cos x + 2\operatorname{sen} x$.
+- texto:
+    es: 'Un signo: $-\displaystyle\int \operatorname{sen} x\,dx = +\cos x$'
+    en: 'A sign: $-\displaystyle\int \operatorname{sen} x\,dx = +\cos x$'
+  correcta: true
+  porque:
+    es: La primitiva del seno es $-\cos x$.
+    en: The antiderivative of the sine is $-\cos x$.
+pistas:
+- es: Deriva el resultado.
+  en: Differentiate the result.
+explicacion:
+  es: $\displaystyle\int x\cos x\,dx = x\operatorname{sen} x - \int \operatorname{sen} x\,dx = x\operatorname{sen}
+    x + \cos x + C$ ([[integracion-por-partes|por partes]]).
+  en: $\displaystyle\int x\cos x\,dx = x\operatorname{sen} x - \int \operatorname{sen} x\,dx = x\operatorname{sen}
+    x + \cos x + C$ ([[integracion-por-partes|by parts]]).

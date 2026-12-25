@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- cambio-de-variable
+enunciado:
+  es: Con $t = \sqrt{x}$ alguien escribe $\displaystyle\int \frac{\operatorname{sen}\sqrt{x}}{\sqrt{x}}\,dx
+    = \int \frac{\operatorname{sen} t}{t}\,dt$. ¿Qué falla?
+  en: With $t = \sqrt{x}$ someone writes $\displaystyle\int \frac{\operatorname{sen}\sqrt{x}}{\sqrt{x}}\,dx
+    = \int \frac{\operatorname{sen} t}{t}\,dt$. What is wrong?
+opciones:
+- texto:
+    es: El cambio no se puede hacer con una raíz
+    en: The substitution cannot be made with a root
+  porque:
+    es: Es justo el cambio adecuado.
+    en: It is exactly the right one.
+- texto:
+    es: No ha cambiado $dx$, que es $2t\,dt$
+    en: They did not change $dx$, which is $2t\,dt$
+  correcta: true
+  porque:
+    es: Con él, la $t$ de abajo desaparece.
+    en: With it, the $t$ at the bottom disappears.
+- texto:
+    es: Tenía que ser $\operatorname{sen}(t^2)$
+    en: It had to be $\operatorname{sen}(t^2)$
+  porque:
+    es: $\sqrt{x}$ es $t$.
+    en: $\sqrt{x}$ is $t$.
+- texto:
+    es: 'Nada: está bien'
+    en: 'Nothing: it is right'
+  porque:
+    es: Falta la derivada del cambio.
+    en: The derivative of the substitution is missing.
+pistas:
+- es: Calcula $dx$ a partir de $x = t^2$.
+  en: Find $dx$ from $x = t^2$.
+explicacion:
+  es: Lo correcto es $\displaystyle\int \frac{\operatorname{sen} t}{t}\,2t\,dt = \int 2\operatorname{sen}
+    t\,dt = -2\cos\sqrt{x} + C$ ([[cambio-de-variable|cambio de variable]]).
+  en: The right one is $\displaystyle\int \frac{\operatorname{sen} t}{t}\,2t\,dt = \int 2\operatorname{sen}
+    t\,dt = -2\cos\sqrt{x} + C$ ([[cambio-de-variable|substitution]]).

@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- tabla-de-primitivas
+enunciado:
+  es: Calcula $\displaystyle\int \dfrac{1}{x^3}\,dx$.
+  en: Find $\displaystyle\int \dfrac{1}{x^3}\,dx$.
+respuesta:
+  valor: -1/(2x^2)
+variables:
+- x
+constante: true
+pistas:
+- es: Usa la tabla de primitivas.
+  en: Use the table of antiderivatives.
+explicacion:
+  es: 'Es $x^{-3}$, y su primitiva es $\frac{x^{-2}}{-2}$: queda $-\dfrac{1}{2x^2} + C$ ([[tabla-de-primitivas|tabla
+    de primitivas]]).'
+  en: 'It is $x^{-3}$, and its antiderivative is $\frac{x^{-2}}{-2}$: we get $-\dfrac{1}{2x^2} + C$ ([[tabla-de-primitivas|table
+    of antiderivatives]]).'

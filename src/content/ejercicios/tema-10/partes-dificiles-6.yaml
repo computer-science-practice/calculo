@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- integracion-por-partes
+enunciado:
+  es: Calcula $\displaystyle\int x \operatorname{arctg} x\,dx$.
+  en: Find $\displaystyle\int x \operatorname{arctg} x\,dx$.
+respuesta:
+  valor: ((x^2 + 1)arctg(x) - x)/2
+variables:
+- x
+constante: true
+pistas:
+- es: 'Hace falta más de un paso: mira qué se simplifica al derivar.'
+  en: 'More than one step is needed: see what becomes simpler when differentiated.'
+explicacion:
+  es: Con $v = \frac{x^2 + 1}{2}$ la integral que queda es $\int \frac{1}{2}\,dx$. El resultado es $\dfrac{(x^2
+    + 1) \operatorname{arctg} x - x}{2} + C$ ([[integracion-por-partes|por partes]]).
+  en: With $v = \frac{x^2 + 1}{2}$ the remaining integral is $\int \frac{1}{2}\,dx$. The result is $\dfrac{(x^2
+    + 1) \operatorname{arctg} x - x}{2} + C$ ([[integracion-por-partes|by parts]]).

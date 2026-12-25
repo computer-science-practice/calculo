@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- tabla-de-primitivas
+enunciado:
+  es: Calcula $\displaystyle\int \frac{(x + 1)^2}{\sqrt{x}}\,dx$.
+  en: Find $\displaystyle\int \frac{(x + 1)^2}{\sqrt{x}}\,dx$.
+respuesta:
+  valor: 2x^2 raiz(x)/5 + 4x raiz(x)/3 + 2raiz(x)
+variables:
+- x
+constante: true
+pistas:
+- es: Desarrolla el cuadrado y divide cada término por $x^{1/2}$.
+  en: Expand the square and divide each term by $x^{1/2}$.
+explicacion:
+  es: Es $\displaystyle\int \left(x^{3/2} + 2x^{1/2} + x^{-1/2}\right) dx = \frac{2}{5}x^{5/2} + \frac{4}{3}x^{3/2}
+    + 2x^{1/2} + C$ ([[tabla-de-primitivas|tabla de primitivas]]).
+  en: It is $\displaystyle\int \left(x^{3/2} + 2x^{1/2} + x^{-1/2}\right) dx = \frac{2}{5}x^{5/2} + \frac{4}{3}x^{3/2}
+    + 2x^{1/2} + C$ ([[tabla-de-primitivas|table of antiderivatives]]).

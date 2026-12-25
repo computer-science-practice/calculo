@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- primitiva
+enunciado:
+  es: Halla la primitiva $F$ de $f(x) = xe^{x^2}$ con $F(0) = 1$.
+  en: Find the antiderivative $F$ of $f(x) = xe^{x^2}$ with $F(0) = 1$.
+respuesta:
+  valor: e^(x^2)/2 + 1/2
+etiqueta:
+  es: $F(x) =$
+  en: $F(x) =$
+variables:
+- x
+pistas:
+- es: Integra y usa el valor para hallar $C$.
+  en: Integrate and use the value to find $C$.
+explicacion:
+  es: Una primitiva es $\dfrac{e^{x^2}}{2}$; al pedir que valga $1$ en $0$ sale $F(x) = \dfrac{e^{x^2}}{2}
+    + \dfrac{1}{2}$ ([[primitiva|primitiva]]).
+  en: One antiderivative is $\dfrac{e^{x^2}}{2}$; asking for the value $1$ at $0$ gives $F(x) = \dfrac{e^{x^2}}{2}
+    + \dfrac{1}{2}$ ([[primitiva|antiderivative]]).

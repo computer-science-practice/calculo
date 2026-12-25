@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- cambio-de-variable
+enunciado:
+  es: Calcula $\displaystyle\int e^{\sqrt{x}}\,dx$ con el cambio $t = \sqrt{x}$.
+  en: Find $\displaystyle\int e^{\sqrt{x}}\,dx$ with the substitution $t = \sqrt{x}$.
+respuesta:
+  valor: 2(raiz(x) - 1)e^(raiz(x))
+variables:
+- x
+constante: true
+pistas:
+- es: Cambia también $dx$ y, al final, deshaz el cambio.
+  en: Change $dx$ too and, at the end, undo the substitution.
+explicacion:
+  es: Queda $\displaystyle\int 2te^t\,dt$, y al volver a $x$ sale $2(\sqrt{x} - 1)e^{\sqrt{x}} + C$ ([[cambio-de-variable|cambio
+    de variable]]).
+  en: We get $\displaystyle\int 2te^t\,dt$, and going back to $x$ gives $2(\sqrt{x} - 1)e^{\sqrt{x}} +
+    C$ ([[cambio-de-variable|substitution]]).

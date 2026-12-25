@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- cambio-de-variable
+enunciado:
+  es: Calcula $\displaystyle\int \dfrac{1}{e^x + e^{-x}}\,dx$.
+  en: Find $\displaystyle\int \dfrac{1}{e^x + e^{-x}}\,dx$.
+respuesta:
+  valor: arctg(e^x)
+variables:
+- x
+constante: true
+pistas:
+- es: Busca un cambio que quite $e^x$.
+  en: Look for a substitution that removes $e^x$.
+explicacion:
+  es: Con $t = e^x$ queda $\int \frac{1}{t + \frac{1}{t}} \cdot \frac{dt}{t} = \int \frac{dt}{t^2 + 1}$.
+    Al deshacer el cambio, $\operatorname{arctg}(e^x) + C$ ([[cambio-de-variable|cambio de variable]]).
+  en: With $t = e^x$ we get $\int \frac{1}{t + \frac{1}{t}} \cdot \frac{dt}{t} = \int \frac{dt}{t^2 +
+    1}$. Undoing the substitution, $\operatorname{arctg}(e^x) + C$ ([[cambio-de-variable|substitution]]).

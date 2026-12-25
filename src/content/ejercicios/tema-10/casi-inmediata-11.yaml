@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- primitivas-casi-inmediatas
+enunciado:
+  es: Calcula $\displaystyle\int \dfrac{x}{1 + x^4}\,dx$.
+  en: Find $\displaystyle\int \dfrac{x}{1 + x^4}\,dx$.
+respuesta:
+  valor: arctg(x^2)/2
+variables:
+- x
+constante: true
+pistas:
+- es: Llama $u$ a $x^2$.
+  en: Call $x^2$ $u$.
+explicacion:
+  es: Con $u = x^2$, $u' = 2x$, que está en la función salvo, como mucho, un número. Queda $\dfrac{\operatorname{arctg}(x^2)}{2}
+    + C$ ([[primitivas-casi-inmediatas|casi inmediata]]).
+  en: With $u = x^2$, $u' = 2x$, which is in the function except, at most, for a number. We get $\dfrac{\operatorname{arctg}(x^2)}{2}
+    + C$ ([[primitivas-casi-inmediatas|almost immediate]]).

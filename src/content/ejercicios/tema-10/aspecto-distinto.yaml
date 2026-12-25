@@ -1,0 +1,29 @@
+tipo: test
+dificultad: baja
+conceptos:
+- primitiva
+enunciado:
+  es: ¿Verdadero o falso? Una persona obtiene $\operatorname{sen}^2 x + C$ y otra, $-\cos^2 x + C$, para
+    $\displaystyle\int 2\operatorname{sen} x\cos x\,dx$. Las dos están bien.
+  en: True or false? One person gets $\operatorname{sen}^2 x + C$ and another, $-\cos^2 x + C$, for $\displaystyle\int
+    2\operatorname{sen} x\cos x\,dx$. Both are right.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+pistas:
+- es: Resta los dos resultados.
+  en: Subtract the two results.
+explicacion:
+  es: '$\operatorname{sen}^2 x - (-\cos^2 x) = 1$: se diferencian en un número ([[primitiva|primitiva]]).'
+  en: '$\operatorname{sen}^2 x - (-\cos^2 x) = 1$: they differ by a number ([[primitiva|antiderivative]]).'

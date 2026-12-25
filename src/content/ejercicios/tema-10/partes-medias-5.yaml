@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- integracion-por-partes
+enunciado:
+  es: Calcula $\displaystyle\int \dfrac{\ln x}{x^2}\,dx$.
+  en: Find $\displaystyle\int \dfrac{\ln x}{x^2}\,dx$.
+respuesta:
+  valor: -(ln(x) + 1)/x
+variables:
+- x
+constante: true
+pistas:
+- es: Por partes, con $u = \ln x$.
+  en: By parts, with $u = \ln x$.
+explicacion:
+  es: Con $u = \ln x$ y $v = -\dfrac{1}{x}$, la integral que queda es $\displaystyle\int -\dfrac{1}{x^2}\,dx$.
+    El resultado es $-\dfrac{\ln x + 1}{x} + C$ ([[integracion-por-partes|por partes]]).
+  en: With $u = \ln x$ and $v = -\dfrac{1}{x}$, the remaining integral is $\displaystyle\int -\dfrac{1}{x^2}\,dx$.
+    The result is $-\dfrac{\ln x + 1}{x} + C$ ([[integracion-por-partes|by parts]]).

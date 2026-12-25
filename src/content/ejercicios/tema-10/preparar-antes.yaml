@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- tabla-de-primitivas
+enunciado:
+  es: Calcula $\displaystyle\int \frac{x^3 + 2x}{x}\,dx$.
+  en: Find $\displaystyle\int \frac{x^3 + 2x}{x}\,dx$.
+respuesta:
+  valor: x^3/3 + 2x
+variables:
+- x
+constante: true
+pistas:
+- es: Haz antes la división.
+  en: Divide first.
+explicacion:
+  es: $\dfrac{x^3 + 2x}{x} = x^2 + 2$, y su primitiva es $\dfrac{x^3}{3} + 2x + C$ ([[tabla-de-primitivas|tabla
+    de primitivas]]).
+  en: $\dfrac{x^3 + 2x}{x} = x^2 + 2$, and its antiderivative is $\dfrac{x^3}{3} + 2x + C$ ([[tabla-de-primitivas|table
+    of antiderivatives]]).

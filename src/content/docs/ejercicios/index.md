@@ -24,3 +24,7 @@ resultado exacto ($\sqrt{2}$, no $1{,}41$).
 7. [Teorema del valor medio y regla de L'Hôpital](tema-7/) · [examen](tema-7/examen/)
 8. [Extremos, optimización y representación de funciones](tema-8/) · [examen](tema-8/examen/)
 9. [Polinomio de Taylor y método de Newton](tema-9/) · [examen](tema-9/examen/)
+
+## Integrales
+
+10. [Primitivas](tema-10/) · [examen](tema-10/examen/)

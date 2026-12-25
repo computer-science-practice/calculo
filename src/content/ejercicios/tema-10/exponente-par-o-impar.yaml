@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- integrales-trigonometricas
+enunciado:
+  es: ¿En cuál de estas integrales hacen falta las fórmulas del ángulo doble?
+  en: Which of these integrals needs the double-angle formulas?
+opciones:
+- texto:
+    es: En $\displaystyle\int \operatorname{sen} x\cos^4 x\,dx$
+    en: In $\displaystyle\int \operatorname{sen} x\cos^4 x\,dx$
+  porque:
+    es: Es casi inmediata.
+    en: It is almost immediate.
+- texto:
+    es: En $\displaystyle\int \operatorname{sen}^2 x\cos^4 x\,dx$
+    en: In $\displaystyle\int \operatorname{sen}^2 x\cos^4 x\,dx$
+  correcta: true
+  porque:
+    es: Los dos exponentes son pares.
+    en: Both exponents are even.
+- texto:
+    es: En $\displaystyle\int \operatorname{sen}^5 x\cos^2 x\,dx$
+    en: In $\displaystyle\int \operatorname{sen}^5 x\cos^2 x\,dx$
+  porque:
+    es: Se separa un seno.
+    en: Take out one sine.
+- texto:
+    es: En $\displaystyle\int \operatorname{sen}^2 x\cos^3 x\,dx$
+    en: In $\displaystyle\int \operatorname{sen}^2 x\cos^3 x\,dx$
+  porque:
+    es: Se separa un coseno.
+    en: Take out one cosine.
+pistas:
+- es: Mira si algún exponente es impar.
+  en: Check whether some exponent is odd.
+explicacion:
+  es: Con un exponente impar se separa un factor; con los dos pares hay que bajar el grado ([[integrales-trigonometricas|senos
+    y cosenos]]).
+  en: With an odd exponent we take out one factor; with both even, the degree must be lowered ([[integrales-trigonometricas|sines
+    and cosines]]).

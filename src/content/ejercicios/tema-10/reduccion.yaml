@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- integracion-por-partes
+enunciado:
+  es: Con $I_n = \displaystyle\int x^n e^x dx$, ¿qué relación sale al integrar por partes?
+  en: With $I_n = \displaystyle\int x^n e^x dx$, which relation comes from integrating by parts?
+opciones:
+- texto:
+    es: $I_n = x^n e^x - I_{n-1}$, válida para $n \geq 1$
+    en: $I_n = x^n e^x - I_{n-1}$, valid for $n \geq 1$
+  porque:
+    es: Al derivar $x^n$ sale un $n$.
+    en: Differentiating $x^n$ gives an $n$.
+- texto:
+    es: $I_n = x^n e^x + nI_{n-1}$, válida para $n \geq 1$
+    en: $I_n = x^n e^x + nI_{n-1}$, valid for $n \geq 1$
+  porque:
+    es: En la fórmula se resta.
+    en: The formula subtracts.
+- texto:
+    es: $I_n = nx^{n-1}e^x - I_{n-1}$, válida para $n \geq 1$
+    en: $I_n = nx^{n-1}e^x - I_{n-1}$, valid for $n \geq 1$
+  porque:
+    es: $uv$ es $x^n e^x$.
+    en: $uv$ is $x^n e^x$.
+- texto:
+    es: $I_n = x^n e^x - nI_{n-1}$, válida para $n \geq 1$
+    en: $I_n = x^n e^x - nI_{n-1}$, valid for $n \geq 1$
+  correcta: true
+  porque:
+    es: $u = x^n$ y $dv = e^x dx$.
+    en: $u = x^n$ and $dv = e^x dx$.
+pistas:
+- es: $du = nx^{n-1}dx$.
+  en: $du = nx^{n-1}dx$.
+explicacion:
+  es: $\displaystyle\int x^n e^x dx = x^n e^x - \int nx^{n-1}e^x dx$ ([[integracion-por-partes|por partes]]).
+    Así se baja el grado hasta $I_0 = e^x + C$.
+  en: $\displaystyle\int x^n e^x dx = x^n e^x - \int nx^{n-1}e^x dx$ ([[integracion-por-partes|by parts]]).
+    This lowers the degree down to $I_0 = e^x + C$.

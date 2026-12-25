@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- cambio-de-variable
+enunciado:
+  es: Con $t = e^x$, ¿en qué se convierte $\displaystyle\int \frac{e^x}{1 + e^{2x}}\,dx$?
+  en: With $t = e^x$, what does $\displaystyle\int \frac{e^x}{1 + e^{2x}}\,dx$ become?
+opciones:
+- texto:
+    es: En la integral $\displaystyle\int \frac{t}{1 + t^2}\,dt$
+    en: The integral $\displaystyle\int \frac{t}{1 + t^2}\,dt$
+  porque:
+    es: Falta cambiar $dx$ por $\frac{dt}{t}$.
+    en: $dx$ must be changed to $\frac{dt}{t}$.
+- texto:
+    es: En la integral $\displaystyle\int \frac{dt}{1 + 2t}$
+    en: The integral $\displaystyle\int \frac{dt}{1 + 2t}$
+  porque:
+    es: $e^{2x} = t^2$.
+    en: $e^{2x} = t^2$.
+- texto:
+    es: En la integral $\displaystyle\int \frac{t^2}{1 + t^2}\,dt$
+    en: The integral $\displaystyle\int \frac{t^2}{1 + t^2}\,dt$
+  porque:
+    es: $dx = \frac{dt}{t}$, no $t\,dt$.
+    en: $dx = \frac{dt}{t}$, not $t\,dt$.
+- texto:
+    es: En la integral $\displaystyle\int \frac{dt}{1 + t^2}$
+    en: The integral $\displaystyle\int \frac{dt}{1 + t^2}$
+  correcta: true
+  porque:
+    es: $dt = e^x dx$.
+    en: $dt = e^x dx$.
+pistas:
+- es: $e^{2x} = (e^x)^2$.
+  en: $e^{2x} = (e^x)^2$.
+explicacion:
+  es: $dt = e^x dx$ está entero en el numerador. El resultado es $\operatorname{arctg}(e^x) + C$ ([[cambio-de-variable|cambio
+    de variable]]).
+  en: $dt = e^x dx$ is all in the numerator. The result is $\operatorname{arctg}(e^x) + C$ ([[cambio-de-variable|substitution]]).

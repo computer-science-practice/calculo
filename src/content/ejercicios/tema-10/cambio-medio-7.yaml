@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- cambio-de-variable
+enunciado:
+  es: Calcula $\displaystyle\int x(x - 2)^6\,dx$ con el cambio $t = x - 2$.
+  en: Find $\displaystyle\int x(x - 2)^6\,dx$ with the substitution $t = x - 2$.
+respuesta:
+  valor: (x - 2)^8/8 + 2(x - 2)^7/7
+variables:
+- x
+constante: true
+pistas:
+- es: Cambia también $dx$ y, al final, deshaz el cambio.
+  en: Change $dx$ too and, at the end, undo the substitution.
+explicacion:
+  es: Queda $\displaystyle\int \left(t^7 + 2t^6\right)\,dt$, y al volver a $x$ sale $\dfrac{(x - 2)^8}{8}
+    + \dfrac{2(x - 2)^7}{7} + C$ ([[cambio-de-variable|cambio de variable]]).
+  en: We get $\displaystyle\int \left(t^7 + 2t^6\right)\,dt$, and going back to $x$ gives $\dfrac{(x -
+    2)^8}{8} + \dfrac{2(x - 2)^7}{7} + C$ ([[cambio-de-variable|substitution]]).

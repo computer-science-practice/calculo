@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- tabla-de-primitivas
+enunciado:
+  es: Calcula $\displaystyle\int \left(6x^2 - 4x + 3\right)\,dx$.
+  en: Find $\displaystyle\int \left(6x^2 - 4x + 3\right)\,dx$.
+respuesta:
+  valor: 2x^3 - 2x^2 + 3x
+variables:
+- x
+constante: true
+pistas:
+- es: Usa la tabla de primitivas.
+  en: Use the table of antiderivatives.
+explicacion:
+  es: 'Se integra cada potencia: queda $2x^3 - 2x^2 + 3x + C$ ([[tabla-de-primitivas|tabla de primitivas]]).'
+  en: 'Integrate each power: we get $2x^3 - 2x^2 + 3x + C$ ([[tabla-de-primitivas|table of antiderivatives]]).'

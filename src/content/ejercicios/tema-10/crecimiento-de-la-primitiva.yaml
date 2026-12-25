@@ -1,0 +1,33 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- primitiva
+enunciado:
+  es: La figura es la gráfica de $f$. ¿Dónde tiene un máximo relativo cualquier primitiva de $f$?
+  en: The figure is the graph of $f$. Where does any antiderivative of $f$ have a relative maximum?
+figura:
+  grafica:
+    descripcion:
+      es: Recta decreciente que corta al eje horizontal en x = 2.
+      en: Decreasing line that crosses the horizontal axis at x = 2.
+    x:
+    - -2
+    - 6
+    y:
+    - -4
+    - 4
+    curvas:
+    - f: 2 - x
+respuesta:
+  valor: '2'
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: La derivada de la primitiva es $f$.
+  en: The derivative of the antiderivative is $f$.
+explicacion:
+  es: '$F'' = f$ es positiva antes de $2$ y negativa después: $F$ sube y luego baja ([[primitiva|primitiva]]
+    y [[criterios-de-extremos|criterio de la derivada primera]]).'
+  en: '$F'' = f$ is positive before $2$ and negative after: $F$ rises and then falls ([[primitiva|antiderivative]]
+    and [[criterios-de-extremos|first derivative test]]).'

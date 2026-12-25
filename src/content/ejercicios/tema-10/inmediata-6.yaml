@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- tabla-de-primitivas
+enunciado:
+  es: Calcula $\displaystyle\int \left(2 \operatorname{sen} x + 3 \cos x\right)\,dx$.
+  en: Find $\displaystyle\int \left(2 \operatorname{sen} x + 3 \cos x\right)\,dx$.
+respuesta:
+  valor: 3sen(x) - 2cos(x)
+variables:
+- x
+constante: true
+pistas:
+- es: Usa la tabla de primitivas.
+  en: Use the table of antiderivatives.
+explicacion:
+  es: 'La primitiva de $\operatorname{sen} x$ es $-\cos x$ y la de $\cos x$, $\operatorname{sen} x$: queda
+    $3 \operatorname{sen} x - 2 \cos x + C$ ([[tabla-de-primitivas|tabla de primitivas]]).'
+  en: 'The antiderivative of $\operatorname{sen} x$ is $-\cos x$ and that of $\cos x$, $\operatorname{sen}
+    x$: we get $3 \operatorname{sen} x - 2 \cos x + C$ ([[tabla-de-primitivas|table of antiderivatives]]).'

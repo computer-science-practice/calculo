@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- integracion-por-partes
+enunciado:
+  es: ¿Qué fórmula da la primitiva de una función inversa, con $F$ una primitiva de $f$?
+  en: Which formula gives the antiderivative of an inverse function, with $F$ an antiderivative of $f$?
+opciones:
+- texto:
+    es: $\displaystyle\int f^{-1}(x)\,dx = F(f^{-1}(x)) + C$, componiendo
+    en: $\displaystyle\int f^{-1}(x)\,dx = F(f^{-1}(x)) + C$, composing
+  porque:
+    es: Con $f = e^x$ daría $x$.
+    en: With $f = e^x$ it would give $x$.
+- texto:
+    es: $\displaystyle\int f^{-1}(x)\,dx = xf^{-1}(x) + F(f^{-1}(x)) + C$, por partes
+    en: $\displaystyle\int f^{-1}(x)\,dx = xf^{-1}(x) + F(f^{-1}(x)) + C$, by parts
+  porque:
+    es: Con $f = e^x$ daría $x\ln x + x$.
+    en: With $f = e^x$ it would give $x\ln x + x$.
+- texto:
+    es: $\displaystyle\int f^{-1}(x)\,dx = xf^{-1}(x) - F(f^{-1}(x)) + C$, por partes
+    en: $\displaystyle\int f^{-1}(x)\,dx = xf^{-1}(x) - F(f^{-1}(x)) + C$, by parts
+  correcta: true
+  porque:
+    es: Con $f = e^x$ da $x\ln x - x$.
+    en: With $f = e^x$ it gives $x\ln x - x$.
+- texto:
+    es: $\displaystyle\int f^{-1}(x)\,dx = F^{-1}(x) + C$, invirtiendo
+    en: $\displaystyle\int f^{-1}(x)\,dx = F^{-1}(x) + C$, inverting
+  porque:
+    es: Con $f = e^x$ daría $\ln x$.
+    en: With $f = e^x$ it would give $\ln x$.
+pistas:
+- es: Prueba con $f(x) = e^x$, cuya inversa es $\ln x$.
+  en: Try $f(x) = e^x$, whose inverse is $\ln x$.
+explicacion:
+  es: Con $u = f^{-1}(x)$ y $dv = dx$ queda $xf^{-1}(x) - \displaystyle\int x\,(f^{-1})'(x)\,dx$. Con
+    el cambio $x = f(t)$, esa integral es $\displaystyle\int f(t)\,dt = F(t)$ ([[integracion-por-partes|por
+    partes]]).
+  en: With $u = f^{-1}(x)$ and $dv = dx$ we get $xf^{-1}(x) - \displaystyle\int x\,(f^{-1})'(x)\,dx$.
+    With the substitution $x = f(t)$, that integral is $\displaystyle\int f(t)\,dt = F(t)$ ([[integracion-por-partes|by
+    parts]]).

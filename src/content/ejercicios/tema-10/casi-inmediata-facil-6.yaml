@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- primitivas-casi-inmediatas
+enunciado:
+  es: Calcula $\displaystyle\int \operatorname{sen}(5x)\,dx$.
+  en: Find $\displaystyle\int \operatorname{sen}(5x)\,dx$.
+respuesta:
+  valor: -cos(5x)/5
+variables:
+- x
+constante: true
+pistas:
+- es: Llama $u$ a $5x$ y mira si $u'$ está multiplicando.
+  en: Call $5x$ $u$ and check whether $u'$ appears as a factor.
+explicacion:
+  es: Con $u = 5x$, $u' = 5$, así que hay que ajustar con $\dfrac{1}{5}$. Queda $-\dfrac{\cos(5x)}{5}
+    + C$ ([[primitivas-casi-inmediatas|casi inmediata]]).
+  en: With $u = 5x$, $u' = 5$, so we adjust with $\dfrac{1}{5}$. We get $-\dfrac{\cos(5x)}{5} + C$ ([[primitivas-casi-inmediatas|almost
+    immediate]]).

@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- cambio-de-variable
+enunciado:
+  es: Para $\displaystyle\int \frac{dx}{\sqrt{x} + \sqrt[3]{x}}$, ¿qué cambio quita las dos raíces a la
+    vez?
+  en: For $\displaystyle\int \frac{dx}{\sqrt{x} + \sqrt[3]{x}}$, which substitution removes both roots
+    at once?
+opciones:
+- texto:
+    es: El cambio $x = t^3$
+    en: The substitution $x = t^3$
+  porque:
+    es: Queda $\sqrt{t^3}$.
+    en: It leaves $\sqrt{t^3}$.
+- texto:
+    es: El cambio $x = t^5$
+    en: The substitution $x = t^5$
+  porque:
+    es: No quita ninguna de las dos.
+    en: It removes neither.
+- texto:
+    es: El cambio $x = t^2$
+    en: The substitution $x = t^2$
+  porque:
+    es: Queda $\sqrt[3]{t^2}$.
+    en: It leaves $\sqrt[3]{t^2}$.
+- texto:
+    es: El cambio $x = t^6$
+    en: The substitution $x = t^6$
+  correcta: true
+  porque:
+    es: $\sqrt{x} = t^3$ y $\sqrt[3]{x} = t^2$.
+    en: $\sqrt{x} = t^3$ and $\sqrt[3]{x} = t^2$.
+pistas:
+- es: Busca un múltiplo común de $2$ y $3$.
+  en: Look for a common multiple of $2$ and $3$.
+explicacion:
+  es: Con $x = t^6$, $dx = 6t^5 dt$ y queda $\displaystyle\int \frac{6t^5}{t^3 + t^2}\,dt = \int \frac{6t^3}{t
+    + 1}\,dt$, un cociente de polinomios ([[cambio-de-variable|cambio de variable]]).
+  en: With $x = t^6$, $dx = 6t^5 dt$ and we get $\displaystyle\int \frac{6t^5}{t^3 + t^2}\,dt = \int \frac{6t^3}{t
+    + 1}\,dt$, a quotient of polynomials ([[cambio-de-variable|substitution]]).

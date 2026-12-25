@@ -1,0 +1,26 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- integrales-trigonometricas
+enunciado:
+  es: Con $A = \displaystyle\int \frac{\operatorname{sen} x}{\operatorname{sen} x + \cos x}\,dx$ y $B
+    = \displaystyle\int \frac{\cos x}{\operatorname{sen} x + \cos x}\,dx$, calcula $A$ a partir de $A
+    + B$ y $B - A$.
+  en: With $A = \displaystyle\int \frac{\operatorname{sen} x}{\operatorname{sen} x + \cos x}\,dx$ and
+    $B = \displaystyle\int \frac{\cos x}{\operatorname{sen} x + \cos x}\,dx$, find $A$ from $A + B$ and
+    $B - A$.
+respuesta:
+  valor: (x - ln(abs(sen(x) + cos(x))))/2
+variables:
+- x
+constante: true
+pistas:
+- es: $B - A$ es del tipo $\dfrac{u'}{u}$.
+  en: $B - A$ is of the type $\dfrac{u'}{u}$.
+explicacion:
+  es: $A + B = \displaystyle\int 1\,dx = x$ y $B - A = \displaystyle\int \frac{\cos x - \operatorname{sen}
+    x}{\operatorname{sen} x + \cos x}\,dx = \ln|\operatorname{sen} x + \cos x|$. Se restan y se divide
+    por $2$ ([[primitivas-casi-inmediatas|casi inmediata]]).
+  en: $A + B = \displaystyle\int 1\,dx = x$ and $B - A = \displaystyle\int \frac{\cos x - \operatorname{sen}
+    x}{\operatorname{sen} x + \cos x}\,dx = \ln|\operatorname{sen} x + \cos x|$. Subtract and divide by
+    $2$ ([[primitivas-casi-inmediatas|almost immediate]]).

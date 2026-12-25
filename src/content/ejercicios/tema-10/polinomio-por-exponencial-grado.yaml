@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- integracion-por-partes
+enunciado:
+  es: ¿Cuántas veces hay que integrar por partes para resolver $\displaystyle\int x^4 e^x dx$, bajando
+    el grado cada vez?
+  en: How many times must we integrate by parts to solve $\displaystyle\int x^4 e^x dx$, lowering the
+    degree each time?
+respuesta:
+  valor: '4'
+naturales:
+- n
+variables:
+- n
+pistas:
+- es: Cada vez, el polinomio se deriva una vez.
+  en: Each time, the polynomial is differentiated once.
+explicacion:
+  es: '$x^4 \to 4x^3 \to 12x^2 \to 24x \to 24$: con cuatro veces queda solo $e^x$ ([[integracion-por-partes|por
+    partes]]).'
+  en: '$x^4 \to 4x^3 \to 12x^2 \to 24x \to 24$: after four times only $e^x$ is left ([[integracion-por-partes|by
+    parts]]).'

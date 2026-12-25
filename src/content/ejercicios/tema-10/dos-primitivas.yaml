@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- primitiva
+enunciado:
+  es: $F$ y $G$ son primitivas de la misma función en un intervalo. ¿Qué se puede asegurar?
+  en: $F$ and $G$ are antiderivatives of the same function on an interval. What can be guaranteed?
+opciones:
+- texto:
+    es: Que $\dfrac{F}{G}$ es constante
+    en: That $\dfrac{F}{G}$ is constant
+  porque:
+    es: $x^2$ y $x^2 + 1$ no lo cumplen.
+    en: $x^2$ and $x^2 + 1$ do not satisfy it.
+- texto:
+    es: Que $F = G$
+    en: That $F = G$
+  porque:
+    es: Pueden diferenciarse en un número.
+    en: They can differ by a number.
+- texto:
+    es: Que $F + G$ es constante
+    en: That $F + G$ is constant
+  porque:
+    es: Su derivada es $2f$.
+    en: Its derivative is $2f$.
+- texto:
+    es: Que $F - G$ es constante
+    en: That $F - G$ is constant
+  correcta: true
+  porque:
+    es: Tiene derivada $0$ en el intervalo.
+    en: Its derivative is $0$ on the interval.
+pistas:
+- es: Deriva $F - G$.
+  en: Differentiate $F - G$.
+explicacion:
+  es: $(F - G)' = f - f = 0$ ([[primitiva|primitiva]]).
+  en: $(F - G)' = f - f = 0$ ([[primitiva|antiderivative]]).

@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- integracion-por-partes
+enunciado:
+  es: Calcula por partes $\displaystyle\int \ln x\,dx$.
+  en: Integrate by parts $\displaystyle\int \ln x\,dx$.
+respuesta:
+  valor: x ln(x) - x
+variables:
+- x
+constante: true
+pistas:
+- es: Toma $u = \ln x$.
+  en: Take $u = \ln x$.
+explicacion:
+  es: Con $u = \ln x$ y $v = x$, queda $uv - \displaystyle\int 1\,dx = x \ln x - x + C$ ([[integracion-por-partes|por
+    partes]]).
+  en: With $u = \ln x$ and $v = x$, we get $uv - \displaystyle\int 1\,dx = x \ln x - x + C$ ([[integracion-por-partes|by
+    parts]]).

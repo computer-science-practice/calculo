@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- integracion-por-partes
+enunciado:
+  es: ¿En cuál de estas integrales hay que usar partes?
+  en: Which of these integrals needs integration by parts?
+opciones:
+- texto:
+    es: En $\displaystyle\int x e^{x^2} dx$
+    en: In $\displaystyle\int x e^{x^2} dx$
+  porque:
+    es: $x$ es la derivada de $x^2$, salvo un $2$.
+    en: $x$ is the derivative of $x^2$, except for a $2$.
+- texto:
+    es: En $\displaystyle\int x\ln x\,dx$
+    en: In $\displaystyle\int x\ln x\,dx$
+  correcta: true
+  porque:
+    es: Producto de dos tipos, y ninguno es la derivada del otro.
+    en: A product of two types, and neither is the derivative of the other.
+- texto:
+    es: En $\displaystyle\int \frac{\ln x}{x}\,dx$
+    en: In $\displaystyle\int \frac{\ln x}{x}\,dx$
+  porque:
+    es: '$\frac{1}{x}$ es la derivada de $\ln x$: casi inmediata.'
+    en: '$\frac{1}{x}$ is the derivative of $\ln x$: almost immediate.'
+- texto:
+    es: En $\displaystyle\int \frac{x}{x^2 + 4}\,dx$
+    en: In $\displaystyle\int \frac{x}{x^2 + 4}\,dx$
+  porque:
+    es: Es del tipo $\frac{u'}{u}$.
+    en: It is of the type $\frac{u'}{u}$.
+pistas:
+- es: En las otras tres hay una función con su derivada al lado.
+  en: In the other three there is a function with its derivative next to it.
+explicacion:
+  es: $\displaystyle\int x\ln x\,dx = \frac{x^2}{2}\ln x - \frac{x^2}{4} + C$ ([[integracion-por-partes|por
+    partes]]).
+  en: $\displaystyle\int x\ln x\,dx = \frac{x^2}{2}\ln x - \frac{x^2}{4} + C$ ([[integracion-por-partes|by
+    parts]]).

@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- primitivas-casi-inmediatas
+enunciado:
+  es: Calcula $\displaystyle\int \dfrac{1}{2x + 1}\,dx$.
+  en: Find $\displaystyle\int \dfrac{1}{2x + 1}\,dx$.
+respuesta:
+  valor: ln(abs(2x + 1))/2
+variables:
+- x
+constante: true
+pistas:
+- es: Llama $u$ a $2x + 1$ y mira si $u'$ está multiplicando.
+  en: Call $2x + 1$ $u$ and check whether $u'$ appears as a factor.
+explicacion:
+  es: Con $u = 2x + 1$, $u' = 2$, así que hay que ajustar con $\dfrac{1}{2}$. Queda $\dfrac{\ln |2x +
+    1|}{2} + C$ ([[primitivas-casi-inmediatas|casi inmediata]]).
+  en: With $u = 2x + 1$, $u' = 2$, so we adjust with $\dfrac{1}{2}$. We get $\dfrac{\ln |2x + 1|}{2} +
+    C$ ([[primitivas-casi-inmediatas|almost immediate]]).

@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- integrales-trigonometricas
+enunciado:
+  es: Calcula $\displaystyle\int \dfrac{1}{1 + \cos x}\,dx$.
+  en: Find $\displaystyle\int \dfrac{1}{1 + \cos x}\,dx$.
+respuesta:
+  valor: tg(x/2)
+variables:
+- x
+constante: true
+pistas:
+- es: Transforma antes la función con una igualdad trigonométrica.
+  en: First transform the function with a trigonometric identity.
+explicacion:
+  es: '$1 + \cos x = 2\cos^2\frac{x}{2}$, y ahora cada trozo es inmediato o casi: $\operatorname{tg}\left(\dfrac{x}{2}\right)
+    + C$ ([[integrales-trigonometricas|senos y cosenos]]).'
+  en: '$1 + \cos x = 2\cos^2\frac{x}{2}$, and now each piece is immediate or almost: $\operatorname{tg}\left(\dfrac{x}{2}\right)
+    + C$ ([[integrales-trigonometricas|sines and cosines]]).'

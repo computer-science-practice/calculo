@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- primitivas-casi-inmediatas
+enunciado:
+  es: Calcula $\displaystyle\int \dfrac{1}{9 + x^2}\,dx$.
+  en: Find $\displaystyle\int \dfrac{1}{9 + x^2}\,dx$.
+respuesta:
+  valor: arctg(x/3)/3
+variables:
+- x
+constante: true
+pistas:
+- es: Llama $u$ a $\dfrac{x}{3}$.
+  en: Call $\dfrac{x}{3}$ $u$.
+explicacion:
+  es: Con $u = \dfrac{x}{3}$, $u' = \dfrac{1}{3}$, que está en la función salvo, como mucho, un número.
+    Queda $\dfrac{\operatorname{arctg}\left(\dfrac{x}{3}\right)}{3} + C$ ([[primitivas-casi-inmediatas|casi
+    inmediata]]).
+  en: With $u = \dfrac{x}{3}$, $u' = \dfrac{1}{3}$, which is in the function except, at most, for a number.
+    We get $\dfrac{\operatorname{arctg}\left(\dfrac{x}{3}\right)}{3} + C$ ([[primitivas-casi-inmediatas|almost
+    immediate]]).

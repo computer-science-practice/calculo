@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- primitivas-casi-inmediatas
+enunciado:
+  es: Calcula $\displaystyle\int \cos xe^{\operatorname{sen} x}\,dx$.
+  en: Find $\displaystyle\int \cos xe^{\operatorname{sen} x}\,dx$.
+respuesta:
+  valor: e^(sen(x))
+variables:
+- x
+constante: true
+pistas:
+- es: Llama $u$ a $\operatorname{sen} x$.
+  en: Call $\operatorname{sen} x$ $u$.
+explicacion:
+  es: Con $u = \operatorname{sen} x$, $u' = \cos x$, que está en la función salvo, como mucho, un número.
+    Queda $e^{\operatorname{sen} x} + C$ ([[primitivas-casi-inmediatas|casi inmediata]]).
+  en: With $u = \operatorname{sen} x$, $u' = \cos x$, which is in the function except, at most, for a
+    number. We get $e^{\operatorname{sen} x} + C$ ([[primitivas-casi-inmediatas|almost immediate]]).

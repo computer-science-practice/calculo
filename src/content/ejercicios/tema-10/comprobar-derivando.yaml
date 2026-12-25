@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- primitiva
+enunciado:
+  es: ¿Cuál es una primitiva de $\ln x$? Compruébalo derivando.
+  en: Which one is an antiderivative of $\ln x$? Check by differentiating.
+opciones:
+- texto:
+    es: La función $x\ln x$
+    en: The function $x\ln x$
+  porque:
+    es: Su derivada es $\ln x + 1$.
+    en: Its derivative is $\ln x + 1$.
+- texto:
+    es: La función $\dfrac{\ln^2 x}{2}$
+    en: The function $\dfrac{\ln^2 x}{2}$
+  porque:
+    es: Su derivada es $\frac{\ln x}{x}$.
+    en: Its derivative is $\frac{\ln x}{x}$.
+- texto:
+    es: La función $x\ln x - x$
+    en: The function $x\ln x - x$
+  correcta: true
+  porque:
+    es: Su derivada es $\ln x + 1 - 1$.
+    en: Its derivative is $\ln x + 1 - 1$.
+- texto:
+    es: La función $\dfrac{1}{x}$
+    en: The function $\dfrac{1}{x}$
+  porque:
+    es: Esa es la derivada de $\ln x$.
+    en: That is the derivative of $\ln x$.
+pistas:
+- es: Deriva cada opción.
+  en: Differentiate each option.
+explicacion:
+  es: $(x\ln x - x)' = \ln x + x \cdot \dfrac{1}{x} - 1 = \ln x$ ([[primitiva|primitiva]]).
+  en: $(x\ln x - x)' = \ln x + x \cdot \dfrac{1}{x} - 1 = \ln x$ ([[primitiva|antiderivative]]).

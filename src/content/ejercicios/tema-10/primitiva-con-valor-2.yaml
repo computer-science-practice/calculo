@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- primitiva
+enunciado:
+  es: Halla la primitiva $F$ de $f(x) = e^x$ que cumple $F(0) = 4$.
+  en: Find the antiderivative $F$ of $f(x) = e^x$ with $F(0) = 4$.
+respuesta:
+  valor: e^x + 3
+etiqueta:
+  es: $F(x) =$
+  en: $F(x) =$
+variables:
+- x
+pistas:
+- es: Primero todas las primitivas; después, el valor de $C$.
+  en: First all the antiderivatives; then, the value of $C$.
+explicacion:
+  es: Las primitivas son $e^x + C$. De $F(0) = 1 + C = 4$ sale $C = 3$ ([[primitiva|primitiva]]).
+  en: The antiderivatives are $e^x + C$. From $F(0) = 1 + C = 4$ we get $C = 3$ ([[primitiva|antiderivative]]).

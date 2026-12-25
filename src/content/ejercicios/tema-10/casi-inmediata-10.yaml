@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- primitivas-casi-inmediatas
+enunciado:
+  es: Calcula $\displaystyle\int \dfrac{e^{\sqrt{x}}}{\sqrt{x}}\,dx$.
+  en: Find $\displaystyle\int \dfrac{e^{\sqrt{x}}}{\sqrt{x}}\,dx$.
+respuesta:
+  valor: 2e^(raiz(x))
+variables:
+- x
+constante: true
+pistas:
+- es: Llama $u$ a $\sqrt{x}$.
+  en: Call $\sqrt{x}$ $u$.
+explicacion:
+  es: Con $u = \sqrt{x}$, $u' = \dfrac{1}{2 \sqrt{x}}$, que está en la función salvo, como mucho, un número.
+    Queda $2e^{\sqrt{x}} + C$ ([[primitivas-casi-inmediatas|casi inmediata]]).
+  en: With $u = \sqrt{x}$, $u' = \dfrac{1}{2 \sqrt{x}}$, which is in the function except, at most, for
+    a number. We get $2e^{\sqrt{x}} + C$ ([[primitivas-casi-inmediatas|almost immediate]]).

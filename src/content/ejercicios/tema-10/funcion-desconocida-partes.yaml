@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- integracion-por-partes
+enunciado:
+  es: Sabiendo que $\displaystyle\int f(x)\,dx = x^2 e^x + C$, calcula $\displaystyle\int x f'(x)\,dx$.
+  en: Knowing that $\displaystyle\int f(x)\,dx = x^2 e^x + C$, find $\displaystyle\int x f'(x)\,dx$.
+respuesta:
+  valor: (x^3 + x^2)e^x
+variables:
+- x
+constante: true
+pistas:
+- es: Por partes, con $u = x$ y $dv = f'(x)\,dx$.
+  en: By parts, with $u = x$ and $dv = f'(x)\,dx$.
+explicacion:
+  es: Queda $xf(x) - \displaystyle\int f(x)\,dx$, con $f(x) = (x^2 + 2x)e^x$. Es $(x^3 + 2x^2)e^x - x^2e^x
+    = (x^3 + x^2)e^x$, más $C$ ([[integracion-por-partes|por partes]]).
+  en: We get $xf(x) - \displaystyle\int f(x)\,dx$, with $f(x) = (x^2 + 2x)e^x$. It is $(x^3 + 2x^2)e^x
+    - x^2e^x = (x^3 + x^2)e^x$, plus $C$ ([[integracion-por-partes|by parts]]).

@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- primitiva
+enunciado:
+  es: $F(x) = (ax + b)e^x$ es una primitiva de $f(x) = 3xe^x$. Halla $a$ y $b$.
+  en: $F(x) = (ax + b)e^x$ is an antiderivative of $f(x) = 3xe^x$. Find $a$ and $b$.
+respuesta:
+  punto:
+  - '3'
+  - '-3'
+etiqueta:
+  es: $(a, b) =$
+  en: $(a, b) =$
+pistas:
+- es: Deriva $F$ e iguala con $f$.
+  en: Differentiate $F$ and set it equal to $f$.
+explicacion:
+  es: $F'(x) = (ax + a + b)e^x$. Tiene que ser $a = 3$ y $a + b = 0$, es decir, $b = -3$ ([[primitiva|primitiva]]).
+  en: $F'(x) = (ax + a + b)e^x$. We need $a = 3$ and $a + b = 0$, that is, $b = -3$ ([[primitiva|antiderivative]]).

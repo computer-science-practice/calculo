@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- tabla-de-primitivas
+enunciado:
+  es: Calcula $\displaystyle\int (x + 3)^2\,dx$.
+  en: Find $\displaystyle\int (x + 3)^2\,dx$.
+respuesta:
+  valor: (x + 3)^3/3
+variables:
+- x
+constante: true
+pistas:
+- es: Desarrolla el cuadrado o usa la regla de la cadena al revés.
+  en: Expand the square or use the chain rule backwards.
+explicacion:
+  es: '$\dfrac{(x + 3)^3}{3} + C$. Si se desarrolla, sale $\dfrac{x^3}{3} + 3x^2 + 9x + C$: se diferencian
+    en $9$ ([[primitivas-casi-inmediatas|casi inmediata]]).'
+  en: '$\dfrac{(x + 3)^3}{3} + C$. If we expand, we get $\dfrac{x^3}{3} + 3x^2 + 9x + C$: they differ
+    by $9$ ([[primitivas-casi-inmediatas|almost immediate]]).'

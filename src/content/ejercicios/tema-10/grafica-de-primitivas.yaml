@@ -1,0 +1,37 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- primitiva
+enunciado:
+  es: Las tres curvas de la figura son primitivas de la misma función $f$. ¿Cuánto vale $f(0)$?
+  en: The three curves in the figure are antiderivatives of the same function $f$. What is $f(0)$?
+figura:
+  grafica:
+    descripcion:
+      es: Tres parábolas iguales a distinta altura, con el vértice en x = 0.
+      en: Three identical parabolas at different heights, with vertex at x = 0.
+    x:
+    - -4
+    - 4
+    y:
+    - -3
+    - 6
+    curvas:
+    - f: x^2/2 - 2
+    - f: x^2/2
+      color: 1
+    - f: x^2/2 + 2
+      color: 2
+respuesta:
+  valor: '0'
+etiqueta:
+  es: $f(0) =$
+  en: $f(0) =$
+pistas:
+- es: $f$ es la derivada de cualquiera de las tres.
+  en: $f$ is the derivative of any of the three.
+explicacion:
+  es: Las tres tienen tangente horizontal en $x = 0$, así que $f(0) = 0$. Son la misma curva movida hacia
+    arriba o hacia abajo ([[primitiva|primitiva]]).
+  en: All three have a horizontal tangent at $x = 0$, so $f(0) = 0$. They are the same curve moved up
+    or down ([[primitiva|antiderivative]]).

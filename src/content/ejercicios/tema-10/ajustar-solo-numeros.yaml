@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- primitivas-casi-inmediatas
+enunciado:
+  es: ¿Cuál de estas integrales es casi inmediata?
+  en: Which of these integrals is almost immediate?
+opciones:
+- texto:
+    es: $\displaystyle\int \cos(x^2)\,dx$, con $u = x^2$
+    en: $\displaystyle\int \cos(x^2)\,dx$, with $u = x^2$
+  porque:
+    es: Falta una $x$, y no se puede sacar.
+    en: An $x$ is missing, and it cannot be taken out.
+- texto:
+    es: $\displaystyle\int x\cos(x^2)\,dx$, con $u = x^2$
+    en: $\displaystyle\int x\cos(x^2)\,dx$, with $u = x^2$
+  correcta: true
+  porque:
+    es: Solo falta un $2$.
+    en: Only a $2$ is missing.
+- texto:
+    es: $\displaystyle\int x^2\cos(x^2)\,dx$, con $u = x^2$
+    en: $\displaystyle\int x^2\cos(x^2)\,dx$, with $u = x^2$
+  porque:
+    es: $u'$ es $2x$, no $x^2$.
+    en: $u'$ is $2x$, not $x^2$.
+- texto:
+    es: $\displaystyle\int x\cos x\,dx$, con $u = x$
+    en: $\displaystyle\int x\cos x\,dx$, with $u = x$
+  porque:
+    es: 'Sobra una $x$: se hace por partes.'
+    en: 'There is an extra $x$: it is done by parts.'
+pistas:
+- es: Busca la que tiene la derivada de $x^2$, salvo un número.
+  en: Look for the one that contains the derivative of $x^2$, except for a number.
+explicacion:
+  es: $\displaystyle\int x\cos(x^2)\,dx = \frac{\operatorname{sen}(x^2)}{2} + C$ ([[primitivas-casi-inmediatas|casi
+    inmediata]]).
+  en: $\displaystyle\int x\cos(x^2)\,dx = \frac{\operatorname{sen}(x^2)}{2} + C$ ([[primitivas-casi-inmediatas|almost
+    immediate]]).

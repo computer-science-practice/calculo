@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- primitiva
+enunciado:
+  es: Halla la primitiva $F$ de $f(x) = 6x(x^2 + 1)^2$ con $F(0) = 5$.
+  en: Find the antiderivative $F$ of $f(x) = 6x(x^2 + 1)^2$ with $F(0) = 5$.
+respuesta:
+  valor: (x^2 + 1)^3 + 4
+etiqueta:
+  es: $F(x) =$
+  en: $F(x) =$
+variables:
+- x
+pistas:
+- es: Integra y usa el valor para hallar $C$.
+  en: Integrate and use the value to find $C$.
+explicacion:
+  es: Una primitiva es $(x^2 + 1)^3$; al pedir que valga $5$ en $0$ sale $F(x) = (x^2 + 1)^3 + 4$ ([[primitiva|primitiva]]).
+  en: One antiderivative is $(x^2 + 1)^3$; asking for the value $5$ at $0$ gives $F(x) = (x^2 + 1)^3 +
+    4$ ([[primitiva|antiderivative]]).

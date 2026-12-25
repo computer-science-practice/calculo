@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- primitiva
+enunciado:
+  es: Un cultivo crece a un ritmo de $N'(t) = 60te^{-t/2}$ bacterias por hora y empieza con $100$. ¿A
+    qué número se acerca con el tiempo?
+  en: A culture grows at a rate of $N'(t) = 60te^{-t/2}$ bacteria per hour and starts with $100$. Which
+    number does it approach over time?
+respuesta:
+  valor: '340'
+pistas:
+- es: Integra por partes, usa $N(0) = 100$ y calcula el límite.
+  en: Integrate by parts, use $N(0) = 100$ and find the limit.
+explicacion:
+  es: $N(t) = -120te^{-t/2} - 240e^{-t/2} + C$. $N(0) = -240 + C = 100$ da $C = 340$, y las exponenciales
+    tienden a $0$ ([[integracion-por-partes|por partes]]).
+  en: $N(t) = -120te^{-t/2} - 240e^{-t/2} + C$. $N(0) = -240 + C = 100$ gives $C = 340$, and the exponentials
+    tend to $0$ ([[integracion-por-partes|by parts]]).

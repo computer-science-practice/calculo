@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- integracion-por-partes
+enunciado:
+  es: Calcula $\displaystyle\int x^2e^x\,dx$.
+  en: Find $\displaystyle\int x^2e^x\,dx$.
+respuesta:
+  valor: (x^2 - 2x + 2)e^x
+variables:
+- x
+constante: true
+pistas:
+- es: 'Hace falta más de un paso: mira qué se simplifica al derivar.'
+  en: 'More than one step is needed: see what becomes simpler when differentiated.'
+explicacion:
+  es: Con $u = x^2$ queda $x^2 e^x - 2\int xe^x dx$, y otra vez por partes. El resultado es $(x^2 - 2x
+    + 2)e^x + C$ ([[integracion-por-partes|por partes]]).
+  en: With $u = x^2$ we get $x^2 e^x - 2\int xe^x dx$, and by parts again. The result is $(x^2 - 2x +
+    2)e^x + C$ ([[integracion-por-partes|by parts]]).

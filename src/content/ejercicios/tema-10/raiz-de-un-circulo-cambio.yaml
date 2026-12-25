@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- cambio-de-variable
+enunciado:
+  es: ¿Qué cambio quita la raíz de $\displaystyle\int \frac{dx}{(9 - x^2)\sqrt{9 - x^2}}$?
+  en: Which substitution removes the root from $\displaystyle\int \frac{dx}{(9 - x^2)\sqrt{9 - x^2}}$?
+opciones:
+- texto:
+    es: El cambio $x = 9\operatorname{sen} t$
+    en: The substitution $x = 9\operatorname{sen} t$
+  porque:
+    es: Quedaría $9 - 81\operatorname{sen}^2 t$.
+    en: It would give $9 - 81\operatorname{sen}^2 t$.
+- texto:
+    es: El cambio $x = t^2$
+    en: The substitution $x = t^2$
+  porque:
+    es: Queda $\sqrt{9 - t^4}$.
+    en: It gives $\sqrt{9 - t^4}$.
+- texto:
+    es: El cambio $x = 3\operatorname{sen} t$
+    en: The substitution $x = 3\operatorname{sen} t$
+  correcta: true
+  porque:
+    es: $9 - 9\operatorname{sen}^2 t = 9\cos^2 t$.
+    en: $9 - 9\operatorname{sen}^2 t = 9\cos^2 t$.
+- texto:
+    es: El cambio $x = 3e^t$
+    en: The substitution $x = 3e^t$
+  porque:
+    es: Queda $\sqrt{9 - 9e^{2t}}$.
+    en: It gives $\sqrt{9 - 9e^{2t}}$.
+pistas:
+- es: Se busca que lo de dentro de la raíz sea un cuadrado.
+  en: We want the inside of the root to be a square.
+explicacion:
+  es: Con $x = 3\operatorname{sen} t$, la raíz es $3\cos t$ y queda $\displaystyle\int \frac{3\cos t}{27\cos^3
+    t}\,dt = \frac{\operatorname{tg} t}{9} + C$ ([[cambio-de-variable|cambio de variable]]).
+  en: With $x = 3\operatorname{sen} t$, the root is $3\cos t$ and we get $\displaystyle\int \frac{3\cos
+    t}{27\cos^3 t}\,dt = \frac{\operatorname{tg} t}{9} + C$ ([[cambio-de-variable|substitution]]).

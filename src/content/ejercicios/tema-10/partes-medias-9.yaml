@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- integracion-por-partes
+enunciado:
+  es: Calcula $\displaystyle\int \ln(x + 1)\,dx$.
+  en: Find $\displaystyle\int \ln(x + 1)\,dx$.
+respuesta:
+  valor: (x + 1)ln(x + 1) - x
+variables:
+- x
+constante: true
+pistas:
+- es: Por partes, con $u = \ln(x + 1)$.
+  en: By parts, with $u = \ln(x + 1)$.
+explicacion:
+  es: Con $u = \ln(x + 1)$ y $v = x + 1$, la integral que queda es $\displaystyle\int 1\,dx$. El resultado
+    es $(x + 1) \ln(x + 1) - x + C$ ([[integracion-por-partes|por partes]]).
+  en: With $u = \ln(x + 1)$ and $v = x + 1$, the remaining integral is $\displaystyle\int 1\,dx$. The
+    result is $(x + 1) \ln(x + 1) - x + C$ ([[integracion-por-partes|by parts]]).

@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- integrales-trigonometricas
+enunciado:
+  es: Calcula $\displaystyle\int \frac{\cos^3 x}{\operatorname{sen}^2 x}\,dx$.
+  en: Find $\displaystyle\int \frac{\cos^3 x}{\operatorname{sen}^2 x}\,dx$.
+respuesta:
+  valor: -1/sen(x) - sen(x)
+variables:
+- x
+constante: true
+pistas:
+- es: 'El coseno tiene exponente impar: separa un factor.'
+  en: 'The cosine has an odd exponent: take out one factor.'
+explicacion:
+  es: Con $t = \operatorname{sen} x$ queda $\displaystyle\int \frac{1 - t^2}{t^2}\,dt = -\frac{1}{t} -
+    t + C$ ([[integrales-trigonometricas|senos y cosenos]]).
+  en: With $t = \operatorname{sen} x$ we get $\displaystyle\int \frac{1 - t^2}{t^2}\,dt = -\frac{1}{t}
+    - t + C$ ([[integrales-trigonometricas|sines and cosines]]).

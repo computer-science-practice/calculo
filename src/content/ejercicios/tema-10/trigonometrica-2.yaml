@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- integrales-trigonometricas
+enunciado:
+  es: Calcula $\displaystyle\int \cos^3 x\,dx$.
+  en: Find $\displaystyle\int \cos^3 x\,dx$.
+respuesta:
+  valor: sen(x) - sen(x)^3/3
+variables:
+- x
+constante: true
+pistas:
+- es: Mira si los exponentes son pares o impares.
+  en: Check whether the exponents are even or odd.
+explicacion:
+  es: 'La función es igual a $(1 - \operatorname{sen}^2 x)\cos x$, que ya se integra directamente: $\operatorname{sen}
+    x - \dfrac{\operatorname{sen}^3 x}{3} + C$ ([[integrales-trigonometricas|senos y cosenos]]).'
+  en: 'The function equals $(1 - \operatorname{sen}^2 x)\cos x$, which can now be integrated directly:
+    $\operatorname{sen} x - \dfrac{\operatorname{sen}^3 x}{3} + C$ ([[integrales-trigonometricas|sines
+    and cosines]]).'
