@@ -1,0 +1,14 @@
+nombre: { es: "Indeterminación", en: "Indeterminate form" }
+tipo: definicion
+definicion:
+  es: "Cuenta que sale al sustituir en un límite y que no decide el resultado: puede ser cualquier número, infinito o no existir. Hay siete."
+  en: "A calculation that appears on substituting in a limit and does not decide the result: it can be any number, infinity, or fail to exist. There are seven."
+formula: "$\\dfrac{0}{0}, \\ \\dfrac{\\infty}{\\infty}, \\ \\infty - \\infty, \\ 0 \\cdot \\infty, \\ 1^\\infty, \\ 0^0, \\ \\infty^0$"
+ejemplo:
+  es: "$x^2 - x$ y $(x + 3) - x$ son $\\infty - \\infty$ y tienden a $+\\infty$ y a $3$."
+  en: "$x^2 - x$ and $(x + 3) - x$ are $\\infty - \\infty$ and tend to $+\\infty$ and to $3$."
+alias: { es: ["formas indeterminadas"], en: ["indeterminate forms"] }
+relacionados: [indeterminacion-cero-cero, infinito-entre-infinito, infinito-menos-infinito, uno-elevado-a-infinito]
+errores:
+  - es: "Tratar $\\frac{k}{0}$ con $k \\neq 0$ o $\\frac{k}{\\infty}$ como indeterminaciones: no lo son."
+    en: "Treating $\\frac{k}{0}$ with $k \\neq 0$ or $\\frac{k}{\\infty}$ as indeterminate forms: they are not."

@@ -1,0 +1,13 @@
+nombre: { es: "Asíntota horizontal", en: "Horizontal asymptote" }
+tipo: definicion
+definicion:
+  es: "Recta $y = L$ a la que se acerca la función cuando $x$ tiende a $+\\infty$ o a $-\\infty$."
+  en: "A line $y = L$ that the function approaches when $x$ tends to $+\\infty$ or to $-\\infty$."
+ejemplo:
+  es: "$\\dfrac{3x^2 - x}{2x^2 + 5}$ tiene la asíntota horizontal $y = \\dfrac{3}{2}$."
+  en: "$\\dfrac{3x^2 - x}{2x^2 + 5}$ has the horizontal asymptote $y = \\dfrac{3}{2}$."
+alias: { es: ["asíntotas horizontales"], en: ["horizontal asymptotes"] }
+relacionados: [limite-en-el-infinito, asintota-oblicua]
+errores:
+  - es: "Creer que la gráfica no puede cortarla."
+    en: "Believing that the graph cannot cross it."

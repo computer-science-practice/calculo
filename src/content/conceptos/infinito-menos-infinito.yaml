@@ -1,0 +1,13 @@
+nombre: { es: "Indeterminación ∞ − ∞", en: "Indeterminate form ∞ − ∞" }
+tipo: metodo
+definicion:
+  es: "Se juntan las dos partes: restando las fracciones o, si hay raíces, multiplicando y dividiendo por el conjugado."
+  en: "The two parts are joined: by subtracting the fractions or, if there are roots, by multiplying and dividing by the conjugate."
+ejemplo:
+  es: "$\\displaystyle\\lim_{x \\to +\\infty} \\left(\\sqrt{x^2 + 6x} - x\\right) = 3$"
+  en: "$\\displaystyle\\lim_{x \\to +\\infty} \\left(\\sqrt{x^2 + 6x} - x\\right) = 3$"
+alias: { es: ["infinito menos infinito"], en: ["infinity minus infinity"] }
+relacionados: [indeterminacion, infinito-entre-infinito]
+errores:
+  - es: "Decir que vale $0$ porque son iguales."
+    en: "Saying it is $0$ because they are equal."

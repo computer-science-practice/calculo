@@ -1,0 +1,13 @@
+nombre: { es: "Límite infinito", en: "Infinite limit" }
+tipo: definicion
+definicion:
+  es: "La función supera cualquier número, o baja por debajo de cualquiera, cuando $x$ se acerca lo bastante a un punto. Sale de un número distinto de cero partido por cero."
+  en: "The function exceeds any number, or drops below any number, when $x$ gets close enough to a point. It comes from a non-zero number divided by zero."
+formula: "$\\displaystyle\\lim_{x \\to 0} \\frac{1}{x^2} = +\\infty$"
+ejemplo:
+  es: "$\\dfrac{1}{x - 2}$ tiende a $-\\infty$ por la izquierda de $2$ y a $+\\infty$ por la derecha."
+  en: "$\\dfrac{1}{x - 2}$ tends to $-\\infty$ from the left of $2$ and to $+\\infty$ from the right."
+relacionados: [limites-laterales, asintota-vertical]
+errores:
+  - es: "Poner $+\\infty$ sin mirar el signo por cada lado."
+    en: "Writing $+\\infty$ without checking the sign on each side."

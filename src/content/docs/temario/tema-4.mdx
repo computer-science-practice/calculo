@@ -1,0 +1,226 @@
+---
+title: 'Tema 4. Límites infinitos, indeterminaciones y asíntotas'
+description: 'Límites infinitos y en el infinito, comparación de infinitos, las indeterminaciones y cómo se resuelven, el número e y las asíntotas de una función.'
+sidebar:
+  label: '4. Límites infinitos, indeterminaciones y asíntotas'
+  order: 4
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Grafica from '@computer-science-practice/toolkit/components/Grafica.astro';
+
+En el tema 3 los límites eran números y $x$ se acercaba a un número. Aquí entra el infinito, de dos maneras: la función crece sin tope cerca de un punto, o es la $x$
+la que crece sin tope. Las dos cosas se ven en la gráfica como **asíntotas**.
+
+El símbolo $\infty$ no es un número: es una forma corta de decir "más grande que cualquier número".
+
+## Cuando la función se hace infinita
+
+<Explica concepto="limite-infinito">
+
+Si al sustituir sale un número distinto de cero partido por cero, el cociente se hace enorme. Con $f(x) = \dfrac{1}{x^2}$:
+
+| $x$ | $\pm 0{,}1$ | $\pm 0{,}01$ | $\pm 0{,}001$ |
+|---|---|---|---|
+| $f(x)$ | $100$ | $10\,000$ | $1\,000\,000$ |
+
+Se escribe
+
+$$
+\lim_{x \to 0} \frac{1}{x^2} = +\infty
+$$
+
+y significa que $f(x)$ supera **cualquier número** $M$ con tal de tomar $x$ lo bastante cerca de $0$. Con $-\infty$ es igual, por debajo de cualquier número.
+
+**El signo se mira por cada lado.** En $\dfrac{x + 1}{x - 2}$, cerca de $2$ el numerador es casi $3$, positivo:
+
+- Por la izquierda, $x - 2$ es negativo y muy pequeño: el límite es $-\infty$.
+- Por la derecha, $x - 2$ es positivo y muy pequeño: el límite es $+\infty$.
+
+Los laterales no coinciden, así que no hay límite en $2$. En cambio, con $(x - 2)^2$ debajo el signo sería el mismo por los dos lados.
+
+</Explica>
+
+## Cuando la x se hace infinita
+
+<Explica concepto="limite-en-el-infinito">
+
+$\displaystyle\lim_{x \to +\infty} f(x) = L$ quiere decir que $f(x)$ se acerca a $L$ tanto como se quiera con tal de tomar $x$ lo bastante grande. Con $-\infty$, lo bastante negativo.
+
+El ejemplo básico es
+
+$$
+\lim_{x \to \pm\infty} \frac{1}{x^p} = 0 \quad (p > 0, \ \text{si la potencia existe}).
+$$
+
+En un **polinomio** manda el término de mayor grado: $2x^3 - 50x^2$ se comporta como $2x^3$ cuando $x$ es muy grande.
+
+- Con $x \to +\infty$, el signo es el del coeficiente principal.
+- Con $x \to -\infty$, además hay que mirar si el grado es par o impar: $x^2 \to +\infty$ y $x^3 \to -\infty$.
+
+No todas las funciones tienen límite en el infinito: $\operatorname{sen} x$ oscila siempre y no se acerca a nada.
+
+</Explica>
+
+<Explica concepto="comparacion-de-infinitos">
+
+No todas las funciones que se hacen infinitas lo hacen igual de deprisa. Cuando $x \to +\infty$, con $p > 0$ y $b > 1$, el orden es
+
+$$
+\ln x \ \ll \ x^p \ \ll \ b^x,
+$$
+
+y dentro de cada tipo, gana el mayor exponente o la mayor base. "$f \ll g$" quiere decir que $\dfrac{f(x)}{g(x)} \to 0$ y, si las dos son positivas, $\dfrac{g(x)}{f(x)} \to +\infty$.
+
+**Ejemplo.** $\displaystyle\lim_{x \to +\infty} \frac{x^{10}}{2^x} = 0$: con $x = 10$ el numerador es mucho mayor, pero con $x = 100$ la exponencial ya le ha ganado de sobra.
+En el tema 7 se demostrará con la regla de L'Hôpital.
+
+</Explica>
+
+## Las indeterminaciones
+
+Con el infinito hay cuentas que tienen un resultado claro, aunque no sean operaciones entre números:
+
+| Cuenta | Resultado |
+|---|---|
+| $\infty + \infty$, $\ \infty + k$ | $\infty$ |
+| $\infty \cdot \infty$, $\ k \cdot \infty$ con $k \neq 0$ | $\infty$, con el signo que toque |
+| $\dfrac{k}{\infty}$ | $0$ |
+| $k^{+\infty}$ con $k > 1$ | $+\infty$ |
+| $k^{+\infty}$ con $0 < k < 1$ | $0$ |
+
+<Explica concepto="indeterminacion">
+
+Las que **no** tienen resultado fijo son las **indeterminaciones**. Hay siete:
+
+$$
+\frac{0}{0}, \quad \frac{\infty}{\infty}, \quad \infty - \infty, \quad 0 \cdot \infty, \quad 1^\infty, \quad 0^0, \quad \infty^0.
+$$
+
+El resultado depende de cada caso: $x^2 - x$, $x - x^2$ y $(x + 3) - x$ son las tres "infinito menos infinito" y tienden a $+\infty$, a $-\infty$ y a $3$.
+
+- $0 \cdot \infty$ se pasa a cociente: $x \cdot g(x) = \dfrac{x}{1/g(x)}$, y queda $\frac{0}{0}$ o $\frac{\infty}{\infty}$.
+- $1^\infty$, $0^0$ e $\infty^0$ son potencias, y se resuelven con el número $e$ o con logaritmos (tema 7).
+
+</Explica>
+
+<Explica concepto="infinito-entre-infinito">
+
+En un cociente de polinomios se **divide arriba y abajo por la mayor potencia de $x$ del denominador**:
+
+$$
+\lim_{x \to +\infty} \frac{3x^2 - x}{2x^2 + 5} = \lim_{x \to +\infty} \frac{3 - \frac{1}{x}}{2 + \frac{5}{x^2}} = \frac{3}{2}.
+$$
+
+El resultado se ve comparando los grados:
+
+| Grados | Límite |
+|---|---|
+| El de arriba es mayor | $+\infty$ o $-\infty$ |
+| Son iguales | el cociente de los coeficientes principales |
+| El de abajo es mayor | $0$ |
+
+Con raíces se hace lo mismo, contando el grado que sale de la raíz: $\sqrt{4x^2 + 1}$ se comporta como $2x$ si $x \to +\infty$ y como $-2x$ si $x \to -\infty$, porque $\sqrt{x^2} = |x|$.
+
+</Explica>
+
+<Explica concepto="infinito-menos-infinito">
+
+Hay que juntar las dos partes en una sola:
+
+- **Si son fracciones**, se restan: $\dfrac{1}{x} - \dfrac{1}{x^2} = \dfrac{x - 1}{x^2}$, que en $0$ tiende a $-\infty$.
+- **Si hay raíces**, se multiplica y se divide por el conjugado:
+
+$$
+\sqrt{x^2 + 6x} - x = \frac{(x^2 + 6x) - x^2}{\sqrt{x^2 + 6x} + x} = \frac{6x}{\sqrt{x^2 + 6x} + x}.
+$$
+
+Cuando $x \to +\infty$, el denominador se comporta como $2x$, así que el límite es $\dfrac{6}{2} = 3$.
+
+</Explica>
+
+<Explica concepto="uno-elevado-a-infinito">
+
+Una base que tiende a $1$ con un exponente que crece puede dar cualquier cosa. El caso básico es el **número $e$**:
+
+$$
+\lim_{x \to +\infty} \left(1 + \frac{1}{x}\right)^x = e \approx 2{,}7183.
+$$
+
+En general, si $f(x) \to 1$ y $g(x) \to \infty$,
+
+$$
+\lim f(x)^{g(x)} = e^{\lambda}, \qquad \lambda = \lim g(x) \cdot (f(x) - 1).
+$$
+
+**Ejemplo.** En $\displaystyle\lim_{x \to +\infty} \left(\frac{x + 3}{x + 1}\right)^{2x}$ la base tiende a $1$. Se calcula
+
+$$
+\lambda = \lim_{x \to +\infty} 2x \left(\frac{x + 3}{x + 1} - 1\right) = \lim_{x \to +\infty} \frac{4x}{x + 1} = 4,
+$$
+
+y el límite es $e^4$. Si $\lambda$ sale $+\infty$, el límite es $+\infty$; si sale $-\infty$, es $0$.
+
+</Explica>
+
+## Asíntotas
+
+<Explica concepto="asintota-vertical">
+
+La recta $x = a$ es una **asíntota vertical** si algún límite lateral en $a$ es infinito. Se buscan donde se anula un denominador o donde el logaritmo recibe un cero.
+
+Que se anule el denominador **no basta**: $\dfrac{x^2 - 1}{x - 1}$ tiende a $2$ en $1$, y ahí no hay asíntota. Hay que calcular el límite.
+
+</Explica>
+
+<Explica concepto="asintota-horizontal">
+
+La recta $y = L$ es una **asíntota horizontal** si $f(x)$ tiende a $L$ cuando $x \to +\infty$ o cuando $x \to -\infty$. Hay dos como mucho, una por cada lado: en
+$e^x$ solo por la izquierda, $y = 0$.
+
+La gráfica sí puede cortar a su asíntota horizontal: solo importa lo que pasa muy lejos.
+
+</Explica>
+
+<Explica concepto="asintota-oblicua">
+
+La recta $y = mx + n$, con $m \neq 0$, es una **asíntota oblicua** si $f(x) - (mx + n) \to 0$ en $+\infty$ o en $-\infty$. Se calcula con
+
+$$
+m = \lim_{x \to \infty} \frac{f(x)}{x}, \qquad n = \lim_{x \to \infty} (f(x) - mx),
+$$
+
+si los dos límites son números. En un cociente de polinomios la hay cuando el grado de arriba es **uno más** que el de abajo. Si por un lado hay horizontal, por ese lado no hay oblicua.
+
+**Ejemplo.** En $f(x) = \dfrac{x^2 + 1}{x - 1}$:
+
+- $m = \displaystyle\lim_{x \to \infty} \frac{x^2 + 1}{x^2 - x} = 1$.
+- $n = \displaystyle\lim_{x \to \infty} \left(\frac{x^2 + 1}{x - 1} - x\right) = \lim_{x \to \infty} \frac{x + 1}{x - 1} = 1$.
+
+La asíntota oblicua es $y = x + 1$, y además hay una vertical, $x = 1$.
+
+<Grafica
+	descripcion="La función (x² + 1)/(x − 1), con dos ramas a los lados de la asíntota vertical x = 1, que se acercan a la recta y = x + 1."
+	x={[-6, 8]} y={[-8, 12]} paso={[1, 2]}
+	curvas={[
+		{ f: '(x^2 + 1)/(x - 1)', etiqueta: '$f(x) = \\dfrac{x^2 + 1}{x - 1}$' },
+		{ f: 'x + 1', etiqueta: '$y = x + 1$', discontinua: true, color: 1 },
+	]}
+	verticales={[1]}
+/>
+
+</Explica>
+
+## Qué hacer con un límite
+
+1. Sustituir. Si sale un número, ya está.
+2. Si sale un número distinto de cero partido por cero, mirar el signo por cada lado.
+3. Si sale una indeterminación, reconocer cuál es y aplicar su método.
+4. Si $x$ tiende a infinito, comparar lo que manda arriba y abajo.
+
+## Para practicar
+
+- Calcula los dos límites laterales de $\dfrac{3 - x}{x^2 - 4}$ en $2$.
+- Calcula $\displaystyle\lim_{x \to -\infty} \frac{\sqrt{9x^2 + 1}}{x - 2}$ y $\displaystyle\lim_{x \to +\infty} \left(\sqrt{x^2 + 4x} - \sqrt{x^2 + 1}\right)$.
+- Halla $a$ para que $\displaystyle\lim_{x \to +\infty} \left(\frac{x + a}{x}\right)^{3x} = e^6$.
+- Halla todas las asíntotas de $\dfrac{2x^2 - 3x}{x + 1}$.

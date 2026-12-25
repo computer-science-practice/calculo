@@ -1,0 +1,13 @@
+nombre: { es: "Indeterminación ∞/∞", en: "Indeterminate form ∞/∞" }
+tipo: metodo
+definicion:
+  es: "Se divide arriba y abajo por la mayor potencia del denominador. Con polinomios basta con comparar los grados."
+  en: "Divide top and bottom by the highest power in the denominator. With polynomials it is enough to compare degrees."
+ejemplo:
+  es: "$\\displaystyle\\lim_{x \\to +\\infty} \\frac{3x^2 - x}{2x^2 + 5} = \\frac{3}{2}$"
+  en: "$\\displaystyle\\lim_{x \\to +\\infty} \\frac{3x^2 - x}{2x^2 + 5} = \\frac{3}{2}$"
+alias: { es: ["infinito partido por infinito"], en: ["infinity over infinity"] }
+relacionados: [limite-en-el-infinito, comparacion-de-infinitos]
+errores:
+  - es: "Olvidar que $\\sqrt{x^2}$ es $|x|$: si $x \\to -\\infty$, vale $-x$."
+    en: "Forgetting that $\\sqrt{x^2}$ is $|x|$: if $x \\to -\\infty$, it equals $-x$."

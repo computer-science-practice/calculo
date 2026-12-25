@@ -1,0 +1,11 @@
+nombre: { es: "Comparación de infinitos", en: "Comparing infinities" }
+tipo: regla
+definicion:
+  es: "Orden en que crecen las funciones cuando $x$ tiende a $+\\infty$: el logaritmo pierde con cualquier potencia, y las potencias, con cualquier exponencial de base mayor que $1$."
+  en: "The order in which functions grow when $x$ tends to $+\\infty$: the logarithm loses to any power, and powers lose to any exponential with base greater than $1$."
+formula: "$\\ln x \\ll x^p \\ll b^x$"
+ejemplo:
+  es: "$\\displaystyle\\lim_{x \\to +\\infty} \\frac{x^{10}}{2^x} = 0$"
+  en: "$\\displaystyle\\lim_{x \\to +\\infty} \\frac{x^{10}}{2^x} = 0$"
+alias: { es: ["orden de infinitos", "jerarquía de infinitos"], en: ["orders of growth", "growth rates"] }
+relacionados: [infinito-entre-infinito, exponencial-y-logaritmo]

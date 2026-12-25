@@ -1,0 +1,13 @@
+nombre: { es: "Asíntota vertical", en: "Vertical asymptote" }
+tipo: definicion
+definicion:
+  es: "Recta $x = a$ tal que algún límite lateral de la función en $a$ es infinito."
+  en: "A line $x = a$ such that some one-sided limit of the function at $a$ is infinite."
+ejemplo:
+  es: "$\\dfrac{x + 1}{x - 2}$ tiene la asíntota vertical $x = 2$."
+  en: "$\\dfrac{x + 1}{x - 2}$ has the vertical asymptote $x = 2$."
+alias: { es: ["asíntotas verticales", "asíntota"], en: ["vertical asymptotes", "asymptote"] }
+relacionados: [limite-infinito, asintota-horizontal, asintota-oblicua]
+errores:
+  - es: "Poner una en cada cero del denominador sin calcular el límite."
+    en: "Putting one at every zero of the denominator without calculating the limit."

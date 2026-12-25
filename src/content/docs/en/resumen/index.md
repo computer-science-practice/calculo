@@ -13,7 +13,7 @@ A condensed version of each topic, for revision.
 1. [The real numbers](tema-1/)
 2. [Functions](tema-2/)
 3. [The limit of a function](tema-3/)
-4. Infinite limits, indeterminate forms and asymptotes
+4. [Infinite limits, indeterminate forms and asymptotes](tema-4/)
 5. Continuity
 
 ## Derivatives

@@ -1,0 +1,11 @@
+nombre: { es: "Asíntota oblicua", en: "Oblique asymptote" }
+tipo: definicion
+definicion:
+  es: "Recta $y = mx + n$, con $m$ distinto de cero, a la que se acerca la función cuando $x$ tiende a $+\\infty$ o a $-\\infty$."
+  en: "A line $y = mx + n$, with $m$ different from zero, that the function approaches when $x$ tends to $+\\infty$ or to $-\\infty$."
+formula: "$\\displaystyle m = \\lim_{x \\to \\infty} \\frac{f(x)}{x}, \\quad n = \\lim_{x \\to \\infty} (f(x) - mx)$"
+ejemplo:
+  es: "$\\dfrac{x^2 + 1}{x - 1}$ tiene la asíntota oblicua $y = x + 1$."
+  en: "$\\dfrac{x^2 + 1}{x - 1}$ has the oblique asymptote $y = x + 1$."
+alias: { es: ["asíntotas oblicuas", "asíntota inclinada"], en: ["oblique asymptotes", "slant asymptote"] }
+relacionados: [asintota-horizontal, infinito-entre-infinito]

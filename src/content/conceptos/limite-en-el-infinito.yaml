@@ -1,0 +1,10 @@
+nombre: { es: "Límite en el infinito", en: "Limit at infinity" }
+tipo: definicion
+definicion:
+  es: "El valor al que se acerca $f(x)$ cuando $x$ crece sin tope, o cuando decrece sin tope. En un polinomio manda el término de mayor grado."
+  en: "The value $f(x)$ approaches when $x$ grows without bound, or decreases without bound. In a polynomial the term of highest degree rules."
+formula: "$\\displaystyle\\lim_{x \\to +\\infty} f(x) = L$"
+ejemplo:
+  es: "$\\displaystyle\\lim_{x \\to -\\infty} (2x^3 - 50x^2) = -\\infty$"
+  en: "$\\displaystyle\\lim_{x \\to -\\infty} (2x^3 - 50x^2) = -\\infty$"
+relacionados: [limite, asintota-horizontal, comparacion-de-infinitos]

@@ -1,0 +1,14 @@
+nombre: { es: "Indeterminación 1^∞ y número e", en: "Indeterminate form 1^∞ and the number e" }
+tipo: metodo
+definicion:
+  es: "Si la base tiende a $1$ y el exponente a infinito, el límite es $e$ elevado al límite del exponente por la base menos uno."
+  en: "If the base tends to $1$ and the exponent to infinity, the limit is $e$ to the power of the limit of the exponent times the base minus one."
+formula: "$\\lim f(x)^{g(x)} = e^{\\lim g(x) (f(x) - 1)}$"
+ejemplo:
+  es: "$\\displaystyle\\lim_{x \\to +\\infty} \\left(1 + \\frac{2}{x}\\right)^x = e^2$"
+  en: "$\\displaystyle\\lim_{x \\to +\\infty} \\left(1 + \\frac{2}{x}\\right)^x = e^2$"
+alias: { es: ["uno elevado a infinito", "límite del número e"], en: ["one to the infinity", "limit definition of e"] }
+relacionados: [indeterminacion, exponencial-y-logaritmo]
+errores:
+  - es: "Decir que $1^\\infty$ vale $1$."
+    en: "Saying that $1^\\infty$ is $1$."
