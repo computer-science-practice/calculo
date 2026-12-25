@@ -3,8 +3,8 @@ dificultad: media
 conceptos:
 - asintota-oblicua
 enunciado:
-  es: Halla el lado derecho de la asíntota oblicua $y = mx + n$ de $f(x) = \dfrac{x^2 + 3x}{x + 1}$.
-  en: Find the right-hand side of the oblique asymptote $y = mx + n$ of $f(x) = \dfrac{x^2 + 3x}{x + 1}$.
+  es: Halla la asíntota oblicua de $f(x) = \dfrac{x^2 + 3x}{x + 1}$.
+  en: Find the oblique asymptote of $f(x) = \dfrac{x^2 + 3x}{x + 1}$.
 respuesta:
   valor: x + 2
 etiqueta:

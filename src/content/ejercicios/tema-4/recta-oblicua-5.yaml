@@ -3,9 +3,8 @@ dificultad: media
 conceptos:
 - asintota-oblicua
 enunciado:
-  es: Halla el lado derecho de la asíntota oblicua $y = mx + n$ de $f(x) = \dfrac{4x^2 - 1}{2x + 3}$.
-  en: Find the right-hand side of the oblique asymptote $y = mx + n$ of $f(x) = \dfrac{4x^2 - 1}{2x +
-    3}$.
+  es: Halla la asíntota oblicua de $f(x) = \dfrac{4x^2 - 1}{2x + 3}$.
+  en: Find the oblique asymptote of $f(x) = \dfrac{4x^2 - 1}{2x + 3}$.
 respuesta:
   valor: 2x - 3
 etiqueta:

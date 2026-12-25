@@ -3,10 +3,8 @@ dificultad: media
 conceptos:
 - asintota-oblicua
 enunciado:
-  es: Halla el lado derecho de la asíntota oblicua $y = mx + n$ de $f(x) = \dfrac{x^3 - 2x^2 + 1}{x^2
-    + 3x}$.
-  en: Find the right-hand side of the oblique asymptote $y = mx + n$ of $f(x) = \dfrac{x^3 - 2x^2 + 1}{x^2
-    + 3x}$.
+  es: Halla la asíntota oblicua de $f(x) = \dfrac{x^3 - 2x^2 + 1}{x^2 + 3x}$.
+  en: Find the oblique asymptote of $f(x) = \dfrac{x^3 - 2x^2 + 1}{x^2 + 3x}$.
 respuesta:
   valor: x - 5
 etiqueta:

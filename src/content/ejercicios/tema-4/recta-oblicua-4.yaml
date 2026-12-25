@@ -3,8 +3,8 @@ dificultad: media
 conceptos:
 - asintota-oblicua
 enunciado:
-  es: Halla el lado derecho de la asíntota oblicua $y = mx + n$ de $f(x) = \dfrac{3x^2 + 5}{x + 4}$.
-  en: Find the right-hand side of the oblique asymptote $y = mx + n$ of $f(x) = \dfrac{3x^2 + 5}{x + 4}$.
+  es: Halla la asíntota oblicua de $f(x) = \dfrac{3x^2 + 5}{x + 4}$.
+  en: Find the oblique asymptote of $f(x) = \dfrac{3x^2 + 5}{x + 4}$.
 respuesta:
   valor: 3x - 12
 etiqueta:

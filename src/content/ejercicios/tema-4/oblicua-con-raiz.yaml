@@ -3,8 +3,8 @@ dificultad: alta
 conceptos:
 - asintota-oblicua
 enunciado:
-  es: Halla el lado derecho de la asíntota oblicua de $f(x) = \sqrt{x^2 + 6x}$ cuando $x \to -\infty$.
-  en: Find the right-hand side of the oblique asymptote of $f(x) = \sqrt{x^2 + 6x}$ when $x \to -\infty$.
+  es: Halla la asíntota oblicua de $f(x) = \sqrt{x^2 + 6x}$ cuando $x \to -\infty$.
+  en: Find the oblique asymptote of $f(x) = \sqrt{x^2 + 6x}$ when $x \to -\infty$.
 respuesta:
   valor: -x - 3
 etiqueta:
