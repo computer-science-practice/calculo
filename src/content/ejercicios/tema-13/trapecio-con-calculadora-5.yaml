@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- regla-del-trapecio
+enunciado:
+  es: Aproxima $\displaystyle\int_{0}^{2} \ln(1 + x^2)\,dx$ con la regla del trapecio y $n = 4$. Redondea
+    a cuatro decimales.
+  en: Approximate $\displaystyle\int_{0}^{2} \ln(1 + x^2)\,dx$ with the trapezoidal rule and $n = 4$.
+    Round to four decimal places.
+respuesta:
+  valor: 1,4498
+etiqueta:
+  es: $T_{4} \approx$
+  en: $T_{4} \approx$
+decimales: 4
+pistas:
+- es: $h = 0{,}5$. Guarda los valores con más de cuatro decimales.
+  en: $h = 0{,}5$. Keep the values with more than four decimal places.
+explicacion:
+  es: Los valores son, redondeados, $0$, $0{,}22314$, $0{,}69315$, $1{,}17865$, $1{,}60944$. Con $T_{4}
+    = \dfrac{h}{2}(y_0 + 2y_1 + 2y_2 + 2y_3 + y_4)$ sale $1{,}4498$; el valor de la integral es $1{,}4332$
+    ([[regla-del-trapecio|trapecio]]).
+  en: The values are, rounded, $0$, $0{,}22314$, $0{,}69315$, $1{,}17865$, $1{,}60944$. With $T_{4} =
+    \dfrac{h}{2}(y_0 + 2y_1 + 2y_2 + 2y_3 + y_4)$ we get $1{,}4498$; the integral equals $1{,}4332$ ([[regla-del-trapecio|trapezoidal
+    rule]]).

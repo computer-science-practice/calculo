@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- volumen-de-revolucion
+enunciado:
+  es: La recta $y = \dfrac{r}{h}\,x$ en $[0, h]$ gira alrededor del eje X y forma un cono. Con $r = 3$
+    y $h = 5$, ¿cuál es su volumen?
+  en: The line $y = \dfrac{r}{h}\,x$ on $[0, h]$ rotates about the X axis and forms a cone. With $r =
+    3$ and $h = 5$, what is its volume?
+respuesta:
+  valor: 15pi
+pistas:
+- es: Usa discos de radio $\dfrac{3}{5}x$.
+  en: Use discs of radius $\dfrac{3}{5}x$.
+explicacion:
+  es: $\pi\displaystyle\int_0^5 \frac{9}{25}x^2dx = \pi \cdot \frac{9}{25} \cdot \frac{125}{3} = 15\pi$,
+    un tercio del cilindro ([[volumen-de-revolucion|discos]]).
+  en: $\pi\displaystyle\int_0^5 \frac{9}{25}x^2dx = \pi \cdot \frac{9}{25} \cdot \frac{125}{3} = 15\pi$,
+    a third of the cylinder ([[volumen-de-revolucion|discs]]).

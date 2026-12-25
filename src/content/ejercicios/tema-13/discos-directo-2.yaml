@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- volumen-de-revolucion
+enunciado:
+  es: La región entre $y = \sqrt{x}$ y el eje X en $[0, 4]$ gira alrededor del eje X. ¿Qué volumen se
+    forma?
+  en: The region between $y = \sqrt{x}$ and the X axis on $[0, 4]$ rotates about the X axis. What volume
+    is formed?
+respuesta:
+  valor: 8pi
+pistas:
+- es: $V = \pi\displaystyle\int_a^b f(x)^2\,dx$.
+  en: $V = \pi\displaystyle\int_a^b f(x)^2\,dx$.
+explicacion:
+  es: El cuadrado de la función es $x$ y su integral en $[0, 4]$, $8$. Por $\pi$, $8 \pi$ ([[volumen-de-revolucion|discos]]).
+  en: The square of the function is $x$ and its integral on $[0, 4]$, $8$. Times $\pi$, $8 \pi$ ([[volumen-de-revolucion|discs]]).

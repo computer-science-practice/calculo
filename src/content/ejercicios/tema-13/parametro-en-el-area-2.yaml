@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- area-entre-curvas
+enunciado:
+  es: Halla $k > 0$ para que el área encerrada entre $y = k$ e $y = x^2$ sea $36$.
+  en: Find $k > 0$ so that the area enclosed between $y = k$ and $y = x^2$ is $36$.
+respuesta:
+  valor: '9'
+etiqueta:
+  es: $k =$
+  en: $k =$
+pistas:
+- es: Halla los puntos de corte y el área con $k$; después, iguala a $36$.
+  en: Find the crossing points and the area in terms of $k$; then set it equal to $36$.
+explicacion:
+  es: Se cortan en $x = -\sqrt{k}$, $x = \sqrt{k}$, y el área es $\dfrac{4}{3}k\sqrt{k}$. Igualada a $36$,
+    $k = 9$ ([[area-entre-curvas|área entre curvas]]).
+  en: They cross at $x = -\sqrt{k}$, $x = \sqrt{k}$, and the area is $\dfrac{4}{3}k\sqrt{k}$. Setting
+    it equal to $36$, $k = 9$ ([[area-entre-curvas|area between curves]]).

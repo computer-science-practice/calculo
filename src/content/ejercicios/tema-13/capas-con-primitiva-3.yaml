@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- metodo-de-las-capas
+enunciado:
+  es: La región entre $y = \dfrac{1}{1 + x^2}$ y el eje X en $[0, 1]$ gira alrededor del eje Y. Calcula
+    el volumen.
+  en: The region between $y = \dfrac{1}{1 + x^2}$ and the X axis on $[0, 1]$ rotates about the Y axis.
+    Find the volume.
+respuesta:
+  valor: pi ln(2)
+pistas:
+- es: Cada tira vertical forma un tubo de radio $x$ y altura $f(x)$.
+  en: Each vertical strip forms a tube of radius $x$ and height $f(x)$.
+explicacion:
+  es: '$V = 2\pi\displaystyle\int_{0}^{1} x f(x)\,dx$, y esa integral vale $\dfrac{\ln 2}{2}$: el volumen
+    es $\pi \ln 2$ ([[metodo-de-las-capas|capas]]).'
+  en: '$V = 2\pi\displaystyle\int_{0}^{1} x f(x)\,dx$, and that integral equals $\dfrac{\ln 2}{2}$: the
+    volume is $\pi \ln 2$ ([[metodo-de-las-capas|shells]]).'

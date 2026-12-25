@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- metodo-de-las-capas
+enunciado:
+  es: La región bajo $y = e^{-x^2}$ en $[0, t]$ gira alrededor del eje Y. ¿A qué valor se acerca el volumen
+    cuando $t \to +\infty$?
+  en: The region under $y = e^{-x^2}$ on $[0, t]$ rotates about the Y axis. Which value does the volume
+    approach as $t \to +\infty$?
+respuesta:
+  valor: pi
+pistas:
+- es: Con capas aparece $x e^{-x^2}$, que tiene primitiva inmediata.
+  en: With shells we get $x e^{-x^2}$, which has an immediate antiderivative.
+explicacion:
+  es: $V(t) = 2\pi\displaystyle\int_0^t x e^{-x^2}dx = \pi\left(1 - e^{-t^2}\right) \to \pi$ ([[metodo-de-las-capas|capas]]).
+  en: $V(t) = 2\pi\displaystyle\int_0^t x e^{-x^2}dx = \pi\left(1 - e^{-t^2}\right) \to \pi$ ([[metodo-de-las-capas|shells]]).

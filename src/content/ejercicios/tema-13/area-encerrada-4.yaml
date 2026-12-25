@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- area-entre-curvas
+enunciado:
+  es: Calcula el área encerrada entre $y = x^3 - 3x^2 + 2x$ e $y = 0$.
+  en: Find the area enclosed between $y = x^3 - 3x^2 + 2x$ and $y = 0$.
+respuesta:
+  valor: 1/2
+pistas:
+- es: Primero, los puntos de corte; después, mira cuál está por encima en cada trozo.
+  en: First, the crossing points; then see which one is above on each piece.
+explicacion:
+  es: Se cortan en $x = 0$, $x = 1$, $x = 2$. Las áreas de los trozos son $\dfrac{1}{4}$, $\dfrac{1}{4}$,
+    que suman $\dfrac{1}{2}$ ([[area-entre-curvas|área entre curvas]]).
+  en: They cross at $x = 0$, $x = 1$, $x = 2$. The areas of the pieces are $\dfrac{1}{4}$, $\dfrac{1}{4}$,
+    which add up to $\dfrac{1}{2}$ ([[area-entre-curvas|area between curves]]).

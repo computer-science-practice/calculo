@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- area-entre-curvas
+enunciado:
+  es: Calcula el área encerrada entre $y = x^3 - x^2$ e $y = 2x$.
+  en: Find the area enclosed between $y = x^3 - x^2$ and $y = 2x$.
+respuesta:
+  valor: 37/12
+pistas:
+- es: Primero, los puntos de corte; después, mira cuál está por encima en cada trozo.
+  en: First, the crossing points; then see which one is above on each piece.
+explicacion:
+  es: Se cortan en $x = -1$, $x = 0$, $x = 2$. Las áreas de los trozos son $\dfrac{5}{12}$, $\dfrac{8}{3}$,
+    que suman $\dfrac{37}{12}$ ([[area-entre-curvas|área entre curvas]]).
+  en: They cross at $x = -1$, $x = 0$, $x = 2$. The areas of the pieces are $\dfrac{5}{12}$, $\dfrac{8}{3}$,
+    which add up to $\dfrac{37}{12}$ ([[area-entre-curvas|area between curves]]).

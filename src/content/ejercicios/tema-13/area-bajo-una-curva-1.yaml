@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- area-entre-curvas
+enunciado:
+  es: ¿Cuál es el área entre $y = x^2$ y el eje X en $[0, 3]$?
+  en: What is the area between $y = x^2$ and the X axis on $[0, 3]$?
+respuesta:
+  valor: '9'
+pistas:
+- es: En ese intervalo, la función no es negativa.
+  en: On that interval, the function is not negative.
+explicacion:
+  es: 'La función no es negativa en $[0, 3]$, así que el área es la integral: $9$ ([[area-entre-curvas|áreas]]).'
+  en: 'The function is not negative on $[0, 3]$, so the area is the integral: $9$ ([[area-entre-curvas|areas]]).'

@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- volumen-de-revolucion
+enunciado:
+  es: La región entre $y = \operatorname{tg} x$ y el eje X en $[0, \dfrac{\pi}{4}]$ gira alrededor del
+    eje X. Calcula el volumen.
+  en: The region between $y = \operatorname{tg} x$ and the X axis on $[0, \dfrac{\pi}{4}]$ rotates about
+    the X axis. Find the volume.
+respuesta:
+  valor: pi - pi^2/4
+pistas:
+- es: Integra el cuadrado de la función y multiplica por $\pi$.
+  en: Integrate the square of the function and multiply by $\pi$.
+explicacion:
+  es: El cuadrado de la función es $(\operatorname{tg} x)^2$ y su integral, $1 - \dfrac{\pi}{4}$. Por
+    $\pi$, $\pi - \dfrac{\pi^2}{4}$ ([[volumen-de-revolucion|discos]]).
+  en: The square of the function is $(\operatorname{tg} x)^2$ and its integral, $1 - \dfrac{\pi}{4}$.
+    Times $\pi$, $\pi - \dfrac{\pi^2}{4}$ ([[volumen-de-revolucion|discs]]).

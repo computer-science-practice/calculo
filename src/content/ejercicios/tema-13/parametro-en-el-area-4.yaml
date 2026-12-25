@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- area-entre-curvas
+enunciado:
+  es: Halla $k > 0$ para que el área encerrada entre $y = kx$ e $y = x^3$ sea $8$.
+  en: Find $k > 0$ so that the area enclosed between $y = kx$ and $y = x^3$ is $8$.
+respuesta:
+  valor: '4'
+etiqueta:
+  es: $k =$
+  en: $k =$
+pistas:
+- es: Halla los puntos de corte y el área con $k$; después, iguala a $8$.
+  en: Find the crossing points and the area in terms of $k$; then set it equal to $8$.
+explicacion:
+  es: Se cortan en $x = -\sqrt{k}$, $x = 0$, $x = \sqrt{k}$, y el área es $\dfrac{k^2}{2}$. Igualada a
+    $8$, $k = 4$ ([[area-entre-curvas|área entre curvas]]).
+  en: They cross at $x = -\sqrt{k}$, $x = 0$, $x = \sqrt{k}$, and the area is $\dfrac{k^2}{2}$. Setting
+    it equal to $8$, $k = 4$ ([[area-entre-curvas|area between curves]]).

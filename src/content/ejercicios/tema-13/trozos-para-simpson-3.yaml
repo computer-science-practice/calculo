@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- error-de-integracion-numerica
+enunciado:
+  es: ¿Cuál es el menor $n$ con el que la cota asegura que Simpson calcula $\displaystyle\int_{0}^{1}
+    x^5\,dx$ con un error menor que $\dfrac{1}{1000}$?
+  en: What is the smallest $n$ for which the bound ensures that Simpson's rule calculates $\displaystyle\int_{0}^{1}
+    x^5\,dx$ with an error below $\dfrac{1}{1000}$?
+respuesta:
+  valor: '6'
+etiqueta:
+  es: $n =$
+  en: $n =$
+pistas:
+- es: Recuerda que $n$ tiene que ser par.
+  en: Remember that $n$ must be even.
+explicacion:
+  es: $f^{(4)}(x) = 120x$, y en el intervalo $|f^{(4)}| \leq 120$. De $\dfrac{(b - a)^5}{180n^4}M_4 <
+    \dfrac{1}{1000}$ sale $n > 5{,}08$; el primer número par es $6$ ([[error-de-integracion-numerica|error]]).
+  en: $f^{(4)}(x) = 120x$, and on the interval $|f^{(4)}| \leq 120$. From $\dfrac{(b - a)^5}{180n^4}M_4
+    < \dfrac{1}{1000}$ we get $n > 5{,}08$; the first even number is $6$ ([[error-de-integracion-numerica|error]]).

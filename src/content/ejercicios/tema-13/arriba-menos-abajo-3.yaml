@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- area-entre-curvas
+enunciado:
+  es: En $[-2, 2]$, la gráfica de $f(x) = 4$ no baja de la de $g(x) = x^2$. ¿Cuál es el área entre las
+    dos?
+  en: On $[-2, 2]$, the graph of $f(x) = 4$ never goes below that of $g(x) = x^2$. What is the area between
+    them?
+respuesta:
+  valor: 32/3
+pistas:
+- es: Integra la de arriba menos la de abajo.
+  en: Integrate the upper one minus the lower one.
+explicacion:
+  es: La integral de $f$ es $16$ y la de $g$, $\dfrac{16}{3}$. Se restan y sale $\dfrac{32}{3}$ ([[area-entre-curvas|área
+    entre curvas]]).
+  en: The integral of $f$ is $16$ and that of $g$, $\dfrac{16}{3}$. Subtracting gives $\dfrac{32}{3}$
+    ([[area-entre-curvas|area between curves]]).

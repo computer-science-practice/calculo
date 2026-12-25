@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- area-entre-curvas
+enunciado:
+  es: ¿Cuál es el área encerrada por la elipse $\dfrac{x^2}{9} + \dfrac{y^2}{4} = 1$?
+  en: What is the area enclosed by the ellipse $\dfrac{x^2}{9} + \dfrac{y^2}{4} = 1$?
+respuesta:
+  valor: 6pi
+pistas:
+- es: La mitad de arriba es $y = \dfrac{2}{3}\sqrt{9 - x^2}$.
+  en: The upper half is $y = \dfrac{2}{3}\sqrt{9 - x^2}$.
+explicacion:
+  es: '$2 \cdot \dfrac{2}{3}\displaystyle\int_{-3}^3 \sqrt{9 - x^2}\,dx = \frac{4}{3} \cdot \frac{9\pi}{2}
+    = 6\pi$: esa integral es el área de medio círculo de radio $3$ ([[area-entre-curvas|áreas]]).'
+  en: '$2 \cdot \dfrac{2}{3}\displaystyle\int_{-3}^3 \sqrt{9 - x^2}\,dx = \frac{4}{3} \cdot \frac{9\pi}{2}
+    = 6\pi$: that integral is the area of a half disc of radius $3$ ([[area-entre-curvas|areas]]).'

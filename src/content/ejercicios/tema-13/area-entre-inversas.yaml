@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- area-entre-curvas
+enunciado:
+  es: $f(x) = x^3$ y su inversa encierran una región en el primer cuadrante. ¿Cuál es su área?
+  en: $f(x) = x^3$ and its inverse enclose a region in the first quadrant. What is its area?
+respuesta:
+  valor: 1/2
+pistas:
+- es: Las dos son simétricas respecto de $y = x$.
+  en: Both are symmetric about $y = x$.
+explicacion:
+  es: 'Es el doble del área entre $y = x$ e $y = x^3$: $2\left(\dfrac{1}{2} - \dfrac{1}{4}\right) = \dfrac{1}{2}$
+    ([[area-entre-curvas|área entre curvas]]).'
+  en: 'It is twice the area between $y = x$ and $y = x^3$: $2\left(\dfrac{1}{2} - \dfrac{1}{4}\right)
+    = \dfrac{1}{2}$ ([[area-entre-curvas|area between curves]]).'

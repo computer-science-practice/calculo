@@ -1,0 +1,16 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- volumen-de-revolucion
+enunciado:
+  es: La región entre $y = \sqrt{xe^x}$ y el eje X en $[0, 1]$ gira alrededor del eje X. Calcula el volumen.
+  en: The region between $y = \sqrt{xe^x}$ and the X axis on $[0, 1]$ rotates about the X axis. Find the
+    volume.
+respuesta:
+  valor: pi
+pistas:
+- es: Integra el cuadrado de la función y multiplica por $\pi$.
+  en: Integrate the square of the function and multiply by $\pi$.
+explicacion:
+  es: El cuadrado de la función es $xe^x$ y su integral, $1$. Por $\pi$, $\pi$ ([[volumen-de-revolucion|discos]]).
+  en: The square of the function is $xe^x$ and its integral, $1$. Times $\pi$, $\pi$ ([[volumen-de-revolucion|discs]]).

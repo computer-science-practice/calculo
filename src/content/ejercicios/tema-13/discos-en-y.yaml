@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- metodo-de-las-capas
+enunciado:
+  es: La región entre $y = x^2$, el eje Y e $y = 4$, con $x \geq 0$, gira alrededor del eje Y. Calcula
+    el volumen.
+  en: The region between $y = x^2$, the Y axis and $y = 4$, with $x \geq 0$, rotates about the Y axis.
+    Find the volume.
+respuesta:
+  valor: 8pi
+pistas:
+- es: Con discos en $y$, el radio es $\sqrt{y}$.
+  en: With discs in $y$, the radius is $\sqrt{y}$.
+explicacion:
+  es: $\pi\displaystyle\int_0^4 y\,dy = 8\pi$. Con capas, $2\pi\displaystyle\int_0^2 x(4 - x^2)\,dx$ da
+    lo mismo ([[metodo-de-las-capas|discos o capas]]).
+  en: $\pi\displaystyle\int_0^4 y\,dy = 8\pi$. With shells, $2\pi\displaystyle\int_0^2 x(4 - x^2)\,dx$
+    gives the same ([[metodo-de-las-capas|discs or shells]]).

@@ -1,0 +1,45 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- area-entre-curvas
+enunciado:
+  es: Calcula el área de la región limitada por $y = \sqrt{x}$, $y = 2 - x$ y el eje X.
+  en: Find the area of the region bounded by $y = \sqrt{x}$, $y = 2 - x$ and the X axis.
+figura:
+  grafica:
+    descripcion:
+      es: La raíz cuadrada desde el origen hasta el punto (1, 1) y la recta y = 2 − x desde (1, 1) hasta
+        (2, 0). La región entre las dos y el eje horizontal está sombreada.
+      en: The square root from the origin to the point (1, 1) and the line y = 2 − x from (1, 1) to (2,
+        0). The region between both and the horizontal axis is shaded.
+    x:
+    - -0.5
+    - 3
+    y:
+    - -0.5
+    - 2
+    curvas:
+    - f: raiz(x)
+      etiqueta: $y = \sqrt{x}$
+    - f: 2 - x
+      etiqueta: $y = 2 - x$
+      color: 2
+    areas:
+    - f: raiz(x)
+      g: '0'
+      desde: 0
+      hasta: 1
+    - f: 2 - x
+      g: '0'
+      desde: 1
+      hasta: 2
+respuesta:
+  valor: 7/6
+pistas:
+- es: El borde de arriba cambia en $x = 1$.
+  en: The upper edge changes at $x = 1$.
+explicacion:
+  es: $\displaystyle\int_0^1 \sqrt{x}\,dx + \int_1^2 (2 - x)\,dx = \frac{2}{3} + \frac{1}{2} = \frac{7}{6}$
+    ([[area-entre-curvas|áreas]]).
+  en: $\displaystyle\int_0^1 \sqrt{x}\,dx + \int_1^2 (2 - x)\,dx = \frac{2}{3} + \frac{1}{2} = \frac{7}{6}$
+    ([[area-entre-curvas|areas]]).

@@ -1,0 +1,29 @@
+tipo: test
+dificultad: baja
+conceptos:
+- error-de-integracion-numerica
+enunciado:
+  es: ¿Verdadero o falso? La regla de Simpson con $n = 2$ da el valor exacto de $\displaystyle\int_0^4
+    (x^3 - 5x + 1)\,dx$.
+  en: True or false? Simpson's rule with $n = 2$ gives the exact value of $\displaystyle\int_0^4 (x^3
+    - 5x + 1)\,dx$.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+pistas:
+- es: ¿Cuánto vale la cuarta derivada?
+  en: What is the fourth derivative?
+explicacion:
+  es: La cuarta derivada de un polinomio de grado $3$ es $0$, así que la cota del error también ([[error-de-integracion-numerica|error]]).
+  en: The fourth derivative of a polynomial of degree $3$ is $0$, and so is the error bound ([[error-de-integracion-numerica|error]]).

@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- metodo-de-las-capas
+enunciado:
+  es: La región entre $y = x^3$ y el eje X en $[0, 1]$ gira alrededor del **eje Y**. ¿Qué volumen se forma?
+  en: The region between $y = x^3$ and the X axis on $[0, 1]$ rotates about the **Y axis**. What volume
+    is formed?
+respuesta:
+  valor: 2pi/5
+pistas:
+- es: $V = 2\pi\displaystyle\int_a^b x f(x)\,dx$.
+  en: $V = 2\pi\displaystyle\int_a^b x f(x)\,dx$.
+explicacion:
+  es: $x f(x) = x^4$, y su integral en $[0, 1]$ es $\dfrac{1}{5}$. Por $2\pi$, $\dfrac{2 \pi}{5}$ ([[metodo-de-las-capas|capas]]).
+  en: $x f(x) = x^4$, and its integral on $[0, 1]$ is $\dfrac{1}{5}$. Times $2\pi$, $\dfrac{2 \pi}{5}$
+    ([[metodo-de-las-capas|shells]]).

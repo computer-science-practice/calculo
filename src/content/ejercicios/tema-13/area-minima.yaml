@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- area-entre-curvas
+enunciado:
+  es: La recta $y = mx + 1$ corta a $y = x^2$ en dos puntos. ¿Para qué $m$ es mínima el área encerrada?
+  en: The line $y = mx + 1$ crosses $y = x^2$ at two points. For which $m$ is the enclosed area smallest?
+respuesta:
+  valor: '0'
+etiqueta:
+  es: $m =$
+  en: $m =$
+pistas:
+- es: Si los cortes son $p < q$, el área es $\dfrac{(q - p)^3}{6}$.
+  en: If the crossings are $p < q$, the area is $\dfrac{(q - p)^3}{6}$.
+explicacion:
+  es: Entre los cortes, $mx + 1 - x^2 = (x - p)(q - x)$, cuya integral es $\dfrac{(q - p)^3}{6}$. Como
+    $q - p = \sqrt{m^2 + 4}$, es mínima con $m = 0$ ([[area-entre-curvas|área entre curvas]]).
+  en: Between the crossings, $mx + 1 - x^2 = (x - p)(q - x)$, whose integral is $\dfrac{(q - p)^3}{6}$.
+    As $q - p = \sqrt{m^2 + 4}$, it is smallest with $m = 0$ ([[area-entre-curvas|area between curves]]).

@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- area-entre-curvas
+enunciado:
+  es: Calcula el área entre $y = \cos x$ y el eje X en $\left[0, \pi\right]$.
+  en: Find the area between $y = \cos x$ and the X axis on $\left[0, \pi\right]$.
+respuesta:
+  valor: '2'
+pistas:
+- es: Mira dónde cambia de signo la función.
+  en: See where the function changes sign.
+explicacion:
+  es: 'Cambia de signo en $\dfrac{\pi}{2}$. Las áreas de los dos trozos son $1$ y $1$: en total, $2$ ([[area-entre-curvas|área
+    con el eje]]).'
+  en: 'It changes sign at $\dfrac{\pi}{2}$. The areas of the two pieces are $1$ and $1$: in total, $2$
+    ([[area-entre-curvas|area with the axis]]).'

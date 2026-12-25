@@ -1,0 +1,41 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- area-entre-curvas
+enunciado:
+  es: ¿Cuál es el área de la región sombreada, entre $y = 4 - x^2$ e $y = 3$?
+  en: What is the area of the shaded region, between $y = 4 - x^2$ and $y = 3$?
+figura:
+  grafica:
+    descripcion:
+      es: Parábola y = 4 − x² y recta horizontal y = 3, que se cortan en x = −1 y en x = 1, con la región
+        entre ellas sombreada.
+      en: Parabola y = 4 − x² and horizontal line y = 3, crossing at x = −1 and x = 1, with the region
+        between them shaded.
+    x:
+    - -3
+    - 3
+    y:
+    - -1
+    - 5
+    curvas:
+    - f: 4 - x^2
+      etiqueta: $y = 4 - x^2$
+    - f: '3'
+      etiqueta: $y = 3$
+      color: 2
+    areas:
+    - f: 4 - x^2
+      g: '3'
+      desde: -1
+      hasta: 1
+respuesta:
+  valor: 4/3
+pistas:
+- es: Se cortan en $x = -1$ y en $x = 1$.
+  en: They cross at $x = -1$ and $x = 1$.
+explicacion:
+  es: $\displaystyle\int_{-1}^1 (4 - x^2 - 3)\,dx = \int_{-1}^1 (1 - x^2)\,dx = 2 - \frac{2}{3} = \frac{4}{3}$
+    ([[area-entre-curvas|área entre curvas]]).
+  en: $\displaystyle\int_{-1}^1 (4 - x^2 - 3)\,dx = \int_{-1}^1 (1 - x^2)\,dx = 2 - \frac{2}{3} = \frac{4}{3}$
+    ([[area-entre-curvas|area between curves]]).

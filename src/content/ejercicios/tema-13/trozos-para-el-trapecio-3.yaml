@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- error-de-integracion-numerica
+enunciado:
+  es: ¿Cuál es el menor $n$ con el que la cota asegura que la regla del trapecio calcula $\displaystyle\int_{0}^{3}
+    x^2\,dx$ con un error menor que $0{,}05$?
+  en: What is the smallest $n$ for which the bound ensures that the trapezoidal rule calculates $\displaystyle\int_{0}^{3}
+    x^2\,dx$ with an error below $0{,}05$?
+respuesta:
+  valor: '10'
+etiqueta:
+  es: $n =$
+  en: $n =$
+pistas:
+- es: Busca el valor más grande de $|f''|$ en el intervalo.
+  en: Find the largest value of $|f''|$ on the interval.
+explicacion:
+  es: '$f''''(x) = 2$, y en el intervalo $|f''''| \leq 2$. Hay que cumplir $\dfrac{27 \cdot 2}{12n^2}
+    < 0{,}05$, es decir, $n^2 > 90$: $n = 10$ ([[error-de-integracion-numerica|error]]).'
+  en: '$f''''(x) = 2$, and on the interval $|f''''| \leq 2$. We need $\dfrac{27 \cdot 2}{12n^2} < 0{,}05$,
+    that is, $n^2 > 90$: $n = 10$ ([[error-de-integracion-numerica|error]]).'

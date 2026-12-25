@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- regla-de-simpson
+enunciado:
+  es: Aproxima $\displaystyle\int_{0}^{1} e^{x^2}\,dx$ con la regla de Simpson y $n = 4$. Redondea a cuatro
+    decimales.
+  en: Approximate $\displaystyle\int_{0}^{1} e^{x^2}\,dx$ with Simpson's rule and $n = 4$. Round to four
+    decimal places.
+respuesta:
+  valor: 1,4637
+etiqueta:
+  es: $S_{4} \approx$
+  en: $S_{4} \approx$
+decimales: 4
+pistas:
+- es: $h = 0{,}25$ y los coeficientes son $1, 4, 2, 4, 1$.
+  en: $h = 0{,}25$ and the coefficients are $1, 4, 2, 4, 1$.
+explicacion:
+  es: Los valores son, redondeados, $1$, $1{,}06449$, $1{,}28403$, $1{,}75505$, $2{,}71828$. Con $S_{4}
+    = \dfrac{h}{3}(y_0 + 4y_1 + 2y_2 + 4y_3 + y_4)$ sale $1{,}4637$; el valor de la integral es $1{,}4627$
+    ([[regla-de-simpson|Simpson]]).
+  en: The values are, rounded, $1$, $1{,}06449$, $1{,}28403$, $1{,}75505$, $2{,}71828$. With $S_{4} =
+    \dfrac{h}{3}(y_0 + 4y_1 + 2y_2 + 4y_3 + y_4)$ we get $1{,}4637$; the integral equals $1{,}4627$ ([[regla-de-simpson|Simpson]]).

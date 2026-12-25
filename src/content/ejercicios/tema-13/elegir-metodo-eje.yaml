@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- metodo-de-las-capas
+enunciado:
+  es: La región bajo $y = x + x^5$ en $[0, 1]$ gira alrededor del eje Y. ¿Qué es lo más cómodo?
+  en: The region under $y = x + x^5$ on $[0, 1]$ rotates about the Y axis. What is most convenient?
+opciones:
+- texto:
+    es: Usar discos con $\pi\int_0^1 (x + x^5)^2dx$
+    en: Using discs with $\pi\int_0^1 (x + x^5)^2dx$
+  porque:
+    es: Ese es el giro alrededor del eje X.
+    en: That is the rotation about the X axis.
+- texto:
+    es: Despejar $x$ y usar discos en $y$
+    en: Solving for $x$ and using discs in $y$
+  porque:
+    es: $y = x + x^5$ no se puede despejar con las funciones de siempre.
+    en: $y = x + x^5$ cannot be solved for $x$ with the usual functions.
+- texto:
+    es: Usar capas, porque no hay que despejar $x$
+    en: Using shells, because there is no need to solve for $x$
+  correcta: true
+  porque:
+    es: $2\pi\int_0^1 x(x + x^5)\,dx$ es inmediata.
+    en: $2\pi\int_0^1 x(x + x^5)\,dx$ is immediate.
+- texto:
+    es: Usar la regla de Simpson con muchos trozos
+    en: Using Simpson's rule with many pieces
+  porque:
+    es: 'No hace falta: la integral es sencilla.'
+    en: 'There is no need: the integral is easy.'
+pistas:
+- es: Mira qué integral sale con cada método.
+  en: See which integral each method gives.
+explicacion:
+  es: Las capas usan $f$ tal como está ([[metodo-de-las-capas|capas]]).
+  en: Shells use $f$ just as it is ([[metodo-de-las-capas|shells]]).

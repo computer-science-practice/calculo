@@ -1,0 +1,16 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- volumen-de-revolucion
+enunciado:
+  es: La región entre $y = \ln x$ y el eje X en $[1, e]$ gira alrededor del eje X. Calcula el volumen.
+  en: The region between $y = \ln x$ and the X axis on $[1, e]$ rotates about the X axis. Find the volume.
+respuesta:
+  valor: pi(e - 2)
+pistas:
+- es: Integra el cuadrado de la función y multiplica por $\pi$.
+  en: Integrate the square of the function and multiply by $\pi$.
+explicacion:
+  es: El cuadrado de la función es $(\ln x)^2$ y su integral, $-2 + e$. Por $\pi$, $\pi (e - 2)$ ([[volumen-de-revolucion|discos]]).
+  en: The square of the function is $(\ln x)^2$ and its integral, $-2 + e$. Times $\pi$, $\pi (e - 2)$
+    ([[volumen-de-revolucion|discs]]).

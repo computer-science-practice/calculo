@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- volumen-por-secciones
+enunciado:
+  es: La base de un cuerpo es la región entre $y = 3 - x$ y los dos ejes. Las secciones perpendiculares
+    al eje X son cuadrados apoyados en la base. ¿Cuál es el volumen?
+  en: The base of a solid is the region between $y = 3 - x$ and both axes. Cross-sections perpendicular
+    to the X axis are squares standing on the base. What is the volume?
+respuesta:
+  valor: '9'
+pistas:
+- es: El lado del cuadrado en $x$ es $3 - x$.
+  en: The side of the square at $x$ is $3 - x$.
+explicacion:
+  es: $V = \displaystyle\int_0^3 (3 - x)^2dx = 9$ ([[volumen-por-secciones|secciones]]).
+  en: $V = \displaystyle\int_0^3 (3 - x)^2dx = 9$ ([[volumen-por-secciones|cross-sections]]).

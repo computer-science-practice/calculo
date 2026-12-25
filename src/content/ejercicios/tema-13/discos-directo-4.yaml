@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- volumen-de-revolucion
+enunciado:
+  es: La región entre $y = 3$ y el eje X en $[0, 5]$ gira alrededor del eje X. ¿Qué volumen se forma?
+  en: The region between $y = 3$ and the X axis on $[0, 5]$ rotates about the X axis. What volume is formed?
+respuesta:
+  valor: 45pi
+pistas:
+- es: $V = \pi\displaystyle\int_a^b f(x)^2\,dx$.
+  en: $V = \pi\displaystyle\int_a^b f(x)^2\,dx$.
+explicacion:
+  es: El cuadrado de la función es $9$ y su integral en $[0, 5]$, $45$. Por $\pi$, $45 \pi$ ([[volumen-de-revolucion|discos]]).
+  en: The square of the function is $9$ and its integral on $[0, 5]$, $45$. Times $\pi$, $45 \pi$ ([[volumen-de-revolucion|discs]]).

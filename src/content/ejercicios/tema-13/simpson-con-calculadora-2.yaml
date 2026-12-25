@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- regla-de-simpson
+enunciado:
+  es: Aproxima $\displaystyle\int_{0}^{2} \sqrt{1 + x^3}\,dx$ con la regla de Simpson y $n = 4$. Redondea
+    a cuatro decimales.
+  en: Approximate $\displaystyle\int_{0}^{2} \sqrt{1 + x^3}\,dx$ with Simpson's rule and $n = 4$. Round
+    to four decimal places.
+respuesta:
+  valor: 3,2396
+etiqueta:
+  es: $S_{4} \approx$
+  en: $S_{4} \approx$
+decimales: 4
+pistas:
+- es: $h = 0{,}5$ y los coeficientes son $1, 4, 2, 4, 1$.
+  en: $h = 0{,}5$ and the coefficients are $1, 4, 2, 4, 1$.
+explicacion:
+  es: Los valores son, redondeados, $1$, $1{,}06066$, $1{,}41421$, $2{,}09165$, $3$. Con $S_{4} = \dfrac{h}{3}(y_0
+    + 4y_1 + 2y_2 + 4y_3 + y_4)$ sale $3{,}2396$; el valor de la integral es $3{,}2413$ ([[regla-de-simpson|Simpson]]).
+  en: The values are, rounded, $1$, $1{,}06066$, $1{,}41421$, $2{,}09165$, $3$. With $S_{4} = \dfrac{h}{3}(y_0
+    + 4y_1 + 2y_2 + 4y_3 + y_4)$ we get $3{,}2396$; the integral equals $3{,}2413$ ([[regla-de-simpson|Simpson]]).

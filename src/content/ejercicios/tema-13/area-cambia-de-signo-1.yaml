@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- area-entre-curvas
+enunciado:
+  es: Calcula el área entre $y = x^2 - 4$ y el eje X en $\left[0, 3\right]$.
+  en: Find the area between $y = x^2 - 4$ and the X axis on $\left[0, 3\right]$.
+respuesta:
+  valor: 23/3
+pistas:
+- es: Mira dónde cambia de signo la función.
+  en: See where the function changes sign.
+explicacion:
+  es: 'Cambia de signo en $2$. Las áreas de los dos trozos son $\dfrac{16}{3}$ y $\dfrac{7}{3}$: en total,
+    $\dfrac{23}{3}$ ([[area-entre-curvas|área con el eje]]).'
+  en: 'It changes sign at $2$. The areas of the two pieces are $\dfrac{16}{3}$ and $\dfrac{7}{3}$: in
+    total, $\dfrac{23}{3}$ ([[area-entre-curvas|area with the axis]]).'

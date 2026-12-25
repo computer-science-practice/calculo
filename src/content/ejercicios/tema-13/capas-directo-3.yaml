@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- metodo-de-las-capas
+enunciado:
+  es: La región entre $y = \dfrac{1}{x}$ y el eje X en $[1, 4]$ gira alrededor del **eje Y**. ¿Qué volumen
+    se forma?
+  en: The region between $y = \dfrac{1}{x}$ and the X axis on $[1, 4]$ rotates about the **Y axis**. What
+    volume is formed?
+respuesta:
+  valor: 6pi
+pistas:
+- es: $V = 2\pi\displaystyle\int_a^b x f(x)\,dx$.
+  en: $V = 2\pi\displaystyle\int_a^b x f(x)\,dx$.
+explicacion:
+  es: $x f(x) = 1$, y su integral en $[1, 4]$ es $3$. Por $2\pi$, $6 \pi$ ([[metodo-de-las-capas|capas]]).
+  en: $x f(x) = 1$, and its integral on $[1, 4]$ is $3$. Times $2\pi$, $6 \pi$ ([[metodo-de-las-capas|shells]]).

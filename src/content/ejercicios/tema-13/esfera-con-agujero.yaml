@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- metodo-de-las-capas
+enunciado:
+  es: A una esfera de radio $5$ se le hace un agujero cilíndrico de radio $3$ que pasa por su centro.
+    ¿Qué volumen queda?
+  en: A cylindrical hole of radius $3$ is drilled through the centre of a sphere of radius $5$. What volume
+    is left?
+respuesta:
+  valor: 256pi/3
+pistas:
+- es: 'Gira alrededor del eje Y la región con $3 \leq x \leq 5$: cada capa tiene altura $2\sqrt{25 - x^2}$.'
+  en: 'Rotate about the Y axis the region with $3 \leq x \leq 5$: each shell has height $2\sqrt{25 - x^2}$.'
+explicacion:
+  es: $2\pi\displaystyle\int_3^5 2x\sqrt{25 - x^2}\,dx = 4\pi\left[-\frac{(25 - x^2)^{3/2}}{3}\right]_3^5
+    = 4\pi \cdot \frac{64}{3} = \frac{256\pi}{3}$ ([[metodo-de-las-capas|capas]]).
+  en: $2\pi\displaystyle\int_3^5 2x\sqrt{25 - x^2}\,dx = 4\pi\left[-\frac{(25 - x^2)^{3/2}}{3}\right]_3^5
+    = 4\pi \cdot \frac{64}{3} = \frac{256\pi}{3}$ ([[metodo-de-las-capas|shells]]).

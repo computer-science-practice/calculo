@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- volumen-de-revolucion
+enunciado:
+  es: Un recipiente tiene la forma que resulta al girar $y = x^2$ alrededor del eje Y. ¿Hasta qué altura
+    $h$ llega el agua si contiene $18\pi$?
+  en: A container has the shape obtained by rotating $y = x^2$ about the Y axis. To what height $h$ does
+    the water reach if it contains $18\pi$?
+respuesta:
+  valor: '6'
+etiqueta:
+  es: $h =$
+  en: $h =$
+pistas:
+- es: A la altura $y$, la sección es un círculo de radio $\sqrt{y}$.
+  en: At height $y$, the cross-section is a circle of radius $\sqrt{y}$.
+explicacion:
+  es: $V = \pi\displaystyle\int_0^h y\,dy = \frac{\pi h^2}{2} = 18\pi$, así que $h = 6$ ([[volumen-de-revolucion|discos
+    en el eje Y]]).
+  en: $V = \pi\displaystyle\int_0^h y\,dy = \frac{\pi h^2}{2} = 18\pi$, so $h = 6$ ([[volumen-de-revolucion|discs
+    on the Y axis]]).

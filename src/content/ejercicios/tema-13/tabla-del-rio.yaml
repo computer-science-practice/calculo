@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- regla-del-trapecio
+enunciado:
+  es: La profundidad de un río de $12$ m de ancho, medida cada $3$ m, es $0; 2; 3; 2{,}5; 0$ metros. ¿Cuál
+    es el área de su sección en m², según la regla del trapecio?
+  en: The depth of a river $12$ m wide, measured every $3$ m, is $0; 2; 3; 2{,}5; 0$ metres. What is the
+    area of its cross-section in m², according to the trapezoidal rule?
+respuesta:
+  valor: 22,5
+pistas:
+- es: Los extremos valen $0$.
+  en: The ends are $0$.
+explicacion:
+  es: $T_4 = \dfrac{3}{2}(0 + 2 \cdot 2 + 2 \cdot 3 + 2 \cdot 2{,}5 + 0) = 22{,}5$ ([[regla-del-trapecio|trapecio]]).
+  en: $T_4 = \dfrac{3}{2}(0 + 2 \cdot 2 + 2 \cdot 3 + 2 \cdot 2{,}5 + 0) = 22{,}5$ ([[regla-del-trapecio|trapezoidal
+    rule]]).

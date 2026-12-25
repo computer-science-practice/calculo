@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- volumen-de-revolucion
+enunciado:
+  es: La región entre $y = \sqrt{x}$ e $y = x$ en $[0, 1]$ gira alrededor del eje X. Calcula el volumen.
+  en: The region between $y = \sqrt{x}$ and $y = x$ on $[0, 1]$ rotates about the X axis. Find the volume.
+respuesta:
+  valor: pi/6
+pistas:
+- es: Cada sección es un círculo grande menos uno pequeño.
+  en: Each cross-section is a large circle minus a small one.
+explicacion:
+  es: 'El radio grande es $\sqrt{x}$ y el pequeño, $x$. Las integrales de sus cuadrados son $\dfrac{1}{2}$
+    y $\dfrac{1}{3}$: la resta por $\pi$ es $\dfrac{\pi}{6}$ ([[volumen-de-revolucion|arandelas]]).'
+  en: 'The large radius is $\sqrt{x}$ and the small one, $x$. The integrals of their squares are $\dfrac{1}{2}$
+    and $\dfrac{1}{3}$: the difference times $\pi$ is $\dfrac{\pi}{6}$ ([[volumen-de-revolucion|washers]]).'

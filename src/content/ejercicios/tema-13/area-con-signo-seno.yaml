@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- area-entre-curvas
+enunciado:
+  es: ¿Cuál es el área entre $y = \operatorname{sen} x$ y el eje X en $[0, 2\pi]$?
+  en: What is the area between $y = \operatorname{sen} x$ and the X axis on $[0, 2\pi]$?
+respuesta:
+  valor: '4'
+pistas:
+- es: En $[\pi, 2\pi]$ la función es negativa.
+  en: On $[\pi, 2\pi]$ the function is negative.
+explicacion:
+  es: 'En $[0, \pi]$ la integral es $2$ y en $[\pi, 2\pi]$, $-2$. Como área, los dos trozos suman: $4$
+    ([[area-entre-curvas|área con el eje]]).'
+  en: 'On $[0, \pi]$ the integral is $2$ and on $[\pi, 2\pi]$, $-2$. As areas, both pieces add up: $4$
+    ([[area-entre-curvas|area with the axis]]).'

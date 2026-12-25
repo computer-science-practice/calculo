@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- area-entre-curvas
+enunciado:
+  es: Calcula el área entre $y = \ln x$ y el eje X en $\left[\dfrac{1}{e}, e\right]$.
+  en: Find the area between $y = \ln x$ and the X axis on $\left[\dfrac{1}{e}, e\right]$.
+respuesta:
+  valor: 2 - 2/e
+pistas:
+- es: Mira dónde cambia de signo la función.
+  en: See where the function changes sign.
+explicacion:
+  es: 'Cambia de signo en $1$. Las áreas de los dos trozos son $1 - 2e^{-1}$ y $1$: en total, $2 - \dfrac{2}{e}$
+    ([[area-entre-curvas|área con el eje]]).'
+  en: 'It changes sign at $1$. The areas of the two pieces are $1 - 2e^{-1}$ and $1$: in total, $2 - \dfrac{2}{e}$
+    ([[area-entre-curvas|area with the axis]]).'

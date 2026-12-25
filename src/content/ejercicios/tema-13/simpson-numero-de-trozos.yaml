@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- regla-de-simpson
+enunciado:
+  es: ¿Con cuál de estos números de trozos **no** se puede usar la regla de Simpson?
+  en: With which of these numbers of pieces can Simpson's rule **not** be used?
+opciones:
+- texto:
+    es: Con $n = 6$ trozos
+    en: With $n = 6$ pieces
+  porque:
+    es: Son tres parábolas.
+    en: They are three parabolas.
+- texto:
+    es: Con $n = 10$ trozos
+    en: With $n = 10$ pieces
+  porque:
+    es: Son cinco parábolas.
+    en: They are five parabolas.
+- texto:
+    es: Con $n = 5$ trozos
+    en: With $n = 5$ pieces
+  correcta: true
+  porque:
+    es: Cada parábola ocupa dos trozos.
+    en: Each parabola takes two pieces.
+- texto:
+    es: Con $n = 2$ trozos
+    en: With $n = 2$ pieces
+  porque:
+    es: Es una sola parábola.
+    en: It is a single parabola.
+pistas:
+- es: Los trozos se toman de dos en dos.
+  en: Pieces are taken two at a time.
+explicacion:
+  es: Hace falta un número par de trozos ([[regla-de-simpson|Simpson]]).
+  en: An even number of pieces is needed ([[regla-de-simpson|Simpson]]).

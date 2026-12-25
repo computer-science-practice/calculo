@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- area-entre-curvas
+enunciado:
+  es: En $[0, 1]$, la gráfica de $f(x) = \sqrt{x}$ no baja de la de $g(x) = x$. ¿Cuál es el área entre
+    las dos?
+  en: On $[0, 1]$, the graph of $f(x) = \sqrt{x}$ never goes below that of $g(x) = x$. What is the area
+    between them?
+respuesta:
+  valor: 1/6
+pistas:
+- es: Integra la de arriba menos la de abajo.
+  en: Integrate the upper one minus the lower one.
+explicacion:
+  es: La integral de $f$ es $\dfrac{2}{3}$ y la de $g$, $\dfrac{1}{2}$. Se restan y sale $\dfrac{1}{6}$
+    ([[area-entre-curvas|área entre curvas]]).
+  en: The integral of $f$ is $\dfrac{2}{3}$ and that of $g$, $\dfrac{1}{2}$. Subtracting gives $\dfrac{1}{6}$
+    ([[area-entre-curvas|area between curves]]).

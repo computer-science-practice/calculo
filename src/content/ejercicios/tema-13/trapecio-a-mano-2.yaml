@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- regla-del-trapecio
+enunciado:
+  es: Aproxima $\displaystyle\int_{0}^{4} \left(x^2 + 1\right)\,dx$ con la regla del trapecio y $n = 4$.
+    Da el valor exacto de $T_{4}$.
+  en: Approximate $\displaystyle\int_{0}^{4} \left(x^2 + 1\right)\,dx$ with the trapezoidal rule and $n
+    = 4$. Give the exact value of $T_{4}$.
+respuesta:
+  valor: '26'
+etiqueta:
+  es: $T_{4} =$
+  en: $T_{4} =$
+pistas:
+- es: Los valores de los extremos cuentan una vez y los de en medio, dos.
+  en: The values at the ends count once and those in the middle, twice.
+explicacion:
+  es: $h = 1$ y los valores son $1$, $2$, $5$, $10$, $17$. $T_{4} = \dfrac{1}{2}\left(1 + 2 \cdot 2 +
+    2 \cdot 5 + 2 \cdot 10 + 17\right) = 26$ ([[regla-del-trapecio|trapecio]]).
+  en: $h = 1$ and the values are $1$, $2$, $5$, $10$, $17$. $T_{4} = \dfrac{1}{2}\left(1 + 2 \cdot 2 +
+    2 \cdot 5 + 2 \cdot 10 + 17\right) = 26$ ([[regla-del-trapecio|trapezoidal rule]]).

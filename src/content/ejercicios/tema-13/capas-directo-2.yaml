@@ -1,0 +1,16 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- metodo-de-las-capas
+enunciado:
+  es: La región entre $y = x$ y el eje X en $[0, 3]$ gira alrededor del **eje Y**. ¿Qué volumen se forma?
+  en: The region between $y = x$ and the X axis on $[0, 3]$ rotates about the **Y axis**. What volume
+    is formed?
+respuesta:
+  valor: 18pi
+pistas:
+- es: $V = 2\pi\displaystyle\int_a^b x f(x)\,dx$.
+  en: $V = 2\pi\displaystyle\int_a^b x f(x)\,dx$.
+explicacion:
+  es: $x f(x) = x^2$, y su integral en $[0, 3]$ es $9$. Por $2\pi$, $18 \pi$ ([[metodo-de-las-capas|capas]]).
+  en: $x f(x) = x^2$, and its integral on $[0, 3]$ is $9$. Times $2\pi$, $18 \pi$ ([[metodo-de-las-capas|shells]]).

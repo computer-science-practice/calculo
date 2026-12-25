@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- regla-del-trapecio
+enunciado:
+  es: $f$ es continua y $f'' < 0$ en $[a, b]$. ¿Qué se puede asegurar de $I = \displaystyle\int_a^b f$?
+  en: $f$ is continuous and $f'' < 0$ on $[a, b]$. What can be guaranteed about $I = \displaystyle\int_a^b
+    f$?
+opciones:
+- texto:
+    es: Que $T_n = I$ si $n$ es bastante grande
+    en: That $T_n = I$ if $n$ is large enough
+  porque:
+    es: $T_n$ se acerca a $I$, pero no tiene por qué alcanzarla.
+    en: $T_n$ approaches $I$, but need not reach it.
+- texto:
+    es: Que $I$ es negativa, igual que $f''$
+    en: That $I$ is negative, just like $f''$
+  porque:
+    es: El signo de $f''$ no decide el de $f$.
+    en: The sign of $f''$ does not decide that of $f$.
+- texto:
+    es: Que $T_n \geq I$ para todo $n$
+    en: That $T_n \geq I$ for every $n$
+  porque:
+    es: Eso pasa con $f'' > 0$.
+    en: That happens with $f'' > 0$.
+- texto:
+    es: Que $T_n \leq I$ para todo $n$
+    en: That $T_n \leq I$ for every $n$
+  correcta: true
+  porque:
+    es: Los segmentos quedan por debajo de la curva.
+    en: The segments lie below the curve.
+pistas:
+- es: Une dos puntos de $y = -x^2$.
+  en: Join two points of $y = -x^2$.
+explicacion:
+  es: Con $f'' < 0$, cada cuerda queda por debajo de la gráfica, así que cada trapecio da de menos ([[regla-del-trapecio|trapecio]]).
+  en: With $f'' < 0$, each chord lies below the graph, so each trapezoid gives too little ([[regla-del-trapecio|trapezoidal
+    rule]]).

@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- area-entre-curvas
+enunciado:
+  es: Calcula el área encerrada entre $y = x^3$ e $y = 9x$.
+  en: Find the area enclosed between $y = x^3$ and $y = 9x$.
+respuesta:
+  valor: 81/2
+pistas:
+- es: Primero, los puntos de corte; después, mira cuál está por encima en cada trozo.
+  en: First, the crossing points; then see which one is above on each piece.
+explicacion:
+  es: Se cortan en $x = -3$, $x = 0$, $x = 3$. Las áreas de los trozos son $\dfrac{81}{4}$, $\dfrac{81}{4}$,
+    que suman $\dfrac{81}{2}$ ([[area-entre-curvas|área entre curvas]]).
+  en: They cross at $x = -3$, $x = 0$, $x = 3$. The areas of the pieces are $\dfrac{81}{4}$, $\dfrac{81}{4}$,
+    which add up to $\dfrac{81}{2}$ ([[area-entre-curvas|area between curves]]).

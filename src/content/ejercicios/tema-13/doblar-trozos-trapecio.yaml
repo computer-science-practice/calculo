@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- error-de-integracion-numerica
+enunciado:
+  es: Si se dobla el número de trozos, ¿entre cuánto se divide la cota del error de la regla del trapecio?
+  en: If the number of pieces is doubled, by what factor is the error bound of the trapezoidal rule divided?
+respuesta:
+  valor: '4'
+pistas:
+- es: En la cota, $n$ aparece al cuadrado.
+  en: In the bound, $n$ appears squared.
+explicacion:
+  es: La cota lleva $n^2$ en el denominador, y $(2n)^2 = 4n^2$ ([[error-de-integracion-numerica|error]]).
+  en: The bound has $n^2$ in the denominator, and $(2n)^2 = 4n^2$ ([[error-de-integracion-numerica|error]]).

@@ -30,3 +30,4 @@ exact result is given ($\sqrt{2}$, not $1{,}41$).
 10. [Antiderivatives](tema-10/) · [exam](tema-10/examen/)
 11. [Antiderivatives of rational functions](tema-11/) · [exam](tema-11/examen/)
 12. [The Riemann integral and the fundamental theorem of calculus](tema-12/) · [exam](tema-12/examen/)
+13. [Areas, volumes and numerical integration](tema-13/) · [exam](tema-13/examen/)

@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- error-de-integracion-numerica
+enunciado:
+  es: ¿Cuál es el menor $n$ con el que la cota asegura que la regla del trapecio calcula $\displaystyle\int_{0}^{1}
+    x^3\,dx$ con un error menor que $0{,}01$?
+  en: What is the smallest $n$ for which the bound ensures that the trapezoidal rule calculates $\displaystyle\int_{0}^{1}
+    x^3\,dx$ with an error below $0{,}01$?
+respuesta:
+  valor: '8'
+etiqueta:
+  es: $n =$
+  en: $n =$
+pistas:
+- es: Busca el valor más grande de $|f''|$ en el intervalo.
+  en: Find the largest value of $|f''|$ on the interval.
+explicacion:
+  es: '$f''''(x) = 6x$, y en el intervalo $|f''''| \leq 6$. Hay que cumplir $\dfrac{1 \cdot 6}{12n^2}
+    < 0{,}01$, es decir, $n^2 > 50$: $n = 8$ ([[error-de-integracion-numerica|error]]).'
+  en: '$f''''(x) = 6x$, and on the interval $|f''''| \leq 6$. We need $\dfrac{1 \cdot 6}{12n^2} < 0{,}01$,
+    that is, $n^2 > 50$: $n = 8$ ([[error-de-integracion-numerica|error]]).'

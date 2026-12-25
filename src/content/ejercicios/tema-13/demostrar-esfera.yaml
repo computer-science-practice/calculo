@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- volumen-de-revolucion
+enunciado:
+  es: 'Ordena la demostración: ¿qué paso falta entre "$V = \pi\displaystyle\int_{-r}^{r} (r^2 - x^2)\,dx$"
+    y "$V = 2\pi\left(r^3 - \dfrac{r^3}{3}\right)$"?'
+  en: 'Complete the proof: which step is missing between "$V = \pi\displaystyle\int_{-r}^{r} (r^2 - x^2)\,dx$"
+    and "$V = 2\pi\left(r^3 - \dfrac{r^3}{3}\right)$"?'
+opciones:
+- texto:
+    es: Derivar $r^2 - x^2$ respecto de $r$ y simplificar
+    en: Differentiating $r^2 - x^2$ with respect to $r$ and simplifying
+  porque:
+    es: Aquí $r$ es un número fijo.
+    en: Here $r$ is a fixed number.
+- texto:
+    es: Usar que la función es par y aplicar Barrow en $[0, r]$
+    en: Using that the function is even and applying Barrow on $[0, r]$
+  correcta: true
+  porque:
+    es: $2\pi\left[r^2x - \frac{x^3}{3}\right]_0^r$.
+    en: $2\pi\left[r^2x - \frac{x^3}{3}\right]_0^r$.
+- texto:
+    es: Usar que la función es impar y aplicar Barrow en $[0, r]$
+    en: Using that the function is odd and applying Barrow on $[0, r]$
+  porque:
+    es: Si fuera impar, la integral sería $0$.
+    en: If it were odd, the integral would be $0$.
+- texto:
+    es: Cambiar los discos por capas alrededor del eje X
+    en: Replacing discs with shells about the X axis
+  porque:
+    es: No hace falta cambiar de método.
+    en: There is no need to change method.
+pistas:
+- es: $r^2 - x^2$ vale lo mismo en $x$ que en $-x$.
+  en: $r^2 - x^2$ has the same value at $x$ as at $-x$.
+explicacion:
+  es: $V = 2\pi\displaystyle\int_0^r (r^2 - x^2)\,dx = 2\pi\left(r^3 - \frac{r^3}{3}\right) = \frac{4}{3}\pi
+    r^3$ ([[volumen-de-revolucion|la esfera]]).
+  en: $V = 2\pi\displaystyle\int_0^r (r^2 - x^2)\,dx = 2\pi\left(r^3 - \frac{r^3}{3}\right) = \frac{4}{3}\pi
+    r^3$ ([[volumen-de-revolucion|the sphere]]).

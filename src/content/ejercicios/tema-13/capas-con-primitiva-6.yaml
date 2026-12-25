@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- metodo-de-las-capas
+enunciado:
+  es: La región entre $y = \ln x$ y el eje X en $[1, e]$ gira alrededor del eje Y. Calcula el volumen.
+  en: The region between $y = \ln x$ and the X axis on $[1, e]$ rotates about the Y axis. Find the volume.
+respuesta:
+  valor: pi(e^2 + 1)/2
+pistas:
+- es: Cada tira vertical forma un tubo de radio $x$ y altura $f(x)$.
+  en: Each vertical strip forms a tube of radius $x$ and height $f(x)$.
+explicacion:
+  es: '$V = 2\pi\displaystyle\int_{1}^{e} x f(x)\,dx$, y esa integral vale $\dfrac{1}{4} + \dfrac{e^2}{4}$:
+    el volumen es $\dfrac{\pi (e^2 + 1)}{2}$ ([[metodo-de-las-capas|capas]]).'
+  en: '$V = 2\pi\displaystyle\int_{1}^{e} x f(x)\,dx$, and that integral equals $\dfrac{1}{4} + \dfrac{e^2}{4}$:
+    the volume is $\dfrac{\pi (e^2 + 1)}{2}$ ([[metodo-de-las-capas|shells]]).'

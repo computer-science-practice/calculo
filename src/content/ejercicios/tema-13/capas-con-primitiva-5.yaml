@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- metodo-de-las-capas
+enunciado:
+  es: La región entre $y = 4 - x^2$ y el eje X en $[0, 2]$ gira alrededor del eje Y. Calcula el volumen.
+  en: The region between $y = 4 - x^2$ and the X axis on $[0, 2]$ rotates about the Y axis. Find the volume.
+respuesta:
+  valor: 8pi
+pistas:
+- es: Cada tira vertical forma un tubo de radio $x$ y altura $f(x)$.
+  en: Each vertical strip forms a tube of radius $x$ and height $f(x)$.
+explicacion:
+  es: '$V = 2\pi\displaystyle\int_{0}^{2} x f(x)\,dx$, y esa integral vale $4$: el volumen es $8 \pi$
+    ([[metodo-de-las-capas|capas]]).'
+  en: '$V = 2\pi\displaystyle\int_{0}^{2} x f(x)\,dx$, and that integral equals $4$: the volume is $8
+    \pi$ ([[metodo-de-las-capas|shells]]).'

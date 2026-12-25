@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- volumen-de-revolucion
+enunciado:
+  es: La región entre $y = x^2$ y el eje X en $[0, 1]$ gira alrededor del eje X. ¿Qué volumen se forma?
+  en: The region between $y = x^2$ and the X axis on $[0, 1]$ rotates about the X axis. What volume is
+    formed?
+respuesta:
+  valor: pi/5
+pistas:
+- es: $V = \pi\displaystyle\int_a^b f(x)^2\,dx$.
+  en: $V = \pi\displaystyle\int_a^b f(x)^2\,dx$.
+explicacion:
+  es: El cuadrado de la función es $x^4$ y su integral en $[0, 1]$, $\dfrac{1}{5}$. Por $\pi$, $\dfrac{\pi}{5}$
+    ([[volumen-de-revolucion|discos]]).
+  en: The square of the function is $x^4$ and its integral on $[0, 1]$, $\dfrac{1}{5}$. Times $\pi$, $\dfrac{\pi}{5}$
+    ([[volumen-de-revolucion|discs]]).

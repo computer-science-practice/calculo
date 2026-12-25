@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- volumen-de-revolucion
+enunciado:
+  es: La región entre $y = \operatorname{sen} x$ y el eje X en $[0, \pi]$ gira alrededor del eje X. Calcula
+    el volumen.
+  en: The region between $y = \operatorname{sen} x$ and the X axis on $[0, \pi]$ rotates about the X axis.
+    Find the volume.
+respuesta:
+  valor: pi^2/2
+pistas:
+- es: Integra el cuadrado de la función y multiplica por $\pi$.
+  en: Integrate the square of the function and multiply by $\pi$.
+explicacion:
+  es: El cuadrado de la función es $(\operatorname{sen} x)^2$ y su integral, $\dfrac{\pi}{2}$. Por $\pi$,
+    $\dfrac{\pi^2}{2}$ ([[volumen-de-revolucion|discos]]).
+  en: The square of the function is $(\operatorname{sen} x)^2$ and its integral, $\dfrac{\pi}{2}$. Times
+    $\pi$, $\dfrac{\pi^2}{2}$ ([[volumen-de-revolucion|discs]]).

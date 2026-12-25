@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- volumen-de-revolucion
+enunciado:
+  es: La región entre $y = e^x$ y el eje X en $[0, 1]$ gira alrededor del eje X. ¿Qué volumen se forma?
+  en: The region between $y = e^x$ and the X axis on $[0, 1]$ rotates about the X axis. What volume is
+    formed?
+respuesta:
+  valor: pi(e^2 - 1)/2
+pistas:
+- es: $V = \pi\displaystyle\int_a^b f(x)^2\,dx$.
+  en: $V = \pi\displaystyle\int_a^b f(x)^2\,dx$.
+explicacion:
+  es: El cuadrado de la función es $e^{2x}$ y su integral en $[0, 1]$, $-\dfrac{1}{2} + \dfrac{e^2}{2}$.
+    Por $\pi$, $\dfrac{\pi (e^2 - 1)}{2}$ ([[volumen-de-revolucion|discos]]).
+  en: The square of the function is $e^{2x}$ and its integral on $[0, 1]$, $-\dfrac{1}{2} + \dfrac{e^2}{2}$.
+    Times $\pi$, $\dfrac{\pi (e^2 - 1)}{2}$ ([[volumen-de-revolucion|discs]]).

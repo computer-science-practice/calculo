@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- area-entre-curvas
+enunciado:
+  es: Calcula el área entre $y = \operatorname{sen} x$ e $y = \cos x$ en $\left[0, \dfrac{\pi}{2}\right]$.
+  en: Find the area between $y = \operatorname{sen} x$ and $y = \cos x$ on $\left[0, \dfrac{\pi}{2}\right]$.
+respuesta:
+  valor: 2raiz(2) - 2
+pistas:
+- es: Se cortan en $\dfrac{\pi}{4}$.
+  en: They cross at $\dfrac{\pi}{4}$.
+explicacion:
+  es: Hasta $\dfrac{\pi}{4}$ va por encima el coseno y después, el seno. Cada trozo mide $\sqrt{2} - 1$
+    ([[area-entre-curvas|área entre curvas]]).
+  en: Up to $\dfrac{\pi}{4}$ the cosine is above and then the sine. Each piece measures $\sqrt{2} - 1$
+    ([[area-entre-curvas|area between curves]]).

@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- volumen-de-revolucion
+enunciado:
+  es: La región entre $y = e^x$ e $y = 1$ en $[0, 1]$ gira alrededor del eje X. Calcula el volumen.
+  en: The region between $y = e^x$ and $y = 1$ on $[0, 1]$ rotates about the X axis. Find the volume.
+respuesta:
+  valor: pi(e^2 - 3)/2
+pistas:
+- es: Cada sección es un círculo grande menos uno pequeño.
+  en: Each cross-section is a large circle minus a small one.
+explicacion:
+  es: 'El radio grande es $e^x$ y el pequeño, $1$. Las integrales de sus cuadrados son $-\dfrac{1}{2}
+    + \dfrac{e^2}{2}$ y $1$: la resta por $\pi$ es $\dfrac{\pi (e^2 - 3)}{2}$ ([[volumen-de-revolucion|arandelas]]).'
+  en: 'The large radius is $e^x$ and the small one, $1$. The integrals of their squares are $-\dfrac{1}{2}
+    + \dfrac{e^2}{2}$ and $1$: the difference times $\pi$ is $\dfrac{\pi (e^2 - 3)}{2}$ ([[volumen-de-revolucion|washers]]).'

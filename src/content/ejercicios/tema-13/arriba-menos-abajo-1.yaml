@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- area-entre-curvas
+enunciado:
+  es: En $[0, 1]$, la gráfica de $f(x) = x$ no baja de la de $g(x) = x^2$. ¿Cuál es el área entre las
+    dos?
+  en: On $[0, 1]$, the graph of $f(x) = x$ never goes below that of $g(x) = x^2$. What is the area between
+    them?
+respuesta:
+  valor: 1/6
+pistas:
+- es: Integra la de arriba menos la de abajo.
+  en: Integrate the upper one minus the lower one.
+explicacion:
+  es: La integral de $f$ es $\dfrac{1}{2}$ y la de $g$, $\dfrac{1}{3}$. Se restan y sale $\dfrac{1}{6}$
+    ([[area-entre-curvas|área entre curvas]]).
+  en: The integral of $f$ is $\dfrac{1}{2}$ and that of $g$, $\dfrac{1}{3}$. Subtracting gives $\dfrac{1}{6}$
+    ([[area-entre-curvas|area between curves]]).

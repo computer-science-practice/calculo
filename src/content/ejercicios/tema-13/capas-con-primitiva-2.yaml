@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- metodo-de-las-capas
+enunciado:
+  es: La región entre $y = e^x$ y el eje X en $[0, 1]$ gira alrededor del eje Y. Calcula el volumen.
+  en: The region between $y = e^x$ and the X axis on $[0, 1]$ rotates about the Y axis. Find the volume.
+respuesta:
+  valor: 2pi
+pistas:
+- es: Cada tira vertical forma un tubo de radio $x$ y altura $f(x)$.
+  en: Each vertical strip forms a tube of radius $x$ and height $f(x)$.
+explicacion:
+  es: '$V = 2\pi\displaystyle\int_{0}^{1} x f(x)\,dx$, y esa integral vale $1$: el volumen es $2 \pi$
+    ([[metodo-de-las-capas|capas]]).'
+  en: '$V = 2\pi\displaystyle\int_{0}^{1} x f(x)\,dx$, and that integral equals $1$: the volume is $2
+    \pi$ ([[metodo-de-las-capas|shells]]).'

@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- volumen-de-revolucion
+enunciado:
+  es: La región bajo $y = \dfrac{1}{x}$ en $[1, t]$ gira alrededor del eje X. ¿Para qué $t > 1$ el volumen
+    es $\dfrac{3\pi}{4}$?
+  en: The region under $y = \dfrac{1}{x}$ on $[1, t]$ rotates about the X axis. For which $t > 1$ is the
+    volume $\dfrac{3\pi}{4}$?
+respuesta:
+  valor: '4'
+etiqueta:
+  es: $t =$
+  en: $t =$
+pistas:
+- es: El volumen es $\pi\left(1 - \dfrac{1}{t}\right)$.
+  en: The volume is $\pi\left(1 - \dfrac{1}{t}\right)$.
+explicacion:
+  es: $\pi\displaystyle\int_1^t \frac{dx}{x^2} = \pi\left(1 - \frac{1}{t}\right)$; igualado a $\dfrac{3\pi}{4}$,
+    $\dfrac{1}{t} = \dfrac{1}{4}$ ([[volumen-de-revolucion|discos]]).
+  en: $\pi\displaystyle\int_1^t \frac{dx}{x^2} = \pi\left(1 - \frac{1}{t}\right)$; set equal to $\dfrac{3\pi}{4}$,
+    $\dfrac{1}{t} = \dfrac{1}{4}$ ([[volumen-de-revolucion|discs]]).

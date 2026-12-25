@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- metodo-de-las-capas
+enunciado:
+  es: La región entre $y = x$ e $y = x^2$ en $[0, 1]$ gira alrededor del eje Y. ¿Qué integral da el volumen?
+  en: The region between $y = x$ and $y = x^2$ on $[0, 1]$ rotates about the Y axis. Which integral gives
+    the volume?
+opciones:
+- texto:
+    es: La integral $\pi\displaystyle\int_0^1 (x^2 - x^4)\,dx$
+    en: The integral $\pi\displaystyle\int_0^1 (x^2 - x^4)\,dx$
+  porque:
+    es: Es el giro alrededor del eje X.
+    en: That is the rotation about the X axis.
+- texto:
+    es: La integral $2\pi\displaystyle\int_0^1 x(x - x^2)\,dx$
+    en: The integral $2\pi\displaystyle\int_0^1 x(x - x^2)\,dx$
+  correcta: true
+  porque:
+    es: La altura de cada tubo es la de arriba menos la de abajo.
+    en: The height of each tube is the upper curve minus the lower one.
+- texto:
+    es: La integral $2\pi\displaystyle\int_0^1 (x - x^2)\,dx$
+    en: The integral $2\pi\displaystyle\int_0^1 (x - x^2)\,dx$
+  porque:
+    es: Falta el radio $x$.
+    en: The radius $x$ is missing.
+- texto:
+    es: La integral $\pi\displaystyle\int_0^1 (x - x^2)^2dx$
+    en: The integral $\pi\displaystyle\int_0^1 (x - x^2)^2dx$
+  porque:
+    es: No es ni capas ni arandelas.
+    en: It is neither shells nor washers.
+pistas:
+- es: El radio de cada tubo es $x$.
+  en: The radius of each tube is $x$.
+explicacion:
+  es: Con capas, radio $x$ y altura $x - x^2$; el volumen es $\dfrac{\pi}{6}$ ([[metodo-de-las-capas|capas]]).
+  en: With shells, radius $x$ and height $x - x^2$; the volume is $\dfrac{\pi}{6}$ ([[metodo-de-las-capas|shells]]).

@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- volumen-de-revolucion
+enunciado:
+  es: Para girar alrededor del eje X la región entre $y = 3$ e $y = 1$ en $[0, 2]$, alguien calcula $\pi\displaystyle\int_0^2
+    (3 - 1)^2dx = 8\pi$. ¿Cuál es el volumen correcto?
+  en: To rotate about the X axis the region between $y = 3$ and $y = 1$ on $[0, 2]$, someone calculates
+    $\pi\displaystyle\int_0^2 (3 - 1)^2dx = 8\pi$. What is the correct volume?
+respuesta:
+  valor: 16pi
+pistas:
+- es: Es un cilindro con un agujero.
+  en: It is a cylinder with a hole.
+explicacion:
+  es: 'Es un cilindro de radio $3$ al que se le quita otro de radio $1$: $18\pi - 2\pi = 16\pi$. Hay que
+    restar los cuadrados, no elevar la resta ([[volumen-de-revolucion|arandelas]]).'
+  en: 'It is a cylinder of radius $3$ with another of radius $1$ removed: $18\pi - 2\pi = 16\pi$. Subtract
+    the squares instead of squaring the difference ([[volumen-de-revolucion|washers]]).'

@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- volumen-de-revolucion
+enunciado:
+  es: La región entre $y = x$ e $y = x^2$ en $[0, 1]$ gira alrededor de la recta $y = 2$. Calcula el volumen.
+  en: The region between $y = x$ and $y = x^2$ on $[0, 1]$ rotates about the line $y = 2$. Find the volume.
+respuesta:
+  valor: 8pi/15
+pistas:
+- es: Los radios se miden desde la recta $y = 2$.
+  en: Radii are measured from the line $y = 2$.
+explicacion:
+  es: El radio grande es $2 - x^2$ y el pequeño, $2 - x$. La integral de la resta de sus cuadrados vale
+    $\dfrac{8}{15}$, y el volumen es $\dfrac{8 \pi}{15}$ ([[volumen-de-revolucion|arandelas]]).
+  en: The large radius is $2 - x^2$ and the small one, $2 - x$. The integral of the difference of their
+    squares is $\dfrac{8}{15}$, and the volume is $\dfrac{8 \pi}{15}$ ([[volumen-de-revolucion|washers]]).

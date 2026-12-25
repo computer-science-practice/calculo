@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- area-entre-curvas
+enunciado:
+  es: Calcula el área entre $y = x^2$, su recta tangente en $x = 2$ y el eje Y.
+  en: Find the area between $y = x^2$, its tangent line at $x = 2$ and the Y axis.
+respuesta:
+  valor: 8/3
+pistas:
+- es: La tangente es $y = 4x - 4$, y va por debajo de la parábola.
+  en: The tangent is $y = 4x - 4$, and it lies below the parabola.
+explicacion:
+  es: $\displaystyle\int_0^2 (x^2 - 4x + 4)\,dx = \int_0^2 (x - 2)^2dx = \frac{8}{3}$ ([[area-entre-curvas|área
+    entre curvas]]).
+  en: $\displaystyle\int_0^2 (x^2 - 4x + 4)\,dx = \int_0^2 (x - 2)^2dx = \frac{8}{3}$ ([[area-entre-curvas|area
+    between curves]]).

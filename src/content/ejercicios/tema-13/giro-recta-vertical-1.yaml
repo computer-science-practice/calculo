@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- metodo-de-las-capas
+enunciado:
+  es: La región entre $y = x$ e $y = x^2$ en $[0, 1]$ gira alrededor de la recta $x = -1$. Calcula el
+    volumen.
+  en: The region between $y = x$ and $y = x^2$ on $[0, 1]$ rotates about the line $x = -1$. Find the volume.
+respuesta:
+  valor: pi/2
+pistas:
+- es: 'Usa capas: el radio es la distancia a la recta $x = -1$.'
+  en: 'Use shells: the radius is the distance to the line $x = -1$.'
+explicacion:
+  es: El radio de cada capa es $x + 1$ y la altura, la de arriba menos la de abajo. $\displaystyle\int_{0}^{1}
+    \text{radio} \cdot \text{altura}\,dx = \dfrac{1}{4}$, y por $2\pi$, $\dfrac{\pi}{2}$ ([[metodo-de-las-capas|capas]]).
+  en: The radius of each shell is $x + 1$ and the height, the upper curve minus the lower one. $\displaystyle\int_{0}^{1}
+    \text{radius} \cdot \text{height}\,dx = \dfrac{1}{4}$, and times $2\pi$, $\dfrac{\pi}{2}$ ([[metodo-de-las-capas|shells]]).

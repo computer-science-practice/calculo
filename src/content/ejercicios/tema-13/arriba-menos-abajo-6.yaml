@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- area-entre-curvas
+enunciado:
+  es: En $[0, 1]$, la gráfica de $f(x) = e^x$ no baja de la de $g(x) = 1$. ¿Cuál es el área entre las
+    dos?
+  en: On $[0, 1]$, the graph of $f(x) = e^x$ never goes below that of $g(x) = 1$. What is the area between
+    them?
+respuesta:
+  valor: e - 2
+pistas:
+- es: Integra la de arriba menos la de abajo.
+  en: Integrate the upper one minus the lower one.
+explicacion:
+  es: La integral de $f$ es $-1 + e$ y la de $g$, $1$. Se restan y sale $e - 2$ ([[area-entre-curvas|área
+    entre curvas]]).
+  en: The integral of $f$ is $-1 + e$ and that of $g$, $1$. Subtracting gives $e - 2$ ([[area-entre-curvas|area
+    between curves]]).

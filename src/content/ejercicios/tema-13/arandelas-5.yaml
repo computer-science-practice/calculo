@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- volumen-de-revolucion
+enunciado:
+  es: La región entre $y = 4$ e $y = x^2$ en $[-2, 2]$ gira alrededor del eje X. Calcula el volumen.
+  en: The region between $y = 4$ and $y = x^2$ on $[-2, 2]$ rotates about the X axis. Find the volume.
+respuesta:
+  valor: 256pi/5
+pistas:
+- es: Cada sección es un círculo grande menos uno pequeño.
+  en: Each cross-section is a large circle minus a small one.
+explicacion:
+  es: 'El radio grande es $4$ y el pequeño, $x^2$. Las integrales de sus cuadrados son $64$ y $\dfrac{64}{5}$:
+    la resta por $\pi$ es $\dfrac{256 \pi}{5}$ ([[volumen-de-revolucion|arandelas]]).'
+  en: 'The large radius is $4$ and the small one, $x^2$. The integrals of their squares are $64$ and $\dfrac{64}{5}$:
+    the difference times $\pi$ is $\dfrac{256 \pi}{5}$ ([[volumen-de-revolucion|washers]]).'

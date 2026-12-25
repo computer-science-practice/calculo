@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- area-entre-curvas
+enunciado:
+  es: En $[0, 2]$, la gráfica de $f(x) = 2x$ no baja de la de $g(x) = x^2$. ¿Cuál es el área entre las
+    dos?
+  en: On $[0, 2]$, the graph of $f(x) = 2x$ never goes below that of $g(x) = x^2$. What is the area between
+    them?
+respuesta:
+  valor: 4/3
+pistas:
+- es: Integra la de arriba menos la de abajo.
+  en: Integrate the upper one minus the lower one.
+explicacion:
+  es: La integral de $f$ es $4$ y la de $g$, $\dfrac{8}{3}$. Se restan y sale $\dfrac{4}{3}$ ([[area-entre-curvas|área
+    entre curvas]]).
+  en: The integral of $f$ is $4$ and that of $g$, $\dfrac{8}{3}$. Subtracting gives $\dfrac{4}{3}$ ([[area-entre-curvas|area
+    between curves]]).

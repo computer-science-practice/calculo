@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- regla-de-simpson
+enunciado:
+  es: Aproxima $\displaystyle\int_{0}^{1} \dfrac{1}{1 + x^2}\,dx$ con la regla de Simpson y $n = 4$. Redondea
+    a cuatro decimales.
+  en: Approximate $\displaystyle\int_{0}^{1} \dfrac{1}{1 + x^2}\,dx$ with Simpson's rule and $n = 4$.
+    Round to four decimal places.
+respuesta:
+  valor: 0,7854
+etiqueta:
+  es: $S_{4} \approx$
+  en: $S_{4} \approx$
+decimales: 4
+pistas:
+- es: $h = 0{,}25$ y los coeficientes son $1, 4, 2, 4, 1$.
+  en: $h = 0{,}25$ and the coefficients are $1, 4, 2, 4, 1$.
+explicacion:
+  es: Los valores son, redondeados, $1$, $0{,}94118$, $0{,}8$, $0{,}64$, $0{,}5$. Con $S_{4} = \dfrac{h}{3}(y_0
+    + 4y_1 + 2y_2 + 4y_3 + y_4)$ sale $0{,}7854$; el valor de la integral es $0{,}7854$ ([[regla-de-simpson|Simpson]]).
+  en: The values are, rounded, $1$, $0{,}94118$, $0{,}8$, $0{,}64$, $0{,}5$. With $S_{4} = \dfrac{h}{3}(y_0
+    + 4y_1 + 2y_2 + 4y_3 + y_4)$ we get $0{,}7854$; the integral equals $0{,}7854$ ([[regla-de-simpson|Simpson]]).

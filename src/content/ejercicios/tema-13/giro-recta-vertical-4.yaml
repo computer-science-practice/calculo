@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- metodo-de-las-capas
+enunciado:
+  es: La región entre $y = \sqrt{x}$ e $y = x$ en $[0, 1]$ gira alrededor de la recta $x = -2$. Calcula
+    el volumen.
+  en: The region between $y = \sqrt{x}$ and $y = x$ on $[0, 1]$ rotates about the line $x = -2$. Find
+    the volume.
+respuesta:
+  valor: 4pi/5
+pistas:
+- es: 'Usa capas: el radio es la distancia a la recta $x = -2$.'
+  en: 'Use shells: the radius is the distance to the line $x = -2$.'
+explicacion:
+  es: El radio de cada capa es $x + 2$ y la altura, la de arriba menos la de abajo. $\displaystyle\int_{0}^{1}
+    \text{radio} \cdot \text{altura}\,dx = \dfrac{2}{5}$, y por $2\pi$, $\dfrac{4 \pi}{5}$ ([[metodo-de-las-capas|capas]]).
+  en: The radius of each shell is $x + 2$ and the height, the upper curve minus the lower one. $\displaystyle\int_{0}^{1}
+    \text{radius} \cdot \text{height}\,dx = \dfrac{2}{5}$, and times $2\pi$, $\dfrac{4 \pi}{5}$ ([[metodo-de-las-capas|shells]]).

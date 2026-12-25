@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- error-de-integracion-numerica
+enunciado:
+  es: Al calcular $\displaystyle\int_0^2 e^{x}dx$ con Simpson y $n = 4$, ¿qué cota del error da la fórmula?
+    Usa $M_4 = e^2$.
+  en: When calculating $\displaystyle\int_0^2 e^{x}dx$ with Simpson's rule and $n = 4$, what error bound
+    does the formula give? Use $M_4 = e^2$.
+respuesta:
+  valor: e^2/1440
+pistas:
+- es: $\dfrac{(b - a)^5}{180n^4}M_4$.
+  en: $\dfrac{(b - a)^5}{180n^4}M_4$.
+explicacion:
+  es: $\dfrac{32}{180 \cdot 256}\,e^2 = \dfrac{e^2}{1440} \approx 0{,}005$ ([[error-de-integracion-numerica|error]]).
+  en: $\dfrac{32}{180 \cdot 256}\,e^2 = \dfrac{e^2}{1440} \approx 0{,}005$ ([[error-de-integracion-numerica|error]]).

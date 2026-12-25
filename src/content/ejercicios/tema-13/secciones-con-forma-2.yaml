@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- volumen-por-secciones
+enunciado:
+  es: La base de un cuerpo es el círculo $x^2 + y^2 \leq 9$. Las secciones perpendiculares al eje X son
+    triángulos equiláteros con un lado en la base. Calcula el volumen.
+  en: The base of a solid is the disc $x^2 + y^2 \leq 9$. Cross-sections perpendicular to the X axis are
+    equilateral triangles with one side on the base. Find the volume.
+respuesta:
+  valor: 36raiz(3)
+pistas:
+- es: Escribe el área de la sección según la longitud $\ell(x)$ que ocupa en la base.
+  en: Write the area of the cross-section in terms of the length $\ell(x)$ it takes on the base.
+explicacion:
+  es: En $x$, la sección ocupa $\ell = 2 \sqrt{9 - x^2}$ y su área es $\frac{\sqrt{3}}{4}\ell^2$. Como
+    $\displaystyle\int_{-3}^{3} \ell^2\,dx = 144$, el volumen es $36 \sqrt{3}$ ([[volumen-por-secciones|secciones]]).
+  en: At $x$, the cross-section takes $\ell = 2 \sqrt{9 - x^2}$ and its area is $\frac{\sqrt{3}}{4}\ell^2$.
+    As $\displaystyle\int_{-3}^{3} \ell^2\,dx = 144$, the volume is $36 \sqrt{3}$ ([[volumen-por-secciones|cross-sections]]).

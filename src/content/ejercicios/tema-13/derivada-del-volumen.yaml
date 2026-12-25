@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- volumen-de-revolucion
+enunciado:
+  es: Para todo $t > 0$, la región entre $y = f(x) \geq 0$ y el eje X en $[0, t]$ da, al girar alrededor
+    del eje X, un volumen $V(t) = \pi t^3$. ¿Cuál es $f(x)$?
+  en: For every $t > 0$, the region between $y = f(x) \geq 0$ and the X axis on $[0, t]$ gives, when rotated
+    about the X axis, a volume $V(t) = \pi t^3$. What is $f(x)$?
+respuesta:
+  valor: raiz(3) x
+etiqueta:
+  es: $f(x) =$
+  en: $f(x) =$
+variables:
+- x
+pistas:
+- es: Deriva $V(t) = \pi\displaystyle\int_0^t f(x)^2dx$ con el teorema fundamental.
+  en: Differentiate $V(t) = \pi\displaystyle\int_0^t f(x)^2dx$ with the fundamental theorem.
+explicacion:
+  es: $V'(t) = \pi f(t)^2 = 3\pi t^2$, así que $f(t)^2 = 3t^2$ y, como $f \geq 0$, $f(x) = \sqrt{3}\,x$
+    ([[volumen-de-revolucion|discos]] y [[teorema-fundamental-del-calculo|teorema fundamental]]).
+  en: $V'(t) = \pi f(t)^2 = 3\pi t^2$, so $f(t)^2 = 3t^2$ and, as $f \geq 0$, $f(x) = \sqrt{3}\,x$ ([[volumen-de-revolucion|discs]]
+    and [[teorema-fundamental-del-calculo|fundamental theorem]]).

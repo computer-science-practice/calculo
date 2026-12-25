@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- area-entre-curvas
+enunciado:
+  es: Calcula el área entre $y = e^x - 1$ y el eje X en $\left[-1, 1\right]$.
+  en: Find the area between $y = e^x - 1$ and the X axis on $\left[-1, 1\right]$.
+respuesta:
+  valor: e + 1/e - 2
+pistas:
+- es: Mira dónde cambia de signo la función.
+  en: See where the function changes sign.
+explicacion:
+  es: 'Cambia de signo en $0$. Las áreas de los dos trozos son $e^{-1}$ y $-2 + e$: en total, $e + \dfrac{1}{e}
+    - 2$ ([[area-entre-curvas|área con el eje]]).'
+  en: 'It changes sign at $0$. The areas of the two pieces are $e^{-1}$ and $-2 + e$: in total, $e + \dfrac{1}{e}
+    - 2$ ([[area-entre-curvas|area with the axis]]).'

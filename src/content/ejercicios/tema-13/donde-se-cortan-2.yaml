@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- area-entre-curvas
+enunciado:
+  es: Para calcular el área encerrada entre $y = x^3$ e $y = 9x$ hacen falta los puntos de corte. ¿En
+    qué $x$ se cortan?
+  en: To find the area enclosed between $y = x^3$ and $y = 9x$ we need the crossing points. At which $x$
+    do they cross?
+respuesta:
+  soluciones:
+  - '-3'
+  - '0'
+  - '3'
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: Iguala las dos funciones.
+  en: Set the two functions equal.
+explicacion:
+  es: Se resuelve $x^3 = 9x$. Las soluciones, $-3$, $0$, $3$, separan los trozos en que se parte la integral
+    ([[area-entre-curvas|área entre curvas]]).
+  en: Solve $x^3 = 9x$. The solutions, $-3$, $0$, $3$, separate the pieces into which the integral is
+    split ([[area-entre-curvas|area between curves]]).

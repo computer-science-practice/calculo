@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- area-entre-curvas
+enunciado:
+  es: Calcula el área encerrada entre $y = x^2 + x$ e $y = 6$.
+  en: Find the area enclosed between $y = x^2 + x$ and $y = 6$.
+respuesta:
+  valor: 125/6
+pistas:
+- es: Primero, los puntos de corte; después, mira cuál está por encima en cada trozo.
+  en: First, the crossing points; then see which one is above on each piece.
+explicacion:
+  es: Se cortan en $x = -3$, $x = 2$. La integral de la de arriba menos la de abajo es $\dfrac{125}{6}$
+    ([[area-entre-curvas|área entre curvas]]).
+  en: They cross at $x = -3$, $x = 2$. The integral of the upper one minus the lower one is $\dfrac{125}{6}$
+    ([[area-entre-curvas|area between curves]]).

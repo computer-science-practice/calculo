@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- regla-del-trapecio
+enunciado:
+  es: Aproxima $\displaystyle\int_{1}^{3} \dfrac{1}{x}\,dx$ con la regla del trapecio y $n = 2$. Da el
+    valor exacto de $T_{2}$.
+  en: Approximate $\displaystyle\int_{1}^{3} \dfrac{1}{x}\,dx$ with the trapezoidal rule and $n = 2$.
+    Give the exact value of $T_{2}$.
+respuesta:
+  valor: 7/6
+etiqueta:
+  es: $T_{2} =$
+  en: $T_{2} =$
+pistas:
+- es: Los valores de los extremos cuentan una vez y los de en medio, dos.
+  en: The values at the ends count once and those in the middle, twice.
+explicacion:
+  es: $h = 1$ y los valores son $1$, $\dfrac{1}{2}$, $\dfrac{1}{3}$. $T_{2} = \dfrac{1}{2}\left(1 + 2
+    \cdot \dfrac{1}{2} + \dfrac{1}{3}\right) = \dfrac{7}{6}$ ([[regla-del-trapecio|trapecio]]).
+  en: $h = 1$ and the values are $1$, $\dfrac{1}{2}$, $\dfrac{1}{3}$. $T_{2} = \dfrac{1}{2}\left(1 + 2
+    \cdot \dfrac{1}{2} + \dfrac{1}{3}\right) = \dfrac{7}{6}$ ([[regla-del-trapecio|trapezoidal rule]]).

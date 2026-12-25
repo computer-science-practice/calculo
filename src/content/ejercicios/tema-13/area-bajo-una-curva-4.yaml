@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- area-entre-curvas
+enunciado:
+  es: ¿Cuál es el área entre $y = \dfrac{1}{x}$ y el eje X en $[1, e^2]$?
+  en: What is the area between $y = \dfrac{1}{x}$ and the X axis on $[1, e^2]$?
+respuesta:
+  valor: '2'
+pistas:
+- es: En ese intervalo, la función no es negativa.
+  en: On that interval, the function is not negative.
+explicacion:
+  es: 'La función no es negativa en $[1, e^2]$, así que el área es la integral: $2$ ([[area-entre-curvas|áreas]]).'
+  en: 'The function is not negative on $[1, e^2]$, so the area is the integral: $2$ ([[area-entre-curvas|areas]]).'

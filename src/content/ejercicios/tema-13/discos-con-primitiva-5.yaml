@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- volumen-de-revolucion
+enunciado:
+  es: La región entre $y = \dfrac{1}{\sqrt{1 + x^2}}$ y el eje X en $[0, 1]$ gira alrededor del eje X.
+    Calcula el volumen.
+  en: The region between $y = \dfrac{1}{\sqrt{1 + x^2}}$ and the X axis on $[0, 1]$ rotates about the
+    X axis. Find the volume.
+respuesta:
+  valor: pi^2/4
+pistas:
+- es: Integra el cuadrado de la función y multiplica por $\pi$.
+  en: Integrate the square of the function and multiply by $\pi$.
+explicacion:
+  es: El cuadrado de la función es $\dfrac{1}{x^2 + 1}$ y su integral, $\dfrac{\pi}{4}$. Por $\pi$, $\dfrac{\pi^2}{4}$
+    ([[volumen-de-revolucion|discos]]).
+  en: The square of the function is $\dfrac{1}{x^2 + 1}$ and its integral, $\dfrac{\pi}{4}$. Times $\pi$,
+    $\dfrac{\pi^2}{4}$ ([[volumen-de-revolucion|discs]]).

@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- volumen-de-revolucion
+enunciado:
+  es: La región entre $y = xe^x$ y el eje X en $[0, 1]$ gira alrededor del eje X. Calcula el volumen.
+  en: The region between $y = xe^x$ and the X axis on $[0, 1]$ rotates about the X axis. Find the volume.
+respuesta:
+  valor: pi(e^2 - 1)/4
+pistas:
+- es: Integra el cuadrado de la función y multiplica por $\pi$.
+  en: Integrate the square of the function and multiply by $\pi$.
+explicacion:
+  es: El cuadrado de la función es $(xe^x)^2$ y su integral, $-\dfrac{1}{4} + \dfrac{e^2}{4}$. Por $\pi$,
+    $\dfrac{\pi (e^2 - 1)}{4}$ ([[volumen-de-revolucion|discos]]).
+  en: The square of the function is $(xe^x)^2$ and its integral, $-\dfrac{1}{4} + \dfrac{e^2}{4}$. Times
+    $\pi$, $\dfrac{\pi (e^2 - 1)}{4}$ ([[volumen-de-revolucion|discs]]).

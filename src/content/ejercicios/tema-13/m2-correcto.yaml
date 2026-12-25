@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- error-de-integracion-numerica
+enunciado:
+  es: Para la cota del trapecio en $\displaystyle\int_0^2 \cos(3x)\,dx$, ¿cuál es el menor $M_2$ que sirve?
+  en: For the trapezoidal bound in $\displaystyle\int_0^2 \cos(3x)\,dx$, what is the smallest $M_2$ that
+    works?
+respuesta:
+  valor: '9'
+etiqueta:
+  es: $M_2 =$
+  en: $M_2 =$
+pistas:
+- es: $f''(x) = -9\cos(3x)$.
+  en: $f''(x) = -9\cos(3x)$.
+explicacion:
+  es: $|f''(x)| = 9|\cos(3x)| \leq 9$, y ese valor se alcanza en $x = 0$ ([[error-de-integracion-numerica|error]]).
+  en: $|f''(x)| = 9|\cos(3x)| \leq 9$, and that value is attained at $x = 0$ ([[error-de-integracion-numerica|error]]).

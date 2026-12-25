@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- regla-de-simpson
+enunciado:
+  es: 'Un coche marca estas velocidades, en m/s, cada $10$ segundos: $0, 12, 20, 24, 18$. ¿Cuántos metros
+    ha recorrido en $40$ s, según la regla de Simpson?'
+  en: 'A car shows these speeds, in m/s, every $10$ seconds: $0, 12, 20, 24, 18$. How many metres has
+    it covered in $40$ s, according to Simpson''s rule?'
+respuesta:
+  valor: 2020/3
+pistas:
+- es: $h = 10$ y hay cuatro trozos.
+  en: $h = 10$ and there are four pieces.
+explicacion:
+  es: $S_4 = \dfrac{10}{3}(0 + 4 \cdot 12 + 2 \cdot 20 + 4 \cdot 24 + 18) = \dfrac{10}{3} \cdot 202 =
+    \dfrac{2020}{3} \approx 673{,}3$ ([[regla-de-simpson|Simpson]]).
+  en: $S_4 = \dfrac{10}{3}(0 + 4 \cdot 12 + 2 \cdot 20 + 4 \cdot 24 + 18) = \dfrac{10}{3} \cdot 202 =
+    \dfrac{2020}{3} \approx 673{,}3$ ([[regla-de-simpson|Simpson]]).

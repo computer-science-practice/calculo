@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- regla-del-trapecio
+enunciado:
+  es: Aproxima $\displaystyle\int_{0}^{2} x^2\,dx$ con la regla del trapecio y $n = 2$. Da el valor exacto
+    de $T_{2}$.
+  en: Approximate $\displaystyle\int_{0}^{2} x^2\,dx$ with the trapezoidal rule and $n = 2$. Give the
+    exact value of $T_{2}$.
+respuesta:
+  valor: '3'
+etiqueta:
+  es: $T_{2} =$
+  en: $T_{2} =$
+pistas:
+- es: Los valores de los extremos cuentan una vez y los de en medio, dos.
+  en: The values at the ends count once and those in the middle, twice.
+explicacion:
+  es: $h = 1$ y los valores son $0$, $1$, $4$. $T_{2} = \dfrac{1}{2}\left(0 + 2 \cdot 1 + 4\right) = 3$
+    ([[regla-del-trapecio|trapecio]]).
+  en: $h = 1$ and the values are $0$, $1$, $4$. $T_{2} = \dfrac{1}{2}\left(0 + 2 \cdot 1 + 4\right) =
+    3$ ([[regla-del-trapecio|trapezoidal rule]]).

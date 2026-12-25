@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- volumen-por-secciones
+enunciado:
+  es: La sección de un cuerpo por el plano perpendicular al eje X en $x$ tiene área $A(x) = 6x - x^2$,
+    con $0 \leq x \leq 6$. ¿Cuál es su volumen?
+  en: The cross-section of a solid by the plane perpendicular to the X axis at $x$ has area $A(x) = 6x
+    - x^2$, with $0 \leq x \leq 6$. What is its volume?
+respuesta:
+  valor: '36'
+pistas:
+- es: Integra el área de la sección.
+  en: Integrate the area of the cross-section.
+explicacion:
+  es: '$V = \displaystyle\int_0^6 (6x - x^2)\,dx = 108 - 72 = 36$ ([[volumen-por-secciones|secciones]]).
+    No hay ningún $\pi$: $A(x)$ ya es el área.'
+  en: '$V = \displaystyle\int_0^6 (6x - x^2)\,dx = 108 - 72 = 36$ ([[volumen-por-secciones|cross-sections]]).
+    There is no $\pi$: $A(x)$ is already the area.'

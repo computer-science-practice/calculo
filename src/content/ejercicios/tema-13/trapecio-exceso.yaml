@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- regla-del-trapecio
+enunciado:
+  es: Si $f'' > 0$ en $[a, b]$, ¿cómo es $T_n$ comparado con la integral?
+  en: If $f'' > 0$ on $[a, b]$, how does $T_n$ compare with the integral?
+opciones:
+- texto:
+    es: Igual, porque la derivada segunda no influye
+    en: Equal, because the second derivative has no effect
+  porque:
+    es: Solo es igual en las rectas.
+    en: It is only equal for straight lines.
+- texto:
+    es: Menor, porque los segmentos van por debajo
+    en: Smaller, because the segments lie below
+  porque:
+    es: Eso pasa si $f'' < 0$.
+    en: That happens if $f'' < 0$.
+- texto:
+    es: Mayor, porque los segmentos van por encima
+    en: Larger, because the segments lie above
+  correcta: true
+  porque:
+    es: Entre dos puntos de una curva así, la cuerda va por encima.
+    en: Between two points of such a curve, the chord lies above.
+- texto:
+    es: Depende de si la función crece o decrece
+    en: It depends on whether the function increases or decreases
+  porque:
+    es: Eso decide en las sumas con extremos izquierdos o derechos.
+    en: That decides for sums with left or right ends.
+pistas:
+- es: Dibuja $y = x^2$ y une dos de sus puntos.
+  en: Sketch $y = x^2$ and join two of its points.
+explicacion:
+  es: Con $f'' > 0$, cada segmento queda por encima de la curva ([[regla-del-trapecio|trapecio]]).
+  en: With $f'' > 0$, each segment lies above the curve ([[regla-del-trapecio|trapezoidal rule]]).

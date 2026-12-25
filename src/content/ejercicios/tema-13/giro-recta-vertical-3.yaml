@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- metodo-de-las-capas
+enunciado:
+  es: La región entre $y = 4 - x^2$ e $y = 0$ en $[-2, 2]$ gira alrededor de la recta $x = 3$. Calcula
+    el volumen.
+  en: The region between $y = 4 - x^2$ and $y = 0$ on $[-2, 2]$ rotates about the line $x = 3$. Find the
+    volume.
+respuesta:
+  valor: 64pi
+pistas:
+- es: 'Usa capas: el radio es la distancia a la recta $x = 3$.'
+  en: 'Use shells: the radius is the distance to the line $x = 3$.'
+explicacion:
+  es: El radio de cada capa es $3 - x$ y la altura, la de arriba menos la de abajo. $\displaystyle\int_{-2}^{2}
+    \text{radio} \cdot \text{altura}\,dx = 32$, y por $2\pi$, $64 \pi$ ([[metodo-de-las-capas|capas]]).
+  en: The radius of each shell is $3 - x$ and the height, the upper curve minus the lower one. $\displaystyle\int_{-2}^{2}
+    \text{radius} \cdot \text{height}\,dx = 32$, and times $2\pi$, $64 \pi$ ([[metodo-de-las-capas|shells]]).

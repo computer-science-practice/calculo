@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- metodo-de-las-capas
+enunciado:
+  es: La región entre $y = \sqrt{x}$ y el eje X en $[0, 4]$ gira alrededor del eje Y. Calcula el volumen.
+  en: The region between $y = \sqrt{x}$ and the X axis on $[0, 4]$ rotates about the Y axis. Find the
+    volume.
+respuesta:
+  valor: 128pi/5
+pistas:
+- es: Cada tira vertical forma un tubo de radio $x$ y altura $f(x)$.
+  en: Each vertical strip forms a tube of radius $x$ and height $f(x)$.
+explicacion:
+  es: '$V = 2\pi\displaystyle\int_{0}^{4} x f(x)\,dx$, y esa integral vale $\dfrac{64}{5}$: el volumen
+    es $\dfrac{128 \pi}{5}$ ([[metodo-de-las-capas|capas]]).'
+  en: '$V = 2\pi\displaystyle\int_{0}^{4} x f(x)\,dx$, and that integral equals $\dfrac{64}{5}$: the volume
+    is $\dfrac{128 \pi}{5}$ ([[metodo-de-las-capas|shells]]).'

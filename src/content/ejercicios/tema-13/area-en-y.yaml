@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- area-entre-curvas
+enunciado:
+  es: Calcula el área encerrada entre $x = y^2$ y $x = y + 2$ integrando en $y$.
+  en: Find the area enclosed between $x = y^2$ and $x = y + 2$ by integrating in $y$.
+respuesta:
+  valor: 9/2
+pistas:
+- es: Se cortan donde $y^2 = y + 2$. La recta queda a la derecha.
+  en: They cross where $y^2 = y + 2$. The line is on the right.
+explicacion:
+  es: 'Se cortan en $y = -1$ e $y = 2$: $\displaystyle\int_{-1}^2 (y + 2 - y^2)\,dy = \frac{9}{2}$ ([[area-entre-curvas|integrar
+    en y]]). Con $x$ habría que partir la región en dos.'
+  en: 'They cross at $y = -1$ and $y = 2$: $\displaystyle\int_{-1}^2 (y + 2 - y^2)\,dy = \frac{9}{2}$
+    ([[area-entre-curvas|integrating in y]]). With $x$ the region would have to be split in two.'

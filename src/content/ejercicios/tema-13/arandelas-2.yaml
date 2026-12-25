@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- volumen-de-revolucion
+enunciado:
+  es: La región entre $y = 2$ e $y = x$ en $[0, 2]$ gira alrededor del eje X. Calcula el volumen.
+  en: The region between $y = 2$ and $y = x$ on $[0, 2]$ rotates about the X axis. Find the volume.
+respuesta:
+  valor: 16pi/3
+pistas:
+- es: Cada sección es un círculo grande menos uno pequeño.
+  en: Each cross-section is a large circle minus a small one.
+explicacion:
+  es: 'El radio grande es $2$ y el pequeño, $x$. Las integrales de sus cuadrados son $8$ y $\dfrac{8}{3}$:
+    la resta por $\pi$ es $\dfrac{16 \pi}{3}$ ([[volumen-de-revolucion|arandelas]]).'
+  en: 'The large radius is $2$ and the small one, $x$. The integrals of their squares are $8$ and $\dfrac{8}{3}$:
+    the difference times $\pi$ is $\dfrac{16 \pi}{3}$ ([[volumen-de-revolucion|washers]]).'
