@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- limites-laterales
+enunciado:
+  es: ¿Para qué valor de $a$ existe $\displaystyle\lim_{x \to 2} f(x)$, si $f(x) = \begin{cases} x^2 +
+    a & \text{si } x < 2 \\ 3x & \text{si } x > 2 \end{cases}$?
+  en: For which value of $a$ does $\displaystyle\lim_{x \to 2} f(x)$ exist, if $f(x) = \begin{cases} x^2
+    + a & \text{if } x < 2 \\ 3x & \text{if } x > 2 \end{cases}$?
+respuesta:
+  valor: '2'
+etiqueta:
+  es: $a =$
+  en: $a =$
+pistas:
+- es: ¿Qué les tiene que pasar a los dos laterales?
+  en: What must happen to the two one-sided limits?
+explicacion:
+  es: 'Los laterales son $a + 4$ y $6$, y tienen que ser iguales: $a = 2$ ([[limites-laterales|límites
+    laterales]]).'
+  en: 'The one-sided limits are $a + 4$ and $6$, and they must be equal: $a = 2$ ([[limites-laterales|one-sided
+    limits]]).'

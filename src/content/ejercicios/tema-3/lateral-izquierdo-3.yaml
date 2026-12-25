@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- limites-laterales
+enunciado:
+  es: Sea $f(x) = \begin{cases} 3x - 1 & \text{si } x < 0 \\ x^2 + 1 & \text{si } x \geq 0 \end{cases}$.
+    Calcula $\displaystyle\lim_{x \to 0^-} f(x)$.
+  en: Let $f(x) = \begin{cases} 3x - 1 & \text{if } x < 0 \\ x^2 + 1 & \text{if } x \geq 0 \end{cases}$.
+    Find $\displaystyle\lim_{x \to 0^-} f(x)$.
+respuesta:
+  limite: '-1'
+pistas:
+- es: ¿Qué fórmula se usa a la izquierda de $0$?
+  en: Which formula is used to the left of $0$?
+explicacion:
+  es: A la izquierda de $0$ se usa $3x - 1$, que se acerca a $-1$. Es el [[limites-laterales|límite por
+    la izquierda]]; por la derecha se usaría $x^2 + 1$.
+  en: To the left of $0$ we use $3x - 1$, which gets close to $-1$. It is the [[limites-laterales|left-hand
+    limit]]; from the right we would use $x^2 + 1$.

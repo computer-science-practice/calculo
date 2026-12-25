@@ -1,0 +1,73 @@
+tipo: test
+dificultad: media
+conceptos:
+- limite
+- limites-laterales
+enunciado:
+  es: ¿En cuál de estos puntos **no** tiene límite la función de la gráfica?
+  en: At which of these points does the function in the graph have **no** limit?
+figura:
+  grafica:
+    descripcion:
+      es: 'Función a trozos. En x = −1 hay un círculo vacío en (−1, 2) sobre una recta y un punto relleno
+        en (−1, 0). En x = 2 hay un salto: círculo relleno en (2, 5) y círculo vacío en (2, 1).'
+      en: 'Piecewise function. At x = −1 there is an open circle at (−1, 2) on a line and a filled point
+        at (−1, 0). At x = 2 there is a jump: filled circle at (2, 5) and open circle at (2, 1).'
+    x:
+    - -4
+    - 5
+    y:
+    - -2
+    - 6
+    curvas:
+    - f: x + 3
+      hasta: 2
+      color: 0
+    - f: 1 + (x - 2)
+      desde: 2
+      color: 0
+    puntos:
+    - x: -1
+      y: 2
+      abierto: true
+    - x: -1
+      y: 0
+    - x: 2
+      y: 5
+    - x: 2
+      y: 1
+      abierto: true
+opciones:
+- texto:
+    es: En $x = 0$
+    en: At $x = 0$
+  porque:
+    es: La curva pasa sin ningún corte.
+    en: The curve passes through with no break.
+- texto:
+    es: En $x = -1$
+    en: At $x = -1$
+  porque:
+    es: Por los dos lados llega a $2$, aunque el valor sea otro.
+    en: It reaches $2$ from both sides, although the value is different.
+- texto:
+    es: En $x = 4$
+    en: At $x = 4$
+  porque:
+    es: La curva pasa sin ningún corte.
+    en: The curve passes through with no break.
+- texto:
+    es: En $x = 2$
+    en: At $x = 2$
+  correcta: true
+  porque:
+    es: Por la izquierda llega a $5$ y por la derecha, a $1$.
+    en: From the left it reaches $5$ and from the right $1$.
+pistas:
+- es: Mira si se llega a la misma altura por los dos lados.
+  en: Check whether the same height is reached from both sides.
+explicacion:
+  es: En $-1$ el valor está cambiado, pero los dos lados llegan a $2$ y hay límite. En $2$ los [[limites-laterales|laterales]]
+    son $5$ y $1$.
+  en: At $-1$ the value is moved, but both sides reach $2$ and there is a limit. At $2$ the [[limites-laterales|one-sided
+    limits]] are $5$ and $1$.

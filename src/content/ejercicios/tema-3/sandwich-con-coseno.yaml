@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- teorema-del-sandwich
+enunciado:
+  es: Calcula $\displaystyle\lim_{x \to 0} x^2 \cos\frac{3}{x}$.
+  en: Find $\displaystyle\lim_{x \to 0} x^2 \cos\frac{3}{x}$.
+respuesta:
+  limite: '0'
+pistas:
+- es: El coseno está acotado.
+  en: The cosine is bounded.
+explicacion:
+  es: $-x^2 \leq x^2 \cos\dfrac{3}{x} \leq x^2$, y los dos extremos van a $0$ ([[teorema-del-sandwich|teorema
+    del sándwich]]). El límite del coseno solo no existe, así que no se puede multiplicar límite por límite.
+  en: $-x^2 \leq x^2 \cos\dfrac{3}{x} \leq x^2$, and both ends go to $0$ ([[teorema-del-sandwich|squeeze
+    theorem]]). The limit of the cosine alone does not exist, so we cannot multiply limit by limit.

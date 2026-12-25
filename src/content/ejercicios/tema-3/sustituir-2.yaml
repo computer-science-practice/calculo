@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- propiedades-de-los-limites
+enunciado:
+  es: Calcula $\displaystyle\lim_{x \to 3} \dfrac{x + 1}{x - 4}$.
+  en: Find $\displaystyle\lim_{x \to 3} \dfrac{x + 1}{x - 4}$.
+respuesta:
+  limite: '-4'
+pistas:
+- es: ¿Hay algún problema al sustituir?
+  en: Is there any problem in substituting?
+explicacion:
+  es: 'Se puede sustituir sin problemas: el límite es el valor de la función en $3$, $-4$ ([[propiedades-de-los-limites|propiedades
+    de los límites]]).'
+  en: 'We can substitute without problems: the limit is the value of the function at $3$, $-4$ ([[propiedades-de-los-limites|limit
+    laws]]).'

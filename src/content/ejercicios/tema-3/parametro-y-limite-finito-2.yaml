@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- indeterminacion-cero-cero
+enunciado:
+  es: ¿Para qué valor de $a$ es un número el límite $\displaystyle\lim_{x \to 1} \dfrac{x^2 - ax + 4}{x
+    - 1}$?
+  en: For which value of $a$ is the limit $\displaystyle\lim_{x \to 1} \dfrac{x^2 - ax + 4}{x - 1}$ a
+    number?
+respuesta:
+  valor: '5'
+etiqueta:
+  es: $a =$
+  en: $a =$
+pistas:
+- es: El denominador se anula. ¿Qué le tiene que pasar al numerador?
+  en: The denominator vanishes. What must happen to the numerator?
+explicacion:
+  es: Si el numerador no se anula en $1$, el cociente se hace infinito. Tiene que anularse, y eso pasa
+    si $a = 5$. Entonces el numerador es $x^2 - 5x + 4$, se simplifica el factor $(x - 1)$ y el límite
+    es $-3$ ([[indeterminacion-cero-cero|indeterminación]]).
+  en: If the numerator does not vanish at $1$, the quotient becomes infinite. It must vanish, and that
+    happens if $a = 5$. Then the numerator is $x^2 - 5x + 4$, the factor $(x - 1)$ cancels and the limit
+    is $-3$ ([[indeterminacion-cero-cero|indeterminate form]]).

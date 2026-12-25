@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- limite-del-seno
+enunciado:
+  es: Calcula $\displaystyle\lim_{x \to 0} \dfrac{\operatorname{sen}^2(2x)}{x^2}$.
+  en: Find $\displaystyle\lim_{x \to 0} \dfrac{\operatorname{sen}^2(2x)}{x^2}$.
+respuesta:
+  limite: '4'
+pistas:
+- es: Busca dónde aparece un seno partido por su ángulo.
+  en: Look for a sine divided by its angle.
+- es: Multiplica y divide por lo que falte.
+  en: Multiply and divide by what is missing.
+explicacion:
+  es: Se escribe como $4 \cdot \left(\dfrac{\operatorname{sen}(2x)}{2x}\right)^2$, y cada cociente trigonométrico
+    tiende a un número conocido. El límite es $4$ ([[limite-del-seno|límite del seno]]).
+  en: Write it as $4 \cdot \left(\dfrac{\operatorname{sen}(2x)}{2x}\right)^2$, and each trigonometric
+    quotient tends to a known number. The limit is $4$ ([[limite-del-seno|limit of the sine]]).

@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- propiedades-de-los-limites
+- indeterminacion-cero-cero
+enunciado:
+  es: Si $\displaystyle\lim_{x \to 2} \frac{f(x) - 3}{x - 2} = 7$, ¿cuánto vale $\displaystyle\lim_{x
+    \to 2} f(x)$?
+  en: If $\displaystyle\lim_{x \to 2} \frac{f(x) - 3}{x - 2} = 7$, what is $\displaystyle\lim_{x \to 2}
+    f(x)$?
+respuesta:
+  limite: '3'
+pistas:
+- es: Despeja $f(x)$ del cociente.
+  en: Solve for $f(x)$ from the quotient.
+explicacion:
+  es: $f(x) = 3 + \dfrac{f(x) - 3}{x - 2} \cdot (x - 2)$. El producto tiende a $7 \cdot 0$, que es $0$,
+    así que $f(x)$ tiende a $3$ ([[propiedades-de-los-limites|propiedades de los límites]]). Si no, el
+    cociente no podría tener límite finito.
+  en: $f(x) = 3 + \dfrac{f(x) - 3}{x - 2} \cdot (x - 2)$. The product tends to $7 \cdot 0$, which is $0$,
+    so $f(x)$ tends to $3$ ([[propiedades-de-los-limites|limit laws]]). Otherwise the quotient could not
+    have a finite limit.

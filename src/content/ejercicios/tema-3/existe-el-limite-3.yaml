@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- limites-laterales
+enunciado:
+  es: Sea $f(x) = \begin{cases} x + 4 & \text{si } x < 3 \\ x^2 - 2 & \text{si } x > 3 \end{cases}$. ¿Cuánto
+    vale $\displaystyle\lim_{x \to 3} f(x)$?
+  en: Let $f(x) = \begin{cases} x + 4 & \text{if } x < 3 \\ x^2 - 2 & \text{if } x > 3 \end{cases}$. What
+    is $\displaystyle\lim_{x \to 3} f(x)$?
+respuesta:
+  limite: '7'
+pistas:
+- es: Calcula el límite por cada lado.
+  en: Find the limit from each side.
+explicacion:
+  es: Por la izquierda, $x + 4$ tiende a $7$; por la derecha, $x^2 - 2$ tiende a $7$. Coinciden, así que
+    ese es el límite ([[limites-laterales|límites laterales]]).
+  en: From the left, $x + 4$ tends to $7$; from the right, $x^2 - 2$ tends to $7$. They agree, so that
+    is the limit ([[limites-laterales|one-sided limits]]).

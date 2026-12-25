@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- indeterminacion-cero-cero
+enunciado:
+  es: Calcula $\displaystyle\lim_{x \to -2} \dfrac{x^3 + x^2 - 2x}{x^2 + 2x}$.
+  en: Find $\displaystyle\lim_{x \to -2} \dfrac{x^3 + x^2 - 2x}{x^2 + 2x}$.
+respuesta:
+  limite: '-3'
+pistas:
+- es: ¿Qué factor tienen en común los dos polinomios?
+  en: Which factor do the two polynomials share?
+- es: Los dos se anulan en $-2$, así que tienen el factor $(x + 2)$.
+  en: Both vanish at $-2$, so they have the factor $(x + 2)$.
+explicacion:
+  es: Al factorizar y quitar el factor $(x + 2)$ queda $x - 1$. En $-2$ vale $-3$. Es una [[indeterminacion-cero-cero|indeterminación]]
+    del tipo $\frac{0}{0}$.
+  en: Factorising and removing the factor $(x + 2)$ leaves $x - 1$. At $-2$ it equals $-3$. It is an [[indeterminacion-cero-cero|indeterminate
+    form]] of type $\frac{0}{0}$.

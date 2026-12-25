@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- limites-laterales
+enunciado:
+  es: ¿Qué pasa con $\sqrt{x - 4}$ cuando $x$ se acerca a $4$?
+  en: What happens to $\sqrt{x - 4}$ when $x$ gets close to $4$?
+opciones:
+- texto:
+    es: Solo se puede acercar por la derecha, y ahí tiende a $0$
+    en: It can only be approached from the right, and there it tends to $0$
+  correcta: true
+  porque:
+    es: A la izquierda de $4$ no existe.
+    en: To the left of $4$ it does not exist.
+- texto:
+    es: Tiende a $0$ por los dos lados, porque $\sqrt{0} = 0$
+    en: It tends to $0$ from both sides, because $\sqrt{0} = 0$
+  porque:
+    es: Si $x < 4$, la raíz no existe.
+    en: If $x < 4$, the root does not exist.
+- texto:
+    es: Por la izquierda tiende a un número negativo
+    en: From the left it tends to a negative number
+  porque:
+    es: Una raíz cuadrada nunca es negativa.
+    en: A square root is never negative.
+- texto:
+    es: No tiende a nada, porque en $4$ no existe
+    en: It tends to nothing, because it does not exist at $4$
+  porque:
+    es: En $4$ sí existe, y vale $0$.
+    en: It does exist at $4$, and equals $0$.
+pistas:
+- es: ¿Cuál es el dominio?
+  en: What is the domain?
+explicacion:
+  es: 'El dominio es $[4, +\infty)$: solo tiene sentido el [[limites-laterales|límite por la derecha]],
+    que es $0$.'
+  en: 'The domain is $[4, +\infty)$: only the [[limites-laterales|right-hand limit]] makes sense, and
+    it is $0$.'

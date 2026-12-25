@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- limites-laterales
+enunciado:
+  es: Sea $f(x) = \begin{cases} x + 3 & \text{si } x < 1 \\ 2x & \text{si } x \geq 1 \end{cases}$. Calcula
+    $\displaystyle\lim_{x \to 1^-} f(x)$.
+  en: Let $f(x) = \begin{cases} x + 3 & \text{if } x < 1 \\ 2x & \text{if } x \geq 1 \end{cases}$. Find
+    $\displaystyle\lim_{x \to 1^-} f(x)$.
+respuesta:
+  limite: '4'
+pistas:
+- es: ¿Qué fórmula se usa a la izquierda de $1$?
+  en: Which formula is used to the left of $1$?
+explicacion:
+  es: A la izquierda de $1$ se usa $x + 3$, que se acerca a $4$. Es el [[limites-laterales|límite por
+    la izquierda]]; por la derecha se usaría $2x$.
+  en: To the left of $1$ we use $x + 3$, which gets close to $4$. It is the [[limites-laterales|left-hand
+    limit]]; from the right we would use $2x$.

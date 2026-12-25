@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- indeterminacion-cero-cero
+enunciado:
+  es: Calcula $\displaystyle\lim_{x \to 0} \dfrac{\sqrt{x + 9} - 3}{x}$.
+  en: Find $\displaystyle\lim_{x \to 0} \dfrac{\sqrt{x + 9} - 3}{x}$.
+respuesta:
+  limite: 1/6
+pistas:
+- es: Sale $\frac{0}{0}$ y hay una resta con raíces.
+  en: We get $\frac{0}{0}$ and there is a difference with roots.
+- es: Multiplica arriba y abajo por $\sqrt{x + 9} + 3$.
+  en: Multiply top and bottom by $\sqrt{x + 9} + 3$.
+explicacion:
+  es: Al multiplicar por el conjugado, $\sqrt{x + 9} + 3$, se va la raíz de la resta, se simplifica el
+    factor que se anula y queda $\dfrac{1}{\sqrt{x + 9} + 3}$. En $0$ vale $\dfrac{1}{6}$ ([[indeterminacion-cero-cero|indeterminación]]).
+  en: Multiplying by the conjugate, $\sqrt{x + 9} + 3$, removes the root from the difference, the factor
+    that vanishes cancels, and we are left with $\dfrac{1}{\sqrt{x + 9} + 3}$. At $0$ it equals $\dfrac{1}{6}$
+    ([[indeterminacion-cero-cero|indeterminate form]]).

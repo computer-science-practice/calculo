@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- limites-laterales
+enunciado:
+  es: Calcula $\displaystyle\lim_{x \to 3^-} \dfrac{|x - 3|}{x - 3}$.
+  en: Find $\displaystyle\lim_{x \to 3^-} \dfrac{|x - 3|}{x - 3}$.
+respuesta:
+  limite: '-1'
+pistas:
+- es: ¿Qué signo tiene lo de dentro de las barras en ese lado?
+  en: What sign does the inside of the bars have on that side?
+explicacion:
+  es: 'A la izquierda de $3$, lo de dentro de las barras es negativo y cambia de signo al quitarlas. Al
+    simplificar, el límite es $-1$. Por el otro lado sale otro número: el valor absoluto obliga a mirar
+    los [[limites-laterales|laterales]].'
+  en: 'To the left of $3$, the inside of the bars is negative and changes sign when they are removed.
+    Simplifying, the limit is $-1$. From the other side we get another number: an absolute value means
+    the [[limites-laterales|one-sided limits]] must be checked.'

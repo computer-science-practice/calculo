@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- definicion-formal-de-limite
+enunciado:
+  es: En $\displaystyle\lim_{x \to 1} (2x + 3) = 5$, ¿cuál es el mayor $\delta$ que sirve para $\varepsilon
+    = 0{,}1$?
+  en: In $\displaystyle\lim_{x \to 1} (2x + 3) = 5$, what is the largest $\delta$ that works for $\varepsilon
+    = 0{,}1$?
+respuesta:
+  valor: 1/20
+etiqueta:
+  es: $\delta =$
+  en: $\delta =$
+pistas:
+- es: Escribe $|f(x) - L|$ en función de $|x - 1|$.
+  en: Write $|f(x) - L|$ in terms of $|x - 1|$.
+explicacion:
+  es: '$|(2x + 3) - 5| = 2|x - 1|$, que es menor que $0{,}1$ si $|x - 1| < \dfrac{0{,}1}{2}$: $\delta
+    = \dfrac{1}{20}$ ([[definicion-formal-de-limite|definición formal]]).'
+  en: '$|(2x + 3) - 5| = 2|x - 1|$, which is less than $0{,}1$ if $|x - 1| < \dfrac{0{,}1}{2}$: $\delta
+    = \dfrac{1}{20}$ ([[definicion-formal-de-limite|formal definition]]).'

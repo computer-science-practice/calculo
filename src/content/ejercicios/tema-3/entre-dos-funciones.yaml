@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- teorema-del-sandwich
+enunciado:
+  es: Cerca de $2$ se cumple $4x - 4 \leq f(x) \leq x^2$. ¿Cuánto vale $\displaystyle\lim_{x \to 2} f(x)$?
+  en: Near $2$ we have $4x - 4 \leq f(x) \leq x^2$. What is $\displaystyle\lim_{x \to 2} f(x)$?
+respuesta:
+  limite: '4'
+pistas:
+- es: Calcula el límite de las dos de fuera.
+  en: Find the limit of the two outer ones.
+explicacion:
+  es: Las dos de fuera tienden a $4$ en $2$, así que la de en medio también ([[teorema-del-sandwich|teorema
+    del sándwich]]).
+  en: Both outer functions tend to $4$ at $2$, so the middle one does too ([[teorema-del-sandwich|squeeze
+    theorem]]).

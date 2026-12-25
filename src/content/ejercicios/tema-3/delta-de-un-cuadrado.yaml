@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- definicion-formal-de-limite
+enunciado:
+  es: Para probar que $\displaystyle\lim_{x \to 3} x^2 = 9$ se escribe $|x^2 - 9| = |x - 3| \cdot |x +
+    3|$ y se toma $\delta \leq 1$. ¿Cuál es entonces la mejor cota de $|x + 3|$?
+  en: To prove that $\displaystyle\lim_{x \to 3} x^2 = 9$ we write $|x^2 - 9| = |x - 3| \cdot |x + 3|$
+    and take $\delta \leq 1$. What is then the best bound for $|x + 3|$?
+respuesta:
+  valor: '7'
+pistas:
+- es: Si $\delta \leq 1$, ¿entre qué valores está $x$?
+  en: If $\delta \leq 1$, between which values is $x$?
+explicacion:
+  es: $x$ está entre $2$ y $4$, así que $|x + 3| < 7$. Entonces $|x^2 - 9| < 7|x - 3|$, y sirve tomar
+    como $\delta$ el menor de $1$ y $\dfrac{\varepsilon}{7}$ ([[definicion-formal-de-limite|definición
+    formal]]).
+  en: $x$ is between $2$ and $4$, so $|x + 3| < 7$. Then $|x^2 - 9| < 7|x - 3|$, and we can take as $\delta$
+    the smaller of $1$ and $\dfrac{\varepsilon}{7}$ ([[definicion-formal-de-limite|formal definition]]).

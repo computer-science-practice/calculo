@@ -1,0 +1,37 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- limite
+enunciado:
+  es: 'Con una calculadora se obtienen estos valores de $f$:
+
+
+    | $x$ | $1{,}9$ | $1{,}99$ | $2{,}01$ | $2{,}1$ |
+
+    |---|---|---|---|---|
+
+    | $f(x)$ | $4{,}8$ | $4{,}98$ | $5{,}02$ | $5{,}2$ |
+
+
+    ¿Qué límite sugieren cuando $x$ tiende a $2$?'
+  en: 'A calculator gives these values of $f$:
+
+
+    | $x$ | $1{,}9$ | $1{,}99$ | $2{,}01$ | $2{,}1$ |
+
+    |---|---|---|---|---|
+
+    | $f(x)$ | $4{,}8$ | $4{,}98$ | $5{,}02$ | $5{,}2$ |
+
+
+    Which limit do they suggest as $x$ tends to $2$?'
+respuesta:
+  limite: '5'
+pistas:
+- es: ¿A qué número se acercan por los dos lados?
+  en: Which number do they approach from both sides?
+explicacion:
+  es: Por la izquierda suben hacia $5$ y por la derecha bajan hacia $5$. Una tabla sugiere el [[limite|límite]],
+    pero no lo demuestra.
+  en: From the left they rise towards $5$ and from the right they fall towards $5$. A table suggests the
+    [[limite|limit]], but does not prove it.

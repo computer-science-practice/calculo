@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- limite-del-seno
+enunciado:
+  es: Calcula $\displaystyle\lim_{x \to 0} \dfrac{\operatorname{sen}(6x)}{\operatorname{tg}(3x)}$.
+  en: Find $\displaystyle\lim_{x \to 0} \dfrac{\operatorname{sen}(6x)}{\operatorname{tg}(3x)}$.
+respuesta:
+  limite: '2'
+pistas:
+- es: Busca dónde aparece un seno partido por su ángulo.
+  en: Look for a sine divided by its angle.
+- es: Multiplica y divide por lo que falte.
+  en: Multiply and divide by what is missing.
+explicacion:
+  es: Se escribe como $2 \cdot \dfrac{\operatorname{sen}(6x)}{6x} \cdot \dfrac{3x}{\operatorname{tg}(3x)}$,
+    y cada cociente trigonométrico tiende a un número conocido. El límite es $2$ ([[limite-del-seno|límite
+    del seno]]).
+  en: Write it as $2 \cdot \dfrac{\operatorname{sen}(6x)}{6x} \cdot \dfrac{3x}{\operatorname{tg}(3x)}$,
+    and each trigonometric quotient tends to a known number. The limit is $2$ ([[limite-del-seno|limit
+    of the sine]]).

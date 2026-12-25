@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- limite-del-seno
+enunciado:
+  es: Calcula $\displaystyle\lim_{x \to 0} \frac{\operatorname{sen}(\operatorname{sen}(3x))}{x}$.
+  en: Find $\displaystyle\lim_{x \to 0} \frac{\operatorname{sen}(\operatorname{sen}(3x))}{x}$.
+respuesta:
+  limite: '3'
+pistas:
+- es: Lo de dentro del seno de fuera es otro seno que tiende a $0$.
+  en: The inside of the outer sine is another sine that tends to $0$.
+explicacion:
+  es: 'Se multiplica y se divide por $\operatorname{sen}(3x)$: $\dfrac{\operatorname{sen}(\operatorname{sen}(3x))}{\operatorname{sen}(3x)}
+    \cdot \dfrac{\operatorname{sen}(3x)}{x}$. El primer factor tiende a $1$ y el segundo, a $3$ ([[limite-del-seno|límite
+    del seno]]).'
+  en: 'Multiply and divide by $\operatorname{sen}(3x)$: $\dfrac{\operatorname{sen}(\operatorname{sen}(3x))}{\operatorname{sen}(3x)}
+    \cdot \dfrac{\operatorname{sen}(3x)}{x}$. The first factor tends to $1$ and the second to $3$ ([[limite-del-seno|limit
+    of the sine]]).'

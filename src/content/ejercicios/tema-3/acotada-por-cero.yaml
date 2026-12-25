@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- teorema-del-sandwich
+enunciado:
+  es: Si $\displaystyle\lim_{x \to a} f(x) = 0$ y $g$ está acotada cerca de $a$, ¿cuánto vale $\displaystyle\lim_{x
+    \to a} f(x) \cdot g(x)$?
+  en: If $\displaystyle\lim_{x \to a} f(x) = 0$ and $g$ is bounded near $a$, what is $\displaystyle\lim_{x
+    \to a} f(x) \cdot g(x)$?
+respuesta:
+  limite: '0'
+pistas:
+- es: El producto está entre dos funciones que van a cero.
+  en: The product lies between two functions that go to zero.
+explicacion:
+  es: Si $|g(x)| \leq K$, entonces $-K|f(x)| \leq f(x) \cdot g(x) \leq K|f(x)|$, y los dos lados van a
+    $0$ ([[teorema-del-sandwich|teorema del sándwich]]).
+  en: If $|g(x)| \leq K$, then $-K|f(x)| \leq f(x) \cdot g(x) \leq K|f(x)|$, and both sides go to $0$
+    ([[teorema-del-sandwich|squeeze theorem]]).

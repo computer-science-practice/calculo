@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- limites-laterales
+enunciado:
+  es: $\lfloor x \rfloor$ es el mayor entero que no pasa de $x$ ($\lfloor 2{,}7 \rfloor = 2$). ¿Cuánto
+    vale $\displaystyle\lim_{x \to 3^-} (x - \lfloor x \rfloor)$?
+  en: $\lfloor x \rfloor$ is the largest integer not exceeding $x$ ($\lfloor 2{,}7 \rfloor = 2$). What
+    is $\displaystyle\lim_{x \to 3^-} (x - \lfloor x \rfloor)$?
+respuesta:
+  limite: '1'
+pistas:
+- es: ¿Cuánto vale $\lfloor x \rfloor$ un poco antes de $3$?
+  en: What is $\lfloor x \rfloor$ just before $3$?
+explicacion:
+  es: Para $x$ entre $2$ y $3$ la parte entera vale $2$, así que se busca el límite de $x - 2$ en $3$,
+    que es $1$. Por la derecha vale $3$, y el [[limites-laterales|límite lateral]] sería $0$.
+  en: For $x$ between $2$ and $3$ the integer part is $2$, so we want the limit of $x - 2$ at $3$, which
+    is $1$. From the right it is $3$, and the [[limites-laterales|one-sided limit]] would be $0$.

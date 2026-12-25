@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- propiedades-de-los-limites
+enunciado:
+  es: Se sabe que $\displaystyle\lim_{x \to 1} f(x) = 3$ y $\displaystyle\lim_{x \to 1} g(x) = -2$. ¿Cuánto
+    vale $\displaystyle\lim_{x \to 1} (f(x) + 2g(x))$?
+  en: We know that $\displaystyle\lim_{x \to 1} f(x) = 3$ and $\displaystyle\lim_{x \to 1} g(x) = -2$.
+    What is $\displaystyle\lim_{x \to 1} (f(x) + 2g(x))$?
+respuesta:
+  limite: '-1'
+pistas:
+- es: Los dos límites son números.
+  en: Both limits are numbers.
+explicacion:
+  es: 'Como los dos límites son números, se opera con ellos: $3 + 2 \cdot (-2) = -1$ ([[propiedades-de-los-limites|propiedades
+    de los límites]]).'
+  en: 'As both limits are numbers, we operate with them: $3 + 2 \cdot (-2) = -1$ ([[propiedades-de-los-limites|limit
+    laws]]).'

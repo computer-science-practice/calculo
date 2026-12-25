@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- limite
+- limites-laterales
+enunciado:
+  es: ¿Cuál de estas funciones tiene límite en $0$?
+  en: Which of these functions has a limit at $0$?
+opciones:
+- texto:
+    es: La función $\dfrac{\operatorname{sen} x}{|x|}$
+    en: The function $\dfrac{\operatorname{sen} x}{|x|}$
+  porque:
+    es: Los laterales son $-1$ y $1$.
+    en: The one-sided limits are $-1$ and $1$.
+- texto:
+    es: La función $\dfrac{x^2}{|x|}$
+    en: The function $\dfrac{x^2}{|x|}$
+  correcta: true
+  porque:
+    es: 'Es $|x|$ fuera de $0$: tiende a $0$.'
+    en: 'It is $|x|$ away from $0$: it tends to $0$.'
+- texto:
+    es: La función $\dfrac{x}{|x|}$
+    en: The function $\dfrac{x}{|x|}$
+  porque:
+    es: Vale $-1$ a la izquierda y $1$ a la derecha.
+    en: It is $-1$ on the left and $1$ on the right.
+- texto:
+    es: La función $\cos\dfrac{1}{x}$
+    en: The function $\cos\dfrac{1}{x}$
+  porque:
+    es: Oscila entre $-1$ y $1$.
+    en: It oscillates between $-1$ and $1$.
+pistas:
+- es: Quita las barras a cada lado de $0$.
+  en: Remove the bars on each side of $0$.
+explicacion:
+  es: $\dfrac{x^2}{|x|} = |x|$ si $x \neq 0$, y $|x|$ tiende a $0$ por los dos lados. En las demás no
+    coinciden los [[limites-laterales|laterales]] o no existen.
+  en: $\dfrac{x^2}{|x|} = |x|$ if $x \neq 0$, and $|x|$ tends to $0$ from both sides. In the others the
+    [[limites-laterales|one-sided limits]] do not agree or do not exist.

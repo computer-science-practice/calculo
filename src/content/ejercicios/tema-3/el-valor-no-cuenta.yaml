@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- limite
+enunciado:
+  es: Se sabe que $f(3) = 10$. ¿Cuánto vale $\displaystyle\lim_{x \to 3} f(x)$?
+  en: We know that $f(3) = 10$. What is $\displaystyle\lim_{x \to 3} f(x)$?
+opciones:
+- texto:
+    es: No existe, porque $f(3)$ sí existe
+    en: It does not exist, because $f(3)$ does
+  porque:
+    es: Las dos cosas son independientes.
+    en: The two things are independent.
+- texto:
+    es: Vale $10$, porque es el valor en el punto
+    en: It is $10$, because it is the value at the point
+  porque:
+    es: El valor en el punto no cuenta.
+    en: The value at the point does not count.
+- texto:
+    es: Vale $3$, porque $x$ tiende a $3$
+    en: It is $3$, because $x$ tends to $3$
+  porque:
+    es: Ese es el punto, no el límite.
+    en: That is the point, not the limit.
+- texto:
+    es: No se puede saber solo con ese dato
+    en: It cannot be known from that alone
+  correcta: true
+  porque:
+    es: El límite depende de lo que pasa cerca de $3$, no en $3$.
+    en: The limit depends on what happens near $3$, not at $3$.
+pistas:
+- es: ¿Qué puntos mira un límite?
+  en: Which points does a limit look at?
+explicacion:
+  es: El [[limite|límite]] mira los $x$ cercanos a $3$ y distintos de $3$. Hace falta saber cómo es $f$
+    alrededor.
+  en: The [[limite|limit]] looks at the $x$ close to $3$ and different from $3$. We need to know what
+    $f$ is like around it.

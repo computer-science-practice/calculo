@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- limites-laterales
+enunciado:
+  es: Sea $f(x) = \begin{cases} 3 - x & \text{si } x < 1 \\ x^2 + 1 & \text{si } x > 1 \end{cases}$. ¿Cuánto
+    vale $\displaystyle\lim_{x \to 1} f(x)$?
+  en: Let $f(x) = \begin{cases} 3 - x & \text{if } x < 1 \\ x^2 + 1 & \text{if } x > 1 \end{cases}$. What
+    is $\displaystyle\lim_{x \to 1} f(x)$?
+respuesta:
+  limite: '2'
+pistas:
+- es: Calcula el límite por cada lado.
+  en: Find the limit from each side.
+explicacion:
+  es: Por la izquierda, $3 - x$ tiende a $2$; por la derecha, $x^2 + 1$ tiende a $2$. Coinciden, así que
+    ese es el límite ([[limites-laterales|límites laterales]]).
+  en: From the left, $3 - x$ tends to $2$; from the right, $x^2 + 1$ tends to $2$. They agree, so that
+    is the limit ([[limites-laterales|one-sided limits]]).

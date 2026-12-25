@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- indeterminacion-cero-cero
+enunciado:
+  es: ¿Para qué valor de $a$ es un número el límite $\displaystyle\lim_{x \to 3} \dfrac{ax^2 - 9}{x -
+    3}$?
+  en: For which value of $a$ is the limit $\displaystyle\lim_{x \to 3} \dfrac{ax^2 - 9}{x - 3}$ a number?
+respuesta:
+  valor: '1'
+etiqueta:
+  es: $a =$
+  en: $a =$
+pistas:
+- es: El denominador se anula. ¿Qué le tiene que pasar al numerador?
+  en: The denominator vanishes. What must happen to the numerator?
+explicacion:
+  es: Si el numerador no se anula en $3$, el cociente se hace infinito. Tiene que anularse, y eso pasa
+    si $a = 1$. Entonces el numerador es $x^2 - 9$, se simplifica el factor $(x - 3)$ y el límite es $6$
+    ([[indeterminacion-cero-cero|indeterminación]]).
+  en: If the numerator does not vanish at $3$, the quotient becomes infinite. It must vanish, and that
+    happens if $a = 1$. Then the numerator is $x^2 - 9$, the factor $(x - 3)$ cancels and the limit is
+    $6$ ([[indeterminacion-cero-cero|indeterminate form]]).

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- limites-laterales
+enunciado:
+  es: ¿Cuándo existe $\displaystyle\lim_{x \to a} f(x)$?
+  en: When does $\displaystyle\lim_{x \to a} f(x)$ exist?
+opciones:
+- texto:
+    es: Cuando existen los dos laterales y son iguales
+    en: When both one-sided limits exist and are equal
+  correcta: true
+  porque:
+    es: Es la condición exacta.
+    en: It is the exact condition.
+- texto:
+    es: Cuando existen los dos laterales, sean iguales o no
+    en: When both one-sided limits exist, equal or not
+  porque:
+    es: Si son distintos, no hay límite.
+    en: If they are different, there is no limit.
+- texto:
+    es: Cuando existe $f(a)$ y es un número
+    en: When $f(a)$ exists and is a number
+  porque:
+    es: El valor en el punto no interviene.
+    en: The value at the point plays no part.
+- texto:
+    es: Cuando existe al menos uno de los laterales
+    en: When at least one of the one-sided limits exists
+  porque:
+    es: Hacen falta los dos.
+    en: Both are needed.
+pistas:
+- es: Piensa en una función con un salto.
+  en: Think of a function with a jump.
+explicacion:
+  es: 'Hay que llegar al mismo número por los dos lados: los [[limites-laterales|límites laterales]] tienen
+    que existir y coincidir.'
+  en: 'We must reach the same number from both sides: the [[limites-laterales|one-sided limits]] have
+    to exist and agree.'

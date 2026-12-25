@@ -1,0 +1,16 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- limite-del-seno
+enunciado:
+  es: Calcula $\displaystyle\lim_{x \to 0} \frac{\operatorname{tg}(3x)}{x}$.
+  en: Find $\displaystyle\lim_{x \to 0} \frac{\operatorname{tg}(3x)}{x}$.
+respuesta:
+  limite: '3'
+pistas:
+- es: La tangente se comporta como el seno cerca de $0$.
+  en: Near $0$ the tangent behaves like the sine.
+explicacion:
+  es: Es $3 \cdot \dfrac{\operatorname{tg}(3x)}{3x}$, y el cociente tiende a $1$, igual que con el [[limite-del-seno|seno]].
+  en: It is $3 \cdot \dfrac{\operatorname{tg}(3x)}{3x}$, and the quotient tends to $1$, just as with the
+    [[limite-del-seno|sine]].

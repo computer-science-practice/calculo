@@ -1,0 +1,16 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- indeterminacion-cero-cero
+enunciado:
+  es: Calcula $\displaystyle\lim_{x \to 0} \dfrac{(x + 2)^3 - 8}{x}$.
+  en: Find $\displaystyle\lim_{x \to 0} \dfrac{(x + 2)^3 - 8}{x}$.
+respuesta:
+  limite: '12'
+pistas:
+- es: Haz primero la operación del numerador.
+  en: First work out the numerator.
+explicacion:
+  es: Al operar arriba y simplificar queda $x^2 + 6x + 12$, que en $0$ vale $12$ ([[indeterminacion-cero-cero|indeterminación]]).
+  en: Working out the top and simplifying leaves $x^2 + 6x + 12$, which at $0$ equals $12$ ([[indeterminacion-cero-cero|indeterminate
+    form]]).

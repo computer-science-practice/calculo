@@ -1,0 +1,44 @@
+tipo: test
+dificultad: media
+conceptos:
+- propiedades-de-los-limites
+- teorema-del-sandwich
+enunciado:
+  es: Alguien escribe que $\displaystyle\lim_{x \to 0} x \cos\frac{1}{x} = \lim_{x \to 0} x \cdot \lim_{x
+    \to 0} \cos\frac{1}{x} = 0$. ¿Qué está mal?
+  en: Someone writes $\displaystyle\lim_{x \to 0} x \cos\frac{1}{x} = \lim_{x \to 0} x \cdot \lim_{x \to
+    0} \cos\frac{1}{x} = 0$. What is wrong?
+opciones:
+- texto:
+    es: El resultado, porque el límite del producto tampoco existe
+    en: The result, because the limit of the product does not exist either
+  porque:
+    es: Sí existe y vale $0$.
+    en: It does exist and equals $0$.
+- texto:
+    es: El resultado, porque el límite del producto vale $1$
+    en: The result, because the limit of the product is $1$
+  porque:
+    es: El producto está entre $-|x|$ y $|x|$.
+    en: The product lies between $-|x|$ and $|x|$.
+- texto:
+    es: 'Nada: el límite de un producto es siempre el producto de los límites'
+    en: 'Nothing: the limit of a product is always the product of the limits'
+  porque:
+    es: Solo si existen los dos.
+    en: Only if both exist.
+- texto:
+    es: El paso, porque el segundo límite no existe; el resultado es correcto
+    en: The step, because the second limit does not exist; the result is correct
+  correcta: true
+  porque:
+    es: Hay que usar que el coseno está acotado.
+    en: We must use that the cosine is bounded.
+pistas:
+- es: ¿Existen los dos límites del producto?
+  en: Do both limits in the product exist?
+explicacion:
+  es: 'Las [[propiedades-de-los-limites|propiedades]] piden que los dos límites existan. Aquí se justifica
+    con el [[teorema-del-sandwich|sándwich]]: $-|x| \leq x \cos\frac{1}{x} \leq |x|$.'
+  en: 'The [[propiedades-de-los-limites|limit laws]] require both limits to exist. Here it is justified
+    with the [[teorema-del-sandwich|squeeze theorem]]: $-|x| \leq x \cos\frac{1}{x} \leq |x|$.'

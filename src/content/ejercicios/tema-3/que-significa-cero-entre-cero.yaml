@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- indeterminacion-cero-cero
+enunciado:
+  es: Al sustituir en un límite sale $\dfrac{0}{0}$. ¿Qué se puede decir?
+  en: Substituting in a limit gives $\dfrac{0}{0}$. What can we say?
+opciones:
+- texto:
+    es: Que el límite no existe, porque no se puede dividir
+    en: That the limit does not exist, because we cannot divide
+  porque:
+    es: No se puede dividir en el punto, pero sí cerca de él.
+    en: We cannot divide at the point, but we can near it.
+- texto:
+    es: Que hay que transformar la función para saberlo
+    en: That the function must be transformed to find out
+  correcta: true
+  porque:
+    es: Puede salir cualquier número, o no existir.
+    en: It can be any number, or fail to exist.
+- texto:
+    es: Que el límite vale $1$, porque son iguales
+    en: That the limit is $1$, because they are equal
+  porque:
+    es: Los dos se acercan a cero, pero no igual de deprisa.
+    en: Both get close to zero, but not equally fast.
+- texto:
+    es: Que el límite vale $0$, porque el numerador es $0$
+    en: That the limit is $0$, because the numerator is $0$
+  porque:
+    es: $\frac{x^2 - 1}{x - 1}$ en $1$ da $2$.
+    en: $\frac{x^2 - 1}{x - 1}$ at $1$ gives $2$.
+pistas:
+- es: Recuerda varios ejemplos con resultados distintos.
+  en: Recall several examples with different results.
+explicacion:
+  es: 'Es una [[indeterminacion-cero-cero|indeterminación]]: la sustitución no decide, y hay que simplificar.'
+  en: 'It is an [[indeterminacion-cero-cero|indeterminate form]]: substituting does not decide, and we
+    have to simplify.'

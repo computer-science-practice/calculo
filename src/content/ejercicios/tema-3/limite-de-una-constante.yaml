@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- propiedades-de-los-limites
+enunciado:
+  es: ¿Cuánto vale $\displaystyle\lim_{x \to 5} 8$?
+  en: What is $\displaystyle\lim_{x \to 5} 8$?
+respuesta:
+  limite: '8'
+pistas:
+- es: La función vale lo mismo en todos los puntos.
+  en: The function has the same value at every point.
+explicacion:
+  es: 'La función constante vale $8$ cerca de $5$ y en cualquier otro sitio: ese es su límite ([[propiedades-de-los-limites|propiedades
+    de los límites]]).'
+  en: 'The constant function equals $8$ near $5$ and everywhere else: that is its limit ([[propiedades-de-los-limites|limit
+    laws]]).'

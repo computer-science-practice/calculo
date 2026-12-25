@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- limites-laterales
+enunciado:
+  es: Sea $f(x) = \begin{cases} x^2 - 1 & \text{si } x < 2 \\ 2x + 1 & \text{si } x > 2 \end{cases}$.
+    ¿Cuánto vale $\displaystyle\lim_{x \to 2} f(x)$?
+  en: Let $f(x) = \begin{cases} x^2 - 1 & \text{if } x < 2 \\ 2x + 1 & \text{if } x > 2 \end{cases}$.
+    What is $\displaystyle\lim_{x \to 2} f(x)$?
+respuesta:
+  limite: no existe
+pistas:
+- es: Calcula el límite por cada lado.
+  en: Find the limit from each side.
+explicacion:
+  es: Por la izquierda, $x^2 - 1$ tiende a $3$; por la derecha, $2x + 1$ tiende a $5$. Son distintos,
+    así que el límite no existe ([[limites-laterales|límites laterales]]).
+  en: From the left, $x^2 - 1$ tends to $3$; from the right, $2x + 1$ tends to $5$. They are different,
+    so the limit does not exist ([[limites-laterales|one-sided limits]]).

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- definicion-formal-de-limite
+enunciado:
+  es: En la definición formal de $\displaystyle\lim_{x \to a} f(x) = L$, ¿qué mide $\varepsilon$?
+  en: In the formal definition of $\displaystyle\lim_{x \to a} f(x) = L$, what does $\varepsilon$ measure?
+opciones:
+- texto:
+    es: La distancia permitida entre $x$ y $a$
+    en: The distance allowed between $x$ and $a$
+  porque:
+    es: Esa es $\delta$.
+    en: That is $\delta$.
+- texto:
+    es: El margen permitido entre $f(x)$ y $L$
+    en: The margin allowed between $f(x)$ and $L$
+  correcta: true
+  porque:
+    es: Es una distancia en el eje Y.
+    en: It is a distance on the Y axis.
+- texto:
+    es: El valor de la función en el punto $a$
+    en: The value of the function at the point $a$
+  porque:
+    es: El valor en $a$ no aparece en la definición.
+    en: The value at $a$ does not appear in the definition.
+- texto:
+    es: El número de puntos que se comprueban
+    en: The number of points that are checked
+  porque:
+    es: No se comprueban puntos sueltos.
+    en: Individual points are not checked.
+pistas:
+- es: ¿En qué desigualdad aparece?
+  en: In which inequality does it appear?
+explicacion:
+  es: 'Aparece en $|f(x) - L| < \varepsilon$: cuánto puede separarse $f(x)$ del límite ([[definicion-formal-de-limite|definición
+    formal]]).'
+  en: 'It appears in $|f(x) - L| < \varepsilon$: how far $f(x)$ may be from the limit ([[definicion-formal-de-limite|formal
+    definition]]).'

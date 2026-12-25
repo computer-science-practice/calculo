@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- indeterminacion-cero-cero
+enunciado:
+  es: Calcula $\displaystyle\lim_{x \to 6} \dfrac{4 - \sqrt{x + 10}}{x^2 - 36}$.
+  en: Find $\displaystyle\lim_{x \to 6} \dfrac{4 - \sqrt{x + 10}}{x^2 - 36}$.
+respuesta:
+  limite: -1/96
+pistas:
+- es: Quita la resta con raíces, arriba y abajo.
+  en: Remove the differences with roots, above and below.
+- es: Después queda un factor que se anula en los dos lados.
+  en: After that, a factor that vanishes remains on both sides.
+explicacion:
+  es: Se multiplica por el conjugado de cada resta con raíz, se simplifica el factor que se anula y queda
+    $-\dfrac{1}{(x + 6)(4 + \sqrt{x + 10})}$. En $6$ vale $-\dfrac{1}{96}$ ([[indeterminacion-cero-cero|indeterminación]]).
+  en: Multiply by the conjugate of each difference with a root, cancel the factor that vanishes, and $-\dfrac{1}{(x
+    + 6)(4 + \sqrt{x + 10})}$ is left. At $6$ it equals $-\dfrac{1}{96}$ ([[indeterminacion-cero-cero|indeterminate
+    form]]).

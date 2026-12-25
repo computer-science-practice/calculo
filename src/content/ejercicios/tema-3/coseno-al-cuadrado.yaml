@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- limite-del-seno
+enunciado:
+  es: Se quiere probar que $\displaystyle\lim_{x \to 0} \frac{1 - \cos x}{x^2} = \frac{1}{2}$. ¿Por qué
+    se multiplica arriba y abajo por $1 + \cos x$?
+  en: We want to prove that $\displaystyle\lim_{x \to 0} \frac{1 - \cos x}{x^2} = \frac{1}{2}$. Why do
+    we multiply top and bottom by $1 + \cos x$?
+opciones:
+- texto:
+    es: Porque $1 + \cos x$ es igual a $1$ cerca de $0$
+    en: Because $1 + \cos x$ equals $1$ near $0$
+  porque:
+    es: Se acerca a $2$, no a $1$.
+    en: It gets close to $2$, not $1$.
+- texto:
+    es: Porque $1 + \cos x$ tiende a $0$ y anula el denominador
+    en: Because $1 + \cos x$ tends to $0$ and cancels the denominator
+  porque:
+    es: Tiende a $2$.
+    en: It tends to $2$.
+- texto:
+    es: Porque arriba queda $\operatorname{sen}^2 x$, y aparece el límite del seno
+    en: Because the top becomes $\operatorname{sen}^2 x$, and the limit of the sine appears
+  correcta: true
+  porque:
+    es: $1 - \cos^2 x = \operatorname{sen}^2 x$.
+    en: $1 - \cos^2 x = \operatorname{sen}^2 x$.
+- texto:
+    es: Porque así el denominador deja de anularse en $0$
+    en: Because then the denominator no longer vanishes at $0$
+  porque:
+    es: Sigue teniendo $x^2$.
+    en: It still has $x^2$.
+pistas:
+- es: ¿Qué identidad tiene $1 - \cos^2 x$?
+  en: Which identity involves $1 - \cos^2 x$?
+explicacion:
+  es: Queda $\left(\dfrac{\operatorname{sen} x}{x}\right)^2 \cdot \dfrac{1}{1 + \cos x}$, que tiende a
+    $1 \cdot \dfrac{1}{2}$. Es el truco del conjugado, con el [[limite-del-seno|límite del seno]] al final.
+  en: We get $\left(\dfrac{\operatorname{sen} x}{x}\right)^2 \cdot \dfrac{1}{1 + \cos x}$, which tends
+    to $1 \cdot \dfrac{1}{2}$. It is the conjugate trick, with the [[limite-del-seno|limit of the sine]]
+    at the end.

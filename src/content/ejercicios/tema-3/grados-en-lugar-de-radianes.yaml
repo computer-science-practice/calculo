@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- limite-del-seno
+enunciado:
+  es: Con la calculadora en grados se calcula $\dfrac{\operatorname{sen} x}{x}$ para $x = 0{,}001$ y sale
+    $0{,}01745$. ¿Por qué no sale casi $1$?
+  en: With the calculator in degrees, $\dfrac{\operatorname{sen} x}{x}$ for $x = 0{,}001$ gives $0{,}01745$.
+    Why is it not almost $1$?
+opciones:
+- texto:
+    es: Porque el límite solo vale $1$ con el ángulo en radianes
+    en: Because the limit is only $1$ with the angle in radians
+  correcta: true
+  porque:
+    es: En grados sale $\frac{\pi}{180}$.
+    en: In degrees it is $\frac{\pi}{180}$.
+- texto:
+    es: Porque la calculadora redondea el seno a cero
+    en: Because the calculator rounds the sine to zero
+  porque:
+    es: Entonces saldría $0$.
+    en: Then it would give $0$.
+- texto:
+    es: Porque en $x = 0$ la función no existe
+    en: Because the function does not exist at $x = 0$
+  porque:
+    es: No se ha calculado en $0$.
+    en: It was not calculated at $0$.
+- texto:
+    es: Porque $0{,}001$ todavía está lejos de $0$
+    en: Because $0{,}001$ is still far from $0$
+  porque:
+    es: Con radianes ya sale $0{,}9999998$.
+    en: In radians it already gives $0{,}9999998$.
+pistas:
+- es: ¿Qué unidad de ángulo usa el cálculo?
+  en: Which unit of angle does calculus use?
+explicacion:
+  es: '$\dfrac{\pi}{180} \approx 0{,}01745$: es lo que cambia al pasar de grados a radianes. Todas las
+    fórmulas del cálculo, empezando por el [[limite-del-seno|límite del seno]], usan radianes.'
+  en: '$\dfrac{\pi}{180} \approx 0{,}01745$: that is the factor between degrees and radians. All the formulas
+    of calculus, starting with the [[limite-del-seno|limit of the sine]], use radians.'

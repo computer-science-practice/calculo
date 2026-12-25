@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- limites-laterales
+enunciado:
+  es: Sea $f(x) = \begin{cases} x^2 & \text{si } x < 2 \\ 5 - x & \text{si } x \geq 2 \end{cases}$. Calcula
+    $\displaystyle\lim_{x \to 2^-} f(x)$.
+  en: Let $f(x) = \begin{cases} x^2 & \text{if } x < 2 \\ 5 - x & \text{if } x \geq 2 \end{cases}$. Find
+    $\displaystyle\lim_{x \to 2^-} f(x)$.
+respuesta:
+  limite: '4'
+pistas:
+- es: ¿Qué fórmula se usa a la izquierda de $2$?
+  en: Which formula is used to the left of $2$?
+explicacion:
+  es: A la izquierda de $2$ se usa $x^2$, que se acerca a $4$. Es el [[limites-laterales|límite por la
+    izquierda]]; por la derecha se usaría $5 - x$.
+  en: To the left of $2$ we use $x^2$, which gets close to $4$. It is the [[limites-laterales|left-hand
+    limit]]; from the right we would use $5 - x$.

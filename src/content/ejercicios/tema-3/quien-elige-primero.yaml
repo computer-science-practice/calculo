@@ -1,0 +1,31 @@
+tipo: test
+dificultad: baja
+conceptos:
+- definicion-formal-de-limite
+enunciado:
+  es: ¿Verdadero o falso? En la definición formal de límite, primero se da $\varepsilon$ y después se
+    busca un $\delta$ que sirva para él.
+  en: True or false? In the formal definition of a limit, $\varepsilon$ is given first and then we look
+    for a $\delta$ that works for it.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+pistas:
+- es: Lee la definición como un reto y su respuesta.
+  en: Read the definition as a challenge and its answer.
+explicacion:
+  es: 'Dice "para todo $\varepsilon$ hay un $\delta$": $\delta$ puede depender de $\varepsilon$, y suele
+    ser más pequeño cuanto más pequeño es $\varepsilon$ ([[definicion-formal-de-limite|definición]]).'
+  en: 'It says "for every $\varepsilon$ there is a $\delta$": $\delta$ may depend on $\varepsilon$, and
+    is usually smaller the smaller $\varepsilon$ is ([[definicion-formal-de-limite|definition]]).'

@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- propiedades-de-los-limites
+enunciado:
+  es: Se sabe que $\displaystyle\lim_{x \to 0} \frac{f(x)}{x} = 4$. ¿Cuánto vale $\displaystyle\lim_{x
+    \to 0} \frac{f(x)}{\operatorname{sen}(2x)}$?
+  en: We know that $\displaystyle\lim_{x \to 0} \frac{f(x)}{x} = 4$. What is $\displaystyle\lim_{x \to
+    0} \frac{f(x)}{\operatorname{sen}(2x)}$?
+respuesta:
+  limite: '2'
+pistas:
+- es: Haz aparecer $\dfrac{f(x)}{x}$.
+  en: Make $\dfrac{f(x)}{x}$ appear.
+explicacion:
+  es: 'Es $\dfrac{f(x)}{x} \cdot \dfrac{x}{\operatorname{sen}(2x)}$. El primer factor tiende a $4$ y el
+    segundo, a $\dfrac{1}{2}$: el límite es $2$ ([[propiedades-de-los-limites|propiedades de los límites]]).'
+  en: 'It is $\dfrac{f(x)}{x} \cdot \dfrac{x}{\operatorname{sen}(2x)}$. The first factor tends to $4$
+    and the second to $\dfrac{1}{2}$: the limit is $2$ ([[propiedades-de-los-limites|limit laws]]).'

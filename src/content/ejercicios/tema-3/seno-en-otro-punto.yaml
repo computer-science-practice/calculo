@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- limite-del-seno
+enunciado:
+  es: Calcula $\displaystyle\lim_{x \to \pi/2} \frac{\operatorname{sen} x}{x}$.
+  en: Find $\displaystyle\lim_{x \to \pi/2} \frac{\operatorname{sen} x}{x}$.
+respuesta:
+  limite: 2/pi
+pistas:
+- es: ¿A qué tiende el ángulo?
+  en: What does the angle tend to?
+explicacion:
+  es: 'Se puede sustituir: $\dfrac{\operatorname{sen}(\pi/2)}{\pi/2} = \dfrac{2}{\pi}$. El [[limite-del-seno|límite
+    que vale 1]] es solo cuando el ángulo tiende a $0$.'
+  en: 'We can substitute: $\dfrac{\operatorname{sen}(\pi/2)}{\pi/2} = \dfrac{2}{\pi}$. The [[limite-del-seno|limit
+    equal to 1]] is only for an angle tending to $0$.'

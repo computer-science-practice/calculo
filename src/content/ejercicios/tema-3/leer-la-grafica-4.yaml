@@ -1,0 +1,48 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- limites-laterales
+- limite
+enunciado:
+  es: Con la gráfica de $f$, ¿cuánto vale $f(2)$?
+  en: Using the graph of $f$, what is $f(2)$?
+figura:
+  grafica:
+    descripcion:
+      es: 'Curva con un salto en x = 2: por la izquierda llega a un círculo vacío en (2, 1); desde la
+        derecha sale de un círculo vacío en (2, 3); el punto (2, −1) está relleno.'
+      en: 'Curve with a jump at x = 2: from the left it reaches an open circle at (2, 1); from the right
+        it starts at an open circle at (2, 3); the point (2, −1) is filled.'
+    x:
+    - -2
+    - 6
+    y:
+    - -3
+    - 5
+    curvas:
+    - f: x - 1
+      hasta: 2
+      color: 0
+    - f: 3 - (x - 2)/2
+      desde: 2
+      color: 0
+    puntos:
+    - x: 2
+      y: 1
+      abierto: true
+    - x: 2
+      y: 3
+      abierto: true
+    - x: 2
+      y: -1
+respuesta:
+  limite: '-1'
+pistas:
+- es: Un círculo relleno marca el valor de la función.
+  en: A filled circle marks the value of the function.
+explicacion:
+  es: Por la izquierda la curva llega a la altura $1$ y por la derecha, a la altura $3$; el punto relleno
+    dice que $f(2) = -1$. Como los [[limites-laterales|laterales]] son distintos, el límite no existe.
+  en: From the left the curve reaches height $1$ and from the right, height $3$; the filled point says
+    that $f(2) = -1$. As the [[limites-laterales|one-sided limits]] are different, the limit does not
+    exist.

@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- limite
+- teorema-del-sandwich
+enunciado:
+  es: ¿Por qué no existe $\displaystyle\lim_{x \to 0} \operatorname{sen}\frac{1}{x}$?
+  en: Why does $\displaystyle\lim_{x \to 0} \operatorname{sen}\frac{1}{x}$ not exist?
+opciones:
+- texto:
+    es: Porque cerca de $0$ toma sin parar todos los valores entre $-1$ y $1$
+    en: Because near $0$ it keeps taking all the values between $-1$ and $1$
+  correcta: true
+  porque:
+    es: No se queda cerca de ningún número.
+    en: It does not stay close to any number.
+- texto:
+    es: Porque la función no existe en $0$ y no se puede calcular ahí
+    en: Because the function does not exist at $0$ and cannot be calculated there
+  porque:
+    es: Eso no impide que haya límite.
+    en: That does not prevent a limit.
+- texto:
+    es: Porque los límites laterales existen, pero son números distintos
+    en: Because the one-sided limits exist, but are different numbers
+  porque:
+    es: No existe ninguno de los dos.
+    en: Neither of them exists.
+- texto:
+    es: Porque $\frac{1}{x}$ se hace infinito, y el seno también se hace infinito
+    en: Because $\frac{1}{x}$ becomes infinite, and so does the sine
+  porque:
+    es: El seno siempre está entre $-1$ y $1$.
+    en: The sine is always between $-1$ and $1$.
+pistas:
+- es: ¿Qué hace el seno cuando su ángulo crece sin parar?
+  en: What does the sine do when its angle grows without stopping?
+explicacion:
+  es: Por pequeño que sea el entorno de $0$, ahí vale $1$ y vale $-1$ infinitas veces. Está acotada, pero
+    no tiene [[limite|límite]].
+  en: However small the neighbourhood of $0$, it equals $1$ and $-1$ infinitely many times there. It is
+    bounded, but it has no [[limite|limit]].

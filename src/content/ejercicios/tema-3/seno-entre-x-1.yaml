@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- limite-del-seno
+enunciado:
+  es: Calcula $\displaystyle\lim_{x \to 0} \frac{\operatorname{sen}(4x)}{x}$.
+  en: Find $\displaystyle\lim_{x \to 0} \frac{\operatorname{sen}(4x)}{x}$.
+respuesta:
+  limite: '4'
+pistas:
+- es: Debajo hace falta lo mismo que hay dentro del seno.
+  en: Underneath you need the same as inside the sine.
+explicacion:
+  es: Se escribe como $4 \cdot \dfrac{\operatorname{sen}(4x)}{4x}$, y el segundo factor tiende a $1$ ([[limite-del-seno|límite
+    del seno]]).
+  en: Write it as $4 \cdot \dfrac{\operatorname{sen}(4x)}{4x}$, and the second factor tends to $1$ ([[limite-del-seno|limit
+    of the sine]]).

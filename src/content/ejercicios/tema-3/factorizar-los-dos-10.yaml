@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- indeterminacion-cero-cero
+enunciado:
+  es: Calcula $\displaystyle\lim_{x \to 3} \dfrac{x^2 - 6x + 9}{x^2 - 9}$.
+  en: Find $\displaystyle\lim_{x \to 3} \dfrac{x^2 - 6x + 9}{x^2 - 9}$.
+respuesta:
+  limite: '0'
+pistas:
+- es: ¿Qué factor tienen en común los dos polinomios?
+  en: Which factor do the two polynomials share?
+- es: Los dos se anulan en $3$, así que tienen el factor $(x - 3)$.
+  en: Both vanish at $3$, so they have the factor $(x - 3)$.
+explicacion:
+  es: Al factorizar y quitar el factor $(x - 3)$ queda $\dfrac{x - 3}{x + 3}$. En $3$ vale $0$. Es una
+    [[indeterminacion-cero-cero|indeterminación]] del tipo $\frac{0}{0}$.
+  en: Factorising and removing the factor $(x - 3)$ leaves $\dfrac{x - 3}{x + 3}$. At $3$ it equals $0$.
+    It is an [[indeterminacion-cero-cero|indeterminate form]] of type $\frac{0}{0}$.

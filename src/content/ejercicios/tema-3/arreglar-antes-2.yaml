@@ -1,0 +1,16 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- indeterminacion-cero-cero
+enunciado:
+  es: Calcula $\displaystyle\lim_{x \to 2} \dfrac{\dfrac{1}{x} - \dfrac{1}{2}}{x - 2}$.
+  en: Find $\displaystyle\lim_{x \to 2} \dfrac{\dfrac{1}{x} - \dfrac{1}{2}}{x - 2}$.
+respuesta:
+  limite: -1/4
+pistas:
+- es: Haz primero la operación del numerador.
+  en: First work out the numerator.
+explicacion:
+  es: Al operar arriba y simplificar queda $-\dfrac{1}{2x}$, que en $2$ vale $-\dfrac{1}{4}$ ([[indeterminacion-cero-cero|indeterminación]]).
+  en: Working out the top and simplifying leaves $-\dfrac{1}{2x}$, which at $2$ equals $-\dfrac{1}{4}$
+    ([[indeterminacion-cero-cero|indeterminate form]]).

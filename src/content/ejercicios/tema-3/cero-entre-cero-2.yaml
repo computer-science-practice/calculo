@@ -1,0 +1,16 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- indeterminacion-cero-cero
+enunciado:
+  es: Calcula $\displaystyle\lim_{x \to 0} \dfrac{x^2 - 5x}{x}$.
+  en: Find $\displaystyle\lim_{x \to 0} \dfrac{x^2 - 5x}{x}$.
+respuesta:
+  limite: '-5'
+pistas:
+- es: 'Al sustituir sale $\frac{0}{0}$: arriba y abajo hay un factor común.'
+  en: 'Substituting gives $\frac{0}{0}$: the top and the bottom share a factor.'
+explicacion:
+  es: Se simplifica el factor que se anula y queda $x - 5$, que en $0$ vale $-5$. Así se resuelve la [[indeterminacion-cero-cero|indeterminación]].
+  en: Cancelling the factor that vanishes leaves $x - 5$, which at $0$ equals $-5$. That resolves the
+    [[indeterminacion-cero-cero|indeterminate form]].

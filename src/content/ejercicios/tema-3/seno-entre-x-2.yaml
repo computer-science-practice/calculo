@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- limite-del-seno
+enunciado:
+  es: Calcula $\displaystyle\lim_{x \to 0} \frac{\operatorname{sen}(2x)}{3x}$.
+  en: Find $\displaystyle\lim_{x \to 0} \frac{\operatorname{sen}(2x)}{3x}$.
+respuesta:
+  limite: 2/3
+pistas:
+- es: Debajo hace falta lo mismo que hay dentro del seno.
+  en: Underneath you need the same as inside the sine.
+explicacion:
+  es: Se escribe como $\dfrac{2}{3} \cdot \dfrac{\operatorname{sen}(2x)}{2x}$, y el segundo factor tiende
+    a $1$ ([[limite-del-seno|límite del seno]]).
+  en: Write it as $\dfrac{2}{3} \cdot \dfrac{\operatorname{sen}(2x)}{2x}$, and the second factor tends
+    to $1$ ([[limite-del-seno|limit of the sine]]).

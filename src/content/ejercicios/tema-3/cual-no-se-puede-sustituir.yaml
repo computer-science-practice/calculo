@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- indeterminacion-cero-cero
+- propiedades-de-los-limites
+enunciado:
+  es: ¿En cuál de estos límites **no** basta con sustituir?
+  en: In which of these limits is substituting **not** enough?
+opciones:
+- texto:
+    es: En $\displaystyle\lim_{x \to 3} \frac{x^2 - 3x}{x - 3}$
+    en: In $\displaystyle\lim_{x \to 3} \frac{x^2 - 3x}{x - 3}$
+  correcta: true
+  porque:
+    es: Sale $\frac{0}{0}$.
+    en: We get $\frac{0}{0}$.
+- texto:
+    es: En $\displaystyle\lim_{x \to 0} \frac{x^2 - 3x}{x - 3}$
+    en: In $\displaystyle\lim_{x \to 0} \frac{x^2 - 3x}{x - 3}$
+  porque:
+    es: Sale $\frac{0}{-3}$, que es $0$.
+    en: We get $\frac{0}{-3}$, which is $0$.
+- texto:
+    es: En $\displaystyle\lim_{x \to 1} \frac{x^2 - 3x}{x - 3}$
+    en: In $\displaystyle\lim_{x \to 1} \frac{x^2 - 3x}{x - 3}$
+  porque:
+    es: Sale $\frac{-2}{-2}$, que es $1$.
+    en: We get $\frac{-2}{-2}$, which is $1$.
+- texto:
+    es: En $\displaystyle\lim_{x \to 3} \frac{x - 3}{x + 3}$
+    en: In $\displaystyle\lim_{x \to 3} \frac{x - 3}{x + 3}$
+  porque:
+    es: Sale $\frac{0}{6}$, que es $0$.
+    en: We get $\frac{0}{6}$, which is $0$.
+pistas:
+- es: Sustituye en cada uno.
+  en: Substitute in each one.
+explicacion:
+  es: Cero entre un número distinto de cero es cero, sin ningún problema. La [[indeterminacion-cero-cero|indeterminación]]
+    sale solo cuando se anulan los dos.
+  en: Zero over a non-zero number is zero, with no problem. The [[indeterminacion-cero-cero|indeterminate
+    form]] only appears when both vanish.

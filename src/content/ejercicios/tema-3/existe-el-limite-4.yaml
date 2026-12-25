@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- limites-laterales
+enunciado:
+  es: Sea $f(x) = \begin{cases} e^x & \text{si } x < 0 \\ 1 - x^2 & \text{si } x > 0 \end{cases}$. ¿Cuánto
+    vale $\displaystyle\lim_{x \to 0} f(x)$?
+  en: Let $f(x) = \begin{cases} e^x & \text{if } x < 0 \\ 1 - x^2 & \text{if } x > 0 \end{cases}$. What
+    is $\displaystyle\lim_{x \to 0} f(x)$?
+respuesta:
+  limite: '1'
+pistas:
+- es: Calcula el límite por cada lado.
+  en: Find the limit from each side.
+explicacion:
+  es: Por la izquierda, $e^x$ tiende a $1$; por la derecha, $1 - x^2$ tiende a $1$. Coinciden, así que
+    ese es el límite ([[limites-laterales|límites laterales]]).
+  en: From the left, $e^x$ tends to $1$; from the right, $1 - x^2$ tends to $1$. They agree, so that is
+    the limit ([[limites-laterales|one-sided limits]]).

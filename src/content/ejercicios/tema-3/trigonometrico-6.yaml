@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- limite-del-seno
+enunciado:
+  es: Calcula $\displaystyle\lim_{x \to 0} \dfrac{1 - \cos x}{3x^2}$.
+  en: Find $\displaystyle\lim_{x \to 0} \dfrac{1 - \cos x}{3x^2}$.
+respuesta:
+  limite: 1/6
+pistas:
+- es: Busca dónde aparece un seno partido por su ángulo.
+  en: Look for a sine divided by its angle.
+- es: Multiplica y divide por lo que falte.
+  en: Multiply and divide by what is missing.
+explicacion:
+  es: Se escribe como $\dfrac{1}{3} \cdot \dfrac{1 - \cos x}{x^2}$, y cada cociente trigonométrico tiende
+    a un número conocido. El límite es $\dfrac{1}{6}$ ([[limite-del-seno|límite del seno]]).
+  en: Write it as $\dfrac{1}{3} \cdot \dfrac{1 - \cos x}{x^2}$, and each trigonometric quotient tends
+    to a known number. The limit is $\dfrac{1}{6}$ ([[limite-del-seno|limit of the sine]]).

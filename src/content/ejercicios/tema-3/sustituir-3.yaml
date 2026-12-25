@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- propiedades-de-los-limites
+enunciado:
+  es: Calcula $\displaystyle\lim_{x \to 2} \sqrt{x + 7}$.
+  en: Find $\displaystyle\lim_{x \to 2} \sqrt{x + 7}$.
+respuesta:
+  limite: '3'
+pistas:
+- es: ¿Hay algún problema al sustituir?
+  en: Is there any problem in substituting?
+explicacion:
+  es: 'Se puede sustituir sin problemas: el límite es el valor de la función en $2$, $3$ ([[propiedades-de-los-limites|propiedades
+    de los límites]]).'
+  en: 'We can substitute without problems: the limit is the value of the function at $2$, $3$ ([[propiedades-de-los-limites|limit
+    laws]]).'

@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- limites-laterales
+enunciado:
+  es: Sea $f(x) = \begin{cases} 5 - 2x & \text{si } x < -1 \\ x^2 + x & \text{si } x > -1 \end{cases}$.
+    ¿Cuánto vale $\displaystyle\lim_{x \to -1} f(x)$?
+  en: Let $f(x) = \begin{cases} 5 - 2x & \text{if } x < -1 \\ x^2 + x & \text{if } x > -1 \end{cases}$.
+    What is $\displaystyle\lim_{x \to -1} f(x)$?
+respuesta:
+  limite: no existe
+pistas:
+- es: Calcula el límite por cada lado.
+  en: Find the limit from each side.
+explicacion:
+  es: Por la izquierda, $5 - 2x$ tiende a $7$; por la derecha, $x^2 + x$ tiende a $0$. Son distintos,
+    así que el límite no existe ([[limites-laterales|límites laterales]]).
+  en: From the left, $5 - 2x$ tends to $7$; from the right, $x^2 + x$ tends to $0$. They are different,
+    so the limit does not exist ([[limites-laterales|one-sided limits]]).

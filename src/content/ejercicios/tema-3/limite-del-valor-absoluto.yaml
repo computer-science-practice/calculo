@@ -1,0 +1,31 @@
+tipo: test
+dificultad: media
+conceptos:
+- limite
+enunciado:
+  es: ¿Verdadero o falso? Si $\displaystyle\lim_{x \to a} |f(x)| = 0$, entonces $\displaystyle\lim_{x
+    \to a} f(x) = 0$.
+  en: True or false? If $\displaystyle\lim_{x \to a} |f(x)| = 0$, then $\displaystyle\lim_{x \to a} f(x)
+    = 0$.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+pistas:
+- es: $f(x)$ está entre $-|f(x)|$ y $|f(x)|$.
+  en: $f(x)$ lies between $-|f(x)|$ and $|f(x)|$.
+explicacion:
+  es: '$-|f(x)| \leq f(x) \leq |f(x)|$ y los dos extremos van a $0$. Con otro número no valdría: si $|f(x)|$
+    tiende a $1$, $f$ puede no tener [[limite|límite]], como $\dfrac{|x|}{x}$ en $0$.'
+  en: '$-|f(x)| \leq f(x) \leq |f(x)|$ and both ends go to $0$. It would fail for any other number: if
+    $|f(x)|$ tends to $1$, $f$ may have no [[limite|limit]], like $\dfrac{|x|}{x}$ at $0$.'

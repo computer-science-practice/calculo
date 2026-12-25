@@ -1,0 +1,53 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- definicion-formal-de-limite
+enunciado:
+  es: La banda horizontal es el margen $\varepsilon = 1$ alrededor del límite de $f(x) = 2x - 1$ en $2$.
+    ¿Cuál es el mayor $\delta$ que sirve?
+  en: The horizontal band is the margin $\varepsilon = 1$ around the limit of $f(x) = 2x - 1$ at $2$.
+    What is the largest $\delta$ that works?
+figura:
+  grafica:
+    descripcion:
+      es: La recta y = 2x − 1 con una banda horizontal entre las alturas 2 y 4; la recta está dentro de
+        la banda entre x = 1,5 y x = 2,5.
+      en: The line y = 2x − 1 with a horizontal band between heights 2 and 4; the line is inside the band
+        between x = 1,5 and x = 2,5.
+    x:
+    - 0
+    - 4
+    y:
+    - 0
+    - 6
+    curvas:
+    - f: 2x - 1
+    areas:
+    - f: '4'
+      g: '2'
+      desde: 0
+      hasta: 4
+      color: 1
+    puntos:
+    - x: 2
+      y: 3
+      abierto: true
+    paso:
+    - 0.5
+    - 1
+    marcas:
+    - 2
+    - 1
+respuesta:
+  valor: 1/2
+etiqueta:
+  es: $\delta =$
+  en: $\delta =$
+pistas:
+- es: ¿Entre qué valores de $x$ está la recta dentro de la banda?
+  en: Between which values of $x$ is the line inside the band?
+explicacion:
+  es: 'La recta está dentro entre $x = 1{,}5$ y $x = 2{,}5$, a una distancia de $0{,}5$ de $2$. Sale también
+    de la [[definicion-formal-de-limite|definición]]: $\delta = \dfrac{\varepsilon}{2}$.'
+  en: 'The line is inside between $x = 1{,}5$ and $x = 2{,}5$, at a distance of $0{,}5$ from $2$. It also
+    follows from the [[definicion-formal-de-limite|definition]]: $\delta = \dfrac{\varepsilon}{2}$.'

@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- definicion-formal-de-limite
+enunciado:
+  es: Para $\displaystyle\lim_{x \to 3} x^2 = 9$ y $\varepsilon = 7$, ¿cuál es el mayor $\delta$ que sirve?
+  en: For $\displaystyle\lim_{x \to 3} x^2 = 9$ and $\varepsilon = 7$, what is the largest $\delta$ that
+    works?
+respuesta:
+  valor: '1'
+etiqueta:
+  es: $\delta =$
+  en: $\delta =$
+pistas:
+- es: ¿Para qué $x$ está $x^2$ entre $2$ y $16$?
+  en: For which $x$ is $x^2$ between $2$ and $16$?
+- es: 'El entorno es simétrico: manda el lado más corto.'
+  en: 'The neighbourhood is symmetric: the shorter side decides.'
+explicacion:
+  es: '$2 < x^2 < 16$ se cumple cerca de $3$ si $\sqrt{2} < x < 4$. Hacia la derecha hay sitio para $1$
+    y hacia la izquierda, para $3 - \sqrt{2} \approx 1{,}59$. Sirve el menor: $\delta = 1$ ([[definicion-formal-de-limite|definición
+    formal]]).'
+  en: '$2 < x^2 < 16$ holds near $3$ if $\sqrt{2} < x < 4$. To the right there is room for $1$ and to
+    the left, for $3 - \sqrt{2} \approx 1{,}59$. The smaller one works: $\delta = 1$ ([[definicion-formal-de-limite|formal
+    definition]]).'

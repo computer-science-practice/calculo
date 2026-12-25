@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- limites-laterales
+enunciado:
+  es: ¿Para qué valor de $a$ existe $\displaystyle\lim_{x \to -2} f(x)$, si $f(x) = \begin{cases} ax^2
+    & \text{si } x < -2 \\ x + 6 & \text{si } x > -2 \end{cases}$?
+  en: For which value of $a$ does $\displaystyle\lim_{x \to -2} f(x)$ exist, if $f(x) = \begin{cases}
+    ax^2 & \text{if } x < -2 \\ x + 6 & \text{if } x > -2 \end{cases}$?
+respuesta:
+  valor: '1'
+etiqueta:
+  es: $a =$
+  en: $a =$
+pistas:
+- es: ¿Qué les tiene que pasar a los dos laterales?
+  en: What must happen to the two one-sided limits?
+explicacion:
+  es: 'Los laterales son $4a$ y $4$, y tienen que ser iguales: $a = 1$ ([[limites-laterales|límites laterales]]).'
+  en: 'The one-sided limits are $4a$ and $4$, and they must be equal: $a = 1$ ([[limites-laterales|one-sided
+    limits]]).'

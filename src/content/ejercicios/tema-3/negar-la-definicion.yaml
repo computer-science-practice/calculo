@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- definicion-formal-de-limite
+enunciado:
+  es: ¿Qué hay que probar para demostrar que $L$ **no** es el límite de $f$ en $a$?
+  en: What must be proved to show that $L$ is **not** the limit of $f$ at $a$?
+opciones:
+- texto:
+    es: Que para ningún $\varepsilon$ hay un $\delta$ que sirva
+    en: That for no $\varepsilon$ is there a $\delta$ that works
+  porque:
+    es: No hace falta que falle con todos.
+    en: It does not have to fail for all of them.
+- texto:
+    es: Que para todo $\varepsilon$ hay un $\delta$ que no sirve
+    en: That for every $\varepsilon$ there is a $\delta$ that does not work
+  porque:
+    es: Eso pasa casi siempre, aunque $L$ sea el límite.
+    en: That is almost always so, even if $L$ is the limit.
+- texto:
+    es: Que hay un $\delta$ que sirve para un solo $\varepsilon$
+    en: That there is a $\delta$ that works for just one $\varepsilon$
+  porque:
+    es: Eso no contradice nada.
+    en: That contradicts nothing.
+- texto:
+    es: Que hay un $\varepsilon$ para el que ningún $\delta$ sirve
+    en: That there is an $\varepsilon$ for which no $\delta$ works
+  correcta: true
+  porque:
+    es: Un solo margen que no se pueda cumplir basta.
+    en: A single margin that cannot be met is enough.
+pistas:
+- es: Niega "para todo $\varepsilon$ hay un $\delta$".
+  en: Negate "for every $\varepsilon$ there is a $\delta$".
+explicacion:
+  es: 'Lo contrario de "para todo… hay" es "hay uno para el que no hay ninguno". Es como ganar el reto
+    de la [[definicion-formal-de-limite|definición]]: proponer un margen al que no se pueda responder.'
+  en: 'The opposite of "for every… there is" is "there is one for which there is none". It is like winning
+    the challenge in the [[definicion-formal-de-limite|definition]]: proposing a margin that cannot be
+    answered.'

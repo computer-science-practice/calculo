@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- limites-laterales
+enunciado:
+  es: Sea $f(x) = \begin{cases} \dfrac{1 - \cos(ax)}{x^2} & \text{si } x < 0 \\ 8 + x & \text{si } x >
+    0 \end{cases}$, con $a > 0$. ¿Para qué valor de $a$ existe $\displaystyle\lim_{x \to 0} f(x)$?
+  en: Let $f(x) = \begin{cases} \dfrac{1 - \cos(ax)}{x^2} & \text{if } x < 0 \\ 8 + x & \text{if } x >
+    0 \end{cases}$, with $a > 0$. For which value of $a$ does $\displaystyle\lim_{x \to 0} f(x)$ exist?
+respuesta:
+  valor: '4'
+etiqueta:
+  es: $a =$
+  en: $a =$
+pistas:
+- es: Calcula por separado los dos laterales. Uno es una indeterminación.
+  en: Find both one-sided limits separately. One is an indeterminate form.
+explicacion:
+  es: Por la izquierda el límite es $\dfrac{a^2}{2}$ y por la derecha, $8$. Son iguales, con $a > 0$,
+    si $a = 4$ ([[limites-laterales|límites laterales]]).
+  en: From the left the limit is $\dfrac{a^2}{2}$ and from the right, $8$. They are equal, with $a > 0$,
+    if $a = 4$ ([[limites-laterales|one-sided limits]]).

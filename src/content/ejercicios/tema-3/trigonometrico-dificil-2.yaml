@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- limite-del-seno
+enunciado:
+  es: Calcula $\displaystyle\lim_{x \to 0} \dfrac{1 - \cos(4x)}{x \operatorname{sen} x}$.
+  en: Find $\displaystyle\lim_{x \to 0} \dfrac{1 - \cos(4x)}{x \operatorname{sen} x}$.
+respuesta:
+  limite: '8'
+pistas:
+- es: Busca un producto de límites conocidos.
+  en: Look for a product of known limits.
+- es: Hazlo aparecer multiplicando y dividiendo por lo que falte.
+  en: Make it appear by multiplying and dividing by what is missing.
+explicacion:
+  es: Se transforma en $16 \cdot \dfrac{1 - \cos(4x)}{(4x)^2} \cdot \dfrac{x}{\operatorname{sen} x}$,
+    donde ya se conoce el límite de cada factor. El resultado es $8$ ([[limite-del-seno|límite del seno]]).
+  en: It is transformed into $16 \cdot \dfrac{1 - \cos(4x)}{(4x)^2} \cdot \dfrac{x}{\operatorname{sen}
+    x}$, where the limit of each factor is known. The result is $8$ ([[limite-del-seno|limit of the sine]]).

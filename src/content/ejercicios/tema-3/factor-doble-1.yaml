@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- indeterminacion-cero-cero
+enunciado:
+  es: Calcula $\displaystyle\lim_{x \to 1} \dfrac{x^3 - 3x + 2}{x^2 - 2x + 1}$.
+  en: Find $\displaystyle\lim_{x \to 1} \dfrac{x^3 - 3x + 2}{x^2 - 2x + 1}$.
+respuesta:
+  limite: '3'
+pistas:
+- es: Factoriza del todo, con Ruffini.
+  en: Factorise completely, with synthetic division.
+- es: 'Después de simplificar una vez, vuelve a sustituir: ¿sigue saliendo $\frac{0}{0}$?'
+  en: 'After cancelling once, substitute again: do you still get $\frac{0}{0}$?'
+explicacion:
+  es: Factorizando, $\dfrac{(x - 1)^2(x + 2)}{(x - 1)^2}$. Se quitan los factores comunes que se anulan
+    y queda $x + 2$, que en $1$ vale $3$ ([[indeterminacion-cero-cero|indeterminación]]).
+  en: Factorising, $\dfrac{(x - 1)^2(x + 2)}{(x - 1)^2}$. Cancelling the common factors that vanish leaves
+    $x + 2$, which at $1$ equals $3$ ([[indeterminacion-cero-cero|indeterminate form]]).

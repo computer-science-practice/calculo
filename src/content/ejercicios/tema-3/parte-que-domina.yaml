@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- teorema-del-sandwich
+- limite-del-seno
+enunciado:
+  es: Calcula $\displaystyle\lim_{x \to 0} \frac{x^2 \operatorname{sen}(1/x)}{\operatorname{sen} x}$.
+  en: Find $\displaystyle\lim_{x \to 0} \frac{x^2 \operatorname{sen}(1/x)}{\operatorname{sen} x}$.
+respuesta:
+  limite: '0'
+pistas:
+- es: Sepáralo en un producto con $\dfrac{x}{\operatorname{sen} x}$.
+  en: Split it into a product with $\dfrac{x}{\operatorname{sen} x}$.
+explicacion:
+  es: Es $\dfrac{x}{\operatorname{sen} x} \cdot x \operatorname{sen}\dfrac{1}{x}$. El primer factor tiende
+    a $1$ y el segundo, a $0$, porque es algo que va a cero por algo acotado ([[teorema-del-sandwich|teorema
+    del sándwich]]).
+  en: It is $\dfrac{x}{\operatorname{sen} x} \cdot x \operatorname{sen}\dfrac{1}{x}$. The first factor
+    tends to $1$ and the second to $0$, because it is something going to zero times something bounded
+    ([[teorema-del-sandwich|squeeze theorem]]).

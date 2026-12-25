@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- definicion-formal-de-limite
+enunciado:
+  es: Para cierto $\varepsilon$ sirve $\delta = 0{,}1$. ¿Qué otro $\delta$ sirve seguro para el mismo
+    $\varepsilon$?
+  en: For a certain $\varepsilon$, $\delta = 0{,}1$ works. Which other $\delta$ certainly works for the
+    same $\varepsilon$?
+opciones:
+- texto:
+    es: 'Ninguno: solo vale uno'
+    en: 'None: only one works'
+  porque:
+    es: No es único.
+    en: It is not unique.
+- texto:
+    es: Cualquiera mayor que $0{,}1$
+    en: Any greater than $0{,}1$
+  porque:
+    es: Entran puntos nuevos, que quizá no cumplan.
+    en: New points come in, which may not satisfy it.
+- texto:
+    es: Solo $\delta = 0{,}2$, el doble
+    en: Only $\delta = 0{,}2$, twice as much
+  porque:
+    es: 'Es mayor: puede fallar.'
+    en: 'It is larger: it may fail.'
+- texto:
+    es: Cualquiera entre $0$ y $0{,}1$
+    en: Any between $0$ and $0{,}1$
+  correcta: true
+  porque:
+    es: Con menos puntos, se sigue cumpliendo.
+    en: With fewer points, it still holds.
+pistas:
+- es: Un $\delta$ menor deja menos puntos.
+  en: A smaller $\delta$ leaves fewer points.
+explicacion:
+  es: Si se cumple para todos los $x$ a menos de $0{,}1$ de $a$, también para los que están más cerca.
+    Por eso en la [[definicion-formal-de-limite|definición]] basta con encontrar uno.
+  en: If it holds for all $x$ less than $0{,}1$ away from $a$, it also holds for those closer. That is
+    why the [[definicion-formal-de-limite|definition]] only needs one to be found.

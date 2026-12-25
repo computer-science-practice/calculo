@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- propiedades-de-los-limites
+enunciado:
+  es: Se sabe que $\displaystyle\lim_{x \to 1} f(x) = 4$ y $\displaystyle\lim_{x \to 1} g(x) = 5$. ¿Cuánto
+    vale $\displaystyle\lim_{x \to 1} f(x) \cdot g(x)$?
+  en: We know that $\displaystyle\lim_{x \to 1} f(x) = 4$ and $\displaystyle\lim_{x \to 1} g(x) = 5$.
+    What is $\displaystyle\lim_{x \to 1} f(x) \cdot g(x)$?
+respuesta:
+  limite: '20'
+pistas:
+- es: Los dos límites son números.
+  en: Both limits are numbers.
+explicacion:
+  es: 'Como los dos límites son números, se opera con ellos: $4 \cdot 5 = 20$ ([[propiedades-de-los-limites|propiedades
+    de los límites]]).'
+  en: 'As both limits are numbers, we operate with them: $4 \cdot 5 = 20$ ([[propiedades-de-los-limites|limit
+    laws]]).'

@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- limite-del-seno
+enunciado:
+  es: Calcula $\displaystyle\lim_{x \to 0} \dfrac{x^2 + 3x}{\operatorname{sen} x}$.
+  en: Find $\displaystyle\lim_{x \to 0} \dfrac{x^2 + 3x}{\operatorname{sen} x}$.
+respuesta:
+  limite: '3'
+pistas:
+- es: Busca dónde aparece un seno partido por su ángulo.
+  en: Look for a sine divided by its angle.
+- es: Multiplica y divide por lo que falte.
+  en: Multiply and divide by what is missing.
+explicacion:
+  es: Se escribe como $(x + 3) \cdot \dfrac{x}{\operatorname{sen} x}$, y cada cociente trigonométrico
+    tiende a un número conocido. El límite es $3$ ([[limite-del-seno|límite del seno]]).
+  en: Write it as $(x + 3) \cdot \dfrac{x}{\operatorname{sen} x}$, and each trigonometric quotient tends
+    to a known number. The limit is $3$ ([[limite-del-seno|limit of the sine]]).

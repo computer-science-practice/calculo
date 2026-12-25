@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- limite
+- teorema-del-sandwich
+enunciado:
+  es: Sea $f(x) = x$ si $x$ es racional y $f(x) = 0$ si es irracional. ¿En qué puntos tiene límite?
+  en: Let $f(x) = x$ if $x$ is rational and $f(x) = 0$ if it is irrational. At which points does it have
+    a limit?
+opciones:
+- texto:
+    es: Solo en $x = 0$
+    en: Only at $x = 0$
+  correcta: true
+  porque:
+    es: Ahí $0 \leq |f(x)| \leq |x|$.
+    en: There $0 \leq |f(x)| \leq |x|$.
+- texto:
+    es: En todos los puntos
+    en: At every point
+  porque:
+    es: En $2$, unos valores se acercan a $2$ y otros valen $0$.
+    en: At $2$, some values get close to $2$ and others equal $0$.
+- texto:
+    es: En todos los racionales
+    en: At all the rationals
+  porque:
+    es: Cerca de cada racional hay irracionales, con valor $0$.
+    en: Near each rational there are irrationals, with value $0$.
+- texto:
+    es: En ningún punto
+    en: At no point
+  porque:
+    es: 'En $0$ sí: $|f(x)| \leq |x|$.'
+    en: 'At $0$ it does: $|f(x)| \leq |x|$.'
+pistas:
+- es: En cualquier entorno hay números de las dos clases.
+  en: In any neighbourhood there are numbers of both kinds.
+explicacion:
+  es: 'Cerca de $a \neq 0$ hay valores próximos a $a$ y valores iguales a $0$: no hay límite. En $0$,
+    el [[teorema-del-sandwich|teorema del sándwich]] da límite $0$.'
+  en: 'Near $a \neq 0$ there are values close to $a$ and values equal to $0$: there is no limit. At $0$,
+    the [[teorema-del-sandwich|squeeze theorem]] gives the limit $0$.'

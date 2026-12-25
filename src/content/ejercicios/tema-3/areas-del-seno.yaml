@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- limite-del-seno
+- teorema-del-sandwich
+enunciado:
+  es: En la demostración de que $\dfrac{\operatorname{sen} x}{x}$ tiende a $1$, ¿qué papel tiene $\cos
+    x \leq \dfrac{\operatorname{sen} x}{x} \leq 1$?
+  en: In the proof that $\dfrac{\operatorname{sen} x}{x}$ tends to $1$, what is the role of $\cos x \leq
+    \dfrac{\operatorname{sen} x}{x} \leq 1$?
+opciones:
+- texto:
+    es: Demuestra que el cociente vale $1$ para todo $x$ pequeño
+    en: It proves that the quotient equals $1$ for every small $x$
+  porque:
+    es: Es menor que $1$ siempre que $x \neq 0$.
+    en: It is less than $1$ whenever $x \neq 0$.
+- texto:
+    es: Permite sustituir $x = 0$ en el cociente
+    en: It allows us to substitute $x = 0$ in the quotient
+  porque:
+    es: En $0$ sigue saliendo $\frac{0}{0}$.
+    en: At $0$ we still get $\frac{0}{0}$.
+- texto:
+    es: Encierra el cociente entre dos funciones que tienden a $1$
+    en: It traps the quotient between two functions that tend to $1$
+  correcta: true
+  porque:
+    es: $\cos x$ tiende a $\cos 0 = 1$.
+    en: $\cos x$ tends to $\cos 0 = 1$.
+- texto:
+    es: Acota el cociente, y toda función acotada tiene límite
+    en: It bounds the quotient, and every bounded function has a limit
+  porque:
+    es: $\operatorname{sen}\frac{1}{x}$ está acotada y no lo tiene.
+    en: $\operatorname{sen}\frac{1}{x}$ is bounded and has none.
+pistas:
+- es: ¿A qué tienden los dos extremos?
+  en: What do both ends tend to?
+explicacion:
+  es: 'Es el [[teorema-del-sandwich|teorema del sándwich]]: los dos extremos tienden a $1$. Las desigualdades
+    salen de comparar las áreas de dos triángulos y un sector ([[limite-del-seno|límite del seno]]).'
+  en: 'It is the [[teorema-del-sandwich|squeeze theorem]]: both ends tend to $1$. The inequalities come
+    from comparing the areas of two triangles and a sector ([[limite-del-seno|limit of the sine]]).'

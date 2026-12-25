@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- definicion-formal-de-limite
+enunciado:
+  es: En $\displaystyle\lim_{x \to 3} (10x) = 30$, ¿cuál es el mayor $\delta$ que sirve para $\varepsilon
+    = 0{,}5$?
+  en: In $\displaystyle\lim_{x \to 3} (10x) = 30$, what is the largest $\delta$ that works for $\varepsilon
+    = 0{,}5$?
+respuesta:
+  valor: 1/20
+etiqueta:
+  es: $\delta =$
+  en: $\delta =$
+pistas:
+- es: Escribe $|f(x) - L|$ en función de $|x - 3|$.
+  en: Write $|f(x) - L|$ in terms of $|x - 3|$.
+explicacion:
+  es: '$|(10x) - 30| = 10|x - 3|$, que es menor que $0{,}5$ si $|x - 3| < \dfrac{0{,}5}{10}$: $\delta
+    = \dfrac{1}{20}$ ([[definicion-formal-de-limite|definición formal]]).'
+  en: '$|(10x) - 30| = 10|x - 3|$, which is less than $0{,}5$ if $|x - 3| < \dfrac{0{,}5}{10}$: $\delta
+    = \dfrac{1}{20}$ ([[definicion-formal-de-limite|formal definition]]).'

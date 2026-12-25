@@ -1,0 +1,30 @@
+tipo: test
+dificultad: media
+conceptos:
+- limite
+enunciado:
+  es: ¿Verdadero o falso? Una función puede tener dos límites distintos cuando $x$ tiende a $a$, si los
+    laterales son distintos.
+  en: True or false? A function can have two different limits as $x$ tends to $a$, if the one-sided limits
+    are different.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿Qué se dice del límite cuando los laterales no coinciden?
+  en: What do we say about the limit when the one-sided limits do not agree?
+explicacion:
+  es: Si los laterales son distintos, el [[limite|límite]] no existe. Cuando existe, es único.
+  en: If the one-sided limits are different, the [[limite|limit]] does not exist. When it exists, it is
+    unique.

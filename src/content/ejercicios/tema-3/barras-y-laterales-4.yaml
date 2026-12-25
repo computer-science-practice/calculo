@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- limites-laterales
+enunciado:
+  es: Calcula $\displaystyle\lim_{x \to -1^+} \dfrac{|x + 1|}{x^2 - 1}$.
+  en: Find $\displaystyle\lim_{x \to -1^+} \dfrac{|x + 1|}{x^2 - 1}$.
+respuesta:
+  limite: -1/2
+pistas:
+- es: ¿Qué signo tiene lo de dentro de las barras en ese lado?
+  en: What sign does the inside of the bars have on that side?
+explicacion:
+  es: 'A la derecha de $-1$, lo de dentro de las barras es positivo y las barras se pueden quitar. Al
+    simplificar, el límite es $-\dfrac{1}{2}$. Por el otro lado sale otro número: el valor absoluto obliga
+    a mirar los [[limites-laterales|laterales]].'
+  en: 'To the right of $-1$, the inside of the bars is positive and the bars can be removed. Simplifying,
+    the limit is $-\dfrac{1}{2}$. From the other side we get another number: an absolute value means the
+    [[limites-laterales|one-sided limits]] must be checked.'

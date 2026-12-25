@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- limite-del-seno
+enunciado:
+  es: Calcula $\displaystyle\lim_{x \to 0} \dfrac{\operatorname{sen}^2 x + 2x^2}{1 - \cos x}$.
+  en: Find $\displaystyle\lim_{x \to 0} \dfrac{\operatorname{sen}^2 x + 2x^2}{1 - \cos x}$.
+respuesta:
+  limite: '6'
+pistas:
+- es: Busca un producto de límites conocidos.
+  en: Look for a product of known limits.
+- es: Hazlo aparecer multiplicando y dividiendo por lo que falte.
+  en: Make it appear by multiplying and dividing by what is missing.
+explicacion:
+  es: Se transforma en $\left(\dfrac{\operatorname{sen}^2 x}{x^2} + 2\right) \cdot \dfrac{x^2}{1 - \cos
+    x}$, donde ya se conoce el límite de cada factor. El resultado es $6$ ([[limite-del-seno|límite del
+    seno]]).
+  en: It is transformed into $\left(\dfrac{\operatorname{sen}^2 x}{x^2} + 2\right) \cdot \dfrac{x^2}{1
+    - \cos x}$, where the limit of each factor is known. The result is $6$ ([[limite-del-seno|limit of
+    the sine]]).

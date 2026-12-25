@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- limite-del-seno
+enunciado:
+  es: Calcula $\displaystyle\lim_{x \to 0} \frac{\operatorname{sen}(-x)}{5x}$.
+  en: Find $\displaystyle\lim_{x \to 0} \frac{\operatorname{sen}(-x)}{5x}$.
+respuesta:
+  limite: -1/5
+pistas:
+- es: Debajo hace falta lo mismo que hay dentro del seno.
+  en: Underneath you need the same as inside the sine.
+explicacion:
+  es: Se escribe como $-\dfrac{1}{5} \cdot \dfrac{\operatorname{sen}(-x)}{-x}$, y el segundo factor tiende
+    a $1$ ([[limite-del-seno|límite del seno]]).
+  en: Write it as $-\dfrac{1}{5} \cdot \dfrac{\operatorname{sen}(-x)}{-x}$, and the second factor tends
+    to $1$ ([[limite-del-seno|limit of the sine]]).

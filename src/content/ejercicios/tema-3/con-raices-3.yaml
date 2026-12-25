@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- indeterminacion-cero-cero
+enunciado:
+  es: Calcula $\displaystyle\lim_{x \to 1} \dfrac{x - 1}{\sqrt{x + 3} - 2}$.
+  en: Find $\displaystyle\lim_{x \to 1} \dfrac{x - 1}{\sqrt{x + 3} - 2}$.
+respuesta:
+  limite: '4'
+pistas:
+- es: Sale $\frac{0}{0}$ y hay una resta con raíces.
+  en: We get $\frac{0}{0}$ and there is a difference with roots.
+- es: Multiplica arriba y abajo por $\sqrt{x + 3} + 2$.
+  en: Multiply top and bottom by $\sqrt{x + 3} + 2$.
+explicacion:
+  es: Al multiplicar por el conjugado, $\sqrt{x + 3} + 2$, se va la raíz de la resta, se simplifica el
+    factor que se anula y queda $\sqrt{x + 3} + 2$. En $1$ vale $4$ ([[indeterminacion-cero-cero|indeterminación]]).
+  en: Multiplying by the conjugate, $\sqrt{x + 3} + 2$, removes the root from the difference, the factor
+    that vanishes cancels, and we are left with $\sqrt{x + 3} + 2$. At $1$ it equals $4$ ([[indeterminacion-cero-cero|indeterminate
+    form]]).

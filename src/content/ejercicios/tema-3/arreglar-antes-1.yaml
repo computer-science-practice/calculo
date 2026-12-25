@@ -1,0 +1,16 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- indeterminacion-cero-cero
+enunciado:
+  es: Calcula $\displaystyle\lim_{x \to 0} \dfrac{(3 + x)^2 - 9}{x}$.
+  en: Find $\displaystyle\lim_{x \to 0} \dfrac{(3 + x)^2 - 9}{x}$.
+respuesta:
+  limite: '6'
+pistas:
+- es: Haz primero la operación del numerador.
+  en: First work out the numerator.
+explicacion:
+  es: Al operar arriba y simplificar queda $x + 6$, que en $0$ vale $6$ ([[indeterminacion-cero-cero|indeterminación]]).
+  en: Working out the top and simplifying leaves $x + 6$, which at $0$ equals $6$ ([[indeterminacion-cero-cero|indeterminate
+    form]]).

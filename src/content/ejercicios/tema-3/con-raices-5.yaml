@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- indeterminacion-cero-cero
+enunciado:
+  es: Calcula $\displaystyle\lim_{x \to 4} \dfrac{3 - \sqrt{x + 5}}{x - 4}$.
+  en: Find $\displaystyle\lim_{x \to 4} \dfrac{3 - \sqrt{x + 5}}{x - 4}$.
+respuesta:
+  limite: -1/6
+pistas:
+- es: Sale $\frac{0}{0}$ y hay una resta con raíces.
+  en: We get $\frac{0}{0}$ and there is a difference with roots.
+- es: Multiplica arriba y abajo por $3 + \sqrt{x + 5}$.
+  en: Multiply top and bottom by $3 + \sqrt{x + 5}$.
+explicacion:
+  es: Al multiplicar por el conjugado, $3 + \sqrt{x + 5}$, se va la raíz de la resta, se simplifica el
+    factor que se anula y queda $-\dfrac{1}{3 + \sqrt{x + 5}}$. En $4$ vale $-\dfrac{1}{6}$ ([[indeterminacion-cero-cero|indeterminación]]).
+  en: Multiplying by the conjugate, $3 + \sqrt{x + 5}$, removes the root from the difference, the factor
+    that vanishes cancels, and we are left with $-\dfrac{1}{3 + \sqrt{x + 5}}$. At $4$ it equals $-\dfrac{1}{6}$
+    ([[indeterminacion-cero-cero|indeterminate form]]).

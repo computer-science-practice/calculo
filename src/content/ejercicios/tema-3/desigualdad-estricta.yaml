@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- definicion-formal-de-limite
+enunciado:
+  es: En la definición de límite, ¿para qué está la condición $0 < |x - a|$?
+  en: In the definition of a limit, what is the condition $0 < |x - a|$ for?
+opciones:
+- texto:
+    es: Para mirar solo los $x$ mayores que $a$
+    en: To look only at the $x$ greater than $a$
+  porque:
+    es: Un valor absoluto positivo sale a los dos lados.
+    en: The absolute value is positive on both sides.
+- texto:
+    es: Para que la función sea siempre positiva
+    en: So that the function is always positive
+  porque:
+    es: No dice nada de $f(x)$.
+    en: It says nothing about $f(x)$.
+- texto:
+    es: Para que $\varepsilon$ nunca pueda ser cero
+    en: So that $\varepsilon$ can never be zero
+  porque:
+    es: 'Eso se pide aparte: $\varepsilon > 0$.'
+    en: 'That is required separately: $\varepsilon > 0$.'
+- texto:
+    es: Para no tener en cuenta el valor en $x = a$
+    en: To ignore the value at $x = a$
+  correcta: true
+  porque:
+    es: En $a$ la distancia sería $0$.
+    en: At $a$ the distance would be $0$.
+pistas:
+- es: ¿Para qué $x$ vale $0$ esa distancia?
+  en: For which $x$ is that distance $0$?
+explicacion:
+  es: '$|x - a| = 0$ solo si $x = a$: la condición lo excluye, porque el límite no mira el valor en el
+    punto ([[definicion-formal-de-limite|definición formal]]).'
+  en: '$|x - a| = 0$ only if $x = a$: the condition excludes it, because the limit does not look at the
+    value at the point ([[definicion-formal-de-limite|formal definition]]).'

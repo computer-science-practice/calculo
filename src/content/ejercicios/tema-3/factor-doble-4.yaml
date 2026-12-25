@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- indeterminacion-cero-cero
+enunciado:
+  es: Calcula $\displaystyle\lim_{x \to 2} \dfrac{x^3 - 2x^2 - 4x + 8}{x^2 - 4x + 4}$.
+  en: Find $\displaystyle\lim_{x \to 2} \dfrac{x^3 - 2x^2 - 4x + 8}{x^2 - 4x + 4}$.
+respuesta:
+  limite: '4'
+pistas:
+- es: Factoriza del todo, con Ruffini.
+  en: Factorise completely, with synthetic division.
+- es: 'Después de simplificar una vez, vuelve a sustituir: ¿sigue saliendo $\frac{0}{0}$?'
+  en: 'After cancelling once, substitute again: do you still get $\frac{0}{0}$?'
+explicacion:
+  es: Factorizando, $\dfrac{(x - 2)^2(x + 2)}{(x - 2)^2}$. Se quitan los factores comunes que se anulan
+    y queda $x + 2$, que en $2$ vale $4$ ([[indeterminacion-cero-cero|indeterminación]]).
+  en: Factorising, $\dfrac{(x - 2)^2(x + 2)}{(x - 2)^2}$. Cancelling the common factors that vanish leaves
+    $x + 2$, which at $2$ equals $4$ ([[indeterminacion-cero-cero|indeterminate form]]).

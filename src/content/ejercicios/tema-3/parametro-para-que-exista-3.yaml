@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- limites-laterales
+enunciado:
+  es: ¿Para qué valor de $a$ existe $\displaystyle\lim_{x \to 1} f(x)$, si $f(x) = \begin{cases} 2x -
+    a & \text{si } x < 1 \\ x + 5 & \text{si } x > 1 \end{cases}$?
+  en: For which value of $a$ does $\displaystyle\lim_{x \to 1} f(x)$ exist, if $f(x) = \begin{cases} 2x
+    - a & \text{if } x < 1 \\ x + 5 & \text{if } x > 1 \end{cases}$?
+respuesta:
+  valor: '-4'
+etiqueta:
+  es: $a =$
+  en: $a =$
+pistas:
+- es: ¿Qué les tiene que pasar a los dos laterales?
+  en: What must happen to the two one-sided limits?
+explicacion:
+  es: 'Los laterales son $2 - a$ y $6$, y tienen que ser iguales: $a = -4$ ([[limites-laterales|límites
+    laterales]]).'
+  en: 'The one-sided limits are $2 - a$ and $6$, and they must be equal: $a = -4$ ([[limites-laterales|one-sided
+    limits]]).'
