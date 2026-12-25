@@ -1,0 +1,11 @@
+nombre: { es: "Derivación logarítmica", en: "Logarithmic differentiation" }
+tipo: metodo
+definicion:
+  es: "Para funciones con la variable en la base y en el exponente: se toman logaritmos, se derivan los dos lados y se despeja."
+  en: "For functions with the variable in both base and exponent: take logarithms, differentiate both sides and solve."
+formula: "$\\left(f^g\\right)' = f^g \\left(g' \\ln f + g \\cdot \\dfrac{f'}{f}\\right)$"
+ejemplo:
+  es: "$(x^x)' = x^x(\\ln x + 1)$"
+  en: "$(x^x)' = x^x(\\ln x + 1)$"
+alias: { es: ["derivada de una potencial-exponencial"], en: ["derivative of a power with variable exponent"] }
+relacionados: [regla-de-la-cadena, exponencial-y-logaritmo]

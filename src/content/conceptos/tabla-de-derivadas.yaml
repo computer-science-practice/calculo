@@ -1,0 +1,14 @@
+nombre: { es: "Tabla de derivadas", en: "Table of derivatives" }
+tipo: ley
+definicion:
+  es: "Las derivadas de las funciones básicas: potencias, exponenciales, logaritmo, trigonométricas y sus inversas."
+  en: "The derivatives of the basic functions: powers, exponentials, logarithm, trigonometric functions and their inverses."
+formula: "$(x^r)' = r x^{r - 1}$"
+ejemplo:
+  es: "$\\left(\\sqrt{x}\\right)' = \\dfrac{1}{2\\sqrt{x}}$"
+  en: "$\\left(\\sqrt{x}\\right)' = \\dfrac{1}{2\\sqrt{x}}$"
+alias: { es: ["derivadas inmediatas", "derivada de una potencia"], en: ["basic derivatives", "power rule"] }
+relacionados: [reglas-de-derivacion, regla-de-la-cadena]
+errores:
+  - es: "Derivar $2^x$ como una potencia: es $2^x \\ln 2$."
+    en: "Differentiating $2^x$ as a power: it is $2^x \\ln 2$."

@@ -1,0 +1,14 @@
+nombre: { es: "Derivada de la función inversa", en: "Derivative of the inverse function" }
+tipo: teorema
+definicion:
+  es: "Es la inversa de la derivada en el punto correspondiente. No hace falta conocer la fórmula de la función inversa."
+  en: "It is the reciprocal of the derivative at the corresponding point. There is no need to know the formula of the inverse."
+formula: "$(f^{-1})'(f(a)) = \\dfrac{1}{f'(a)}$"
+ejemplo:
+  es: "Con $f(x) = x^3 + x$, $(f^{-1})'(2) = \\dfrac{1}{f'(1)} = \\dfrac{1}{4}$."
+  en: "With $f(x) = x^3 + x$, $(f^{-1})'(2) = \\dfrac{1}{f'(1)} = \\dfrac{1}{4}$."
+alias: { es: ["teorema de la función inversa"], en: ["inverse function theorem"] }
+relacionados: [funcion-inversa, regla-de-la-cadena]
+errores:
+  - es: "Evaluar $f'$ en $b$ en lugar de en el punto $a$ con $f(a) = b$."
+    en: "Evaluating $f'$ at $b$ instead of at the point $a$ with $f(a) = b$."

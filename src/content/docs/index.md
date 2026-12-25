@@ -38,7 +38,7 @@ Cada tema se apoya en los anteriores, así que lo mejor es seguir el orden.
 
 ### Derivadas
 
-6. La derivada
+6. [La derivada](temario/tema-6/) · [resumen](resumen/tema-6/) · [ejercicios](ejercicios/tema-6/) · [examen](ejercicios/tema-6/examen/)
 7. Teorema del valor medio y regla de L'Hôpital
 8. Extremos, optimización y representación de funciones
 9. Polinomio de Taylor y método de Newton

@@ -18,7 +18,7 @@ A full explanation of each topic in the subject.
 
 ## Derivatives
 
-6. The derivative
+6. [The derivative](tema-6/)
 7. Mean value theorem and L'Hôpital's rule
 8. Extrema, optimisation and curve sketching
 9. Taylor polynomials and Newton's method

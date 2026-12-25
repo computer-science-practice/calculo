@@ -1,0 +1,13 @@
+nombre: { es: "Función derivable", en: "Differentiable function" }
+tipo: definicion
+definicion:
+  es: "La que tiene derivada en el punto: las dos derivadas laterales existen, son números y coinciden. Toda función derivable es continua, pero no al revés."
+  en: "One that has a derivative at the point: both one-sided derivatives exist, are numbers and agree. Every differentiable function is continuous, but not conversely."
+ejemplo:
+  es: "$|x|$ es continua en $0$ y no derivable: tiene un punto anguloso."
+  en: "$|x|$ is continuous at $0$ and not differentiable: it has a corner."
+alias: { es: ["derivabilidad", "derivable", "derivadas laterales", "punto anguloso", "tangente vertical"], en: ["differentiability", "differentiable", "one-sided derivatives", "corner", "vertical tangent"] }
+relacionados: [derivada, continuidad, funcion-a-trozos]
+errores:
+  - es: "Comparar las derivadas de los trozos sin comprobar antes la continuidad."
+    en: "Comparing the derivatives of the pieces without first checking continuity."

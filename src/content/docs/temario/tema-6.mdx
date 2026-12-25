@@ -1,0 +1,199 @@
+---
+title: 'Tema 6. La derivada'
+description: 'Tasa de variación, definición de derivada, recta tangente, funciones no derivables, reglas de derivación, regla de la cadena, derivada de la inversa y derivación logarítmica.'
+sidebar:
+  label: '6. La derivada'
+  order: 6
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Grafica from '@computer-science-practice/toolkit/components/Grafica.astro';
+
+La derivada mide **a qué ritmo cambia una función en un instante**. Es lo que marca el velocímetro de un coche: no los kilómetros hechos, sino los que se están haciendo ahora mismo por hora.
+
+## Del ritmo medio al ritmo en un punto
+
+<Explica concepto="tasa-de-variacion-media">
+
+Cuando $x$ pasa de $a$ a $a + h$, la función pasa de $f(a)$ a $f(a + h)$. La **tasa de variación media** es lo que cambia $f$ por cada unidad que cambia $x$:
+
+$$
+\frac{f(a + h) - f(a)}{h}.
+$$
+
+Es la pendiente de la recta que une los dos puntos de la gráfica, la **secante**. Si $f$ es la posición de un móvil, es su velocidad media.
+
+</Explica>
+
+<Explica concepto="derivada">
+
+Al hacer $h$ cada vez más pequeño, el ritmo medio se convierte en el ritmo en el punto. La **derivada de $f$ en $a$** es
+
+$$
+f'(a) = \lim_{h \to 0} \frac{f(a + h) - f(a)}{h} = \lim_{x \to a} \frac{f(x) - f(a)}{x - a},
+$$
+
+si ese límite existe y es un número. Entonces $f$ es **derivable** en $a$. También se escribe $\dfrac{df}{dx}(a)$.
+
+**Ejemplo.** Con $f(x) = x^2$ en $a = 3$:
+
+$$
+\frac{(3 + h)^2 - 9}{h} = \frac{6h + h^2}{h} = 6 + h.
+$$
+
+Cuando $h \to 0$ queda $f'(3) = 6$. Si se hace en un punto cualquiera $x$, sale $f'(x) = 2x$: la derivada es otra función, la **función derivada**.
+
+</Explica>
+
+<Explica concepto="recta-tangente">
+
+Cuando $h \to 0$, la secante se acerca a la **recta tangente** a la gráfica en $(a, f(a))$, y $f'(a)$ es su **pendiente**. Su ecuación es
+
+$$
+y = f(a) + f'(a)(x - a).
+$$
+
+La **recta normal** es la perpendicular en ese punto; si $f'(a) \neq 0$, su pendiente es $-\dfrac{1}{f'(a)}$.
+
+**Ejemplo.** Para $f(x) = x^2$ en $1$: $f(1) = 1$ y $f'(1) = 2$. La tangente es $y = 1 + 2(x - 1)$, es decir, $y = 2x - 1$.
+
+<Grafica
+	descripcion="La parábola y = x² con su recta tangente en (1, 1), y = 2x − 1, y la secante que pasa por (1, 1) y (2, 4), más inclinada."
+	x={[-2, 4]} y={[-2, 6]}
+	curvas={[
+		{ f: 'x^2', etiqueta: '$y = x^2$' },
+		{ f: '2x - 1', etiqueta: 'Tangente en $1$', color: 1 },
+		{ f: '3x - 2', etiqueta: 'Secante, con $h = 1$', color: 2, discontinua: true },
+	]}
+	puntos={[{ x: 1, y: 1 }, { x: 2, y: 4 }]}
+/>
+
+</Explica>
+
+## Cuándo no hay derivada
+
+<Explica concepto="funcion-derivable">
+
+**Si $f$ es derivable en $a$, es continua en $a$.** Se ve al escribir
+
+$$
+f(x) - f(a) = \frac{f(x) - f(a)}{x - a} \cdot (x - a),
+$$
+
+porque el primer factor tiende a $f'(a)$, que es un número, y el segundo a $0$. Así que donde no hay continuidad no hay derivada.
+
+**Al revés no vale.** $|x|$ es continua en $0$, pero no derivable: por la izquierda la pendiente es $-1$ y por la derecha, $1$. Las **derivadas laterales** son los dos límites laterales del cociente, y para
+que haya derivada tienen que existir y ser iguales. Una función continua no es derivable en un punto si ahí tiene:
+
+- un **punto anguloso**, con derivadas laterales distintas, como $|x|$ en $0$;
+- una **tangente vertical**, con derivada infinita, como $\sqrt[3]{x}$ en $0$.
+
+En una función a trozos, primero se comprueba la continuidad y después se comparan las derivadas de los dos trozos en el punto.
+
+</Explica>
+
+## Reglas para derivar
+
+No hace falta calcular el límite cada vez: con una tabla y unas pocas reglas se deriva cualquier función elemental.
+
+<Explica concepto="tabla-de-derivadas">
+
+| Función | Derivada | Función | Derivada |
+|---|---|---|---|
+| $k$ | $0$ | $\operatorname{sen} x$ | $\cos x$ |
+| $x^r$ | $r x^{r - 1}$ | $\cos x$ | $-\operatorname{sen} x$ |
+| $\sqrt{x}$ | $\dfrac{1}{2\sqrt{x}}$ | $\operatorname{tg} x$ | $1 + \operatorname{tg}^2 x = \dfrac{1}{\cos^2 x}$ |
+| $e^x$ | $e^x$ | $\operatorname{arcsen} x$ | $\dfrac{1}{\sqrt{1 - x^2}}$ |
+| $b^x$ | $b^x \ln b$ | $\arccos x$ | $-\dfrac{1}{\sqrt{1 - x^2}}$ |
+| $\ln x$ | $\dfrac{1}{x}$ | $\operatorname{arctg} x$ | $\dfrac{1}{1 + x^2}$ |
+
+La regla de $x^r$ vale para cualquier exponente fijo: $\dfrac{1}{x^2} = x^{-2}$ tiene derivada $-2x^{-3} = -\dfrac{2}{x^3}$.
+
+</Explica>
+
+<Explica concepto="reglas-de-derivacion">
+
+Si $f$ y $g$ son derivables y $k$ es un número:
+
+$$
+\begin{aligned}
+(f + g)' &= f' + g', & (k f)' &= k f', \\
+(f \cdot g)' &= f' g + f g', & \left(\frac{f}{g}\right)' &= \frac{f' g - f g'}{g^2}.
+\end{aligned}
+$$
+
+**La derivada de un producto no es el producto de las derivadas.** Con $x \cdot x$ saldría $1$, y la derivada de $x^2$ es $2x$.
+
+**De dónde sale la del producto.** Se suma y se resta $f(x + h) g(x)$:
+
+$$
+\frac{f(x + h)g(x + h) - f(x)g(x)}{h} = f(x + h) \cdot \frac{g(x + h) - g(x)}{h} + \frac{f(x + h) - f(x)}{h} \cdot g(x).
+$$
+
+Al hacer $h \to 0$ queda $f(x)g'(x) + f'(x)g(x)$; se usa que $f$ es continua.
+
+**Ejemplo.** Si $f(x) = \dfrac{x^2}{x + 1}$, entonces $f'(x) = \dfrac{2x(x + 1) - x^2}{(x + 1)^2} = \dfrac{x^2 + 2x}{(x + 1)^2}$.
+
+</Explica>
+
+<Explica concepto="regla-de-la-cadena">
+
+Para derivar una composición se deriva la función de fuera, dejando igual lo de dentro, y se **multiplica por la derivada de lo de dentro**:
+
+$$
+\left(f(g(x))\right)' = f'(g(x)) \cdot g'(x).
+$$
+
+**Ejemplos.**
+
+- $\operatorname{sen}(x^2)$ tiene derivada $\cos(x^2) \cdot 2x$.
+- $(3x + 1)^5$ tiene derivada $5(3x + 1)^4 \cdot 3 = 15(3x + 1)^4$.
+- $\ln(x^2 + 1)$ tiene derivada $\dfrac{2x}{x^2 + 1}$.
+- $e^{\operatorname{sen}(2x)}$ tiene tres capas: $e^{\operatorname{sen}(2x)} \cdot \cos(2x) \cdot 2$.
+
+</Explica>
+
+<Explica concepto="derivada-de-la-inversa">
+
+La gráfica de $f^{-1}$ es la de $f$ reflejada en la recta $y = x$, así que las pendientes se invierten. Si $f(a) = b$ y $f'(a) \neq 0$,
+
+$$
+(f^{-1})'(b) = \frac{1}{f'(a)}.
+$$
+
+Sale de derivar $f(f^{-1}(x)) = x$ con la regla de la cadena. Lo útil es que **no hace falta conocer la fórmula de la inversa**.
+
+**Ejemplo.** $f(x) = x^3 + x$ es inyectiva y $f(1) = 2$. Como $f'(x) = 3x^2 + 1$, $(f^{-1})'(2) = \dfrac{1}{f'(1)} = \dfrac{1}{4}$.
+
+Así se obtiene también la derivada del arcotangente: si $y = \operatorname{arctg} x$, entonces $x = \operatorname{tg} y$, y su derivada es $\dfrac{1}{1 + \operatorname{tg}^2 y} = \dfrac{1}{1 + x^2}$.
+
+</Explica>
+
+<Explica concepto="derivacion-logaritmica">
+
+Si la $x$ está **en la base y en el exponente** no sirve ni la regla de $x^r$ ni la de $b^x$. Se toman logaritmos antes de derivar.
+
+**Ejemplo.** Para $f(x) = x^x$, con $x > 0$:
+
+1. $\ln f(x) = x \ln x$.
+2. Se derivan los dos lados: $\dfrac{f'(x)}{f(x)} = \ln x + 1$.
+3. Se despeja: $f'(x) = x^x(\ln x + 1)$.
+
+Es lo mismo que escribir $x^x = e^{x \ln x}$ y usar la cadena.
+
+</Explica>
+
+<Explica concepto="derivadas-sucesivas">
+
+La derivada de $f'$ es la **derivada segunda**, $f''$; la de $f''$, la tercera, $f'''$, y la $n$-ésima se escribe $f^{(n)}$. Si $f$ es la posición de un móvil, $f'$ es la velocidad y $f''$, la aceleración.
+
+**Ejemplo.** Las derivadas de $e^{2x}$ son $2e^{2x}$, $4e^{2x}$, $8e^{2x}$… En general, $f^{(n)}(x) = 2^n e^{2x}$.
+
+</Explica>
+
+## Para practicar
+
+- Calcula con la definición la derivada de $f(x) = \dfrac{1}{x}$ en $2$.
+- Halla la recta tangente a $y = \ln x$ en $x = 1$ y el punto de la gráfica en el que la tangente es paralela a $y = \dfrac{x}{3}$.
+- Deriva $x^2 e^{-3x}$, $\sqrt{1 + \cos x}$ y $x^{\operatorname{sen} x}$.
+- Halla $a$ y $b$ para que sea derivable en $1$ la función que vale $x^2 + a$ si $x \leq 1$ y $bx + 2$ si $x > 1$.

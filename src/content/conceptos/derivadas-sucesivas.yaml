@@ -1,0 +1,11 @@
+nombre: { es: "Derivadas sucesivas", en: "Higher-order derivatives" }
+tipo: definicion
+definicion:
+  es: "Las que se obtienen al derivar varias veces: la segunda es la derivada de la primera, y así las demás."
+  en: "Those obtained by differentiating several times: the second is the derivative of the first, and so on."
+formula: "$f'', \\ f''', \\ f^{(n)}$"
+ejemplo:
+  es: "Las de $\\operatorname{sen} x$ son $\\cos x$, $-\\operatorname{sen} x$, $-\\cos x$ y, a la cuarta, otra vez $\\operatorname{sen} x$."
+  en: "Those of $\\operatorname{sen} x$ are $\\cos x$, $-\\operatorname{sen} x$, $-\\cos x$ and, at the fourth, $\\operatorname{sen} x$ again."
+alias: { es: ["derivada segunda", "derivada n-ésima", "aceleración"], en: ["second derivative", "nth derivative", "acceleration"] }
+relacionados: [derivada]

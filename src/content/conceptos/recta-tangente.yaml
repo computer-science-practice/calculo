@@ -1,0 +1,14 @@
+nombre: { es: "Recta tangente", en: "Tangent line" }
+tipo: definicion
+definicion:
+  es: "Recta que pasa por el punto de la gráfica y tiene por pendiente la derivada en él. La normal es su perpendicular en ese punto."
+  en: "The line through the point of the graph whose slope is the derivative there. The normal is its perpendicular at that point."
+formula: "$y = f(a) + f'(a)(x - a)$"
+ejemplo:
+  es: "La tangente a $x^2$ en $1$ es $y = 2x - 1$."
+  en: "The tangent to $x^2$ at $1$ is $y = 2x - 1$."
+alias: { es: ["tangente a una curva", "recta normal"], en: ["tangent to a curve", "normal line"] }
+relacionados: [derivada]
+errores:
+  - es: "Usar $f'(x)$ como pendiente sin sustituir el punto."
+    en: "Using $f'(x)$ as the slope without substituting the point."

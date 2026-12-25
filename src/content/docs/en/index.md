@@ -38,7 +38,7 @@ Each topic builds on the previous ones, so it is best to follow the order.
 
 ### Derivatives
 
-6. The derivative
+6. [The derivative](temario/tema-6/) · [summary](resumen/tema-6/) · [exercises](ejercicios/tema-6/) · [exam](ejercicios/tema-6/examen/)
 7. Mean value theorem and L'Hôpital's rule
 8. Extrema, optimisation and curve sketching
 9. Taylor polynomials and Newton's method

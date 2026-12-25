@@ -1,0 +1,14 @@
+nombre: { es: "Derivada", en: "Derivative" }
+tipo: definicion
+definicion:
+  es: "Ritmo al que cambia una función en un punto: el límite de la tasa de variación media cuando el intervalo se hace cero."
+  en: "The rate at which a function changes at a point: the limit of the average rate of change when the interval shrinks to zero."
+formula: "$f'(a) = \\displaystyle\\lim_{h \\to 0} \\frac{f(a + h) - f(a)}{h}$"
+ejemplo:
+  es: "La derivada de $x^2$ en $3$ es $6$."
+  en: "The derivative of $x^2$ at $3$ is $6$."
+alias: { es: ["función derivada", "derivada en un punto", "tasa de variación instantánea", "velocidad instantánea"], en: ["derivative function", "derivative at a point", "instantaneous rate of change", "instantaneous velocity"] }
+relacionados: [tasa-de-variacion-media, recta-tangente, funcion-derivable]
+errores:
+  - es: "Confundir $f'(a)$ con la derivada de $f(a)$, que es un número y tiene derivada $0$."
+    en: "Confusing $f'(a)$ with the derivative of $f(a)$, which is a number and has derivative $0$."

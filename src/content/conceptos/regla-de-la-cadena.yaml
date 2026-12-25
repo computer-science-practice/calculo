@@ -1,0 +1,14 @@
+nombre: { es: "Regla de la cadena", en: "Chain rule" }
+tipo: regla
+definicion:
+  es: "La derivada de una composición es la de la función de fuera, evaluada en lo de dentro, por la derivada de lo de dentro."
+  en: "The derivative of a composition is that of the outer function, evaluated at the inside, times the derivative of the inside."
+formula: "$\\left(f(g(x))\\right)' = f'(g(x)) \\cdot g'(x)$"
+ejemplo:
+  es: "$(\\operatorname{sen}(x^2))' = 2x \\cos(x^2)$"
+  en: "$(\\operatorname{sen}(x^2))' = 2x \\cos(x^2)$"
+alias: { es: ["derivada de una composición"], en: ["derivative of a composition"] }
+relacionados: [reglas-de-derivacion, composicion-de-funciones]
+errores:
+  - es: "Olvidar el factor de la derivada de dentro."
+    en: "Forgetting the factor with the derivative of the inside."

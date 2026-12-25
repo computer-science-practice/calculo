@@ -1,0 +1,11 @@
+nombre: { es: "Tasa de variación media", en: "Average rate of change" }
+tipo: definicion
+definicion:
+  es: "Lo que cambia la función por cada unidad que cambia $x$ entre dos puntos. Es la pendiente de la recta secante."
+  en: "How much the function changes per unit change in $x$ between two points. It is the slope of the secant line."
+formula: "$\\dfrac{f(b) - f(a)}{b - a}$"
+ejemplo:
+  es: "La de $x^2$ entre $1$ y $3$ es $\\dfrac{9 - 1}{2} = 4$."
+  en: "That of $x^2$ between $1$ and $3$ is $\\dfrac{9 - 1}{2} = 4$."
+alias: { es: ["TVM", "velocidad media", "recta secante"], en: ["average velocity", "secant line"] }
+relacionados: [derivada, recta-tangente]

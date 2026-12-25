@@ -1,0 +1,14 @@
+nombre: { es: "Reglas de derivación", en: "Differentiation rules" }
+tipo: regla
+definicion:
+  es: "Cómo derivar sumas, productos y cocientes a partir de las derivadas de sus partes."
+  en: "How to differentiate sums, products and quotients from the derivatives of their parts."
+formula: "$(fg)' = f'g + fg', \\quad \\left(\\dfrac{f}{g}\\right)' = \\dfrac{f'g - fg'}{g^2}$"
+ejemplo:
+  es: "$(x e^x)' = e^x + x e^x$"
+  en: "$(x e^x)' = e^x + x e^x$"
+alias: { es: ["derivada de un producto", "derivada de un cociente", "regla del producto", "regla del cociente"], en: ["product rule", "quotient rule"] }
+relacionados: [tabla-de-derivadas, regla-de-la-cadena]
+errores:
+  - es: "Creer que $(fg)'$ es $f'g'$."
+    en: "Believing that $(fg)'$ is $f'g'$."
