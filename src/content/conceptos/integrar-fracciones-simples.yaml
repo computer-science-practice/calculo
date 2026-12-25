@@ -1,0 +1,14 @@
+nombre: { es: "Integrar las fracciones simples", en: "Integrating partial fractions" }
+tipo: metodo
+definicion:
+  es: "Los sumandos con $x - a$ dan logaritmos; los que tienen $(x - a)^2$ o más, potencias, y los que no tienen raíces reales, logaritmos y arcotangentes."
+  en: "Terms with $x - a$ give logarithms; those with $(x - a)^2$ or higher, powers; and those with no real roots, logarithms and arctangents."
+formula: "$\\displaystyle\\int \\frac{A}{x - a}\\,dx = A\\ln|x - a| + C$, $\\ \\displaystyle\\int \\frac{B}{(x - a)^2}\\,dx = -\\frac{B}{x - a} + C$"
+ejemplo:
+  es: "$\\displaystyle\\int \\frac{x + 5}{(x - 1)(x + 2)}\\,dx = 2\\ln|x - 1| - \\ln|x + 2| + C$"
+  en: "$\\displaystyle\\int \\frac{x + 5}{(x - 1)(x + 2)}\\,dx = 2\\ln|x - 1| - \\ln|x + 2| + C$"
+alias: { es: ["integral racional"], en: ["rational integral"] }
+relacionados: [fracciones-simples, completar-cuadrados, tabla-de-primitivas]
+errores:
+  - es: "Escribir que $\\displaystyle\\int \\frac{dx}{(x - a)^2}$ es un logaritmo."
+    en: "Writing that $\\displaystyle\\int \\frac{dx}{(x - a)^2}$ is a logarithm."

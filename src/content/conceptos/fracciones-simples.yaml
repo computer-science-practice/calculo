@@ -1,0 +1,14 @@
+nombre: { es: "Fracciones simples", en: "Partial fractions" }
+tipo: metodo
+definicion:
+  es: "Escribir un cociente de polinomios como suma de fracciones con denominadores sencillos, uno o varios por cada factor del denominador."
+  en: "Writing a quotient of polynomials as a sum of fractions with simple denominators, one or several for each factor of the denominator."
+formula: "$\\dfrac{P(x)}{(x - a)(x - b)} = \\dfrac{A}{x - a} + \\dfrac{B}{x - b}$"
+ejemplo:
+  es: "$\\dfrac{x + 5}{(x - 1)(x + 2)} = \\dfrac{2}{x - 1} - \\dfrac{1}{x + 2}$"
+  en: "$\\dfrac{x + 5}{(x - 1)(x + 2)} = \\dfrac{2}{x - 1} - \\dfrac{1}{x + 2}$"
+alias: { es: ["descomposición en fracciones simples", "fracciones parciales"], en: ["partial fraction decomposition"] }
+relacionados: [division-antes-de-integrar, integrar-fracciones-simples]
+errores:
+  - es: "Con una raíz doble, poner solo $\\dfrac{B}{(x - a)^2}$ y olvidar $\\dfrac{A}{x - a}$."
+    en: "With a double root, writing only $\\dfrac{B}{(x - a)^2}$ and forgetting $\\dfrac{A}{x - a}$."

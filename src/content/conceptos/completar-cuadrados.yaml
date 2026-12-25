@@ -1,0 +1,14 @@
+nombre: { es: "Completar cuadrados", en: "Completing the square" }
+tipo: metodo
+definicion:
+  es: "Escribir un polinomio de grado dos sin raíces reales como un cuadrado más un número positivo, para que su integral dé un arcotangente."
+  en: "Writing a quadratic polynomial with no real roots as a square plus a positive number, so that its integral gives an arctangent."
+formula: "$\\displaystyle\\int \\frac{dx}{(x - r)^2 + k^2} = \\frac{1}{k}\\operatorname{arctg}\\frac{x - r}{k} + C$"
+ejemplo:
+  es: "$x^2 + 4x + 13 = (x + 2)^2 + 9$"
+  en: "$x^2 + 4x + 13 = (x + 2)^2 + 9$"
+alias: { es: ["arcotangente", "denominador sin raíces reales"], en: ["arctangent", "denominator with no real roots"] }
+relacionados: [integrar-fracciones-simples, tabla-de-primitivas]
+errores:
+  - es: "Olvidar el $\\dfrac{1}{k}$ de delante."
+    en: "Forgetting the $\\dfrac{1}{k}$ in front."

@@ -26,7 +26,7 @@ A full explanation of each topic in the subject.
 ## Integrals
 
 10. [Antiderivatives](tema-10/)
-11. Antiderivatives of rational functions
+11. [Antiderivatives of rational functions](tema-11/)
 12. The Riemann integral and the fundamental theorem of calculus
 13. Areas, volumes and numerical integration
 14. Improper integrals

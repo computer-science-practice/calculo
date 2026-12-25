@@ -1,0 +1,14 @@
+nombre: { es: "Cambios que dan cocientes de polinomios", en: "Substitutions that give quotients of polynomials" }
+tipo: metodo
+definicion:
+  es: "Cambios de variable que transforman funciones con exponenciales o raíces en cocientes de polinomios, que siempre se pueden integrar."
+  en: "Substitutions that turn functions with exponentials or roots into quotients of polynomials, which can always be integrated."
+formula: "$t = e^x \\implies dx = \\dfrac{dt}{t}$"
+ejemplo:
+  es: "Con $t = e^x$, $\\displaystyle\\int \\frac{dx}{e^x + 1} = \\int \\frac{dt}{t(t + 1)}$."
+  en: "With $t = e^x$, $\\displaystyle\\int \\frac{dx}{e^x + 1} = \\int \\frac{dt}{t(t + 1)}$."
+alias: { es: ["racionalizar la integral"], en: ["rationalising substitution"] }
+relacionados: [cambio-de-variable, fracciones-simples]
+errores:
+  - es: "Olvidar que $dx$ también cambia: con $t = e^x$ aparece una $t$ más en el denominador."
+    en: "Forgetting that $dx$ changes too: with $t = e^x$ an extra $t$ appears in the denominator."

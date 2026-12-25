@@ -1,0 +1,14 @@
+nombre: { es: "Dividir antes de integrar", en: "Dividing before integrating" }
+tipo: metodo
+definicion:
+  es: "Si el numerador de un cociente de polinomios tiene grado mayor o igual que el denominador, se divide: queda un polinomio más una fracción con el numerador de menor grado."
+  en: "If the numerator of a quotient of polynomials has degree greater than or equal to the denominator, divide: we get a polynomial plus a fraction whose numerator has lower degree."
+formula: "$\\dfrac{P(x)}{Q(x)} = C(x) + \\dfrac{R(x)}{Q(x)}$"
+ejemplo:
+  es: "$\\dfrac{x^2}{x + 1} = x - 1 + \\dfrac{1}{x + 1}$"
+  en: "$\\dfrac{x^2}{x + 1} = x - 1 + \\dfrac{1}{x + 1}$"
+alias: { es: ["función racional", "división de polinomios"], en: ["rational function", "polynomial division"] }
+relacionados: [fracciones-simples, tabla-de-primitivas]
+errores:
+  - es: "Descomponer en fracciones simples sin haber dividido."
+    en: "Splitting into partial fractions without having divided."

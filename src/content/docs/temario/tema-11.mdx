@@ -1,0 +1,142 @@
+---
+title: 'Tema 11. Primitivas de funciones racionales'
+description: 'Cómo integrar cualquier cociente de polinomios: dividir, descomponer en fracciones simples, completar cuadrados y los cambios que convierten otras funciones en cocientes de polinomios.'
+sidebar:
+  label: '11. Primitivas de funciones racionales'
+  order: 11
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+Con los cocientes de polinomios no hace falta ingenio: hay un procedimiento que siempre llega al final. Se trata de partir la fracción en otras tan sencillas que cada una dé un logaritmo, una potencia o un
+arcotangente.
+
+## Primero, dividir
+
+<Explica concepto="division-antes-de-integrar">
+
+Una función racional es un cociente de polinomios $\dfrac{P(x)}{Q(x)}$. Si el grado de $P$ es **mayor o igual** que el de $Q$, se hace la división: $P = Q \cdot C + R$, y
+
+$$
+\frac{P(x)}{Q(x)} = C(x) + \frac{R(x)}{Q(x)}.
+$$
+
+El cociente $C$ es un polinomio, que se integra sin problemas, y en la fracción que queda el grado de arriba ya es menor que el de abajo.
+
+**Ejemplo.** En $\dfrac{x^2}{x + 1}$, el cociente es $x - 1$ y el resto, $1$:
+
+$$
+\int \frac{x^2}{x + 1}\,dx = \int \left(x - 1 + \frac{1}{x + 1}\right) dx = \frac{x^2}{2} - x + \ln|x + 1| + C.
+$$
+
+Cuando los grados son iguales, a veces basta con sumar y restar: $\dfrac{x}{x + 3} = \dfrac{x + 3 - 3}{x + 3} = 1 - \dfrac{3}{x + 3}$.
+
+</Explica>
+
+## Fracciones simples
+
+<Explica concepto="fracciones-simples">
+
+Con el grado de arriba menor que el de abajo, se factoriza el denominador y la fracción se escribe como una suma. Cada factor aporta sus sumandos:
+
+| Factor de $Q(x)$ | Sumandos |
+|---|---|
+| $x - a$ | $\dfrac{A}{x - a}$ |
+| $(x - a)^2$ | $\dfrac{A}{x - a} + \dfrac{B}{(x - a)^2}$ |
+| $x^2 + px + q$ sin raíces reales | $\dfrac{Mx + N}{x^2 + px + q}$ |
+
+Con $(x - a)^3$ hay tres sumandos, y así con cualquier exponente.
+
+**Cómo hallar los números.** Se quitan los denominadores y se dan valores a $x$; los mejores son las raíces, porque anulan casi todo.
+
+**Ejemplo.** $\dfrac{x + 5}{(x - 1)(x + 2)} = \dfrac{A}{x - 1} + \dfrac{B}{x + 2}$ equivale a $x + 5 = A(x + 2) + B(x - 1)$.
+
+- Con $x = 1$: $6 = 3A$, así que $A = 2$.
+- Con $x = -2$: $3 = -3B$, así que $B = -1$.
+
+Si faltan ecuaciones, se da otro valor cualquiera a $x$ o se igualan los coeficientes de cada potencia.
+
+</Explica>
+
+<Explica concepto="integrar-fracciones-simples">
+
+Una vez partida, cada trozo tiene su primitiva:
+
+$$
+\int \frac{A}{x - a}\,dx = A\ln|x - a| + C, \qquad \int \frac{B}{(x - a)^2}\,dx = -\frac{B}{x - a} + C.
+$$
+
+**Ejemplo con raíces distintas.** Con la descomposición de antes,
+
+$$
+\int \frac{x + 5}{(x - 1)(x + 2)}\,dx = 2\ln|x - 1| - \ln|x + 2| + C.
+$$
+
+**Ejemplo con raíz doble.** En $\dfrac{x}{(x - 1)^2}$ se escribe $x = A(x - 1) + B$: con $x = 1$, $B = 1$, y mirando los términos en $x$, $A = 1$. La primitiva es $\ln|x - 1| - \dfrac{1}{x - 1} + C$.
+
+El error más común es olvidar uno de los sumandos de la raíz doble.
+
+</Explica>
+
+## Denominadores sin raíces reales
+
+<Explica concepto="completar-cuadrados">
+
+Si $x^2 + px + q$ no tiene raíces reales, se escribe como un cuadrado más un número positivo:
+
+$$
+x^2 + px + q = \left(x + \frac{p}{2}\right)^2 + k^2.
+$$
+
+Y se usa
+
+$$
+\int \frac{dx}{(x - r)^2 + k^2} = \frac{1}{k}\operatorname{arctg}\frac{x - r}{k} + C.
+$$
+
+**Ejemplo.** $x^2 + 4x + 13 = (x + 2)^2 + 9$, así que $\displaystyle\int \frac{dx}{x^2 + 4x + 13} = \frac{1}{3}\operatorname{arctg}\frac{x + 2}{3} + C$.
+
+**Con una $x$ arriba** salen un logaritmo y un arcotangente. Primero se busca la derivada del denominador, y lo que sobra va al arcotangente:
+
+$$
+\int \frac{2x + 5}{x^2 + 4x + 13}\,dx = \int \frac{2x + 4}{x^2 + 4x + 13}\,dx + \int \frac{1}{x^2 + 4x + 13}\,dx = \ln(x^2 + 4x + 13) + \frac{1}{3}\operatorname{arctg}\frac{x + 2}{3} + C.
+$$
+
+</Explica>
+
+## Un ejemplo completo
+
+Para $\displaystyle\int \frac{3x^2 + x + 2}{x(x^2 + 1)}\,dx$ se hace lo siguiente:
+
+1. El grado de arriba, $2$, es menor que el de abajo, $3$: no hay que dividir.
+2. Se plantea $\dfrac{3x^2 + x + 2}{x(x^2 + 1)} = \dfrac{A}{x} + \dfrac{Mx + N}{x^2 + 1}$, es decir, $3x^2 + x + 2 = A(x^2 + 1) + (Mx + N)x$.
+3. Con $x = 0$, $A = 2$. Los términos en $x^2$ dan $A + M = 3$, así que $M = 1$, y los términos en $x$, $N = 1$.
+4. Se integra: $2\ln|x| + \dfrac{1}{2}\ln(x^2 + 1) + \operatorname{arctg} x + C$.
+
+## Funciones que se convierten en racionales
+
+<Explica concepto="cambios-que-dan-racionales">
+
+Algunos cambios de variable (tema 10) transforman otras funciones en cocientes de polinomios, y entonces sirve todo lo anterior:
+
+| Aparece | Cambio | $dx$ |
+|---|---|---|
+| Solo $e^x$ | $t = e^x$ | $\dfrac{dt}{t}$ |
+| $\sqrt{ax + b}$ y $x$ | $t = \sqrt{ax + b}$ | $\dfrac{2t}{a}\,dt$ |
+| $\sqrt{x}$ y $\sqrt[3]{x}$ | $x = t^6$ | $6t^5\,dt$ |
+| Coseno con exponente impar | $t = \operatorname{sen} x$ | $\cos x\,dx = dt$ |
+
+**Ejemplo.** En $\displaystyle\int \frac{dx}{e^x + 1}$, con $t = e^x$ queda
+
+$$
+\int \frac{dt}{t(t + 1)} = \int \left(\frac{1}{t} - \frac{1}{t + 1}\right) dt = \ln|t| - \ln|t + 1| + C = x - \ln(e^x + 1) + C.
+$$
+
+</Explica>
+
+## Practica
+
+- Calcula $\displaystyle\int \frac{x^3}{x^2 - 1}\,dx$. ¿Por qué hay que dividir antes?
+- Calcula $\displaystyle\int \frac{dx}{x^2(x + 1)}$. ¿Cuántos sumandos hacen falta?
+- Calcula $\displaystyle\int \frac{x}{x^2 + 2x + 5}\,dx$.
+- Calcula $\displaystyle\int \frac{dx}{x\sqrt{x + 1}}$ con un cambio de variable.
