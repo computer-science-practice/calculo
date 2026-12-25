@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- axioma-del-supremo
+enunciado:
+  es: Sea $A$ el conjunto de los racionales positivos con $x^2 < 5$. ¿Qué se puede decir de él?
+  en: Let $A$ be the set of positive rationals with $x^2 < 5$. What can be said about it?
+opciones:
+- texto:
+    es: Que su supremo es $\sqrt{5}$, y no tiene máximo
+    en: That its supremum is $\sqrt{5}$, and it has no maximum
+  correcta: true
+  porque:
+    es: Hay racionales tan cerca de $\sqrt{5}$ como se quiera, y $\sqrt{5}$ no es uno de ellos.
+    en: There are rationals as close to $\sqrt{5}$ as we like, and $\sqrt{5}$ is not one of them.
+- texto:
+    es: Que su supremo es $2{,}236$, el último racional
+    en: That its supremum is $2{,}236$, the last rational
+  porque:
+    es: $2{,}23606$ también está en el conjunto.
+    en: $2{,}23606$ is also in the set.
+- texto:
+    es: Que su máximo es $\sqrt{5}$, el mayor de sus números
+    en: That its maximum is $\sqrt{5}$, the largest of its numbers
+  porque:
+    es: $\sqrt{5}$ no es racional ni cumple $x^2 < 5$.
+    en: $\sqrt{5}$ is not rational and does not satisfy $x^2 < 5$.
+- texto:
+    es: Que no tiene supremo, porque $\sqrt{5}$ no es racional
+    en: That it has no supremum, because $\sqrt{5}$ is not rational
+  porque:
+    es: El supremo es un número real y no tiene que estar en el conjunto.
+    en: The supremum is a real number and does not have to be in the set.
+pistas:
+- es: ¿Hay un racional que sea el último antes de $\sqrt{5}$?
+  en: Is there a rational that is the last one before $\sqrt{5}$?
+explicacion:
+  es: Está acotado, así que el [[axioma-del-supremo|axioma del supremo]] asegura un supremo real, que
+    es $\sqrt{5}$. No está en $A$, así que no es máximo.
+  en: It is bounded, so the [[axioma-del-supremo|supremum axiom]] guarantees a real supremum, which is
+    $\sqrt{5}$. It is not in $A$, so it is not a maximum.

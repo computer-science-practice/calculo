@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- estudio-del-signo
+enunciado:
+  es: ¿Dónde es negativo $(x - 1)(x - 4)$? Da la respuesta como intervalo.
+  en: Where is $(x - 1)(x - 4)$ negative? Give the answer as an interval.
+respuesta:
+  intervalo: (1; 4)
+pistas:
+- es: Mira el signo en cada uno de los tres trozos.
+  en: Look at the sign on each of the three pieces.
+explicacion:
+  es: Entre $1$ y $4$, el primer factor es positivo y el segundo, negativo. Fuera, los dos tienen el mismo
+    signo. Es un [[estudio-del-signo|estudio del signo]].
+  en: Between $1$ and $4$, the first factor is positive and the second negative. Outside, both have the
+    same sign. It is a [[estudio-del-signo|sign chart]].

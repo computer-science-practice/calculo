@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- intervalo
+enunciado:
+  es: Calcula $(-4, 3] \cap [-1, 6)$.
+  en: Find $(-4, 3] \cap [-1, 6)$.
+respuesta:
+  intervalo: '[-1; 3]'
+pistas:
+- es: Quédate con lo que está en los dos a la vez.
+  en: Keep what is in both at the same time.
+explicacion:
+  es: Los números comunes van de $-1$ a $3$, y los dos extremos están en ambos [[intervalo|intervalos]].
+  en: The common numbers go from $-1$ to $3$, and both endpoints are in both [[intervalo|intervals]].

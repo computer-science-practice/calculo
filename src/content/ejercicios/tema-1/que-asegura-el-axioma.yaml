@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- axioma-del-supremo
+enunciado:
+  es: ¿A qué conjuntos les asegura un supremo el axioma del supremo?
+  en: Which sets are guaranteed a supremum by the supremum axiom?
+opciones:
+- texto:
+    es: A todos los conjuntos de números reales
+    en: All sets of real numbers
+  porque:
+    es: $(0, +\infty)$ no tiene supremo.
+    en: $(0, +\infty)$ has no supremum.
+- texto:
+    es: A los que tienen una cota inferior
+    en: Those that have a lower bound
+  porque:
+    es: Esa asegura el ínfimo.
+    en: That guarantees the infimum.
+- texto:
+    es: Solo a los intervalos cerrados y acotados
+    en: Only closed and bounded intervals
+  porque:
+    es: También a $(0, 1)$, por ejemplo.
+    en: Also to $(0, 1)$, for example.
+- texto:
+    es: A los no vacíos y acotados superiormente
+    en: Those that are non-empty and bounded above
+  correcta: true
+  porque:
+    es: Son las dos condiciones.
+    en: Those are the two conditions.
+pistas:
+- es: ¿Qué le falta a $(0, +\infty)$?
+  en: What is $(0, +\infty)$ missing?
+explicacion:
+  es: El [[axioma-del-supremo|axioma del supremo]] pide que el conjunto tenga algún elemento y alguna
+    cota superior.
+  en: The [[axioma-del-supremo|supremum axiom]] asks for the set to have some element and some upper bound.

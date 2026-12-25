@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- estudio-del-signo
+enunciado:
+  es: Resuelve $x^2 - 7x + 10 > 0$ y da la solución con intervalos.
+  en: Solve $x^2 - 7x + 10 > 0$ and give the solution with intervals.
+respuesta:
+  intervalo: (-inf; 2) U (5; +inf)
+pistas:
+- es: Factoriza y mira el signo en cada trozo.
+  en: Factorise and look at the sign on each piece.
+explicacion:
+  es: '$x^2 - 7x + 10 = (x - 5)(x - 2)$ se anula en $2$ y $5$: es negativo entre los dos y positivo fuera.
+    El [[estudio-del-signo|estudio del signo]] da $(-\infty, 2) \cup (5, +\infty)$.'
+  en: '$x^2 - 7x + 10 = (x - 5)(x - 2)$ vanishes at $2$ and $5$: it is negative between them and positive
+    outside. The [[estudio-del-signo|sign chart]] gives $(-\infty, 2) \cup (5, +\infty)$.'

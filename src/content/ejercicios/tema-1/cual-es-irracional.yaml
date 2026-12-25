@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- numero-real
+enunciado:
+  es: ¿Cuál de estos números es irracional?
+  en: Which of these numbers is irrational?
+opciones:
+- texto:
+    es: El decimal $0{,}121212\ldots$
+    en: The decimal $0{,}121212\ldots$
+  porque:
+    es: 'Se repite: es $\frac{12}{99}$.'
+    en: 'It repeats: it is $\frac{12}{99}$.'
+- texto:
+    es: La fracción $\dfrac{22}{7}$
+    en: The fraction $\dfrac{22}{7}$
+  porque:
+    es: Es una fracción de enteros, aunque se parezca a $\pi$.
+    en: It is a fraction of integers, even though it is close to $\pi$.
+- texto:
+    es: La raíz $\sqrt{12}$
+    en: The root $\sqrt{12}$
+  correcta: true
+  porque:
+    es: '$12$ no es un cuadrado: vale $2\sqrt{3}$.'
+    en: '$12$ is not a perfect square: it equals $2\sqrt{3}$.'
+- texto:
+    es: La raíz $\sqrt{49}$
+    en: The root $\sqrt{49}$
+  porque:
+    es: Es $7$, un número natural.
+    en: It is $7$, a natural number.
+pistas:
+- es: ¿Cuáles se pueden escribir como una fracción de enteros?
+  en: Which ones can be written as a fraction of integers?
+explicacion:
+  es: Un [[numero-real|irracional]] no se puede escribir como fracción. $\sqrt{12} = 2\sqrt{3}$, y $\sqrt{3}$
+    es irracional.
+  en: An [[numero-real|irrational]] number cannot be written as a fraction. $\sqrt{12} = 2\sqrt{3}$, and
+    $\sqrt{3}$ is irrational.

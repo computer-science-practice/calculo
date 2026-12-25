@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- desigualdad-triangular
+enunciado:
+  es: Dos medidas tienen errores $e_1$ y $e_2$ con $|e_1| \leq 0{,}3$ y $|e_2| \leq 0{,}5$. ¿Cuál es la
+    menor cota que se puede asegurar para $|e_1 + e_2|$?
+  en: Two measurements have errors $e_1$ and $e_2$ with $|e_1| \leq 0{,}3$ and $|e_2| \leq 0{,}5$. What
+    is the smallest bound that can be guaranteed for $|e_1 + e_2|$?
+respuesta:
+  valor: 0,8
+pistas:
+- es: Piensa en el peor caso.
+  en: Think about the worst case.
+explicacion:
+  es: Por la [[desigualdad-triangular|desigualdad triangular]], $|e_1 + e_2| \leq |e_1| + |e_2| \leq 0{,}3
+    + 0{,}5$, es decir, $0{,}8$. Se alcanza si los dos errores van en el mismo sentido.
+  en: By the [[desigualdad-triangular|triangle inequality]], $|e_1 + e_2| \leq |e_1| + |e_2| \leq 0{,}3
+    + 0{,}5$, that is, $0{,}8$. It is reached if both errors go in the same direction.

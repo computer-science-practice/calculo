@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- numero-real
+enunciado:
+  es: En la demostración de que $\sqrt{2}$ es irracional se supone que $\sqrt{2} = \dfrac{p}{q}$ con la
+    fracción simplificada. ¿Cuál es la contradicción?
+  en: In the proof that $\sqrt{2}$ is irrational we suppose that $\sqrt{2} = \dfrac{p}{q}$ with the fraction
+    simplified. What is the contradiction?
+opciones:
+- texto:
+    es: Que $p$ y $q$ salen los dos pares
+    en: That $p$ and $q$ both turn out to be even
+  correcta: true
+  porque:
+    es: Entonces la fracción se podía simplificar.
+    en: Then the fraction could have been simplified.
+- texto:
+    es: Que $p^2$ sale negativo
+    en: That $p^2$ turns out to be negative
+  porque:
+    es: Un cuadrado no es negativo, y tampoco sale.
+    en: A square is not negative, and that does not come up.
+- texto:
+    es: Que $q$ sale igual a cero
+    en: That $q$ turns out to be zero
+  porque:
+    es: $q$ no es cero en ningún momento.
+    en: $q$ is never zero.
+- texto:
+    es: Que $p$ sale mayor que $q$
+    en: That $p$ turns out to be greater than $q$
+  porque:
+    es: 'Eso es normal: $\sqrt{2} > 1$.'
+    en: 'That is normal: $\sqrt{2} > 1$.'
+pistas:
+- es: ¿Qué no puede pasar en una fracción simplificada?
+  en: What cannot happen in a simplified fraction?
+explicacion:
+  es: 'De $p^2 = 2q^2$ sale que $p$ es par, y al poner $p = 2m$ sale que $q$ también lo es: no estaba
+    simplificada. Por eso es [[numero-real|irracional]].'
+  en: 'From $p^2 = 2q^2$ it follows that $p$ is even, and setting $p = 2m$ shows that $q$ is too: it was
+    not simplified. That is why it is [[numero-real|irrational]].'

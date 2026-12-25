@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- estudio-del-signo
+enunciado:
+  es: Resuelve $\dfrac{3 - x}{x + 1} \leq 0$ y da la solución con intervalos.
+  en: Solve $\dfrac{3 - x}{x + 1} \leq 0$ and give the solution with intervals.
+respuesta:
+  intervalo: (-inf; -1) U [3; +inf)
+pistas:
+- es: ¿Se puede incluir el punto que anula el denominador?
+  en: Can the point where the denominator vanishes be included?
+explicacion:
+  es: El numerador y el denominador se anulan en $-1$ y $3$. El [[estudio-del-signo|estudio del signo]]
+    en los tres trozos da la solución. El punto que anula el denominador se queda fuera; el otro entra,
+    por el igual.
+  en: The numerator and the denominator vanish at $-1$ and $3$. The [[estudio-del-signo|sign chart]] on
+    the three pieces gives the solution. The point where the denominator vanishes is left out; the other
+    one is included, because of the equals sign.

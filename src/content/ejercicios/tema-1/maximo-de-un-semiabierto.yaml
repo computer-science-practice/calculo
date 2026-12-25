@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- supremo-e-infimo
+enunciado:
+  es: ¿Cuál es el máximo del intervalo $[1, 6)$?
+  en: What is the maximum of the interval $[1, 6)$?
+opciones:
+- texto:
+    es: El máximo es $6$
+    en: The maximum is $6$
+  porque:
+    es: El $6$ no está en el intervalo.
+    en: $6$ is not in the interval.
+- texto:
+    es: No tiene máximo
+    en: It has no maximum
+  correcta: true
+  porque:
+    es: Cualquier número suyo tiene otro mayor dentro.
+    en: Any number in it has a larger one inside.
+- texto:
+    es: El máximo es $5{,}99$
+    en: The maximum is $5{,}99$
+  porque:
+    es: $5{,}999$ también está y es mayor.
+    en: $5{,}999$ is also in it and is larger.
+- texto:
+    es: El máximo es $5$
+    en: The maximum is $5$
+  porque:
+    es: $5{,}5$ también está y es mayor.
+    en: $5{,}5$ is also in it and is larger.
+pistas:
+- es: El máximo tiene que estar en el conjunto.
+  en: The maximum has to belong to the set.
+explicacion:
+  es: Tiene [[supremo-e-infimo|supremo]], $6$, pero no está en el conjunto, así que no hay máximo.
+  en: It has a [[supremo-e-infimo|supremum]], $6$, but it does not belong to the set, so there is no maximum.

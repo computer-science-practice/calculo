@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- estudio-del-signo
+enunciado:
+  es: Resuelve $\dfrac{x - 2}{x + 5} \leq 0$ y da la solución con intervalos.
+  en: Solve $\dfrac{x - 2}{x + 5} \leq 0$ and give the solution with intervals.
+respuesta:
+  intervalo: (-5; 2]
+pistas:
+- es: ¿Se puede incluir el punto que anula el denominador?
+  en: Can the point where the denominator vanishes be included?
+explicacion:
+  es: El numerador y el denominador se anulan en $-5$ y $2$. El [[estudio-del-signo|estudio del signo]]
+    en los tres trozos da la solución. El punto que anula el denominador se queda fuera; el otro entra,
+    por el igual.
+  en: The numerator and the denominator vanish at $-5$ and $2$. The [[estudio-del-signo|sign chart]] on
+    the three pieces gives the solution. The point where the denominator vanishes is left out; the other
+    one is included, because of the equals sign.

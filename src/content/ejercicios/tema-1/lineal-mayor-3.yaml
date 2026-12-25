@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- inecuaciones-con-valor-absoluto
+enunciado:
+  es: Resuelve $|4x + 1| > 7$ y da la solución como unión de intervalos.
+  en: Solve $|4x + 1| > 7$ and give the solution as a union of intervals.
+respuesta:
+  intervalo: (-inf; -2) U (3/2; +inf)
+pistas:
+- es: Hay dos formas de que un valor absoluto sea grande.
+  en: There are two ways for an absolute value to be large.
+explicacion:
+  es: O bien $4x + 1 < -7$, que da $x < -2$, o bien $4x + 1 > 7$, que da $x > \dfrac{3}{2}$. Con "mayor
+    que", la [[inecuaciones-con-valor-absoluto|solución]] son dos trozos separados.
+  en: Either $4x + 1 < -7$, which gives $x < -2$, or $4x + 1 > 7$, which gives $x > \dfrac{3}{2}$. With
+    "greater than", the [[inecuaciones-con-valor-absoluto|solution]] is two separate pieces.

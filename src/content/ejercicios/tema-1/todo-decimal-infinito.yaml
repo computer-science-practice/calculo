@@ -1,0 +1,29 @@
+tipo: test
+dificultad: baja
+conceptos:
+- numero-real
+enunciado:
+  es: ¿Verdadero o falso? Todo número con infinitas cifras decimales es irracional.
+  en: True or false? Every number with infinitely many decimal digits is irrational.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: Piensa en $\frac{1}{3}$.
+  en: Think of $\frac{1}{3}$.
+explicacion:
+  es: '$\frac{1}{3} = 0{,}333\ldots$ tiene infinitas cifras y es racional: se repiten. Un [[numero-real|irracional]]
+    tiene infinitas cifras que **no** se repiten.'
+  en: '$\frac{1}{3} = 0{,}333\ldots$ has infinitely many digits and is rational: they repeat. An [[numero-real|irrational]]
+    number has infinitely many digits that do **not** repeat.'

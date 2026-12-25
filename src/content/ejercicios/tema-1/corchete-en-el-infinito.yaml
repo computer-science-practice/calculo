@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- intervalo
+enunciado:
+  es: ¿Por qué se escribe $(4, +\infty)$ y nunca $(4, +\infty]$?
+  en: Why do we write $(4, +\infty)$ and never $(4, +\infty]$?
+opciones:
+- texto:
+    es: Porque el $4$ tampoco está en el intervalo
+    en: Because $4$ is not in the interval either
+  porque:
+    es: Lo que pasa en un extremo no decide el otro.
+    en: What happens at one endpoint does not decide the other.
+- texto:
+    es: Porque los intervalos son siempre abiertos por la derecha
+    en: Because intervals are always open on the right
+  porque:
+    es: Hay intervalos como $[1, 5]$.
+    en: There are intervals such as $[1, 5]$.
+- texto:
+    es: Porque $+\infty$ no es un número y no puede estar en el intervalo
+    en: Because $+\infty$ is not a number and cannot be in the interval
+  correcta: true
+  porque:
+    es: El corchete diría que está dentro.
+    en: The square bracket would say it is inside.
+- texto:
+    es: Porque en ese extremo hay un número irracional
+    en: Because there is an irrational number at that endpoint
+  porque:
+    es: En ese lado no hay extremo.
+    en: There is no endpoint on that side.
+pistas:
+- es: ¿Qué significa un corchete?
+  en: What does a square bracket mean?
+explicacion:
+  es: El corchete incluye el extremo, y el infinito solo dice que el [[intervalo|intervalo]] no termina.
+  en: A square bracket includes the endpoint, and infinity only says that the [[intervalo|interval]] does
+    not end.

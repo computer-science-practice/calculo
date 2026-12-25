@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- conjunto-acotado
+enunciado:
+  es: ¿Cuál de estos números es una cota superior de $(-2, 5)$?
+  en: Which of these numbers is an upper bound of $(-2, 5)$?
+opciones:
+- texto:
+    es: El $-2$
+    en: The number $-2$
+  porque:
+    es: Es una cota inferior.
+    en: It is a lower bound.
+- texto:
+    es: El $4{,}9$
+    en: The number $4{,}9$
+  porque:
+    es: $4{,}95$ está en el intervalo y lo pasa.
+    en: $4{,}95$ is in the interval and exceeds it.
+- texto:
+    es: El $5$
+    en: The number $5$
+  correcta: true
+  porque:
+    es: Ningún elemento lo pasa.
+    en: No element exceeds it.
+- texto:
+    es: El $0$
+    en: The number $0$
+  porque:
+    es: Hay números mayores en el intervalo.
+    en: There are larger numbers in the interval.
+pistas:
+- es: Una cota superior no puede ser menor que ningún elemento.
+  en: An upper bound cannot be smaller than any element.
+explicacion:
+  es: '$x \leq 5$ para todos los números del intervalo: es una [[conjunto-acotado|cota superior]], y la
+    menor de todas.'
+  en: '$x \leq 5$ for all the numbers in the interval: it is an [[conjunto-acotado|upper bound]], and
+    the smallest of them all.'

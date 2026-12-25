@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- valor-absoluto
+enunciado:
+  es: ¿Qué distancia hay entre $-7$ y $4$ en la recta real?
+  en: What is the distance between $-7$ and $4$ on the real line?
+respuesta:
+  valor: '11'
+pistas:
+- es: La distancia es el valor absoluto de la diferencia.
+  en: The distance is the absolute value of the difference.
+explicacion:
+  es: $|-7 - 4| = |-11| = 11$. El [[valor-absoluto|valor absoluto]] de la diferencia es la distancia,
+    en cualquier orden.
+  en: $|-7 - 4| = |-11| = 11$. The [[valor-absoluto|absolute value]] of the difference is the distance,
+    in either order.

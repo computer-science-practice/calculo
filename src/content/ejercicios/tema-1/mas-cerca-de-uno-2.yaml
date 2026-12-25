@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- inecuaciones-con-valor-absoluto
+- valor-absoluto
+enunciado:
+  es: Resuelve $|x - 2| < |x - 6|$ y da la solución como intervalo.
+  en: Solve $|x - 2| < |x - 6|$ and give the solution as an interval.
+respuesta:
+  intervalo: (-inf; 4)
+pistas:
+- es: Lee cada lado como una distancia.
+  en: Read each side as a distance.
+- es: ¿Qué punto está igual de lejos de los dos?
+  en: Which point is equally far from both?
+explicacion:
+  es: Dice que $x$ está más cerca de $2$ que de $6$. El punto medio es $4$, así que la solución es el
+    lado en el que está $2$. También sale elevando al cuadrado, que aquí es seguro porque los dos lados
+    son positivos o cero ([[valor-absoluto|valor absoluto]]).
+  en: It says that $x$ is closer to $2$ than to $6$. The midpoint is $4$, so the solution is the side
+    containing $2$. Squaring also works, and it is safe here because both sides are positive or zero ([[valor-absoluto|absolute
+    value]]).

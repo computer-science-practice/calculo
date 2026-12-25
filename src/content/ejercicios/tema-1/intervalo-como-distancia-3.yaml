@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- entorno
+- inecuaciones-con-valor-absoluto
+enunciado:
+  es: ¿Qué condición dice que $x$ está en el intervalo $(-9, -2)$?
+  en: Which condition says that $x$ is in the interval $(-9, -2)$?
+opciones:
+- texto:
+    es: La condición $|x + \dfrac{11}{2}| < \dfrac{7}{2}$
+    en: The condition $|x + \dfrac{11}{2}| < \dfrac{7}{2}$
+  correcta: true
+  porque:
+    es: Centro $-\dfrac{11}{2}$ y radio $\dfrac{7}{2}$.
+    en: Centre $-\dfrac{11}{2}$ and radius $\dfrac{7}{2}$.
+- texto:
+    es: La condición $|x - \dfrac{11}{2}| < \dfrac{7}{2}$
+    en: The condition $|x - \dfrac{11}{2}| < \dfrac{7}{2}$
+  porque:
+    es: 'El centro sería $\dfrac{11}{2}$: el signo está al revés.'
+    en: 'The centre would be $\dfrac{11}{2}$: the sign is the wrong way round.'
+- texto:
+    es: La condición $|x + \dfrac{11}{2}| < 7$
+    en: The condition $|x + \dfrac{11}{2}| < 7$
+  porque:
+    es: El radio es la mitad de la longitud, no la longitud.
+    en: The radius is half the length, not the length.
+- texto:
+    es: La condición $|x + \dfrac{11}{2}| > \dfrac{7}{2}$
+    en: The condition $|x + \dfrac{11}{2}| > \dfrac{7}{2}$
+  porque:
+    es: Esa dice que está fuera.
+    en: That one says it is outside.
+pistas:
+- es: Busca el centro y el radio.
+  en: Find the centre and the radius.
+explicacion:
+  es: 'El centro del [[entorno|entorno]] es $\dfrac{-9 + (-2)}{2} = -\dfrac{11}{2}$ y el radio, la mitad
+    de la longitud: $\dfrac{7}{2}$.'
+  en: 'The centre of the [[entorno|neighbourhood]] is $\dfrac{-9 + (-2)}{2} = -\dfrac{11}{2}$ and the
+    radius is half the length: $\dfrac{7}{2}$.'

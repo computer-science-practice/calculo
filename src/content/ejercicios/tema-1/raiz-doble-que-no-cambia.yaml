@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- estudio-del-signo
+enunciado:
+  es: Resuelve $(x - 1)^2(x + 3) \leq 0$ y da la solución con intervalos. Un punto suelto $a$ se escribe
+    como $[a, a]$.
+  en: Solve $(x - 1)^2(x + 3) \leq 0$ and give the solution with intervals. A single point $a$ is written
+    as $[a, a]$.
+respuesta:
+  intervalo: (-inf; -3] U [1; 1]
+pistas:
+- es: Un cuadrado nunca es negativo, pero puede ser cero.
+  en: A square is never negative, but it can be zero.
+explicacion:
+  es: '$(x - 1)^2$ no cambia el signo: manda $x + 3$, que es negativo o cero en $(-\infty, -3]$. En $x
+    = 1$ el producto vale $0$, que también cumple $\leq 0$. El [[estudio-del-signo|estudio del signo]]
+    tiene que mirar los puntos sueltos.'
+  en: '$(x - 1)^2$ does not change the sign: $x + 3$ decides, and it is negative or zero on $(-\infty,
+    -3]$. At $x = 1$ the product is $0$, which also satisfies $\leq 0$. The [[estudio-del-signo|sign chart]]
+    has to check single points.'

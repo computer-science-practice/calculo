@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- desigualdad-triangular
+- valor-absoluto
+enunciado:
+  es: Si $|x| \leq 2$, ¿cuál es la menor cota que se puede asegurar para $|x^2 - 3x|$?
+  en: If $|x| \leq 2$, what is the smallest bound that can be guaranteed for $|x^2 - 3x|$?
+respuesta:
+  valor: '10'
+pistas:
+- es: Separa con la desigualdad triangular y acota cada parte.
+  en: Split it with the triangle inequality and bound each part.
+- es: ¿Se llega a ese valor en algún $x$?
+  en: Is that value reached for some $x$?
+explicacion:
+  es: $|x^2 - 3x| \leq |x|^2 + 3|x| \leq 4 + 6$, que es $10$, por la [[desigualdad-triangular|desigualdad
+    triangular]]. No se puede bajar, porque en $x = -2$ vale justo $10$.
+  en: $|x^2 - 3x| \leq |x|^2 + 3|x| \leq 4 + 6$, which is $10$, by the [[desigualdad-triangular|triangle
+    inequality]]. It cannot be lowered, because at $x = -2$ it is exactly $10$.

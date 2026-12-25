@@ -1,0 +1,28 @@
+tipo: test
+dificultad: media
+conceptos:
+- numero-real
+enunciado:
+  es: ¿Verdadero o falso? La suma de dos números irracionales es siempre irracional.
+  en: True or false? The sum of two irrational numbers is always irrational.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿Y si uno es el opuesto del otro?
+  en: What if one is the opposite of the other?
+explicacion:
+  es: $\sqrt{2} + (-\sqrt{2}) = 0$, que es racional. Que los dos sean [[numero-real|irracionales]] no
+    basta.
+  en: $\sqrt{2} + (-\sqrt{2}) = 0$, which is rational. Both being [[numero-real|irrational]] is not enough.

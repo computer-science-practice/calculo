@@ -1,0 +1,16 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- entorno
+enunciado:
+  es: Escribe como intervalo el entorno de centro $-1$ y radio $4$.
+  en: Write the neighbourhood with centre $-1$ and radius $4$ as an interval.
+respuesta:
+  intervalo: (-5; 3)
+pistas:
+- es: Resta y suma el radio al centro.
+  en: Subtract the radius from the centre and add it.
+explicacion:
+  es: 'Va de $-1 - 4 = -5$ a $-1 + 4 = 3$, sin los extremos: es un [[entorno|entorno]], un intervalo abierto.'
+  en: 'It goes from $-1 - 4 = -5$ to $-1 + 4 = 3$, without the endpoints: it is a [[entorno|neighbourhood]],
+    an open interval.'

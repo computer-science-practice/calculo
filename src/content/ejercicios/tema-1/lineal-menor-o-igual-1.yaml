@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- inecuaciones-con-valor-absoluto
+enunciado:
+  es: Resuelve $|2x + 3| \leq 7$ y da la solución como intervalo.
+  en: Solve $|2x + 3| \leq 7$ and give the solution as an interval.
+respuesta:
+  intervalo: '[-5; 2]'
+pistas:
+- es: Lo de dentro está entre $-7$ y $7$.
+  en: The inside is between $-7$ and $7$.
+explicacion:
+  es: $-7 \leq 2x + 3 \leq 7$; al restar $3$ y dividir entre $2$, $-5 \leq x \leq 2$. Es la forma de resolver
+    una [[inecuaciones-con-valor-absoluto|inecuación con valor absoluto]] "menor que".
+  en: $-7 \leq 2x + 3 \leq 7$; subtracting $3$ and dividing by $2$, $-5 \leq x \leq 2$. That is how a
+    "less than" [[inecuaciones-con-valor-absoluto|inequality with absolute value]] is solved.

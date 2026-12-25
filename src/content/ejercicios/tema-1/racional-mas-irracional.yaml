@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- numero-real
+enunciado:
+  es: ¿Qué se puede asegurar de la suma de un número racional y uno irracional?
+  en: What can be said about the sum of a rational number and an irrational one?
+opciones:
+- texto:
+    es: Que puede ser de las dos clases
+    en: That it can be of either kind
+  porque:
+    es: Nunca es racional.
+    en: It is never rational.
+- texto:
+    es: Que es irracional
+    en: That it is irrational
+  correcta: true
+  porque:
+    es: Si fuera racional, al restar el racional quedaría un racional.
+    en: If it were rational, subtracting the rational one would leave a rational number.
+- texto:
+    es: Que no es un número real
+    en: That it is not a real number
+  porque:
+    es: La suma de dos reales es real.
+    en: The sum of two reals is real.
+- texto:
+    es: Que es racional
+    en: That it is rational
+  porque:
+    es: $1 + \sqrt{2}$ no lo es.
+    en: $1 + \sqrt{2}$ is not.
+pistas:
+- es: Supón que la suma es racional y resta el racional.
+  en: Suppose the sum is rational and subtract the rational number.
+explicacion:
+  es: Si $r + s$ y $r$ fueran racionales, $s = (r + s) - r$ también lo sería, y es [[numero-real|irracional]].
+  en: If $r + s$ and $r$ were rational, then $s = (r + s) - r$ would be too, and it is [[numero-real|irrational]].

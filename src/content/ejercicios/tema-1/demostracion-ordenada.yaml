@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- propiedades-de-las-desigualdades
+enunciado:
+  es: Para probar que $a + \dfrac{1}{a} \geq 2$ si $a > 0$, ¿de qué desigualdad conviene partir?
+  en: To prove that $a + \dfrac{1}{a} \geq 2$ if $a > 0$, which inequality is it best to start from?
+opciones:
+- texto:
+    es: De $(a - 1)^2 \geq 0$, dividiendo entre $a$
+    en: From $(a - 1)^2 \geq 0$, dividing by $a$
+  correcta: true
+  porque:
+    es: Es cierta siempre y, al desarrollar y dividir, sale lo que se busca.
+    en: It is always true and, expanding and dividing, it gives what we want.
+- texto:
+    es: De $(a + 1)^2 \geq 0$, dividiendo entre $a$
+    en: From $(a + 1)^2 \geq 0$, dividing by $a$
+  porque:
+    es: Sale $a + \frac{1}{a} \geq -2$, que dice menos.
+    en: It gives $a + \frac{1}{a} \geq -2$, which says less.
+- texto:
+    es: De $a \geq 2$, sumando $\dfrac{1}{a}$
+    en: From $a \geq 2$, adding $\dfrac{1}{a}$
+  porque:
+    es: No se sabe que $a \geq 2$.
+    en: We do not know that $a \geq 2$.
+- texto:
+    es: De $a \geq 1$, sumando $\dfrac{1}{a} \geq 1$
+    en: From $a \geq 1$, adding $\dfrac{1}{a} \geq 1$
+  porque:
+    es: Las dos a la vez solo se cumplen si $a = 1$.
+    en: Both at once only hold if $a = 1$.
+pistas:
+- es: ¿Qué expresión nunca es negativa?
+  en: Which expression is never negative?
+explicacion:
+  es: '$a^2 - 2a + 1 \geq 0$ da $a^2 + 1 \geq 2a$, y dividir entre $a > 0$ [[propiedades-de-las-desigualdades|no
+    cambia el sentido]]: $a + \dfrac{1}{a} \geq 2$.'
+  en: '$a^2 - 2a + 1 \geq 0$ gives $a^2 + 1 \geq 2a$, and dividing by $a > 0$ [[propiedades-de-las-desigualdades|does
+    not change the direction]]: $a + \dfrac{1}{a} \geq 2$.'

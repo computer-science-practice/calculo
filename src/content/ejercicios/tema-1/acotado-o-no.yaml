@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- conjunto-acotado
+enunciado:
+  es: ¿Cuál de estos conjuntos está acotado?
+  en: Which of these sets is bounded?
+opciones:
+- texto:
+    es: Los números negativos
+    en: The negative numbers
+  porque:
+    es: No tienen cota inferior.
+    en: They have no lower bound.
+- texto:
+    es: Los números con $x^2 < 9$
+    en: The numbers with $x^2 < 9$
+  correcta: true
+  porque:
+    es: Son los del intervalo $(-3, 3)$.
+    en: They are those in the interval $(-3, 3)$.
+- texto:
+    es: Los números con $x^2 > 9$
+    en: The numbers with $x^2 > 9$
+  porque:
+    es: Llegan hasta el infinito por los dos lados.
+    en: They go to infinity on both sides.
+- texto:
+    es: Los números naturales
+    en: The natural numbers
+  porque:
+    es: No tienen cota superior.
+    en: They have no upper bound.
+pistas:
+- es: Hacen falta una cota por arriba y otra por abajo.
+  en: Both an upper and a lower bound are needed.
+explicacion:
+  es: '$x^2 < 9$ equivale a $|x| < 3$: el conjunto es $(-3, 3)$, [[conjunto-acotado|acotado]] por los
+    dos lados.'
+  en: '$x^2 < 9$ is equivalent to $|x| < 3$: the set is $(-3, 3)$, [[conjunto-acotado|bounded]] on both
+    sides.'

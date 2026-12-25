@@ -1,0 +1,15 @@
+---
+title: Ejercicios
+description: Ejercicios interactivos de Cálculo.
+sidebar:
+  order: 0
+tableOfContents: false
+---
+
+Ejercicios interactivos, cada uno ligado a los conceptos que practica. Unos son de tipo test; en otros escribes tú el
+resultado, que se corrige al momento por lo que vale y no por cómo lo escribas. Salvo que se diga otra cosa, se hacen a mano y se da el
+resultado exacto ($\sqrt{2}$, no $1{,}41$).
+
+## Funciones y límites
+
+1. [Los números reales](tema-1/) · [examen](tema-1/examen/)

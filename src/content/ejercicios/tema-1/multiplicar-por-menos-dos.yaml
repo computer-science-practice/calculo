@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- propiedades-de-las-desigualdades
+enunciado:
+  es: Si $a < b$, ¿qué se puede asegurar de $-2a$ y $-2b$?
+  en: If $a < b$, what can be said about $-2a$ and $-2b$?
+opciones:
+- texto:
+    es: Que $-2a < -2b$
+    en: That $-2a < -2b$
+  porque:
+    es: Eso pasa al multiplicar por un positivo.
+    en: That happens when multiplying by a positive number.
+- texto:
+    es: Que $-2a = -2b$
+    en: That $-2a = -2b$
+  porque:
+    es: Si $a$ y $b$ son distintos, sus productos también.
+    en: If $a$ and $b$ are different, so are their products.
+- texto:
+    es: Que $-2a > -2b$
+    en: That $-2a > -2b$
+  correcta: true
+  porque:
+    es: Multiplicar por un negativo le da la vuelta.
+    en: Multiplying by a negative number reverses it.
+- texto:
+    es: Nada, depende de sus signos
+    en: Nothing, it depends on their signs
+  porque:
+    es: 'No depende: prueba con varios pares.'
+    en: 'It does not: try several pairs.'
+pistas:
+- es: Prueba con $a = 1$ y $b = 3$.
+  en: Try $a = 1$ and $b = 3$.
+explicacion:
+  es: Por las [[propiedades-de-las-desigualdades|propiedades de las desigualdades]], multiplicar por un
+    número negativo cambia el sentido.
+  en: By the [[propiedades-de-las-desigualdades|properties of inequalities]], multiplying by a negative
+    number reverses the direction.

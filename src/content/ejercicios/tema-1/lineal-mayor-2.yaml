@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- inecuaciones-con-valor-absoluto
+enunciado:
+  es: Resuelve $|3x + 6| > 9$ y da la solución como unión de intervalos.
+  en: Solve $|3x + 6| > 9$ and give the solution as a union of intervals.
+respuesta:
+  intervalo: (-inf; -5) U (1; +inf)
+pistas:
+- es: Hay dos formas de que un valor absoluto sea grande.
+  en: There are two ways for an absolute value to be large.
+explicacion:
+  es: O bien $3x + 6 < -9$, que da $x < -5$, o bien $3x + 6 > 9$, que da $x > 1$. Con "mayor que", la
+    [[inecuaciones-con-valor-absoluto|solución]] son dos trozos separados.
+  en: Either $3x + 6 < -9$, which gives $x < -5$, or $3x + 6 > 9$, which gives $x > 1$. With "greater
+    than", the [[inecuaciones-con-valor-absoluto|solution]] is two separate pieces.

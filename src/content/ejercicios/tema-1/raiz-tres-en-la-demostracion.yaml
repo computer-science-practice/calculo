@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- numero-real
+enunciado:
+  es: Para probar que $\sqrt{3}$ es irracional se escribe $p^2 = 3q^2$. ¿Qué se deduce de $p$?
+  en: To prove that $\sqrt{3}$ is irrational we write $p^2 = 3q^2$. What follows about $p$?
+opciones:
+- texto:
+    es: Que es igual a $3q$, porque se quita el cuadrado
+    en: That it equals $3q$, because the square is removed
+  porque:
+    es: Al quitar el cuadrado sale $\sqrt{3}\,q$.
+    en: Removing the square gives $\sqrt{3}\,q$.
+- texto:
+    es: Que es múltiplo de $3$, porque su cuadrado lo es
+    en: That it is a multiple of $3$, because its square is
+  correcta: true
+  porque:
+    es: Si $p$ no lo fuera, $p^2$ tampoco.
+    en: If $p$ were not, neither would $p^2$.
+- texto:
+    es: Que es mayor que $3$, porque $q$ no es cero
+    en: That it is greater than $3$, because $q$ is not zero
+  porque:
+    es: No se sabe nada de su tamaño.
+    en: Nothing is known about its size.
+- texto:
+    es: Que es par, como en el caso de $\sqrt{2}$
+    en: That it is even, as in the case of $\sqrt{2}$
+  porque:
+    es: Ahora hay un $3$, no un $2$.
+    en: Now there is a $3$, not a $2$.
+pistas:
+- es: ¿Qué papel hacía el $2$ en la demostración de $\sqrt{2}$?
+  en: What role did the $2$ play in the proof for $\sqrt{2}$?
+explicacion:
+  es: 'Al poner $p = 3m$ queda $q^2 = 3m^2$ y $q$ también es múltiplo de $3$: la fracción no estaba simplificada.
+    Así se ve que $\sqrt{3}$ es [[numero-real|irracional]].'
+  en: 'Setting $p = 3m$ gives $q^2 = 3m^2$ and $q$ is a multiple of $3$ too: the fraction was not simplified.
+    That shows $\sqrt{3}$ is [[numero-real|irrational]].'

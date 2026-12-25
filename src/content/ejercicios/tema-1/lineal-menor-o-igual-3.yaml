@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- inecuaciones-con-valor-absoluto
+enunciado:
+  es: Resuelve $|5x + 2| \leq 13$ y da la solución como intervalo.
+  en: Solve $|5x + 2| \leq 13$ and give the solution as an interval.
+respuesta:
+  intervalo: '[-3; 11/5]'
+pistas:
+- es: Lo de dentro está entre $-13$ y $13$.
+  en: The inside is between $-13$ and $13$.
+explicacion:
+  es: $-13 \leq 5x + 2 \leq 13$; al restar $2$ y dividir entre $5$, $-3 \leq x \leq \dfrac{11}{5}$. Es
+    la forma de resolver una [[inecuaciones-con-valor-absoluto|inecuación con valor absoluto]] "menor
+    que".
+  en: $-13 \leq 5x + 2 \leq 13$; subtracting $2$ and dividing by $5$, $-3 \leq x \leq \dfrac{11}{5}$.
+    That is how a "less than" [[inecuaciones-con-valor-absoluto|inequality with absolute value]] is solved.

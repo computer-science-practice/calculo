@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- entorno
+enunciado:
+  es: El intervalo $(4, 10)$ es un entorno. Da su centro y su radio, en ese orden.
+  en: The interval $(4, 10)$ is a neighbourhood. Give its centre and its radius, in that order.
+respuesta:
+  punto:
+  - '7'
+  - '3'
+pistas:
+- es: El centro está en la mitad.
+  en: The centre is halfway.
+explicacion:
+  es: 'El centro es el punto medio, $\dfrac{4 + 10}{2} = 7$, y el radio, la mitad de la longitud: $3$.
+    Es el [[entorno|entorno]] de los números a menos de $3$ de $7$.'
+  en: 'The centre is the midpoint, $\dfrac{4 + 10}{2} = 7$, and the radius is half the length: $3$. It
+    is the [[entorno|neighbourhood]] of the numbers less than $3$ away from $7$.'

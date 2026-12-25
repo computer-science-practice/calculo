@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- inecuaciones-con-valor-absoluto
+enunciado:
+  es: Resuelve $|x + 2| = 5$.
+  en: Solve $|x + 2| = 5$.
+respuesta:
+  soluciones:
+  - '-7'
+  - '3'
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: ¿Qué dos números tienen valor absoluto $5$?
+  en: Which two numbers have absolute value $5$?
+explicacion:
+  es: $x + 2 = 5$ da $x = 3$, y $x + 2 = -5$ da $x = -7$. El [[inecuaciones-con-valor-absoluto|valor absoluto]]
+    parte la ecuación en dos.
+  en: $x + 2 = 5$ gives $x = 3$, and $x + 2 = -5$ gives $x = -7$. The [[inecuaciones-con-valor-absoluto|absolute
+    value]] splits the equation into two.

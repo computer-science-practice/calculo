@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- axioma-del-supremo
+enunciado:
+  es: ¿Por qué se dice que en los racionales hay "huecos"?
+  en: Why do we say that the rationals have "gaps"?
+opciones:
+- texto:
+    es: Porque entre dos racionales seguidos hay siempre una distancia
+    en: Because there is always a distance between two consecutive rationals
+  porque:
+    es: 'No hay racionales seguidos: entre dos siempre hay otro.'
+    en: 'There are no consecutive rationals: there is always another one in between.'
+- texto:
+    es: Porque ningún conjunto de racionales tiene un máximo
+    en: Because no set of rationals has a maximum
+  porque:
+    es: Muchos lo tienen, como $\{1, 2, 3\}$.
+    en: Many do, such as $\{1, 2, 3\}$.
+- texto:
+    es: Porque hay conjuntos acotados de racionales sin supremo racional
+    en: Because there are bounded sets of rationals with no rational supremum
+  correcta: true
+  porque:
+    es: Como los que cumplen $x^2 < 2$.
+    en: Such as those with $x^2 < 2$.
+- texto:
+    es: Porque hay menos racionales que números enteros
+    en: Because there are fewer rationals than integers
+  porque:
+    es: Todos los enteros son racionales.
+    en: All integers are rational.
+pistas:
+- es: Piensa en el punto $\sqrt{2}$ de la recta.
+  en: Think about the point $\sqrt{2}$ on the line.
+explicacion:
+  es: 'El [[axioma-del-supremo|axioma del supremo]] se cumple en los reales y falla en los racionales:
+    a la recta de los racionales le faltan puntos como $\sqrt{2}$.'
+  en: 'The [[axioma-del-supremo|supremum axiom]] holds for the reals and fails for the rationals: points
+    such as $\sqrt{2}$ are missing from the line of rationals.'

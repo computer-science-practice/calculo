@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- intervalo
+enunciado:
+  es: ¿Qué intervalo es el de los números que cumplen $-3 \leq x < 2$?
+  en: Which interval contains the numbers with $-3 \leq x < 2$?
+respuesta:
+  intervalo: '[-3; 2)'
+pistas:
+- es: Fíjate en qué signo lleva el igual.
+  en: Look at which sign includes the equals.
+explicacion:
+  es: 'El $-3$ entra ($\leq$) y el $2$ no ($<$): $[-3, 2)$. Es un [[intervalo|intervalo semiabierto]].'
+  en: '$-3$ is included ($\leq$) and $2$ is not ($<$): $[-3, 2)$. It is a [[intervalo|half-open interval]].'

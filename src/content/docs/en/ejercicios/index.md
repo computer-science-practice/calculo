@@ -1,0 +1,15 @@
+---
+title: Exercises
+description: Interactive exercises for Calculus.
+sidebar:
+  order: 0
+tableOfContents: false
+---
+
+Interactive exercises, each linked to the concepts it practises. Some are multiple choice; in others you write the
+result, which is checked instantly by its value and not by how you write it. Unless stated otherwise, they are done by hand and the
+exact result is given ($\sqrt{2}$, not $1{,}41$).
+
+## Functions and limits
+
+1. [The real numbers](tema-1/) · [exam](tema-1/examen/)

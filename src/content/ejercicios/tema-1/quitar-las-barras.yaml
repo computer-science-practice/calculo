@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- valor-absoluto
+enunciado:
+  es: Si $x < 4$, ¿a qué es igual $|x - 4| + x$?
+  en: If $x < 4$, what is $|x - 4| + x$ equal to?
+respuesta:
+  valor: '4'
+pistas:
+- es: ¿Es positivo o negativo $x - 4$?
+  en: Is $x - 4$ positive or negative?
+explicacion:
+  es: Como $x - 4 < 0$, su [[valor-absoluto|valor absoluto]] es $4 - x$. Queda $(4 - x) + x = 4$.
+  en: As $x - 4 < 0$, its [[valor-absoluto|absolute value]] is $4 - x$. This leaves $(4 - x) + x = 4$.

@@ -1,0 +1,16 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- entorno
+enunciado:
+  es: Escribe como intervalo el entorno de centro $3$ y radio $5$.
+  en: Write the neighbourhood with centre $3$ and radius $5$ as an interval.
+respuesta:
+  intervalo: (-2; 8)
+pistas:
+- es: Resta y suma el radio al centro.
+  en: Subtract the radius from the centre and add it.
+explicacion:
+  es: 'Va de $3 - 5 = -2$ a $3 + 5 = 8$, sin los extremos: es un [[entorno|entorno]], un intervalo abierto.'
+  en: 'It goes from $3 - 5 = -2$ to $3 + 5 = 8$, without the endpoints: it is a [[entorno|neighbourhood]],
+    an open interval.'

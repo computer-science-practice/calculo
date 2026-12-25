@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- inecuaciones-con-valor-absoluto
+enunciado:
+  es: Resuelve $|x + 4| < 1$ y da la solución como intervalo.
+  en: Solve $|x + 4| < 1$ and give the solution as an interval.
+respuesta:
+  intervalo: (-5; -3)
+pistas:
+- es: Piensa en qué números están a menos de $1$ de otro.
+  en: Think about which numbers are less than $1$ away from another one.
+explicacion:
+  es: 'Son los números a menos de $1$ de $-4$: $(-5, -3)$. Es una [[inecuaciones-con-valor-absoluto|inecuación
+    con valor absoluto]].'
+  en: 'They are the numbers less than $1$ away from $-4$: $(-5, -3)$. It is an [[inecuaciones-con-valor-absoluto|inequality
+    with absolute value]].'

@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- entorno
+enunciado:
+  es: El intervalo $(-7, 1)$ es un entorno. Da su centro y su radio, en ese orden.
+  en: The interval $(-7, 1)$ is a neighbourhood. Give its centre and its radius, in that order.
+respuesta:
+  punto:
+  - '-3'
+  - '4'
+pistas:
+- es: El centro está en la mitad.
+  en: The centre is halfway.
+explicacion:
+  es: 'El centro es el punto medio, $\dfrac{-7 + 1}{2} = -3$, y el radio, la mitad de la longitud: $4$.
+    Es el [[entorno|entorno]] de los números a menos de $4$ de $-3$.'
+  en: 'The centre is the midpoint, $\dfrac{-7 + 1}{2} = -3$, and the radius is half the length: $4$. It
+    is the [[entorno|neighbourhood]] of the numbers less than $4$ away from $-3$.'

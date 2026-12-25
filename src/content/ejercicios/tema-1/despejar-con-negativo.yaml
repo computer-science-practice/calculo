@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- propiedades-de-las-desigualdades
+enunciado:
+  es: Resuelve $5 - 3x > 11$ y da la solución como intervalo.
+  en: Solve $5 - 3x > 11$ and give the solution as an interval.
+respuesta:
+  intervalo: (-inf; -2)
+pistas:
+- es: Al final hay que dividir por un número negativo.
+  en: At the end you have to divide by a negative number.
+explicacion:
+  es: '$-3x > 6$, y al dividir entre $-3$ la desigualdad [[propiedades-de-las-desigualdades|se da la vuelta]]:
+    $x < -2$.'
+  en: '$-3x > 6$, and dividing by $-3$ [[propiedades-de-las-desigualdades|reverses]] the inequality: $x
+    < -2$.'

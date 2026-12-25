@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- supremo-e-infimo
+enunciado:
+  es: Si $A$ y $B$ son conjuntos acotados con supremos $3$ y $7$, ¿cuál es el supremo de $A \cup B$?
+  en: If $A$ and $B$ are bounded sets with suprema $3$ and $7$, what is the supremum of $A \cup B$?
+respuesta:
+  valor: '7'
+pistas:
+- es: Una cota superior de la unión tiene que serlo de los dos.
+  en: An upper bound of the union has to be one for both.
+explicacion:
+  es: 'Hay que acotar los dos conjuntos a la vez: la menor cota que sirve para ambos es el mayor de los
+    dos [[supremo-e-infimo|supremos]], $7$.'
+  en: 'Both sets have to be bounded at once: the smallest bound that works for both is the larger of the
+    two [[supremo-e-infimo|suprema]], $7$.'

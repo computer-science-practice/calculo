@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- supremo-e-infimo
+enunciado:
+  es: '¿Cuál es el supremo del conjunto $\left\{\dfrac{n}{n + 1} : n = 1, 2, 3, \ldots\right\}$?'
+  en: 'What is the supremum of the set $\left\{\dfrac{n}{n + 1} : n = 1, 2, 3, \ldots\right\}$?'
+respuesta:
+  valor: '1'
+pistas:
+- es: Calcula los primeros y mira hacia dónde van.
+  en: Work out the first few and see where they are heading.
+explicacion:
+  es: '$\dfrac{n}{n + 1} = 1 - \dfrac{1}{n + 1}$ siempre es menor que $1$ y se acerca tanto como se quiera:
+    el [[supremo-e-infimo|supremo]] es $1$, y no hay máximo.'
+  en: '$\dfrac{n}{n + 1} = 1 - \dfrac{1}{n + 1}$ is always less than $1$ and gets as close as we like:
+    the [[supremo-e-infimo|supremum]] is $1$, and there is no maximum.'

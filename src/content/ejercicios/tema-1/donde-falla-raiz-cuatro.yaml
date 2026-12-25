@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- numero-real
+enunciado:
+  es: 'Alguien intenta probar con el mismo método que $\sqrt{4}$ es irracional: de $p^2 = 4q^2$ deduce
+    que $p$ es múltiplo de $4$. ¿Dónde está el fallo?'
+  en: 'Someone tries to prove by the same method that $\sqrt{4}$ is irrational: from $p^2 = 4q^2$ they
+    deduce that $p$ is a multiple of $4$. Where is the mistake?'
+opciones:
+- texto:
+    es: En que hay que empezar suponiendo que es irracional
+    en: In that we must start by assuming it is irrational
+  porque:
+    es: Al absurdo se supone lo contrario de lo que se quiere probar.
+    en: By contradiction we assume the opposite of what we want to prove.
+- texto:
+    es: En que un cuadrado puede ser múltiplo de $4$ sin que $p$ lo sea
+    en: In that a square can be a multiple of $4$ without $p$ being one
+  correcta: true
+  porque:
+    es: Con $p = 6$, $p^2 = 36$ es múltiplo de $4$ y $6$, no.
+    en: With $p = 6$, $p^2 = 36$ is a multiple of $4$ and $6$ is not.
+- texto:
+    es: En que $p^2 = 4q^2$ no sale de elevar al cuadrado la fracción
+    en: In that $p^2 = 4q^2$ does not follow from squaring the fraction
+  porque:
+    es: Ese paso es correcto.
+    en: That step is correct.
+- texto:
+    es: En que la fracción simplificada no puede tener $q = 1$
+    en: In that the simplified fraction cannot have $q = 1$
+  porque:
+    es: 'Sí puede: $\sqrt{4} = \frac{2}{1}$.'
+    en: 'It can: $\sqrt{4} = \frac{2}{1}$.'
+pistas:
+- es: Busca un número que no sea múltiplo de $4$ y cuyo cuadrado sí lo sea.
+  en: Look for a number that is not a multiple of $4$ but whose square is.
+explicacion:
+  es: La propiedad vale para los primos, como $2$ y $3$, pero no para $4$. Y menos mal, porque $\sqrt{4}
+    = 2$ es [[numero-real|racional]].
+  en: The property holds for primes, such as $2$ and $3$, but not for $4$. Just as well, because $\sqrt{4}
+    = 2$ is [[numero-real|rational]].

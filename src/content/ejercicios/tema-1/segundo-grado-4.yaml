@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- estudio-del-signo
+enunciado:
+  es: Resuelve $x^2 + 6x + 5 > 0$ y da la solución con intervalos.
+  en: Solve $x^2 + 6x + 5 > 0$ and give the solution with intervals.
+respuesta:
+  intervalo: (-inf; -5) U (-1; +inf)
+pistas:
+- es: Factoriza y mira el signo en cada trozo.
+  en: Factorise and look at the sign on each piece.
+explicacion:
+  es: '$x^2 + 6x + 5 = (x + 1)(x + 5)$ se anula en $-5$ y $-1$: es negativo entre los dos y positivo fuera.
+    El [[estudio-del-signo|estudio del signo]] da $(-\infty, -5) \cup (-1, +\infty)$.'
+  en: '$x^2 + 6x + 5 = (x + 1)(x + 5)$ vanishes at $-5$ and $-1$: it is negative between them and positive
+    outside. The [[estudio-del-signo|sign chart]] gives $(-\infty, -5) \cup (-1, +\infty)$.'

@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- valor-absoluto
+- inecuaciones-con-valor-absoluto
+enunciado:
+  es: Resuelve $|x - 1| + |x - 5| = 10$.
+  en: Solve $|x - 1| + |x - 5| = 10$.
+respuesta:
+  soluciones:
+  - '-2'
+  - '8'
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: Parte la recta en los puntos donde cambia el signo de lo de dentro.
+  en: Split the line at the points where the inside changes sign.
+- es: Entre $1$ y $5$, ¿cuánto vale la suma?
+  en: Between $1$ and $5$, what is the sum?
+explicacion:
+  es: Entre $1$ y $5$ la suma vale siempre $4$. Si $x > 5$, es $2x - 6 = 10$ y $x = 8$. Si $x < 1$, es
+    $6 - 2x = 10$ y $x = -2$. Es una suma de distancias ([[valor-absoluto|valor absoluto]]).
+  en: Between $1$ and $5$ the sum is always $4$. If $x > 5$, it is $2x - 6 = 10$ and $x = 8$. If $x <
+    1$, it is $6 - 2x = 10$ and $x = -2$. It is a sum of distances ([[valor-absoluto|absolute value]]).

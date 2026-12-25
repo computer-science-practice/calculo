@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- valor-absoluto
+- desigualdad-triangular
+enunciado:
+  es: ¿Cuál es el menor valor que puede tomar $|x - 2| + |x + 7|$?
+  en: What is the smallest value that $|x - 2| + |x + 7|$ can take?
+respuesta:
+  valor: '9'
+pistas:
+- es: Es una suma de dos distancias. ¿A qué puntos?
+  en: It is a sum of two distances. To which points?
+explicacion:
+  es: Es la distancia de $x$ a $2$ más la de $x$ a $-7$. Por la [[desigualdad-triangular|desigualdad triangular]]
+    no puede ser menor que la distancia entre los dos puntos, $9$, y vale eso en cualquier punto intermedio.
+  en: It is the distance from $x$ to $2$ plus the distance from $x$ to $-7$. By the [[desigualdad-triangular|triangle
+    inequality]] it cannot be less than the distance between the two points, $9$, and it equals that at
+    any point in between.

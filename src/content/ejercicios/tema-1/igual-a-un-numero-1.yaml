@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- inecuaciones-con-valor-absoluto
+enunciado:
+  es: Resuelve $|x - 3| = 7$.
+  en: Solve $|x - 3| = 7$.
+respuesta:
+  soluciones:
+  - '-4'
+  - '10'
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: ¿Qué dos números tienen valor absoluto $7$?
+  en: Which two numbers have absolute value $7$?
+explicacion:
+  es: $x - 3 = 7$ da $x = 10$, y $x - 3 = -7$ da $x = -4$. El [[inecuaciones-con-valor-absoluto|valor
+    absoluto]] parte la ecuación en dos.
+  en: $x - 3 = 7$ gives $x = 10$, and $x - 3 = -7$ gives $x = -4$. The [[inecuaciones-con-valor-absoluto|absolute
+    value]] splits the equation into two.

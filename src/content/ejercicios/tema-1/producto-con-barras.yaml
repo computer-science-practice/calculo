@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- desigualdad-triangular
+- valor-absoluto
+enunciado:
+  es: ¿Cuál de estas igualdades **no** se cumple siempre?
+  en: Which of these equalities does **not** always hold?
+opciones:
+- texto:
+    es: 'La del opuesto: $|-a| = |a|$'
+    en: 'The one for the opposite: $|-a| = |a|$'
+  porque:
+    es: Un número y su opuesto están a la misma distancia del cero.
+    en: A number and its opposite are at the same distance from zero.
+- texto:
+    es: 'La de la suma: $|a + b| = |a| + |b|$'
+    en: 'The one for sums: $|a + b| = |a| + |b|$'
+  correcta: true
+  porque:
+    es: Falla si tienen signos distintos.
+    en: It fails if the signs are different.
+- texto:
+    es: 'La del producto: $|a \cdot b| = |a| \cdot |b|$'
+    en: 'The one for products: $|a \cdot b| = |a| \cdot |b|$'
+  porque:
+    es: Se cumple siempre.
+    en: It always holds.
+- texto:
+    es: 'La del cuadrado: $|a|^2 = a^2$'
+    en: 'The one for squares: $|a|^2 = a^2$'
+  porque:
+    es: El cuadrado no depende del signo.
+    en: The square does not depend on the sign.
+pistas:
+- es: Prueba con $a = 5$ y $b = -3$.
+  en: Try $a = 5$ and $b = -3$.
+explicacion:
+  es: 'Con la suma solo hay una [[desigualdad-triangular|desigualdad]]: $|a + b| \leq |a| + |b|$.'
+  en: 'For sums there is only an [[desigualdad-triangular|inequality]]: $|a + b| \leq |a| + |b|$.'

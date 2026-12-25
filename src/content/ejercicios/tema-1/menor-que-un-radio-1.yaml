@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- inecuaciones-con-valor-absoluto
+enunciado:
+  es: Resuelve $|x - 2| < 3$ y da la solución como intervalo.
+  en: Solve $|x - 2| < 3$ and give the solution as an interval.
+respuesta:
+  intervalo: (-1; 5)
+pistas:
+- es: Piensa en qué números están a menos de $3$ de otro.
+  en: Think about which numbers are less than $3$ away from another one.
+explicacion:
+  es: 'Son los números a menos de $3$ de $2$: $(-1, 5)$. Es una [[inecuaciones-con-valor-absoluto|inecuación
+    con valor absoluto]].'
+  en: 'They are the numbers less than $3$ away from $2$: $(-1, 5)$. It is an [[inecuaciones-con-valor-absoluto|inequality
+    with absolute value]].'

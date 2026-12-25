@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- estudio-del-signo
+enunciado:
+  es: Resuelve $x^3 - 4x < 0$ y da la solución con intervalos.
+  en: Solve $x^3 - 4x < 0$ and give the solution with intervals.
+respuesta:
+  intervalo: (-inf; -2) U (0; 2)
+pistas:
+- es: Saca factor común y sigue factorizando.
+  en: Take out the common factor and keep factorising.
+explicacion:
+  es: '$x^3 - 4x = x(x - 2)(x + 2)$ se anula en $-2$, $0$ y $2$. El [[estudio-del-signo|signo]] va cambiando
+    en cada uno: negativo, positivo, negativo y positivo.'
+  en: '$x^3 - 4x = x(x - 2)(x + 2)$ vanishes at $-2$, $0$ and $2$. The [[estudio-del-signo|sign]] changes
+    at each one: negative, positive, negative and positive.'

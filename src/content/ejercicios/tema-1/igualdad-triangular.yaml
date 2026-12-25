@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- desigualdad-triangular
+enunciado:
+  es: ¿Cuándo se cumple $|a + b| = |a| + |b|$ con $a$ y $b$ distintos de cero?
+  en: When does $|a + b| = |a| + |b|$ hold for non-zero $a$ and $b$?
+opciones:
+- texto:
+    es: Cuando los dos son positivos, y en ningún otro caso
+    en: When both are positive, and in no other case
+  porque:
+    es: 'También con dos negativos: $|-2 - 3| = 5$.'
+    en: 'Also with two negatives: $|-2 - 3| = 5$.'
+- texto:
+    es: Cuando uno es el opuesto del otro
+    en: When one is the opposite of the other
+  porque:
+    es: Entonces la suma es cero.
+    en: Then the sum is zero.
+- texto:
+    es: Siempre, sean como sean
+    en: Always, whatever they are
+  porque:
+    es: Falla con $5$ y $-3$.
+    en: It fails for $5$ and $-3$.
+- texto:
+    es: Cuando los dos tienen el mismo signo
+    en: When both have the same sign
+  correcta: true
+  porque:
+    es: No se quitan nada al sumarse.
+    en: Nothing cancels when they are added.
+pistas:
+- es: Prueba con dos negativos y con uno de cada signo.
+  en: Try two negatives, and one of each sign.
+explicacion:
+  es: Con el mismo signo, las distancias al cero se suman; con signos distintos, se restan. Es el caso
+    de igualdad de la [[desigualdad-triangular|desigualdad triangular]].
+  en: With the same sign, the distances from zero add up; with different signs, they are subtracted. It
+    is the equality case of the [[desigualdad-triangular|triangle inequality]].

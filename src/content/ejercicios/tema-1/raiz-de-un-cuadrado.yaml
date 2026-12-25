@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- valor-absoluto
+enunciado:
+  es: Si $x < 0$, ¿cuánto vale $\sqrt{x^2}$?
+  en: If $x < 0$, what is $\sqrt{x^2}$?
+opciones:
+- texto:
+    es: Vale $-x$
+    en: It is $-x$
+  correcta: true
+  porque:
+    es: Es positivo, porque $x$ es negativo.
+    en: It is positive, because $x$ is negative.
+- texto:
+    es: No existe
+    en: It does not exist
+  porque:
+    es: '$x^2$ es positivo: la raíz existe.'
+    en: '$x^2$ is positive: the root exists.'
+- texto:
+    es: Vale $x^2$
+    en: It is $x^2$
+  porque:
+    es: Falta hacer la raíz.
+    en: The root still has to be taken.
+- texto:
+    es: Vale $x$
+    en: It is $x$
+  porque:
+    es: Saldría negativo, y una raíz cuadrada no lo es.
+    en: That would be negative, and a square root is not.
+pistas:
+- es: Prueba con $x = -3$.
+  en: Try $x = -3$.
+explicacion:
+  es: $\sqrt{x^2} = |x|$ y, si $x < 0$, el [[valor-absoluto|valor absoluto]] es $-x$.
+  en: $\sqrt{x^2} = |x|$ and, if $x < 0$, the [[valor-absoluto|absolute value]] is $-x$.

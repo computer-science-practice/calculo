@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- inecuaciones-con-valor-absoluto
+enunciado:
+  es: Resuelve $|3x - 1| \leq 8$ y da la solución como intervalo.
+  en: Solve $|3x - 1| \leq 8$ and give the solution as an interval.
+respuesta:
+  intervalo: '[-7/3; 3]'
+pistas:
+- es: Lo de dentro está entre $-8$ y $8$.
+  en: The inside is between $-8$ and $8$.
+explicacion:
+  es: $-8 \leq 3x - 1 \leq 8$; al restar $(-1)$ y dividir entre $3$, $-\dfrac{7}{3} \leq x \leq 3$. Es
+    la forma de resolver una [[inecuaciones-con-valor-absoluto|inecuación con valor absoluto]] "menor
+    que".
+  en: $-8 \leq 3x - 1 \leq 8$; subtracting $(-1)$ and dividing by $3$, $-\dfrac{7}{3} \leq x \leq 3$.
+    That is how a "less than" [[inecuaciones-con-valor-absoluto|inequality with absolute value]] is solved.

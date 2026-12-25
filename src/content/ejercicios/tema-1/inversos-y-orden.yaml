@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- propiedades-de-las-desigualdades
+enunciado:
+  es: Si $0 < a < b$, ¿cuál es el orden correcto?
+  en: If $0 < a < b$, which order is correct?
+opciones:
+- texto:
+    es: El orden $-a < -b$
+    en: The order $-a < -b$
+  porque:
+    es: El opuesto cambia el orden.
+    en: Taking opposites reverses the order.
+- texto:
+    es: El orden $\dfrac{1}{b} < \dfrac{1}{a}$
+    en: The order $\dfrac{1}{b} < \dfrac{1}{a}$
+  correcta: true
+  porque:
+    es: Entre positivos, el inverso cambia el orden.
+    en: Among positive numbers, taking inverses reverses the order.
+- texto:
+    es: El orden $\dfrac{1}{a} < \dfrac{1}{b}$
+    en: The order $\dfrac{1}{a} < \dfrac{1}{b}$
+  porque:
+    es: 'Con $2 < 4$ falla: $\frac{1}{2} > \frac{1}{4}$.'
+    en: 'It fails for $2 < 4$: $\frac{1}{2} > \frac{1}{4}$.'
+- texto:
+    es: El orden $\sqrt{b} < \sqrt{a}$
+    en: The order $\sqrt{b} < \sqrt{a}$
+  porque:
+    es: La raíz conserva el orden.
+    en: The square root keeps the order.
+pistas:
+- es: Prueba con $a = 2$ y $b = 4$.
+  en: Try $a = 2$ and $b = 4$.
+explicacion:
+  es: 'Al dividir $a < b$ entre $ab$, que es positivo, queda $\dfrac{1}{b} < \dfrac{1}{a}$: son las [[propiedades-de-las-desigualdades|propiedades
+    de las desigualdades]].'
+  en: 'Dividing $a < b$ by $ab$, which is positive, gives $\dfrac{1}{b} < \dfrac{1}{a}$: these are the
+    [[propiedades-de-las-desigualdades|properties of inequalities]].'

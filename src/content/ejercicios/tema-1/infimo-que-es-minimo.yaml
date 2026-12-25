@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- supremo-e-infimo
+enunciado:
+  es: ¿Cuál de estos conjuntos tiene mínimo pero no máximo?
+  en: Which of these sets has a minimum but no maximum?
+opciones:
+- texto:
+    es: El intervalo $(-3, 1]$
+    en: The interval $(-3, 1]$
+  porque:
+    es: Tiene máximo, $1$, y no mínimo.
+    en: It has a maximum, $1$, and no minimum.
+- texto:
+    es: El intervalo $[-3, 1)$
+    en: The interval $[-3, 1)$
+  correcta: true
+  porque:
+    es: El $-3$ está dentro y el $1$, no.
+    en: $-3$ is inside and $1$ is not.
+- texto:
+    es: El intervalo $(-3, 1)$
+    en: The interval $(-3, 1)$
+  porque:
+    es: No tiene ninguno.
+    en: It has neither.
+- texto:
+    es: El intervalo $[-3, 1]$
+    en: The interval $[-3, 1]$
+  porque:
+    es: Tiene los dos.
+    en: It has both.
+pistas:
+- es: El mínimo y el máximo tienen que estar en el conjunto.
+  en: The minimum and the maximum have to belong to the set.
+explicacion:
+  es: 'El ínfimo $-3$ está en el conjunto: es mínimo. El [[supremo-e-infimo|supremo]] $1$ no está: no
+    es máximo.'
+  en: 'The infimum $-3$ belongs to the set: it is a minimum. The [[supremo-e-infimo|supremum]] $1$ does
+    not: it is not a maximum.'

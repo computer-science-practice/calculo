@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- estudio-del-signo
+enunciado:
+  es: Resuelve $x^2 - 2x - 8 \leq 0$ y da la solución con intervalos.
+  en: Solve $x^2 - 2x - 8 \leq 0$ and give the solution with intervals.
+respuesta:
+  intervalo: '[-2; 4]'
+pistas:
+- es: Factoriza y mira el signo en cada trozo.
+  en: Factorise and look at the sign on each piece.
+explicacion:
+  es: '$x^2 - 2x - 8 = (x - 4)(x + 2)$ se anula en $-2$ y $4$: es negativo entre los dos y positivo fuera.
+    El [[estudio-del-signo|estudio del signo]] da $[-2, 4]$.'
+  en: '$x^2 - 2x - 8 = (x - 4)(x + 2)$ vanishes at $-2$ and $4$: it is negative between them and positive
+    outside. The [[estudio-del-signo|sign chart]] gives $[-2, 4]$.'

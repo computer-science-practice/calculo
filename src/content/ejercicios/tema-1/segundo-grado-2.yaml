@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- estudio-del-signo
+enunciado:
+  es: Resuelve $x^2 + x - 12 \leq 0$ y da la solución con intervalos.
+  en: Solve $x^2 + x - 12 \leq 0$ and give the solution with intervals.
+respuesta:
+  intervalo: '[-4; 3]'
+pistas:
+- es: Factoriza y mira el signo en cada trozo.
+  en: Factorise and look at the sign on each piece.
+explicacion:
+  es: '$x^2 + x - 12 = (x - 3)(x + 4)$ se anula en $-4$ y $3$: es negativo entre los dos y positivo fuera.
+    El [[estudio-del-signo|estudio del signo]] da $[-4, 3]$.'
+  en: '$x^2 + x - 12 = (x - 3)(x + 4)$ vanishes at $-4$ and $3$: it is negative between them and positive
+    outside. The [[estudio-del-signo|sign chart]] gives $[-4, 3]$.'

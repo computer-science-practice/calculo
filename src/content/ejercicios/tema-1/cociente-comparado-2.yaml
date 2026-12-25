@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- estudio-del-signo
+enunciado:
+  es: Resuelve $\dfrac{x + 4}{x - 1} \geq 2$ y da la solución con intervalos.
+  en: Solve $\dfrac{x + 4}{x - 1} \geq 2$ and give the solution with intervals.
+respuesta:
+  intervalo: (1; 6]
+pistas:
+- es: 'No multipliques por el denominador: compara con cero.'
+  en: 'Do not multiply by the denominator: compare with zero.'
+- es: Pasa todo a un lado y junta en una sola fracción.
+  en: Move everything to one side and combine into a single fraction.
+explicacion:
+  es: 'Todo a un lado: $\dfrac{x + 4}{x - 1} - 2 = -\dfrac{x - 6}{x - 1}$, que tiene que ser mayor o igual
+    que cero. El [[estudio-del-signo|estudio del signo]] da la solución, sin el punto que anula el denominador.'
+  en: 'Everything to one side: $\dfrac{x + 4}{x - 1} - 2 = -\dfrac{x - 6}{x - 1}$, which has to be greater
+    than or equal to zero. The [[estudio-del-signo|sign chart]] gives the solution, without the point
+    where the denominator vanishes.'
