@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- exponencial-y-logaritmo
+enunciado:
+  es: Calcula $\ln(e^5) + \ln 1$.
+  en: Find $\ln(e^5) + \ln 1$.
+respuesta:
+  valor: '5'
+pistas:
+- es: El logaritmo y la exponencial se deshacen.
+  en: The logarithm and the exponential undo each other.
+explicacion:
+  es: $\ln(e^5) = 5$ y $\ln 1 = 0$, porque $e^0 = 1$. El [[exponencial-y-logaritmo|logaritmo]] es la inversa
+    de la exponencial.
+  en: $\ln(e^5) = 5$ and $\ln 1 = 0$, because $e^0 = 1$. The [[exponencial-y-logaritmo|logarithm]] is
+    the inverse of the exponential.

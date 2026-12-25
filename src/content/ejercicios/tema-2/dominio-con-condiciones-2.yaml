@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- dominio
+enunciado:
+  es: Halla el dominio de $f(x) = \dfrac{\ln x}{x - 5}$.
+  en: Find the domain of $f(x) = \dfrac{\ln x}{x - 5}$.
+respuesta:
+  intervalo: (0; 5) U (5; +inf)
+pistas:
+- es: Escribe todas las condiciones que tienen que cumplirse.
+  en: Write down all the conditions that must hold.
+explicacion:
+  es: Hacen falta $x > 0$ y $x \neq 5$. El [[dominio|dominio]] son los números que lo cumplen todo.
+  en: We need $x > 0$ and $x \neq 5$. The [[dominio|domain]] is the set of numbers that satisfy everything.

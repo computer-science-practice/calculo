@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- funcion-elemental
+enunciado:
+  es: ¿Con qué piezas se construye $f(x) = \ln(\cos x + 2)$?
+  en: Which pieces is $f(x) = \ln(\cos x + 2)$ built from?
+opciones:
+- texto:
+    es: El producto de un logaritmo y un coseno
+    en: The product of a logarithm and a cosine
+  porque:
+    es: El logaritmo se aplica al resultado, no se multiplica.
+    en: The logarithm is applied to the result, not multiplied.
+- texto:
+    es: La suma de un logaritmo y un coseno
+    en: The sum of a logarithm and a cosine
+  porque:
+    es: Todo lo de dentro va dentro del logaritmo.
+    en: Everything inside is inside the logarithm.
+- texto:
+    es: Un logaritmo, una suma y un coseno por fuera
+    en: A logarithm, a sum and a cosine on the outside
+  porque:
+    es: Esa sería $\cos(\ln x + 2)$.
+    en: That would be $\cos(\ln x + 2)$.
+- texto:
+    es: Un coseno, una suma y un logaritmo por fuera
+    en: A cosine, a sum and a logarithm on the outside
+  correcta: true
+  porque:
+    es: Se hacen en ese orden.
+    en: They are done in that order.
+pistas:
+- es: ¿Qué se calcula primero?
+  en: What is calculated first?
+explicacion:
+  es: Primero $\cos x$, luego se suma $2$ y al final se toma el logaritmo. Todas las [[funcion-elemental|funciones
+    elementales]] se construyen así, operando y componiendo.
+  en: First $\cos x$, then $2$ is added and finally the logarithm is taken. All [[funcion-elemental|elementary
+    functions]] are built like this, by operating and composing.

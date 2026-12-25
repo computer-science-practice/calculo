@@ -1,0 +1,16 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- dominio
+enunciado:
+  es: Halla el dominio de $f(x) = \dfrac{\sqrt{x + 1}}{x - 2}$.
+  en: Find the domain of $f(x) = \dfrac{\sqrt{x + 1}}{x - 2}$.
+respuesta:
+  intervalo: '[-1; 2) U (2; +inf)'
+pistas:
+- es: Escribe todas las condiciones que tienen que cumplirse.
+  en: Write down all the conditions that must hold.
+explicacion:
+  es: Hacen falta $x + 1 \geq 0$ y $x \neq 2$. El [[dominio|dominio]] son los números que lo cumplen todo.
+  en: We need $x + 1 \geq 0$ and $x \neq 2$. The [[dominio|domain]] is the set of numbers that satisfy
+    everything.

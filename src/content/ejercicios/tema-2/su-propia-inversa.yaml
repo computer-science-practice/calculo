@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- funcion-inversa
+enunciado:
+  es: ¿Para qué valor de $a$ es $f(x) = \dfrac{x + 1}{x + a}$ su propia inversa?
+  en: For which value of $a$ is $f(x) = \dfrac{x + 1}{x + a}$ its own inverse?
+respuesta:
+  valor: '-1'
+etiqueta:
+  es: $a =$
+  en: $a =$
+pistas:
+- es: Calcula la inversa en función de $a$ y compárala con $f$.
+  en: Find the inverse in terms of $a$ and compare it with $f$.
+explicacion:
+  es: De $y(x + a) = x + 1$ sale $x = \dfrac{1 - ay}{y - 1}$, es decir, $f^{-1}(x) = \dfrac{-ax + 1}{x
+    - 1}$. Coincide con $f$ si $a = -1$. Entonces la [[funcion-inversa|inversa]] de $f$ es ella misma.
+  en: From $y(x + a) = x + 1$ we get $x = \dfrac{1 - ay}{y - 1}$, that is, $f^{-1}(x) = \dfrac{-ax + 1}{x
+    - 1}$. It matches $f$ if $a = -1$. Then the [[funcion-inversa|inverse]] of $f$ is $f$ itself.

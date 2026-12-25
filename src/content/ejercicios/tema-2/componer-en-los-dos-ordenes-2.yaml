@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- composicion-de-funciones
+enunciado:
+  es: Con $f(x) = x + 2$ y $g(x) = \dfrac{1}{x - 3}$, calcula $(f \circ g)(x)$.
+  en: With $f(x) = x + 2$ and $g(x) = \dfrac{1}{x - 3}$, find $(f \circ g)(x)$.
+respuesta:
+  valor: (2x - 5)/(x - 3)
+etiqueta:
+  es: $(f \circ g)(x) =$
+  en: $(f \circ g)(x) =$
+variables:
+- x
+pistas:
+- es: En $f \circ g$ se aplica primero la de la derecha.
+  en: In $f \circ g$ the one on the right is applied first.
+explicacion:
+  es: '$(f \circ g)(x) = f(g(x))$: se pone $\dfrac{1}{x - 3}$ donde $f$ tiene la $x$ y queda $\dfrac{2x
+    - 5}{x - 3}$. En el otro orden saldría $\dfrac{1}{x - 1}$: la [[composicion-de-funciones|composición]]
+    no se puede cambiar de orden.'
+  en: '$(f \circ g)(x) = f(g(x))$: we put $\dfrac{1}{x - 3}$ where $f$ has $x$ and get $\dfrac{2x - 5}{x
+    - 3}$. In the other order we would get $\dfrac{1}{x - 1}$: the order of a [[composicion-de-funciones|composition]]
+    cannot be swapped.'

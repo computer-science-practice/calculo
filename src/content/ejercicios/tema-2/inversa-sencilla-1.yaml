@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- funcion-inversa
+enunciado:
+  es: Halla la inversa de $f(x) = 3x - 6$.
+  en: Find the inverse of $f(x) = 3x - 6$.
+respuesta:
+  valor: x/3 + 2
+etiqueta:
+  es: $f^{-1}(x) =$
+  en: $f^{-1}(x) =$
+variables:
+- x
+pistas:
+- es: Despeja $x$ en $y = f(x)$.
+  en: Solve $y = f(x)$ for $x$.
+explicacion:
+  es: 'Se despeja $x$ en $y = 3x - 6$ y se cambian los nombres: $f^{-1}(x) = \dfrac{x}{3} + 2$. La [[funcion-inversa|inversa]]
+    deshace, en orden contrario, lo que hace $f$.'
+  en: 'Solve $y = 3x - 6$ for $x$ and swap the names: $f^{-1}(x) = \dfrac{x}{3} + 2$. The [[funcion-inversa|inverse]]
+    undoes, in reverse order, what $f$ does.'

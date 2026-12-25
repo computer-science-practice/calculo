@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- composicion-de-funciones
+enunciado:
+  es: Con $f(x) = 3x$ y $g(x) = \operatorname{sen} x$, calcula $(f \circ g)(x)$.
+  en: With $f(x) = 3x$ and $g(x) = \operatorname{sen} x$, find $(f \circ g)(x)$.
+respuesta:
+  valor: 3sen(x)
+etiqueta:
+  es: $(f \circ g)(x) =$
+  en: $(f \circ g)(x) =$
+variables:
+- x
+pistas:
+- es: En $f \circ g$ se aplica primero la de la derecha.
+  en: In $f \circ g$ the one on the right is applied first.
+explicacion:
+  es: '$(f \circ g)(x) = f(g(x))$: se pone $\operatorname{sen} x$ donde $f$ tiene la $x$ y queda $3 \operatorname{sen}
+    x$. En el otro orden saldría $\operatorname{sen}(3x)$: la [[composicion-de-funciones|composición]]
+    no se puede cambiar de orden.'
+  en: '$(f \circ g)(x) = f(g(x))$: we put $\operatorname{sen} x$ where $f$ has $x$ and get $3 \operatorname{sen}
+    x$. In the other order we would get $\operatorname{sen}(3x)$: the order of a [[composicion-de-funciones|composition]]
+    cannot be swapped.'

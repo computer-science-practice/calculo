@@ -1,0 +1,30 @@
+tipo: test
+dificultad: media
+conceptos:
+- funcion-inyectiva
+- funcion-acotada
+enunciado:
+  es: ¿Verdadero o falso? Si una función crece en todo su dominio, entonces es inyectiva.
+  en: True or false? If a function is increasing on its whole domain, then it is injective.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+pistas:
+- es: ¿Puede tomar dos veces el mismo valor?
+  en: Can it take the same value twice?
+explicacion:
+  es: 'Si $x_1 < x_2$, entonces $f(x_1) < f(x_2)$: nunca coinciden. Por eso las funciones que solo crecen
+    son [[funcion-inyectiva|inyectivas]] y tienen inversa.'
+  en: 'If $x_1 < x_2$, then $f(x_1) < f(x_2)$: they never coincide. That is why functions that only increase
+    are [[funcion-inyectiva|injective]] and have an inverse.'

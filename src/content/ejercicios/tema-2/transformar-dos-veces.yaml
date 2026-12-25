@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- transformaciones-de-graficas
+enunciado:
+  es: La gráfica de $f$ pasa por $(6, 5)$. ¿Por qué punto pasa seguro la de $g(x) = 3 - f(2x)$?
+  en: The graph of $f$ passes through $(6, 5)$. Which point is certainly on that of $g(x) = 3 - f(2x)$?
+respuesta:
+  punto:
+  - '3'
+  - '-2'
+pistas:
+- es: ¿Qué $x$ hace que lo de dentro valga $6$?
+  en: Which $x$ makes the inside equal $6$?
+explicacion:
+  es: Lo de dentro vale $6$ si $2x = 6$, es decir, $x = 3$. Entonces $g(3) = 3 - f(6) = 3 - 5$, que es
+    $-2$. La [[transformaciones-de-graficas|transformación]] $f(2x)$ encoge la gráfica en horizontal.
+  en: The inside is $6$ if $2x = 6$, that is, $x = 3$. Then $g(3) = 3 - f(6) = 3 - 5$, which is $-2$.
+    The [[transformaciones-de-graficas|transformation]] $f(2x)$ shrinks the graph horizontally.

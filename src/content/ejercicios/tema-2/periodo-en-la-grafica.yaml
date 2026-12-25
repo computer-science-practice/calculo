@@ -1,0 +1,36 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- funcion-periodica
+enunciado:
+  es: ¿Cuál es el periodo de la función de la gráfica?
+  en: What is the period of the function in the graph?
+figura:
+  grafica:
+    descripcion:
+      es: Onda que sale del origen, sube a 2 en x = π/4, vuelve a cero en π/2, baja a −2 en 3π/4 y se
+        repite desde π.
+      en: Wave starting at the origin, rising to 2 at x = π/4, back to zero at π/2, down to −2 at 3π/4
+        and repeating from π.
+    x:
+    - -3.2
+    - 6.5
+    y:
+    - -3
+    - 3
+    curvas:
+    - f: 2sen(2x)
+    radianes: true
+    paso:
+    - 1.5707963267948966
+    - 1
+respuesta:
+  valor: pi
+pistas:
+- es: Busca cuándo vuelve a empezar el mismo dibujo.
+  en: Look for when the same drawing starts again.
+explicacion:
+  es: La onda completa, con su subida y su bajada, ocupa de $0$ a $\pi$. Es $2 \operatorname{sen}(2x)$,
+    con [[funcion-periodica|periodo]] $\dfrac{2\pi}{2} = \pi$.
+  en: The full wave, with its rise and its fall, goes from $0$ to $\pi$. It is $2 \operatorname{sen}(2x)$,
+    with [[funcion-periodica|period]] $\dfrac{2\pi}{2} = \pi$.

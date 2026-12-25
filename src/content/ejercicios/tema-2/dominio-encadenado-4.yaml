@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- dominio
+enunciado:
+  es: Halla el dominio de $f(x) = \dfrac{1}{\sqrt{x} - 3}$.
+  en: Find the domain of $f(x) = \dfrac{1}{\sqrt{x} - 3}$.
+respuesta:
+  intervalo: '[0; 9) U (9; +inf)'
+pistas:
+- es: Mira de dentro afuera qué condición pone cada pieza.
+  en: Look from the inside out at the condition each piece imposes.
+- es: ¿Basta con una condición?
+  en: Is one condition enough?
+explicacion:
+  es: Hace falta $x \geq 0$ para la raíz y $\sqrt{x} \neq 3$ para el denominador, es decir, $x \neq 9$.
+    Ese es el [[dominio|dominio]].
+  en: We need $x \geq 0$ for the root and $\sqrt{x} \neq 3$ for the denominator, that is, $x \neq 9$.
+    That is the [[dominio|domain]].

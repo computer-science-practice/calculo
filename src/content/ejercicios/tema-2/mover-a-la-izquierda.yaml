@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- transformaciones-de-graficas
+enunciado:
+  es: ¿Cómo se obtiene la gráfica de $\sqrt{x + 3}$ a partir de la de $\sqrt{x}$?
+  en: How do we get the graph of $\sqrt{x + 3}$ from that of $\sqrt{x}$?
+opciones:
+- texto:
+    es: Moviéndola $3$ unidades hacia arriba
+    en: Moving it $3$ units up
+  porque:
+    es: Esa es $\sqrt{x} + 3$.
+    en: That is $\sqrt{x} + 3$.
+- texto:
+    es: Moviéndola $3$ unidades a la derecha
+    en: Moving it $3$ units to the right
+  porque:
+    es: Esa es $\sqrt{x - 3}$.
+    en: That is $\sqrt{x - 3}$.
+- texto:
+    es: Moviéndola $3$ unidades a la izquierda
+    en: Moving it $3$ units to the left
+  correcta: true
+  porque:
+    es: Empieza en $x = -3$.
+    en: It starts at $x = -3$.
+- texto:
+    es: Moviéndola $3$ unidades hacia abajo
+    en: Moving it $3$ units down
+  porque:
+    es: Esa es $\sqrt{x} - 3$.
+    en: That is $\sqrt{x} - 3$.
+pistas:
+- es: ¿Dónde empieza cada una?
+  en: Where does each one start?
+explicacion:
+  es: El valor que $\sqrt{x}$ toma en $0$ se toma ahora en $-3$. Es una de las [[transformaciones-de-graficas|transformaciones]]
+    básicas.
+  en: The value $\sqrt{x}$ takes at $0$ is now taken at $-3$. It is one of the basic [[transformaciones-de-graficas|transformations]].

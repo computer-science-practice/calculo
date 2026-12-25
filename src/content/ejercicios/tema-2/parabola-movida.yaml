@@ -1,0 +1,57 @@
+tipo: test
+dificultad: media
+conceptos:
+- transformaciones-de-graficas
+enunciado:
+  es: La gráfica es la parábola $y = x^2$ movida y reflejada. ¿Cuál es su fórmula?
+  en: The graph is the parabola $y = x^2$ moved and reflected. What is its formula?
+figura:
+  grafica:
+    descripcion:
+      es: Parábola abierta hacia abajo con el vértice en (2, 3), que corta el eje Y en −1.
+      en: Parabola opening downwards with its vertex at (2, 3), cutting the Y axis at −1.
+    x:
+    - -1
+    - 5
+    y:
+    - -3
+    - 4
+    curvas:
+    - f: 3 - (x - 2)^2
+    puntos:
+    - x: 2
+      y: 3
+opciones:
+- texto:
+    es: La fórmula $3 - (x - 2)^2$
+    en: The formula $3 - (x - 2)^2$
+  correcta: true
+  porque:
+    es: Reflejada, $2$ a la derecha y $3$ arriba.
+    en: Reflected, $2$ to the right and $3$ up.
+- texto:
+    es: La fórmula $3 - (x + 2)^2$
+    en: The formula $3 - (x + 2)^2$
+  porque:
+    es: Su vértice está en $x = -2$.
+    en: Its vertex is at $x = -2$.
+- texto:
+    es: La fórmula $(x - 2)^2 + 3$
+    en: The formula $(x - 2)^2 + 3$
+  porque:
+    es: Se abre hacia arriba.
+    en: It opens upwards.
+- texto:
+    es: La fórmula $-(x - 3)^2 + 2$
+    en: The formula $-(x - 3)^2 + 2$
+  porque:
+    es: Su vértice es $(3, 2)$.
+    en: Its vertex is $(3, 2)$.
+pistas:
+- es: ¿Dónde está el vértice y hacia dónde se abre?
+  en: Where is the vertex and which way does it open?
+explicacion:
+  es: '$-x^2$ se abre hacia abajo; $-(x - 2)^2$ la lleva a la derecha, y el $+3$ la sube: vértice $(2,
+    3)$. Son tres [[transformaciones-de-graficas|transformaciones]].'
+  en: '$-x^2$ opens downwards; $-(x - 2)^2$ takes it to the right, and $+3$ raises it: vertex $(2, 3)$.
+    These are three [[transformaciones-de-graficas|transformations]].'

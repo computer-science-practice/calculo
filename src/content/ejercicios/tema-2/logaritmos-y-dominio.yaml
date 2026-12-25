@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- exponencial-y-logaritmo
+- dominio
+enunciado:
+  es: Resuelve $\ln x + \ln(x - 3) = \ln 10$.
+  en: Solve $\ln x + \ln(x - 3) = \ln 10$.
+respuesta:
+  soluciones:
+  - '5'
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: Junta los logaritmos de la izquierda.
+  en: Combine the logarithms on the left.
+- es: Comprueba si las soluciones están en el dominio.
+  en: Check whether the solutions are in the domain.
+explicacion:
+  es: $x(x - 3) = 10$ da $x = 5$ y $x = -2$. Con $x = -2$ no se puede calcular $\ln x$, así que solo vale
+    $5$. Los [[exponencial-y-logaritmo|logaritmos]] obligan a comprobar.
+  en: $x(x - 3) = 10$ gives $x = 5$ and $x = -2$. With $x = -2$, $\ln x$ cannot be calculated, so only
+    $5$ is valid. [[exponencial-y-logaritmo|Logarithms]] force us to check.

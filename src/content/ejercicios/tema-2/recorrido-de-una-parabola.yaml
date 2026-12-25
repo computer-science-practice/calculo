@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- recorrido
+enunciado:
+  es: ¿Cuál es el recorrido de $f(x) = x^2 - 5$?
+  en: What is the range of $f(x) = x^2 - 5$?
+respuesta:
+  intervalo: '[-5; +inf)'
+pistas:
+- es: ¿Cuál es el menor valor de $x^2$?
+  en: What is the smallest value of $x^2$?
+explicacion:
+  es: $x^2 \geq 0$, así que $x^2 - 5 \geq -5$, y se llega a todos esos valores. Es el [[recorrido|recorrido]].
+  en: $x^2 \geq 0$, so $x^2 - 5 \geq -5$, and all those values are reached. It is the [[recorrido|range]].

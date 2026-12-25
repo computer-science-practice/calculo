@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- exponencial-y-logaritmo
+enunciado:
+  es: Resuelve $e^{2x - 1} = 5$.
+  en: Solve $e^{2x - 1} = 5$.
+respuesta:
+  soluciones:
+  - (1 + ln(5))/2
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: Toma logaritmos en los dos lados.
+  en: Take logarithms on both sides.
+explicacion:
+  es: $2x - 1 = \ln 5$, así que $x = \dfrac{1 + \ln 5}{2}$. El [[exponencial-y-logaritmo|logaritmo]] baja
+    el exponente.
+  en: $2x - 1 = \ln 5$, so $x = \dfrac{1 + \ln 5}{2}$. The [[exponencial-y-logaritmo|logarithm]] brings
+    the exponent down.

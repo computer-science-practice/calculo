@@ -13,3 +13,4 @@ resultado exacto ($\sqrt{2}$, no $1{,}41$).
 ## Funciones y límites
 
 1. [Los números reales](tema-1/) · [examen](tema-1/examen/)
+2. [Funciones](tema-2/) · [examen](tema-2/examen/)

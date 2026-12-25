@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- dominio
+enunciado:
+  es: Halla el dominio de $f(x) = \sqrt{x^2 - 4}$.
+  en: Find the domain of $f(x) = \sqrt{x^2 - 4}$.
+respuesta:
+  intervalo: (-inf; -2] U [2; +inf)
+pistas:
+- es: Escribe todas las condiciones que tienen que cumplirse.
+  en: Write down all the conditions that must hold.
+explicacion:
+  es: Hace falta $x^2 \geq 4$, es decir, $|x| \geq 2$. El [[dominio|dominio]] son los números que lo cumplen
+    todo.
+  en: We need $x^2 \geq 4$, that is, $|x| \geq 2$. The [[dominio|domain]] is the set of numbers that satisfy
+    everything.

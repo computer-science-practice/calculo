@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- composicion-de-funciones
+enunciado:
+  es: Con $f(x) = 2x - 1$ y $g(x) = e^x$, calcula $(g \circ f)(x)$.
+  en: With $f(x) = 2x - 1$ and $g(x) = e^x$, find $(g \circ f)(x)$.
+respuesta:
+  valor: e^(2x - 1)
+etiqueta:
+  es: $(g \circ f)(x) =$
+  en: $(g \circ f)(x) =$
+variables:
+- x
+pistas:
+- es: ¿Cuál de las dos se aplica primero?
+  en: Which of the two is applied first?
+explicacion:
+  es: 'Primero se aplica $f$ y a su resultado, $g$: $g(f(x)) = e^{2x - 1}$. Es la [[composicion-de-funciones|composición]]
+    $g \circ f$.'
+  en: 'First $f$ is applied and then $g$ to its result: $g(f(x)) = e^{2x - 1}$. It is the [[composicion-de-funciones|composition]]
+    $g \circ f$.'

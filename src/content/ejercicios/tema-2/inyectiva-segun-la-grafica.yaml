@@ -1,0 +1,52 @@
+tipo: test
+dificultad: baja
+conceptos:
+- funcion-inyectiva
+enunciado:
+  es: ¿Es inyectiva la función de la gráfica?
+  en: Is the function in the graph injective?
+figura:
+  grafica:
+    descripcion:
+      es: Curva que baja desde arriba a la izquierda, tiene un mínimo en (1, −1) y vuelve a subir.
+      en: Curve that comes down from the upper left, has a minimum at (1, −1) and goes up again.
+    x:
+    - -2
+    - 4
+    y:
+    - -2
+    - 5
+    curvas:
+    - f: (x - 1)^2 - 1
+opciones:
+- texto:
+    es: 'No: hay valores de $y$ que no se alcanzan'
+    en: 'No: some values of $y$ are not reached'
+  porque:
+    es: Eso habla del recorrido.
+    en: That is about the range.
+- texto:
+    es: 'Sí: cada recta vertical la corta una vez'
+    en: 'Yes: each vertical line cuts it once'
+  porque:
+    es: Eso dice que es una función, no que sea inyectiva.
+    en: That says it is a function, not that it is injective.
+- texto:
+    es: 'No: hay rectas horizontales que la cortan dos veces'
+    en: 'No: some horizontal lines cut it twice'
+  correcta: true
+  porque:
+    es: Por ejemplo, el eje X, en $0$ y en $2$.
+    en: For example the X axis, at $0$ and at $2$.
+- texto:
+    es: 'Sí: existe para todos los números reales'
+    en: 'Yes: it exists for all real numbers'
+  porque:
+    es: Eso habla del dominio.
+    en: That is about the domain.
+pistas:
+- es: ¿Hay dos $x$ con el mismo valor?
+  en: Are there two $x$ with the same value?
+explicacion:
+  es: 'Vale $0$ en $x = 0$ y en $x = 2$: números distintos con el mismo valor, así que no es [[funcion-inyectiva|inyectiva]].'
+  en: 'It is $0$ at $x = 0$ and at $x = 2$: different numbers with the same value, so it is not [[funcion-inyectiva|injective]].'

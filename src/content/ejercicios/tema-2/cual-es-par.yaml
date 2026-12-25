@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- simetria-de-una-funcion
+enunciado:
+  es: ¿Cuál de estas funciones es par?
+  en: Which of these functions is even?
+opciones:
+- texto:
+    es: La función $\operatorname{sen} x$
+    en: The function $\operatorname{sen} x$
+  porque:
+    es: Es impar.
+    en: It is odd.
+- texto:
+    es: La función $x^4 - 2x^2$
+    en: The function $x^4 - 2x^2$
+  correcta: true
+  porque:
+    es: Al cambiar $x$ por $-x$ no cambia.
+    en: Replacing $x$ with $-x$ does not change it.
+- texto:
+    es: La función $x^3 + x$
+    en: The function $x^3 + x$
+  porque:
+    es: 'Cambia de signo: es impar.'
+    en: 'It changes sign: it is odd.'
+- texto:
+    es: La función $x^2 + x$
+    en: The function $x^2 + x$
+  porque:
+    es: No es par ni impar.
+    en: It is neither even nor odd.
+pistas:
+- es: Cambia $x$ por $-x$.
+  en: Replace $x$ with $-x$.
+explicacion:
+  es: '$(-x)^4 - 2(-x)^2 = x^4 - 2x^2$: es [[simetria-de-una-funcion|par]], con la gráfica simétrica respecto
+    al eje Y.'
+  en: '$(-x)^4 - 2(-x)^2 = x^4 - 2x^2$: it is [[simetria-de-una-funcion|even]], with a graph symmetric
+    about the Y axis.'

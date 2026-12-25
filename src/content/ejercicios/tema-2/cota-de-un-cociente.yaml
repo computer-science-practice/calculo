@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- funcion-acotada
+enunciado:
+  es: ¿Qué se puede asegurar de $f(x) = \dfrac{\operatorname{sen} x}{x^2 + 1}$?
+  en: What can be said about $f(x) = \dfrac{\operatorname{sen} x}{x^2 + 1}$?
+opciones:
+- texto:
+    es: 'Que está acotada: $|f(x)| \leq 1$'
+    en: 'That it is bounded: $|f(x)| \leq 1$'
+  correcta: true
+  porque:
+    es: El numerador no pasa de $1$ y el denominador es al menos $1$.
+    en: The numerator is at most $1$ and the denominator at least $1$.
+- texto:
+    es: Que solo existe para $x$ entre $-1$ y $1$
+    en: That it only exists for $x$ between $-1$ and $1$
+  porque:
+    es: El denominador nunca es cero.
+    en: The denominator is never zero.
+- texto:
+    es: Que está acotada solo por abajo, por $0$
+    en: That it is only bounded below, by $0$
+  porque:
+    es: Toma valores negativos.
+    en: It takes negative values.
+- texto:
+    es: Que no está acotada, porque el denominador crece sin parar
+    en: That it is not bounded, because the denominator grows without stopping
+  porque:
+    es: Eso hace la fracción más pequeña.
+    en: That makes the fraction smaller.
+pistas:
+- es: Acota por separado el numerador y el denominador.
+  en: Bound the numerator and the denominator separately.
+explicacion:
+  es: '$|\operatorname{sen} x| \leq 1$ y $x^2 + 1 \geq 1$, así que el cociente no pasa de $1$ en valor
+    absoluto: está [[funcion-acotada|acotada]].'
+  en: '$|\operatorname{sen} x| \leq 1$ and $x^2 + 1 \geq 1$, so the quotient does not exceed $1$ in absolute
+    value: it is [[funcion-acotada|bounded]].'

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- simetria-de-una-funcion
+enunciado:
+  es: El producto de dos funciones impares, ¿cómo es?
+  en: What is the product of two odd functions like?
+opciones:
+- texto:
+    es: Es par
+    en: It is even
+  correcta: true
+  porque:
+    es: Los dos cambios de signo se anulan.
+    en: The two changes of sign cancel.
+- texto:
+    es: Depende de las funciones
+    en: It depends on the functions
+  porque:
+    es: Sale lo mismo con cualquiera.
+    en: The result is the same for any of them.
+- texto:
+    es: No es par ni impar
+    en: It is neither even nor odd
+  porque:
+    es: Siempre tiene simetría.
+    en: It always has a symmetry.
+- texto:
+    es: Es impar
+    en: It is odd
+  porque:
+    es: Prueba con $x \cdot x$.
+    en: Try $x \cdot x$.
+pistas:
+- es: Calcula $f(-x) \cdot g(-x)$.
+  en: Work out $f(-x) \cdot g(-x)$.
+explicacion:
+  es: $f(-x) \cdot g(-x) = (-f(x)) \cdot (-g(x))$, que es $f(x) \cdot g(x)$. Por ejemplo, $x \operatorname{sen}
+    x$ es [[simetria-de-una-funcion|par]].
+  en: $f(-x) \cdot g(-x) = (-f(x)) \cdot (-g(x))$, which is $f(x) \cdot g(x)$. For example, $x \operatorname{sen}
+    x$ is [[simetria-de-una-funcion|even]].

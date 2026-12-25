@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- funciones-trigonometricas-inversas
+enunciado:
+  es: Calcula $\operatorname{arcsen}\left(\operatorname{sen} \dfrac{5\pi}{6}\right)$.
+  en: Find $\operatorname{arcsen}\left(\operatorname{sen} \dfrac{5\pi}{6}\right)$.
+respuesta:
+  valor: pi/6
+pistas:
+- es: ¿Entre qué valores está siempre el arcoseno?
+  en: Between which values is the arcsine always?
+explicacion:
+  es: $\operatorname{sen} \dfrac{5\pi}{6} = \dfrac{1}{2}$, y el ángulo entre $-\frac{\pi}{2}$ y $\frac{\pi}{2}$
+    con ese seno es $\dfrac{\pi}{6}$. El [[funciones-trigonometricas-inversas|arcoseno]] no deshace el
+    seno fuera de ese trozo.
+  en: $\operatorname{sen} \dfrac{5\pi}{6} = \dfrac{1}{2}$, and the angle between $-\frac{\pi}{2}$ and
+    $\frac{\pi}{2}$ with that sine is $\dfrac{\pi}{6}$. The [[funciones-trigonometricas-inversas|arcsine]]
+    does not undo the sine outside that piece.

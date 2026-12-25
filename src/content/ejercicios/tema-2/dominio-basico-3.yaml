@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- dominio
+enunciado:
+  es: Halla el dominio de $f(x) = \ln(3 - x)$.
+  en: Find the domain of $f(x) = \ln(3 - x)$.
+respuesta:
+  intervalo: (-inf; 3)
+pistas:
+- es: ¿Para qué números no se puede calcular?
+  en: For which numbers can it not be calculated?
+explicacion:
+  es: Solo hay logaritmo de números positivos, y eso da el [[dominio|dominio]].
+  en: Only positive numbers have a logarithm, and that gives the [[dominio|domain]].

@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- funcion-inversa
+enunciado:
+  es: Halla la inversa de $f(x) = \dfrac{3x}{x + 4}$.
+  en: Find the inverse of $f(x) = \dfrac{3x}{x + 4}$.
+respuesta:
+  valor: (4x)/(3 - x)
+etiqueta:
+  es: $f^{-1}(x) =$
+  en: $f^{-1}(x) =$
+variables:
+- x
+pistas:
+- es: Quita el denominador y junta los términos con $x$.
+  en: Clear the denominator and gather the terms with $x$.
+- es: Saca factor común $x$.
+  en: Take out the common factor $x$.
+explicacion:
+  es: 'De $y = \dfrac{3x}{x + 4}$ sale $xy + 4y = 3x$. Se juntan los términos con $x$, se saca factor
+    común y se cambian los nombres: $f^{-1}(x) = \dfrac{4x}{3 - x}$.'
+  en: 'From $y = \dfrac{3x}{x + 4}$ we get $xy + 4y = 3x$. Gather the terms with $x$, take out the common
+    factor and swap the names: $f^{-1}(x) = \dfrac{4x}{3 - x}$. That is the [[funcion-inversa|inverse]].'

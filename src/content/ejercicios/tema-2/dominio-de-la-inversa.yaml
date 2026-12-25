@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- funcion-inversa
+- recorrido
+enunciado:
+  es: La función $f(x) = \sqrt{x - 2}$ tiene dominio $[2, +\infty)$ y recorrido $[0, +\infty)$. ¿Cuál
+    es el dominio de $f^{-1}$?
+  en: The function $f(x) = \sqrt{x - 2}$ has domain $[2, +\infty)$ and range $[0, +\infty)$. What is the
+    domain of $f^{-1}$?
+respuesta:
+  intervalo: '[0; +inf)'
+pistas:
+- es: 'La inversa va al revés: ¿de dónde a dónde?'
+  en: 'The inverse goes the other way: from where to where?'
+explicacion:
+  es: El dominio de la [[funcion-inversa|inversa]] es el recorrido de $f$. Su fórmula, $x^2 + 2$, se podría
+    calcular para todo $x$, pero la inversa solo es esa en $[0, +\infty)$.
+  en: The domain of the [[funcion-inversa|inverse]] is the range of $f$. Its formula, $x^2 + 2$, could
+    be calculated for every $x$, but the inverse is only that on $[0, +\infty)$.

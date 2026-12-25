@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- dominio
+enunciado:
+  es: Halla el dominio de $f(x) = \sqrt{x + 6}$.
+  en: Find the domain of $f(x) = \sqrt{x + 6}$.
+respuesta:
+  intervalo: '[-6; +inf)'
+pistas:
+- es: ¿Para qué números no se puede calcular?
+  en: For which numbers can it not be calculated?
+explicacion:
+  es: Lo de dentro de una raíz cuadrada no puede ser negativo, y eso da el [[dominio|dominio]].
+  en: The inside of a square root cannot be negative, and that gives the [[dominio|domain]].

@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- composicion-de-funciones
+enunciado:
+  es: Con $f(x) = x^2$ y $g(x) = x + 3$, calcula $(g \circ f)(x)$.
+  en: With $f(x) = x^2$ and $g(x) = x + 3$, find $(g \circ f)(x)$.
+respuesta:
+  valor: x^2 + 3
+etiqueta:
+  es: $(g \circ f)(x) =$
+  en: $(g \circ f)(x) =$
+variables:
+- x
+pistas:
+- es: ¿Cuál de las dos se aplica primero?
+  en: Which of the two is applied first?
+explicacion:
+  es: 'Primero se aplica $f$ y a su resultado, $g$: $g(f(x)) = x^2 + 3$. Es la [[composicion-de-funciones|composición]]
+    $g \circ f$.'
+  en: 'First $f$ is applied and then $g$ to its result: $g(f(x)) = x^2 + 3$. It is the [[composicion-de-funciones|composition]]
+    $g \circ f$.'

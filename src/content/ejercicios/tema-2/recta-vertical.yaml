@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- funcion
+enunciado:
+  es: ¿Cuál de estas curvas **no** es la gráfica de una función $y = f(x)$?
+  en: Which of these curves is **not** the graph of a function $y = f(x)$?
+opciones:
+- texto:
+    es: Una circunferencia
+    en: A circle
+  correcta: true
+  porque:
+    es: Hay rectas verticales que la cortan en dos puntos.
+    en: Some vertical lines cut it at two points.
+- texto:
+    es: La curva de $y = \operatorname{sen} x$
+    en: The curve $y = \operatorname{sen} x$
+  porque:
+    es: A cada $x$ le da un solo valor.
+    en: It gives a single value for each $x$.
+- texto:
+    es: Una recta horizontal
+    en: A horizontal line
+  porque:
+    es: Es una función constante.
+    en: It is a constant function.
+- texto:
+    es: Una parábola con el eje vertical
+    en: A parabola with a vertical axis
+  porque:
+    es: Cada vertical la corta una vez.
+    en: Each vertical line cuts it once.
+pistas:
+- es: A cada $x$ le tiene que tocar un solo valor.
+  en: Each $x$ must have a single value.
+explicacion:
+  es: Si una recta vertical corta dos veces, esa $x$ tendría dos valores, y una [[funcion|función]] da
+    uno solo.
+  en: If a vertical line cuts it twice, that $x$ would have two values, and a [[funcion|function]] gives
+    only one.

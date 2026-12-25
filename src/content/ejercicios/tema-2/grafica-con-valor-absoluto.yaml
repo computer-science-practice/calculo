@@ -1,0 +1,56 @@
+tipo: test
+dificultad: alta
+conceptos:
+- transformaciones-de-graficas
+enunciado:
+  es: ¿Cuál es la fórmula de la función de la gráfica?
+  en: What is the formula of the function in the graph?
+figura:
+  grafica:
+    descripcion:
+      es: 'Curva en forma de uve doble: corta el eje X en −2 y en 2, y entre los dos hay un arco hacia
+        arriba con el máximo en (0, 4).'
+      en: 'W-shaped curve: it meets the X axis at −2 and at 2, and between them there is an arch with
+        its maximum at (0, 4).'
+    x:
+    - -4
+    - 4
+    y:
+    - -1
+    - 6
+    curvas:
+    - f: abs(x^2 - 4)
+opciones:
+- texto:
+    es: La fórmula $|x|^2 - 4$
+    en: The formula $|x|^2 - 4$
+  porque:
+    es: Es lo mismo que $x^2 - 4$.
+    en: It is the same as $x^2 - 4$.
+- texto:
+    es: La fórmula $|x^2 - 4|$
+    en: The formula $|x^2 - 4|$
+  correcta: true
+  porque:
+    es: La parte negativa de $x^2 - 4$ se refleja hacia arriba.
+    en: The negative part of $x^2 - 4$ is reflected upwards.
+- texto:
+    es: La fórmula $x^2 - 4$
+    en: The formula $x^2 - 4$
+  porque:
+    es: Baja hasta $-4$ en el centro.
+    en: It goes down to $-4$ in the middle.
+- texto:
+    es: La fórmula $4 - x^2$
+    en: The formula $4 - x^2$
+  porque:
+    es: Es negativa fuera de $[-2, 2]$.
+    en: It is negative outside $[-2, 2]$.
+pistas:
+- es: Nunca es negativa. ¿Qué operación lo asegura?
+  en: It is never negative. Which operation guarantees that?
+explicacion:
+  es: 'Es la parábola $x^2 - 4$ con lo que quedaba bajo el eje X reflejado: una [[transformaciones-de-graficas|transformación]]
+    con valor absoluto.'
+  en: 'It is the parabola $x^2 - 4$ with the part below the X axis reflected: a [[transformaciones-de-graficas|transformation]]
+    with an absolute value.'

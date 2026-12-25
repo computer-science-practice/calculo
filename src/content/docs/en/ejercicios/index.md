@@ -13,3 +13,4 @@ exact result is given ($\sqrt{2}$, not $1{,}41$).
 ## Functions and limits
 
 1. [The real numbers](tema-1/) · [exam](tema-1/examen/)
+2. [Functions](tema-2/) · [exam](tema-2/examen/)

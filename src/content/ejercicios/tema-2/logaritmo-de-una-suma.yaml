@@ -1,0 +1,29 @@
+tipo: test
+dificultad: baja
+conceptos:
+- exponencial-y-logaritmo
+enunciado:
+  es: ¿Verdadero o falso? $\ln(a + b) = \ln a + \ln b$ para todos los $a$ y $b$ positivos.
+  en: True or false? $\ln(a + b) = \ln a + \ln b$ for all positive $a$ and $b$.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: Prueba con $a = b = 1$.
+  en: Try $a = b = 1$.
+explicacion:
+  es: 'Con $a = b = 1$ queda $\ln 2$ a un lado y $0$ al otro. La regla es para el producto: $\ln(ab) =
+    \ln a + \ln b$ ([[exponencial-y-logaritmo|logaritmos]]).'
+  en: 'With $a = b = 1$ we get $\ln 2$ on one side and $0$ on the other. The rule is for products: $\ln(ab)
+    = \ln a + \ln b$ ([[exponencial-y-logaritmo|logarithms]]).'

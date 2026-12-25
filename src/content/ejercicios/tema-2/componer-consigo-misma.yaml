@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- composicion-de-funciones
+enunciado:
+  es: Con $f(x) = \dfrac{1}{1 - x}$, simplifica $(f \circ f)(x)$.
+  en: With $f(x) = \dfrac{1}{1 - x}$, simplify $(f \circ f)(x)$.
+respuesta:
+  valor: (x - 1)/x
+variables:
+- x
+pistas:
+- es: Pon toda la fracción donde está la $x$.
+  en: Put the whole fraction where $x$ is.
+explicacion:
+  es: $\dfrac{1}{1 - \frac{1}{1 - x}} = \dfrac{1 - x}{(1 - x) - 1} = \dfrac{x - 1}{x}$. [[composicion-de-funciones|Componer]]
+    una función consigo misma no es elevarla al cuadrado.
+  en: $\dfrac{1}{1 - \frac{1}{1 - x}} = \dfrac{1 - x}{(1 - x) - 1} = \dfrac{x - 1}{x}$. [[composicion-de-funciones|Composing]]
+    a function with itself is not squaring it.

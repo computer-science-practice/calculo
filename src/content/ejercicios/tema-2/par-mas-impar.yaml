@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- simetria-de-una-funcion
+enunciado:
+  es: Toda función $f$ con dominio $\mathbb{R}$ es la suma de una par y una impar. ¿Cuál es la parte par?
+  en: Every function $f$ with domain $\mathbb{R}$ is the sum of an even one and an odd one. Which is the
+    even part?
+opciones:
+- texto:
+    es: La función $f(|x|)$
+    en: The function $f(|x|)$
+  porque:
+    es: Es par, pero la resta $f(x) - f(|x|)$ no es impar.
+    en: It is even, but the difference $f(x) - f(|x|)$ is not odd.
+- texto:
+    es: La función $\dfrac{f(x) + f(-x)}{2}$
+    en: The function $\dfrac{f(x) + f(-x)}{2}$
+  correcta: true
+  porque:
+    es: No cambia al poner $-x$.
+    en: It does not change when $-x$ is used.
+- texto:
+    es: La función $\dfrac{f(x) - f(-x)}{2}$
+    en: The function $\dfrac{f(x) - f(-x)}{2}$
+  porque:
+    es: 'Cambia de signo: es la parte impar.'
+    en: 'It changes sign: it is the odd part.'
+- texto:
+    es: La función $f(x) \cdot f(-x)$
+    en: The function $f(x) \cdot f(-x)$
+  porque:
+    es: Es par, pero no suma $f$ con ninguna impar.
+    en: It is even, but it does not add up to $f$ with an odd one.
+pistas:
+- es: ¿Qué combinación de $f(x)$ y $f(-x)$ queda igual al cambiar el signo de $x$?
+  en: Which combination of $f(x)$ and $f(-x)$ stays the same when the sign of $x$ changes?
+explicacion:
+  es: Al sumar $\dfrac{f(x) + f(-x)}{2}$, que es [[simetria-de-una-funcion|par]], y $\dfrac{f(x) - f(-x)}{2}$,
+    que es impar, queda $f(x)$.
+  en: Adding $\dfrac{f(x) + f(-x)}{2}$, which is [[simetria-de-una-funcion|even]], and $\dfrac{f(x) -
+    f(-x)}{2}$, which is odd, gives $f(x)$.

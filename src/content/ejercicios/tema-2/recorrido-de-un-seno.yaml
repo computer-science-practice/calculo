@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- recorrido
+- funciones-trigonometricas
+enunciado:
+  es: ¿Cuál es el recorrido de $f(x) = 5 - 2 \operatorname{sen}(3x)$?
+  en: What is the range of $f(x) = 5 - 2 \operatorname{sen}(3x)$?
+respuesta:
+  intervalo: '[3; 7]'
+pistas:
+- es: Empieza por el recorrido del seno.
+  en: Start with the range of the sine.
+explicacion:
+  es: $-1 \leq \operatorname{sen}(3x) \leq 1$; al multiplicar por $-2$ y sumar $5$ queda entre $3$ y $7$.
+    El $3$ de dentro cambia el periodo, no el [[recorrido|recorrido]].
+  en: $-1 \leq \operatorname{sen}(3x) \leq 1$; multiplying by $-2$ and adding $5$ gives values between
+    $3$ and $7$. The $3$ inside changes the period, not the [[recorrido|range]].

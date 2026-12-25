@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- dominio
+enunciado:
+  es: Halla el dominio de $f(x) = \ln\left(\dfrac{x - 1}{x + 2}\right)$.
+  en: Find the domain of $f(x) = \ln\left(\dfrac{x - 1}{x + 2}\right)$.
+respuesta:
+  intervalo: (-inf; -2) U (1; +inf)
+pistas:
+- es: Mira de dentro afuera qué condición pone cada pieza.
+  en: Look from the inside out at the condition each piece imposes.
+- es: ¿Basta con una condición?
+  en: Is one condition enough?
+explicacion:
+  es: Hace falta $\dfrac{x - 1}{x + 2} > 0$, y el estudio del signo lo da fuera de $[-2, 1]$. Ese es el
+    [[dominio|dominio]].
+  en: We need $\dfrac{x - 1}{x + 2} > 0$, and the sign chart gives it outside $[-2, 1]$. That is the [[dominio|domain]].

@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- funcion-periodica
+enunciado:
+  es: ¿Cuál es el periodo de $\operatorname{sen}(4x)$?
+  en: What is the period of $\operatorname{sen}(4x)$?
+respuesta:
+  valor: pi/2
+pistas:
+- es: Al multiplicar la $x$ por $4$, todo pasa cuatro veces más deprisa.
+  en: Multiplying $x$ by $4$ makes everything happen four times as fast.
+explicacion:
+  es: '$\dfrac{2\pi}{4} = \dfrac{\pi}{2}$: el [[funcion-periodica|periodo]] se divide entre $4$.'
+  en: '$\dfrac{2\pi}{4} = \dfrac{\pi}{2}$: the [[funcion-periodica|period]] is divided by $4$.'

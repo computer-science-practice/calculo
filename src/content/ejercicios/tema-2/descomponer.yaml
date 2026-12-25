@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- composicion-de-funciones
+enunciado:
+  es: ¿De qué dos funciones es composición $h(x) = \ln(x^2 + 1)$, si se aplica primero $f$ y después $g$?
+  en: $h(x) = \ln(x^2 + 1)$ is a composition of which two functions, if $f$ is applied first and then
+    $g$?
+opciones:
+- texto:
+    es: De $f(x) = \ln x$ y $g(x) = x^2 + 1$
+    en: Of $f(x) = \ln x$ and $g(x) = x^2 + 1$
+  porque:
+    es: Sale $(\ln x)^2 + 1$.
+    en: That gives $(\ln x)^2 + 1$.
+- texto:
+    es: De $f(x) = x^2$ y $g(x) = \ln x + 1$
+    en: Of $f(x) = x^2$ and $g(x) = \ln x + 1$
+  porque:
+    es: Sale $\ln(x^2) + 1$.
+    en: That gives $\ln(x^2) + 1$.
+- texto:
+    es: De $f(x) = x + 1$ y $g(x) = \ln(x^2)$
+    en: Of $f(x) = x + 1$ and $g(x) = \ln(x^2)$
+  porque:
+    es: Sale $\ln((x + 1)^2)$.
+    en: That gives $\ln((x + 1)^2)$.
+- texto:
+    es: De $f(x) = x^2 + 1$ y $g(x) = \ln x$
+    en: Of $f(x) = x^2 + 1$ and $g(x) = \ln x$
+  correcta: true
+  porque:
+    es: Dentro está el polinomio, y por fuera, el logaritmo.
+    en: The polynomial is inside and the logarithm outside.
+pistas:
+- es: ¿Qué harías primero al calcular $h(2)$?
+  en: What would you do first to calculate $h(2)$?
+explicacion:
+  es: 'Con $x = 2$ se calcula primero $2^2 + 1 = 5$ y después $\ln 5$: ese es el orden de la [[composicion-de-funciones|composición]].'
+  en: 'With $x = 2$ we first find $2^2 + 1 = 5$ and then $\ln 5$: that is the order of the [[composicion-de-funciones|composition]].'

@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- dominio
+enunciado:
+  es: Halla el dominio de $f(x) = \dfrac{1}{x - 4}$.
+  en: Find the domain of $f(x) = \dfrac{1}{x - 4}$.
+respuesta:
+  intervalo: (-inf; 4) U (4; +inf)
+pistas:
+- es: ¿Para qué números no se puede calcular?
+  en: For which numbers can it not be calculated?
+explicacion:
+  es: Un denominador no puede ser cero, y eso da el [[dominio|dominio]].
+  en: A denominator cannot be zero, and that gives the [[dominio|domain]].

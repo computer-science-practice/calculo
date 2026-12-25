@@ -1,0 +1,67 @@
+tipo: test
+dificultad: media
+conceptos:
+- funcion-a-trozos
+enunciado:
+  es: ¿Qué función a trozos es la de la gráfica?
+  en: Which piecewise function is the one in the graph?
+figura:
+  grafica:
+    descripcion:
+      es: 'Dos trozos: la recta que sube hasta (1, 2), con círculo vacío, y la horizontal y = −1 desde
+        (1, −1), con círculo relleno.'
+      en: 'Two pieces: the line rising to (1, 2), with an open circle, and the horizontal line y = −1
+        from (1, −1), with a filled circle.'
+    x:
+    - -3
+    - 4
+    y:
+    - -3
+    - 4
+    curvas:
+    - f: x + 1
+      hasta: 1
+      color: 0
+    - f: '-1'
+      desde: 1
+      color: 0
+    puntos:
+    - x: 1
+      y: 2
+      abierto: true
+    - x: 1
+      y: -1
+opciones:
+- texto:
+    es: La que vale $x + 1$ si $x < 1$ y $-1$ si $x \geq 1$
+    en: The one equal to $x + 1$ if $x < 1$ and $-1$ if $x \geq 1$
+  correcta: true
+  porque:
+    es: El círculo relleno está en la horizontal.
+    en: The filled circle is on the horizontal line.
+- texto:
+    es: La que vale $x + 2$ si $x < 1$ y $-1$ si $x \geq 1$
+    en: The one equal to $x + 2$ if $x < 1$ and $-1$ if $x \geq 1$
+  porque:
+    es: La recta corta el eje Y en $1$, no en $2$.
+    en: The line cuts the Y axis at $1$, not at $2$.
+- texto:
+    es: La que vale $-1$ si $x < 1$ y $x + 1$ si $x \geq 1$
+    en: The one equal to $-1$ if $x < 1$ and $x + 1$ if $x \geq 1$
+  porque:
+    es: Los trozos están cambiados.
+    en: The pieces are swapped.
+- texto:
+    es: La que vale $x + 1$ si $x \leq 1$ y $-1$ si $x > 1$
+    en: The one equal to $x + 1$ if $x \leq 1$ and $-1$ if $x > 1$
+  porque:
+    es: En $x = 1$ valdría $2$, y ahí el círculo está vacío.
+    en: At $x = 1$ it would be $2$, and the circle there is open.
+pistas:
+- es: Un círculo relleno dice cuánto vale la función en ese punto.
+  en: A filled circle says what the function equals at that point.
+explicacion:
+  es: A la izquierda es la recta $y = x + 1$; en $x = 1$ manda el círculo relleno, $-1$. Es una [[funcion-a-trozos|función
+    a trozos]].
+  en: On the left it is the line $y = x + 1$; at $x = 1$ the filled circle decides, $-1$. It is a [[funcion-a-trozos|piecewise
+    function]].

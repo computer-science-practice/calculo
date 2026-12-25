@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- funciones-trigonometricas
+enunciado:
+  es: Si $\operatorname{sen} x = \dfrac{3}{5}$ y $x$ está entre $0$ y $\dfrac{\pi}{2}$, calcula $\operatorname{sen}(2x)$.
+  en: If $\operatorname{sen} x = \dfrac{3}{5}$ and $x$ is between $0$ and $\dfrac{\pi}{2}$, find $\operatorname{sen}(2x)$.
+respuesta:
+  valor: 24/25
+pistas:
+- es: Primero hace falta el coseno.
+  en: First you need the cosine.
+explicacion:
+  es: $\cos x = \sqrt{1 - \dfrac{9}{25}} = \dfrac{4}{5}$, positivo en ese trozo. Con la [[funciones-trigonometricas|identidad]]
+    del doble, $2 \cdot \dfrac{3}{5} \cdot \dfrac{4}{5} = \dfrac{24}{25}$.
+  en: $\cos x = \sqrt{1 - \dfrac{9}{25}} = \dfrac{4}{5}$, positive on that piece. With the double-angle
+    [[funciones-trigonometricas|identity]], $2 \cdot \dfrac{3}{5} \cdot \dfrac{4}{5} = \dfrac{24}{25}$.

@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- funcion-inversa
+- exponencial-y-logaritmo
+enunciado:
+  es: Halla la inversa de $f(x) = 2^x - 5$.
+  en: Find the inverse of $f(x) = 2^x - 5$.
+respuesta:
+  valor: ln(x + 5)/ln(2)
+etiqueta:
+  es: $f^{-1}(x) =$
+  en: $f^{-1}(x) =$
+variables:
+- x
+pistas:
+- es: La exponencial y el logaritmo se deshacen el uno al otro.
+  en: The exponential and the logarithm undo each other.
+explicacion:
+  es: 'Se despeja $x$ en $y = 2^x - 5$, usando que la exponencial y el [[exponencial-y-logaritmo|logaritmo]]
+    son inversos, y se cambian los nombres: $f^{-1}(x) = \dfrac{\ln(x + 5)}{\ln 2}$.'
+  en: 'Solve $y = 2^x - 5$ for $x$, using that the exponential and the [[exponencial-y-logaritmo|logarithm]]
+    are inverses, and swap the names: $f^{-1}(x) = \dfrac{\ln(x + 5)}{\ln 2}$.'

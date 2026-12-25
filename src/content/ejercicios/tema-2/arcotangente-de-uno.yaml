@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- funciones-trigonometricas-inversas
+enunciado:
+  es: Calcula $\operatorname{arctg} 1$, en radianes.
+  en: Find $\operatorname{arctg} 1$, in radians.
+respuesta:
+  valor: pi/4
+pistas:
+- es: ¿Qué ángulo tiene tangente $1$?
+  en: Which angle has tangent $1$?
+explicacion:
+  es: $\operatorname{tg} \frac{\pi}{4} = 1$, y $\frac{\pi}{4}$ está entre $-\frac{\pi}{2}$ y $\frac{\pi}{2}$,
+    que es donde da sus valores el [[funciones-trigonometricas-inversas|arcotangente]].
+  en: $\operatorname{tg} \frac{\pi}{4} = 1$, and $\frac{\pi}{4}$ is between $-\frac{\pi}{2}$ and $\frac{\pi}{2}$,
+    which is where the [[funciones-trigonometricas-inversas|arctangent]] takes its values.

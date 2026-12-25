@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- funcion-inversa
+enunciado:
+  es: Halla la inversa de $f(x) = \dfrac{2x - 5}{x + 1}$.
+  en: Find the inverse of $f(x) = \dfrac{2x - 5}{x + 1}$.
+respuesta:
+  valor: (x + 5)/(2 - x)
+etiqueta:
+  es: $f^{-1}(x) =$
+  en: $f^{-1}(x) =$
+variables:
+- x
+pistas:
+- es: Quita el denominador y junta los términos con $x$.
+  en: Clear the denominator and gather the terms with $x$.
+- es: Saca factor común $x$.
+  en: Take out the common factor $x$.
+explicacion:
+  es: 'De $y = \dfrac{2x - 5}{x + 1}$ sale $xy + y = 2x - 5$. Se juntan los términos con $x$, se saca
+    factor común y se cambian los nombres: $f^{-1}(x) = \dfrac{x + 5}{2 - x}$.'
+  en: 'From $y = \dfrac{2x - 5}{x + 1}$ we get $xy + y = 2x - 5$. Gather the terms with $x$, take out
+    the common factor and swap the names: $f^{-1}(x) = \dfrac{x + 5}{2 - x}$. That is the [[funcion-inversa|inverse]].'

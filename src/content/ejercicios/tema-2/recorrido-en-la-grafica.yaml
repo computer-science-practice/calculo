@@ -1,0 +1,39 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- recorrido
+enunciado:
+  es: La gráfica muestra la función entera. ¿Cuál es su recorrido?
+  en: The graph shows the whole function. What is its range?
+figura:
+  grafica:
+    descripcion:
+      es: Arco que sale de (−2, 0), sube hasta (0, 4) y baja hasta (3, −5); los dos extremos están incluidos.
+      en: Arch starting at (−2, 0), rising to (0, 4) and falling to (3, −5); both endpoints are included.
+    x:
+    - -3
+    - 4
+    y:
+    - -6
+    - 5
+    curvas:
+    - f: 4 - x^2
+      desde: -2
+      hasta: 3
+    puntos:
+    - x: -2
+      y: 0
+    - x: 0
+      y: 4
+    - x: 3
+      y: -5
+respuesta:
+  intervalo: '[-5; 4]'
+pistas:
+- es: Mira los valores en el eje Y.
+  en: Look at the values on the Y axis.
+explicacion:
+  es: Los valores van desde el más bajo, $-5$, hasta el más alto, $4$, y pasan por todos los intermedios.
+    El intervalo $[-2, 3]$ es el dominio, no el [[recorrido|recorrido]].
+  en: The values go from the lowest, $-5$, to the highest, $4$, through all those in between. The interval
+    $[-2, 3]$ is the domain, not the [[recorrido|range]].

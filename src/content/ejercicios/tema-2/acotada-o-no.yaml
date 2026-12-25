@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- funcion-acotada
+enunciado:
+  es: ¿Cuál de estas funciones está acotada en todo su dominio?
+  en: Which of these functions is bounded on its whole domain?
+opciones:
+- texto:
+    es: La función $3 \cos x$
+    en: The function $3 \cos x$
+  correcta: true
+  porque:
+    es: Está siempre entre $-3$ y $3$.
+    en: It is always between $-3$ and $3$.
+- texto:
+    es: La función $x^3$
+    en: The function $x^3$
+  porque:
+    es: Toma valores tan grandes como se quiera.
+    en: It takes values as large as we like.
+- texto:
+    es: La función $e^x$
+    en: The function $e^x$
+  porque:
+    es: Solo está acotada por abajo.
+    en: It is only bounded below.
+- texto:
+    es: La función $\ln x$
+    en: The function $\ln x$
+  porque:
+    es: No tiene cota por ningún lado.
+    en: It has no bound on either side.
+pistas:
+- es: Busca una que no pase de cierto valor, ni por arriba ni por abajo.
+  en: Look for one that does not go beyond a certain value, above or below.
+explicacion:
+  es: '$|3 \cos x| \leq 3$ para todo $x$: está [[funcion-acotada|acotada]].'
+  en: '$|3 \cos x| \leq 3$ for every $x$: it is [[funcion-acotada|bounded]].'

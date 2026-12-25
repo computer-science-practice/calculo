@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- composicion-de-funciones
+enunciado:
+  es: Con $f(x) = \dfrac{1}{x}$ y $g(x) = x^2 - 1$, calcula $(f \circ g)(x)$.
+  en: With $f(x) = \dfrac{1}{x}$ and $g(x) = x^2 - 1$, find $(f \circ g)(x)$.
+respuesta:
+  valor: 1/(x^2 - 1)
+etiqueta:
+  es: $(f \circ g)(x) =$
+  en: $(f \circ g)(x) =$
+variables:
+- x
+pistas:
+- es: En $f \circ g$ se aplica primero la de la derecha.
+  en: In $f \circ g$ the one on the right is applied first.
+explicacion:
+  es: '$(f \circ g)(x) = f(g(x))$: se pone $x^2 - 1$ donde $f$ tiene la $x$ y queda $\dfrac{1}{x^2 - 1}$.
+    En el otro orden saldría $-1 + x^{-2}$: la [[composicion-de-funciones|composición]] no se puede cambiar
+    de orden.'
+  en: '$(f \circ g)(x) = f(g(x))$: we put $x^2 - 1$ where $f$ has $x$ and get $\dfrac{1}{x^2 - 1}$. In
+    the other order we would get $-1 + x^{-2}$: the order of a [[composicion-de-funciones|composition]]
+    cannot be swapped.'

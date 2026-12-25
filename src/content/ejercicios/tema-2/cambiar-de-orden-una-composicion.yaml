@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- composicion-de-funciones
+enunciado:
+  es: Si $f(2) = 5$, $g(2) = 3$, $f(3) = 7$ y $g(5) = 1$, ¿cuánto vale $(g \circ f)(2)$?
+  en: If $f(2) = 5$, $g(2) = 3$, $f(3) = 7$ and $g(5) = 1$, what is $(g \circ f)(2)$?
+respuesta:
+  valor: '1'
+pistas:
+- es: Empieza por $f(2)$.
+  en: Start with $f(2)$.
+explicacion:
+  es: $(g \circ f)(2) = g(f(2)) = g(5)$, que es $1$. El $7$ sale en el otro orden de la [[composicion-de-funciones|composición]].
+  en: $(g \circ f)(2) = g(f(2)) = g(5)$, which is $1$. The $7$ comes from the other order of the [[composicion-de-funciones|composition]].

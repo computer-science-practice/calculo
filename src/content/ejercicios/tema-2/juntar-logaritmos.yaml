@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- exponencial-y-logaritmo
+enunciado:
+  es: Escribe $2 \ln x - \ln(x + 1)$ como un solo logaritmo, con $x > 0$. ¿Qué queda dentro?
+  en: Write $2 \ln x - \ln(x + 1)$ as a single logarithm, with $x > 0$. What is left inside?
+respuesta:
+  valor: x^2/(x + 1)
+variables:
+- x
+pistas:
+- es: Primero pasa el $2$ al exponente.
+  en: First move the $2$ into the exponent.
+explicacion:
+  es: '$2 \ln x = \ln(x^2)$, y una resta de logaritmos es el logaritmo del cociente: $\ln \dfrac{x^2}{x
+    + 1}$ ([[exponencial-y-logaritmo|reglas de los logaritmos]]).'
+  en: '$2 \ln x = \ln(x^2)$, and a difference of logarithms is the logarithm of the quotient: $\ln \dfrac{x^2}{x
+    + 1}$ ([[exponencial-y-logaritmo|rules of logarithms]]).'

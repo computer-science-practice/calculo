@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- funcion-periodica
+- funciones-trigonometricas
+enunciado:
+  es: ¿Cuál es el periodo de $f(x) = \operatorname{sen}^2 x$?
+  en: What is the period of $f(x) = \operatorname{sen}^2 x$?
+respuesta:
+  valor: pi
+pistas:
+- es: ¿Qué le pasa al seno al sumar $\pi$?
+  en: What happens to the sine when $\pi$ is added?
+- es: Prueba a escribirlo con $\cos(2x)$.
+  en: Try writing it with $\cos(2x)$.
+explicacion:
+  es: '$\operatorname{sen}(x + \pi) = -\operatorname{sen} x$, y al elevar al cuadrado el signo se va:
+    se repite cada $\pi$. También se ve en $\operatorname{sen}^2 x = \dfrac{1 - \cos(2x)}{2}$, cuyo [[funcion-periodica|periodo]]
+    es $\dfrac{2\pi}{2} = \pi$.'
+  en: '$\operatorname{sen}(x + \pi) = -\operatorname{sen} x$, and squaring removes the sign: it repeats
+    every $\pi$. It can also be seen in $\operatorname{sen}^2 x = \dfrac{1 - \cos(2x)}{2}$, whose [[funcion-periodica|period]]
+    is $\dfrac{2\pi}{2} = \pi$.'

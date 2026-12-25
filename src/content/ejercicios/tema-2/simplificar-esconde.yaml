@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- composicion-de-funciones
+- dominio
+enunciado:
+  es: Con $f(x) = \ln x$ y $g(x) = e^{2x}$, ¿qué es $g \circ f$?
+  en: With $f(x) = \ln x$ and $g(x) = e^{2x}$, what is $g \circ f$?
+opciones:
+- texto:
+    es: La función $x^2$, para todo número real
+    en: The function $x^2$, for every real number
+  porque:
+    es: Con $x = -1$ no se puede calcular $\ln x$.
+    en: With $x = -1$, $\ln x$ cannot be calculated.
+- texto:
+    es: La función $x^2$, pero solo para $x > 0$
+    en: The function $x^2$, but only for $x > 0$
+  correcta: true
+  porque:
+    es: El logaritmo se calcula primero.
+    en: The logarithm is calculated first.
+- texto:
+    es: La función $2x$, pero solo para $x > 0$
+    en: The function $2x$, but only for $x > 0$
+  porque:
+    es: $e^{2 \ln x} = (e^{\ln x})^2$.
+    en: $e^{2 \ln x} = (e^{\ln x})^2$.
+- texto:
+    es: La función $2x$, para todo número real
+    en: The function $2x$, for every real number
+  porque:
+    es: Esa es $f \circ g$.
+    en: That is $f \circ g$.
+pistas:
+- es: Calcula $e^{2 \ln x}$ y piensa qué números admite el primer paso.
+  en: Work out $e^{2 \ln x}$ and think about which numbers the first step allows.
+explicacion:
+  es: $e^{2 \ln x} = e^{\ln(x^2)} = x^2$, con $x > 0$, porque antes hay que calcular $\ln x$. El dominio
+    de una [[composicion-de-funciones|composición]] se mira antes de simplificar.
+  en: $e^{2 \ln x} = e^{\ln(x^2)} = x^2$, with $x > 0$, because $\ln x$ has to be calculated first. The
+    domain of a [[composicion-de-funciones|composition]] is found before simplifying.

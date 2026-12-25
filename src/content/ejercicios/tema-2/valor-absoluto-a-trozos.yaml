@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- funcion-a-trozos
+enunciado:
+  es: ¿Cómo se escribe $f(x) = |x + 1| - |x|$ para $x < -1$?
+  en: How is $f(x) = |x + 1| - |x|$ written for $x < -1$?
+opciones:
+- texto:
+    es: Como la constante $1$
+    en: As the constant $1$
+  porque:
+    es: Eso sale para $x \geq 0$.
+    en: That is the result for $x \geq 0$.
+- texto:
+    es: Como la recta $-2x - 1$
+    en: As the line $-2x - 1$
+  porque:
+    es: 'El segundo valor absoluto se resta: $-(-x) = x$.'
+    en: 'The second absolute value is subtracted: $-(-x) = x$.'
+- texto:
+    es: Como la recta $2x + 1$
+    en: As the line $2x + 1$
+  porque:
+    es: Eso sale entre $-1$ y $0$.
+    en: That is the result between $-1$ and $0$.
+- texto:
+    es: Como la constante $-1$
+    en: As the constant $-1$
+  correcta: true
+  porque:
+    es: $-(x + 1) + x = -1$.
+    en: $-(x + 1) + x = -1$.
+pistas:
+- es: ¿Qué signo tienen $x + 1$ y $x$ ahí?
+  en: What are the signs of $x + 1$ and $x$ there?
+explicacion:
+  es: 'Los dos son negativos: $|x + 1| = -x - 1$ y $|x| = -x$. La diferencia es $(-x - 1) - (-x) = -1$.
+    Con valores absolutos salen [[funcion-a-trozos|funciones a trozos]].'
+  en: 'Both are negative: $|x + 1| = -x - 1$ and $|x| = -x$. The difference is $(-x - 1) - (-x) = -1$.
+    Absolute values give [[funcion-a-trozos|piecewise functions]].'

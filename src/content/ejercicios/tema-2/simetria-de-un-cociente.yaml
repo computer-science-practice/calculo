@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- simetria-de-una-funcion
+enunciado:
+  es: ¿Qué simetría tiene $f(x) = \dfrac{x^3}{x^2 + 1}$?
+  en: What symmetry does $f(x) = \dfrac{x^3}{x^2 + 1}$ have?
+opciones:
+- texto:
+    es: No es par ni impar
+    en: It is neither even nor odd
+  porque:
+    es: Comprueba qué pasa con $-x$.
+    en: Check what happens with $-x$.
+- texto:
+    es: Es impar
+    en: It is odd
+  correcta: true
+  porque:
+    es: El numerador cambia de signo y el denominador, no.
+    en: The numerator changes sign and the denominator does not.
+- texto:
+    es: Es par y también impar
+    en: It is both even and odd
+  porque:
+    es: Eso solo le pasa a la función cero.
+    en: That only happens to the zero function.
+- texto:
+    es: Es par
+    en: It is even
+  porque:
+    es: $f(1) = \frac{1}{2}$ y $f(-1) = -\frac{1}{2}$.
+    en: $f(1) = \frac{1}{2}$ and $f(-1) = -\frac{1}{2}$.
+pistas:
+- es: Cambia $x$ por $-x$ arriba y abajo.
+  en: Replace $x$ with $-x$ above and below.
+explicacion:
+  es: '$\dfrac{(-x)^3}{(-x)^2 + 1} = -\dfrac{x^3}{x^2 + 1}$: es [[simetria-de-una-funcion|impar]].'
+  en: '$\dfrac{(-x)^3}{(-x)^2 + 1} = -\dfrac{x^3}{x^2 + 1}$: it is [[simetria-de-una-funcion|odd]].'

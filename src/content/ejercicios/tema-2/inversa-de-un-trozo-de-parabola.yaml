@@ -1,0 +1,27 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- funcion-inversa
+- funcion-inyectiva
+enunciado:
+  es: La función $f(x) = x^2 - 4x$, mirada solo en $[2, +\infty)$, es inyectiva. Halla su inversa.
+  en: The function $f(x) = x^2 - 4x$, considered only on $[2, +\infty)$, is injective. Find its inverse.
+respuesta:
+  valor: 2 + raiz(x + 4)
+etiqueta:
+  es: $f^{-1}(x) =$
+  en: $f^{-1}(x) =$
+variables:
+- x
+pistas:
+- es: Completa el cuadrado.
+  en: Complete the square.
+- es: 'Al hacer la raíz salen dos signos: ¿cuál corresponde a $x \geq 2$?'
+  en: 'Taking the root gives two signs: which one corresponds to $x \geq 2$?'
+explicacion:
+  es: '$y = (x - 2)^2 - 4$, así que $x - 2 = \pm \sqrt{y + 4}$. Como $x \geq 2$, se toma el signo más:
+    $f^{-1}(x) = 2 + \sqrt{x + 4}$. Elegir el trozo hace [[funcion-inyectiva|inyectiva]] la función y
+    decide el signo.'
+  en: '$y = (x - 2)^2 - 4$, so $x - 2 = \pm \sqrt{y + 4}$. As $x \geq 2$, we take the plus sign: $f^{-1}(x)
+    = 2 + \sqrt{x + 4}$. Choosing the piece makes the function [[funcion-inyectiva|injective]] and decides
+    the sign.'

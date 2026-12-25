@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- funcion-a-trozos
+enunciado:
+  es: Sea $f(x) = \begin{cases} x^2 + 1 & \text{si } x \leq 2 \\ 7 - x & \text{si } x > 2 \end{cases}$.
+    ¿Cuánto vale $f(2)$?
+  en: Let $f(x) = \begin{cases} x^2 + 1 & \text{if } x \leq 2 \\ 7 - x & \text{if } x > 2 \end{cases}$.
+    What is $f(2)$?
+respuesta:
+  valor: '5'
+pistas:
+- es: ¿En qué trozo está el igual?
+  en: Which piece includes the equals sign?
+explicacion:
+  es: '$x = 2$ cumple $x \leq 2$, así que se usa la primera fórmula: $2^2 + 1 = 5$. En una [[funcion-a-trozos|función
+    a trozos]] hay que mirar primero el trozo.'
+  en: '$x = 2$ satisfies $x \leq 2$, so the first formula is used: $2^2 + 1 = 5$. In a [[funcion-a-trozos|piecewise
+    function]], first look at the piece.'

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: media
+conceptos:
+- exponencial-y-logaritmo
+enunciado:
+  es: ¿Cuál de estas expresiones es igual a $3^x$?
+  en: Which of these expressions is equal to $3^x$?
+opciones:
+- texto:
+    es: La expresión $e^x \ln 3$
+    en: The expression $e^x \ln 3$
+  porque:
+    es: El $\ln 3$ tiene que ir en el exponente.
+    en: The $\ln 3$ has to be in the exponent.
+- texto:
+    es: La expresión $e^{3x}$
+    en: The expression $e^{3x}$
+  porque:
+    es: Es $(e^3)^x$.
+    en: It is $(e^3)^x$.
+- texto:
+    es: La expresión $x \ln 3$
+    en: The expression $x \ln 3$
+  porque:
+    es: Es su logaritmo.
+    en: It is its logarithm.
+- texto:
+    es: La expresión $e^{x \ln 3}$
+    en: The expression $e^{x \ln 3}$
+  correcta: true
+  porque:
+    es: $e^{\ln 3} = 3$, elevado a $x$.
+    en: $e^{\ln 3} = 3$, raised to $x$.
+pistas:
+- es: Escribe $3$ como una potencia de $e$.
+  en: Write $3$ as a power of $e$.
+explicacion:
+  es: $3 = e^{\ln 3}$, así que $3^x = e^{x \ln 3}$. Es el cambio a [[exponencial-y-logaritmo|base e]].
+  en: $3 = e^{\ln 3}$, so $3^x = e^{x \ln 3}$. It is the change to [[exponencial-y-logaritmo|base e]].
