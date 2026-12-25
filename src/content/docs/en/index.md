@@ -23,6 +23,15 @@ Depending on the university, this subject has other names, such as "Análisis Ma
 - **Concepts**: one card per definition, theorem or method. Linked terms in the text open a small window
   with the definition, without leaving the page.
 - **Summary**: each topic on one page, for revision.
+- **[Exercises](ejercicios/)**: about 140 per topic (70 in the first two), easy, intermediate and hard, with hints and instant checking by the
+  value of the answer. Each topic also has an exam.
+- **[Quick practice](practica-rapida/)**: random exercises one at a time, for when you have a
+  moment. You choose the topics and the level, and stop whenever you want.
+- **[Final exam](examen-final/)**: ten intermediate and hard questions from the topics you
+  choose, without knowing which topic each one comes from.
+- **[Resources](recursos/)**: videos, open books and free tools.
+- **[References](referencias/)**: where the material comes from, with the subject's bibliography.
+
 
 Each topic builds on the previous ones, so it is best to follow the order.
 
