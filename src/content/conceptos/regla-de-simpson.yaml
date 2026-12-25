@@ -1,0 +1,14 @@
+nombre: { es: "Regla de Simpson", en: "Simpson's rule" }
+tipo: metodo
+definicion:
+  es: "Aproxima una integral cambiando la curva, en cada par de trozos, por la parábola que pasa por sus tres puntos. Hace falta un número par de trozos."
+  en: "It approximates an integral by replacing the curve, on each pair of pieces, with the parabola through its three points. An even number of pieces is needed."
+formula: "$S_n = \\dfrac{h}{3}\\left(y_0 + 4y_1 + 2y_2 + \\dots + 4y_{n-1} + y_n\\right)$"
+ejemplo:
+  es: "$\\displaystyle\\int_1^3 \\frac{dx}{x} \\approx S_4 = 1{,}1$"
+  en: "$\\displaystyle\\int_1^3 \\frac{dx}{x} \\approx S_4 = 1{,}1$"
+alias: { es: ["parábolas"], en: ["parabolas"] }
+relacionados: [regla-del-trapecio, error-de-integracion-numerica]
+errores:
+  - es: "Usarla con un número impar de trozos."
+    en: "Using it with an odd number of pieces."

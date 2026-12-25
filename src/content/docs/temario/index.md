@@ -28,7 +28,7 @@ Explicación completa de cada tema de la asignatura.
 10. [Primitivas](tema-10/)
 11. [Primitivas de funciones racionales](tema-11/)
 12. [La integral de Riemann y el teorema fundamental del cálculo](tema-12/)
-13. Áreas, volúmenes e integración numérica
+13. [Áreas, volúmenes e integración numérica](tema-13/)
 14. Integrales impropias
 
 ## Sucesiones y series

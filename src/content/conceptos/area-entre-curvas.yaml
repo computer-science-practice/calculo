@@ -1,0 +1,14 @@
+nombre: { es: "Área entre dos curvas", en: "Area between two curves" }
+tipo: metodo
+definicion:
+  es: "La integral de la distancia vertical entre las dos gráficas: en cada trozo, la de arriba menos la de abajo."
+  en: "The integral of the vertical distance between the two graphs: on each piece, the upper one minus the lower one."
+formula: "$A = \\displaystyle\\int_a^b |f(x) - g(x)|\\,dx$"
+ejemplo:
+  es: "Entre $y = x + 2$ e $y = x^2$, $\\dfrac{9}{2}$."
+  en: "Between $y = x + 2$ and $y = x^2$, $\\dfrac{9}{2}$."
+alias: { es: ["área encerrada", "área con el eje X"], en: ["enclosed area", "area with the X axis"] }
+relacionados: [integral-definida, regla-de-barrow]
+errores:
+  - es: "Integrar de un tirón cuando las curvas se cruzan en medio: las áreas se restan en lugar de sumarse."
+    en: "Integrating in one go when the curves cross in between: the areas are subtracted instead of added."

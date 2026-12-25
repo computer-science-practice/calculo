@@ -1,0 +1,14 @@
+nombre: { es: "Volumen de revolución", en: "Volume of revolution" }
+tipo: metodo
+definicion:
+  es: "El volumen del cuerpo que se forma al girar una región alrededor de un eje. Alrededor del eje X, las secciones son discos o arandelas."
+  en: "The volume of the solid formed by rotating a region about an axis. About the X axis, the cross-sections are discs or washers."
+formula: "$V = \\pi\\displaystyle\\int_a^b \\left(f(x)^2 - g(x)^2\\right)dx$"
+ejemplo:
+  es: "La esfera de radio $r$: $\\dfrac{4}{3}\\pi r^3$."
+  en: "The sphere of radius $r$: $\\dfrac{4}{3}\\pi r^3$."
+alias: { es: ["método de los discos", "método de las arandelas", "sólido de revolución"], en: ["disc method", "washer method", "solid of revolution"] }
+relacionados: [volumen-por-secciones, metodo-de-las-capas]
+errores:
+  - es: "Usar $(f - g)^2$ en lugar de $f^2 - g^2$ cuando la región está entre dos curvas."
+    en: "Using $(f - g)^2$ instead of $f^2 - g^2$ when the region lies between two curves."

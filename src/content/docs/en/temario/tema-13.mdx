@@ -1,0 +1,174 @@
+---
+title: 'Topic 13. Areas, volumes and numerical integration'
+description: 'Area between two curves, volumes by cross-sections and of revolution (discs, washers and shells), and the trapezoidal and Simpson''s rules with their error bounds.'
+sidebar:
+  label: '13. Areas, volumes and numerical integration'
+  order: 13
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Grafica from '@computer-science-practice/toolkit/components/Grafica.astro';
+
+The integral adds infinitely many tiny pieces. If each piece is a rectangle, we get an area; if it is a slice, a volume. And when no antiderivative can be found, the integral can always be calculated with a
+controlled error.
+
+## Areas
+
+<Explica concepto="area-entre-curvas">
+
+The area between the graphs of $f$ and $g$ on $[a, b]$ is
+
+$$
+A = \int_a^b |f(x) - g(x)|\,dx.
+$$
+
+In practice:
+
+1. Find the crossing points by solving $f(x) = g(x)$. If the interval is not given, they are the limits.
+2. On each piece, see which one is above by testing a point.
+3. Integrate **the upper one minus the lower one** on each piece and add up.
+
+<Grafica
+	descripcion="The line y = x + 2 and the parabola y = x², crossing at x = −1 and x = 2. The region between them is shaded."
+	x={[-2.5, 3]} y={[-0.5, 5]}
+	curvas={[{ f: 'x + 2', etiqueta: '$y = x + 2$' }, { f: 'x^2', etiqueta: '$y = x^2$', color: 2 }]}
+	areas={[{ f: 'x + 2', g: 'x^2', desde: -1, hasta: 2 }]}
+/>
+
+**Example.** $x^2 = x + 2$ at $x = -1$ and $x = 2$. In between, for instance at $x = 0$, the line is above:
+
+$$
+A = \int_{-1}^2 (x + 2 - x^2)\,dx = \left[\frac{x^2}{2} + 2x - \frac{x^3}{3}\right]_{-1}^2 = \frac{10}{3} - \left(-\frac{7}{6}\right) = \frac{9}{2}.
+$$
+
+**With the X axis** it is the same with $g = 0$: where $f$ is negative, change the sign. The area between $\operatorname{sen} x$ and the axis on $[0, 2\pi]$ is $2 + 2 = 4$, even though the integral is $0$.
+
+**Integrating in $y$.** If the region is easier to describe from left to right, with $x$ as a function of $y$, integrate the curve on the right minus the one on the left. Between $x = y^2$ and $x = 4$ the area is $\displaystyle\int_{-2}^2 (4 - y^2)\,dy = \frac{32}{3}$.
+
+</Explica>
+
+## Volumes
+
+<Explica concepto="volumen-por-secciones">
+
+If, when a solid is cut by planes perpendicular to the X axis, the cross-section at $x$ has area $A(x)$, the volume is
+
+$$
+V = \int_a^b A(x)\,dx.
+$$
+
+It is a sum of slices of area $A(x)$ and thickness $dx$.
+
+**Example.** A pyramid of height $h$ with a square base of side $L$. At distance $x$ from the apex, the cross-section is a square of side $\dfrac{L}{h}\,x$ (similar triangles):
+
+$$
+V = \int_0^h \frac{L^2}{h^2}\,x^2\,dx = \frac{L^2}{h^2} \cdot \frac{h^3}{3} = \frac{L^2 h}{3}.
+$$
+
+</Explica>
+
+<Explica concepto="volumen-de-revolucion">
+
+Rotating a region about an axis produces a solid of revolution.
+
+**Discs (X axis).** The region under $y = f(x)$, rotated about the X axis, has circular cross-sections of radius $f(x)$:
+
+$$
+V = \pi\int_a^b f(x)^2\,dx.
+$$
+
+**Washers.** If the region lies between $f$ and $g$, with $f \geq g \geq 0$, a small circle is removed from each large one:
+
+$$
+V = \pi\int_a^b \left(f(x)^2 - g(x)^2\right)dx.
+$$
+
+**Example.** The region between $y = x$ and $y = x^2$ on $[0, 1]$ gives $\pi\displaystyle\int_0^1 (x^2 - x^4)\,dx = \pi\left(\frac{1}{3} - \frac{1}{5}\right) = \frac{2\pi}{15}$. It is not the same as $\pi\displaystyle\int_0^1 (x - x^2)^2dx = \frac{\pi}{30}$.
+
+**The sphere.** Rotating $y = \sqrt{r^2 - x^2}$ on $[-r, r]$, $V = \pi\displaystyle\int_{-r}^{r} (r^2 - x^2)\,dx = \pi\left(2r^3 - \frac{2r^3}{3}\right) = \frac{4}{3}\pi r^3$.
+
+</Explica>
+
+<Explica concepto="metodo-de-las-capas">
+
+If the region under $y = f(x) \geq 0$ on $[a, b]$, with $a \geq 0$, rotates about the **Y axis**, each vertical strip forms a tube of radius $x$, height $f(x)$ and thickness $dx$. Unrolled, it is a sheet of length $2\pi x$:
+
+$$
+V = 2\pi\int_a^b x\,f(x)\,dx.
+$$
+
+**Example.** With $f(x) = x - x^3$ on $[0, 1]$, $V = 2\pi\displaystyle\int_0^1 (x^2 - x^4)\,dx = \frac{4\pi}{15}$. With discs we would have to solve $y = x - x^3$ for $x$.
+
+Discs about the Y axis can also be used if we solve for $x$: $V = \pi\displaystyle\int_c^d x(y)^2\,dy$.
+
+</Explica>
+
+## Numerical integration
+
+Functions such as $e^{-x^2}$ have no antiderivative that can be written down, and sometimes only a few measured values are known. In both cases the integral is approximated. Split $[a, b]$ into $n$ equal pieces of length
+$h = \dfrac{b - a}{n}$ and write $y_i = f(a + ih)$. Here we do use the calculator.
+
+<Explica concepto="regla-del-trapecio">
+
+On each piece, the curve is replaced by the segment joining its ends. Adding the trapezoids,
+
+$$
+T_n = \frac{h}{2}\left(y_0 + 2y_1 + 2y_2 + \dots + 2y_{n-1} + y_n\right).
+$$
+
+The values at the ends count once and those in the middle twice, because they belong to two trapezoids.
+
+<Grafica
+	descripcion="The curve y = 4/(1 + x²) between 0 and 2 with four trapezoids following the curve."
+	x={[-0.5, 2.5]} y={[-0.5, 4.5]}
+	curvas={[{ f: '4/(1 + x^2)', etiqueta: '$y = \\dfrac{4}{1 + x^2}$' }]}
+	sumas={[{ f: '4/(1 + x^2)', desde: 0, hasta: 2, n: 4, punto: 'trapecio' }]}
+/>
+
+**Too much or too little?** If $f'' > 0$, the segments lie above the curve and $T_n$ gives too much; if $f'' < 0$, too little.
+
+**Example.** For $\displaystyle\int_1^3 \frac{dx}{x}$ with $n = 4$: $h = 0{,}5$ and $T_4 = 0{,}25\left(1 + 2 \cdot \dfrac{2}{3} + 2 \cdot \dfrac{1}{2} + 2 \cdot \dfrac{2}{5} + \dfrac{1}{3}\right) \approx 1{,}1167$. The exact value is $\ln 3 \approx 1{,}0986$.
+
+</Explica>
+
+<Explica concepto="regla-de-simpson">
+
+Take the pieces two at a time and replace the curve with the parabola through the three points. **$n$ must be even**:
+
+$$
+S_n = \frac{h}{3}\left(y_0 + 4y_1 + 2y_2 + 4y_3 + \dots + 4y_{n-1} + y_n\right).
+$$
+
+Those with an odd index carry a $4$; the even ones in the middle, a $2$; the ends, a $1$.
+
+**Example.** The same integral: $S_4 = \dfrac{0{,}5}{3}\left(1 + 4 \cdot \dfrac{2}{3} + 2 \cdot \dfrac{1}{2} + 4 \cdot \dfrac{2}{5} + \dfrac{1}{3}\right) = 1{,}1$. With the same five values, the error is about thirteen times smaller than that of the trapezoidal rule.
+
+</Explica>
+
+<Explica concepto="error-de-integracion-numerica">
+
+If $|f''| \leq M_2$ and $|f^{(4)}| \leq M_4$ on $[a, b]$,
+
+$$
+|E_T| \leq \frac{(b - a)^3}{12n^2}\,M_2, \qquad |E_S| \leq \frac{(b - a)^5}{180n^4}\,M_4.
+$$
+
+- Doubling $n$ divides the trapezoidal bound by $4$ and Simpson's by $16$.
+- The trapezoidal rule is exact for straight lines and Simpson's, for polynomials of degree $3$ or less, because their fourth derivative is $0$.
+
+**How many pieces are needed?** For $\displaystyle\int_0^1 e^{x^2}dx$ with the trapezoidal rule and an error below $0{,}01$: $f''(x) = (2 + 4x^2)e^{x^2}$ is increasing on $[0, 1]$, so $M_2 = 6e < 16{,}31$. We need
+
+$$
+\frac{16{,}31}{12n^2} < 0{,}01 \implies n^2 > 135{,}9 \implies n \geq 12.
+$$
+
+The bounds give the worst case: the real error is usually smaller.
+
+</Explica>
+
+## Practice
+
+- Find the area enclosed between $y = x^3$ and $y = 4x$.
+- Find the volume when the region under $y = \sqrt{x}$ on $[0, 4]$ rotates about the X axis and about the Y axis.
+- Approximate $\displaystyle\int_0^1 e^{-x^2}dx$ with Simpson's rule and $n = 4$.
+- How many pieces are needed to calculate $\displaystyle\int_1^2 \frac{dx}{x}$ with Simpson's rule and an error below $10^{-4}$?

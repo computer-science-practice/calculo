@@ -1,0 +1,174 @@
+---
+title: 'Tema 13. Áreas, volúmenes e integración numérica'
+description: 'Área entre dos curvas, volúmenes por secciones y de revolución (discos, arandelas y capas), y las reglas del trapecio y de Simpson con su cota del error.'
+sidebar:
+  label: '13. Áreas, volúmenes e integración numérica'
+  order: 13
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Grafica from '@computer-science-practice/toolkit/components/Grafica.astro';
+
+La integral suma infinitos trozos muy pequeños. Si cada trozo es un rectángulo, sale un área; si es una rodaja, sale un volumen. Y cuando no se encuentra una primitiva, siempre se puede calcular la integral con un
+error controlado.
+
+## Áreas
+
+<Explica concepto="area-entre-curvas">
+
+El área entre las gráficas de $f$ y $g$ en $[a, b]$ es
+
+$$
+A = \int_a^b |f(x) - g(x)|\,dx.
+$$
+
+En la práctica:
+
+1. Se buscan los puntos de corte resolviendo $f(x) = g(x)$. Si no dan el intervalo, son los límites.
+2. En cada trozo se mira cuál está por encima, probando con un punto.
+3. Se integra **la de arriba menos la de abajo** en cada trozo y se suma.
+
+<Grafica
+	descripcion="La recta y = x + 2 y la parábola y = x², que se cortan en x = −1 y en x = 2. La región entre las dos está sombreada."
+	x={[-2.5, 3]} y={[-0.5, 5]}
+	curvas={[{ f: 'x + 2', etiqueta: '$y = x + 2$' }, { f: 'x^2', etiqueta: '$y = x^2$', color: 2 }]}
+	areas={[{ f: 'x + 2', g: 'x^2', desde: -1, hasta: 2 }]}
+/>
+
+**Ejemplo.** $x^2 = x + 2$ en $x = -1$ y $x = 2$. En medio, por ejemplo en $x = 0$, la recta va por encima:
+
+$$
+A = \int_{-1}^2 (x + 2 - x^2)\,dx = \left[\frac{x^2}{2} + 2x - \frac{x^3}{3}\right]_{-1}^2 = \frac{10}{3} - \left(-\frac{7}{6}\right) = \frac{9}{2}.
+$$
+
+**Con el eje X** es lo mismo con $g = 0$: donde $f$ es negativa, se cambia el signo. El área entre $\operatorname{sen} x$ y el eje en $[0, 2\pi]$ es $2 + 2 = 4$, aunque la integral sea $0$.
+
+**Integrar en $y$.** Si la región se describe mejor de izquierda a derecha, con $x$ en función de $y$, se integra la curva de la derecha menos la de la izquierda. Entre $x = y^2$ y $x = 4$ el área es $\displaystyle\int_{-2}^2 (4 - y^2)\,dy = \frac{32}{3}$.
+
+</Explica>
+
+## Volúmenes
+
+<Explica concepto="volumen-por-secciones">
+
+Si al cortar un cuerpo por planos perpendiculares al eje X la sección en $x$ tiene área $A(x)$, el volumen es
+
+$$
+V = \int_a^b A(x)\,dx.
+$$
+
+Es una suma de rodajas de área $A(x)$ y grosor $dx$.
+
+**Ejemplo.** Una pirámide de altura $h$ y base cuadrada de lado $L$. A distancia $x$ del vértice, la sección es un cuadrado de lado $\dfrac{L}{h}\,x$ (triángulos semejantes):
+
+$$
+V = \int_0^h \frac{L^2}{h^2}\,x^2\,dx = \frac{L^2}{h^2} \cdot \frac{h^3}{3} = \frac{L^2 h}{3}.
+$$
+
+</Explica>
+
+<Explica concepto="volumen-de-revolucion">
+
+Al girar una región alrededor de un eje se forma un cuerpo de revolución.
+
+**Discos (eje X).** La región bajo $y = f(x)$, al girar alrededor del eje X, tiene secciones circulares de radio $f(x)$:
+
+$$
+V = \pi\int_a^b f(x)^2\,dx.
+$$
+
+**Arandelas.** Si la región está entre $f$ y $g$, con $f \geq g \geq 0$, a cada círculo grande se le quita uno pequeño:
+
+$$
+V = \pi\int_a^b \left(f(x)^2 - g(x)^2\right)dx.
+$$
+
+**Ejemplo.** La región entre $y = x$ e $y = x^2$ en $[0, 1]$ da $\pi\displaystyle\int_0^1 (x^2 - x^4)\,dx = \pi\left(\frac{1}{3} - \frac{1}{5}\right) = \frac{2\pi}{15}$. No es lo mismo que $\pi\displaystyle\int_0^1 (x - x^2)^2dx = \frac{\pi}{30}$.
+
+**La esfera.** Al girar $y = \sqrt{r^2 - x^2}$ en $[-r, r]$, $V = \pi\displaystyle\int_{-r}^{r} (r^2 - x^2)\,dx = \pi\left(2r^3 - \frac{2r^3}{3}\right) = \frac{4}{3}\pi r^3$.
+
+</Explica>
+
+<Explica concepto="metodo-de-las-capas">
+
+Si la región bajo $y = f(x) \geq 0$ en $[a, b]$, con $a \geq 0$, gira alrededor del **eje Y**, cada tira vertical forma un tubo de radio $x$, altura $f(x)$ y grosor $dx$. Desenrollado es una lámina de largo $2\pi x$:
+
+$$
+V = 2\pi\int_a^b x\,f(x)\,dx.
+$$
+
+**Ejemplo.** Con $f(x) = x - x^3$ en $[0, 1]$, $V = 2\pi\displaystyle\int_0^1 (x^2 - x^4)\,dx = \frac{4\pi}{15}$. Con discos habría que despejar $x$ en $y = x - x^3$.
+
+También se pueden usar discos alrededor del eje Y si se despeja $x$: $V = \pi\displaystyle\int_c^d x(y)^2\,dy$.
+
+</Explica>
+
+## Integración numérica
+
+Funciones como $e^{-x^2}$ no tienen una primitiva que se pueda escribir, y a veces solo se conocen unos cuantos valores medidos. En los dos casos se aproxima la integral. Se parte $[a, b]$ en $n$ trozos iguales de longitud
+$h = \dfrac{b - a}{n}$ y se llama $y_i = f(a + ih)$. Aquí sí se usa la calculadora.
+
+<Explica concepto="regla-del-trapecio">
+
+En cada trozo se cambia la curva por el segmento que une sus extremos. Al sumar los trapecios,
+
+$$
+T_n = \frac{h}{2}\left(y_0 + 2y_1 + 2y_2 + \dots + 2y_{n-1} + y_n\right).
+$$
+
+Los valores de los extremos cuentan una vez y los de en medio, dos, porque pertenecen a dos trapecios.
+
+<Grafica
+	descripcion="La curva y = 4/(1 + x²) entre 0 y 2 con cuatro trapecios que siguen la curva."
+	x={[-0.5, 2.5]} y={[-0.5, 4.5]}
+	curvas={[{ f: '4/(1 + x^2)', etiqueta: '$y = \\dfrac{4}{1 + x^2}$' }]}
+	sumas={[{ f: '4/(1 + x^2)', desde: 0, hasta: 2, n: 4, punto: 'trapecio' }]}
+/>
+
+**¿Por exceso o por defecto?** Si $f'' > 0$, los segmentos van por encima de la curva y $T_n$ da de más; si $f'' < 0$, da de menos.
+
+**Ejemplo.** Para $\displaystyle\int_1^3 \frac{dx}{x}$ con $n = 4$: $h = 0{,}5$ y $T_4 = 0{,}25\left(1 + 2 \cdot \dfrac{2}{3} + 2 \cdot \dfrac{1}{2} + 2 \cdot \dfrac{2}{5} + \dfrac{1}{3}\right) \approx 1{,}1167$. El valor exacto es $\ln 3 \approx 1{,}0986$.
+
+</Explica>
+
+<Explica concepto="regla-de-simpson">
+
+Se toman los trozos de dos en dos y la curva se cambia por la parábola que pasa por los tres puntos. **Hace falta que $n$ sea par**:
+
+$$
+S_n = \frac{h}{3}\left(y_0 + 4y_1 + 2y_2 + 4y_3 + \dots + 4y_{n-1} + y_n\right).
+$$
+
+Los de índice impar llevan un $4$; los pares de en medio, un $2$; los extremos, un $1$.
+
+**Ejemplo.** La misma integral: $S_4 = \dfrac{0{,}5}{3}\left(1 + 4 \cdot \dfrac{2}{3} + 2 \cdot \dfrac{1}{2} + 4 \cdot \dfrac{2}{5} + \dfrac{1}{3}\right) = 1{,}1$. Con los mismos cinco valores, el error es unas trece veces menor que el del trapecio.
+
+</Explica>
+
+<Explica concepto="error-de-integracion-numerica">
+
+Si $|f''| \leq M_2$ y $|f^{(4)}| \leq M_4$ en $[a, b]$,
+
+$$
+|E_T| \leq \frac{(b - a)^3}{12n^2}\,M_2, \qquad |E_S| \leq \frac{(b - a)^5}{180n^4}\,M_4.
+$$
+
+- Al doblar $n$, la cota del trapecio se divide entre $4$ y la de Simpson, entre $16$.
+- El trapecio es exacto en las rectas y Simpson, en los polinomios de grado $3$ o menos, porque su cuarta derivada es $0$.
+
+**¿Cuántos trozos hacen falta?** Para $\displaystyle\int_0^1 e^{x^2}dx$ con el trapecio y un error menor que $0{,}01$: $f''(x) = (2 + 4x^2)e^{x^2}$ es creciente en $[0, 1]$, así que $M_2 = 6e < 16{,}31$. Hay que cumplir
+
+$$
+\frac{16{,}31}{12n^2} < 0{,}01 \implies n^2 > 135{,}9 \implies n \geq 12.
+$$
+
+Las cotas dan el caso peor: el error real suele ser menor.
+
+</Explica>
+
+## Practica
+
+- Calcula el área encerrada entre $y = x^3$ e $y = 4x$.
+- Halla el volumen al girar la región bajo $y = \sqrt{x}$ en $[0, 4]$ alrededor del eje X y alrededor del eje Y.
+- Aproxima $\displaystyle\int_0^1 e^{-x^2}dx$ con Simpson y $n = 4$.
+- ¿Cuántos trozos hacen falta para calcular $\displaystyle\int_1^2 \frac{dx}{x}$ con Simpson y un error menor que $10^{-4}$?

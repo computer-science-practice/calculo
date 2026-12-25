@@ -1,0 +1,14 @@
+nombre: { es: "Volumen por secciones", en: "Volume by cross-sections" }
+tipo: metodo
+definicion:
+  es: "El volumen de un cuerpo es la integral del área de sus secciones perpendiculares a un eje."
+  en: "The volume of a solid is the integral of the area of its cross-sections perpendicular to an axis."
+formula: "$V = \\displaystyle\\int_a^b A(x)\\,dx$"
+ejemplo:
+  es: "Una pirámide de base cuadrada de lado $L$ y altura $h$: $\\dfrac{L^2 h}{3}$."
+  en: "A pyramid with a square base of side $L$ and height $h$: $\\dfrac{L^2 h}{3}$."
+alias: { es: ["principio de Cavalieri", "rodajas"], en: ["Cavalieri's principle", "slicing"] }
+relacionados: [integral-definida, volumen-de-revolucion]
+errores:
+  - es: "Integrar el lado o el radio en lugar del área de la sección."
+    en: "Integrating the side or the radius instead of the area of the cross-section."

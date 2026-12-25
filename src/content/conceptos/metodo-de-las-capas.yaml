@@ -1,0 +1,14 @@
+nombre: { es: "Método de las capas", en: "Shell method" }
+tipo: metodo
+definicion:
+  es: "Calcula el volumen al girar alrededor del eje Y sumando tubos de radio $x$ y altura $f(x)$, sin despejar $x$."
+  en: "It calculates the volume when rotating about the Y axis by adding tubes of radius $x$ and height $f(x)$, without solving for $x$."
+formula: "$V = 2\\pi\\displaystyle\\int_a^b x\\,f(x)\\,dx$, con $0 \\leq a < b$ || $V = 2\\pi\\displaystyle\\int_a^b x\\,f(x)\\,dx$, with $0 \\leq a < b$"
+ejemplo:
+  es: "La región bajo $y = x - x^3$ en $[0, 1]$: $\\dfrac{4\\pi}{15}$."
+  en: "The region under $y = x - x^3$ on $[0, 1]$: $\\dfrac{4\\pi}{15}$."
+alias: { es: ["capas cilíndricas", "método de los tubos"], en: ["cylindrical shells"] }
+relacionados: [volumen-de-revolucion]
+errores:
+  - es: "Elevar $f$ al cuadrado, como en los discos."
+    en: "Squaring $f$, as with discs."

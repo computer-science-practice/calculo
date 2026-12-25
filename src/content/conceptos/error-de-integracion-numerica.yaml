@@ -1,0 +1,14 @@
+nombre: { es: "Error de la integración numérica", en: "Error of numerical integration" }
+tipo: regla
+definicion:
+  es: "Cotas del error de las reglas del trapecio y de Simpson. Dependen de la longitud del intervalo, del número de trozos y del tamaño de la segunda o de la cuarta derivada."
+  en: "Bounds for the error of the trapezoidal and Simpson's rules. They depend on the length of the interval, the number of pieces and the size of the second or fourth derivative."
+formula: "$|E_T| \\leq \\dfrac{(b - a)^3}{12n^2}M_2$, $\\ |E_S| \\leq \\dfrac{(b - a)^5}{180n^4}M_4$"
+ejemplo:
+  es: "Simpson es exacto en los polinomios de grado $3$ o menos."
+  en: "Simpson's rule is exact for polynomials of degree $3$ or less."
+alias: { es: ["cota del error", "número de trozos"], en: ["error bound", "number of pieces"] }
+relacionados: [regla-del-trapecio, regla-de-simpson]
+errores:
+  - es: "Tomar como $M_2$ el valor de $f''$ en un punto cualquiera, en lugar de una cota en todo el intervalo."
+    en: "Taking as $M_2$ the value of $f''$ at any point, instead of a bound on the whole interval."

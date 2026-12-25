@@ -28,7 +28,7 @@ A condensed version of each topic, for revision.
 10. [Antiderivatives](tema-10/)
 11. [Antiderivatives of rational functions](tema-11/)
 12. [The Riemann integral and the fundamental theorem of calculus](tema-12/)
-13. Areas, volumes and numerical integration
+13. [Areas, volumes and numerical integration](tema-13/)
 14. Improper integrals
 
 ## Sequences and series

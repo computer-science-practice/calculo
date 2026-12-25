@@ -1,0 +1,14 @@
+nombre: { es: "Regla del trapecio", en: "Trapezoidal rule" }
+tipo: metodo
+definicion:
+  es: "Aproxima una integral cambiando la curva, en cada trozo, por el segmento que une sus extremos."
+  en: "It approximates an integral by replacing the curve, on each piece, with the segment joining its ends."
+formula: "$T_n = \\dfrac{h}{2}\\left(y_0 + 2y_1 + \\dots + 2y_{n-1} + y_n\\right)$"
+ejemplo:
+  es: "$\\displaystyle\\int_1^3 \\frac{dx}{x} \\approx T_4 = 1{,}1167$"
+  en: "$\\displaystyle\\int_1^3 \\frac{dx}{x} \\approx T_4 = 1{,}1167$"
+alias: { es: ["regla trapezoidal", "trapecios"], en: ["trapezium rule", "trapezoids"] }
+relacionados: [sumas-de-riemann, regla-de-simpson, error-de-integracion-numerica]
+errores:
+  - es: "Multiplicar por $2$ también los valores de los extremos."
+    en: "Multiplying the values at the ends by $2$ too."
