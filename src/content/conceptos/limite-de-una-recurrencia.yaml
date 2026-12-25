@@ -1,0 +1,14 @@
+nombre: { es: "Límite de una sucesión recurrente", en: "Limit of a recursive sequence" }
+tipo: metodo
+definicion:
+  es: "Se prueba que la sucesión es monótona y está acotada y después se resuelve la ecuación que resulta de hacer el límite en la recurrencia."
+  en: "Prove that the sequence is monotonic and bounded, and then solve the equation obtained by taking limits in the recurrence."
+formula: "$a_{n+1} = f(a_n)$ y $a_n \\to L \\implies L = f(L)$, con $f$ continua || $a_{n+1} = f(a_n)$ and $a_n \\to L \\implies L = f(L)$, with $f$ continuous"
+ejemplo:
+  es: "$a_{n+1} = \\sqrt{2 + a_n}$, con $a_1 = 1$, tiende a $2$."
+  en: "$a_{n+1} = \\sqrt{2 + a_n}$, with $a_1 = 1$, tends to $2$."
+alias: { es: ["punto fijo", "sucesión recurrente"], en: ["fixed point", "recursive sequence"] }
+relacionados: [sucesion-monotona-y-acotada, induccion, sucesion]
+errores:
+  - es: "Resolver $L = f(L)$ sin haber probado que hay límite."
+    en: "Solving $L = f(L)$ without having proved that the limit exists."

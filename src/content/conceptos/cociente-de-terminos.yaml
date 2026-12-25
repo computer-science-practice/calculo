@@ -1,0 +1,14 @@
+nombre: { es: "Cociente de términos seguidos", en: "Ratio of consecutive terms" }
+tipo: teorema
+definicion:
+  es: "Si el cociente de un término y el anterior tiende a $L$, la sucesión de términos positivos tiende a $0$ cuando $L < 1$ y a $+\\infty$ cuando $L > 1$. La raíz $n$-ésima tiende a $L$."
+  en: "If the ratio of each term to the previous one tends to $L$, the sequence of positive terms tends to $0$ when $L < 1$ and to $+\\infty$ when $L > 1$. The $n$-th root tends to $L$."
+formula: "$\\dfrac{a_{n+1}}{a_n} \\to L \\implies \\sqrt[n]{a_n} \\to L$"
+ejemplo:
+  es: "$\\dfrac{3^n}{n!} \\to 0$"
+  en: "$\\dfrac{3^n}{n!} \\to 0$"
+alias: { es: ["raíz enésima", "límite del cociente"], en: ["nth root", "ratio limit"] }
+relacionados: [limites-de-sucesiones]
+errores:
+  - es: "Decidir algo cuando $L = 1$."
+    en: "Deciding anything when $L = 1$."

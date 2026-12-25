@@ -1,0 +1,14 @@
+nombre: { es: "Límite de una sucesión", en: "Limit of a sequence" }
+tipo: definicion
+definicion:
+  es: "El número al que se acercan los términos: desde un lugar, todos están tan cerca de él como se quiera."
+  en: "The number the terms approach: from some place on, all of them are as close to it as we like."
+formula: "$n \\geq N \\implies |a_n - L| < \\varepsilon$"
+ejemplo:
+  es: "$\\dfrac{2n + 1}{n + 3} \\to 2$"
+  en: "$\\dfrac{2n + 1}{n + 3} \\to 2$"
+alias: { es: ["convergente", "divergente", "subsucesión"], en: ["convergent", "divergent", "subsequence"] }
+relacionados: [sucesion, definicion-formal-de-limite, sucesion-monotona-y-acotada]
+errores:
+  - es: "Creer que toda sucesión acotada converge: $(-1)^n$ no lo hace."
+    en: "Thinking every bounded sequence converges: $(-1)^n$ does not."

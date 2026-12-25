@@ -53,7 +53,7 @@ Cada tema se apoya en los anteriores, así que lo mejor es seguir el orden.
 
 ### Sucesiones y series
 
-15. Sucesiones y sus límites
+15. [Sucesiones y sus límites](temario/tema-15/) · [resumen](resumen/tema-15/) · [ejercicios](ejercicios/tema-15/) · [examen](ejercicios/tema-15/examen/)
 16. Progresiones y recurrencias lineales
 17. Series
 

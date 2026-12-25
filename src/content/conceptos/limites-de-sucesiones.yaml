@@ -1,0 +1,14 @@
+nombre: { es: "Cálculo de límites de sucesiones", en: "Finding limits of sequences" }
+tipo: metodo
+definicion:
+  es: "Si el término general viene de una función, el límite se calcula como el de la función en $+\\infty$. Además, el factorial crece más que cualquier exponencial."
+  en: "If the general term comes from a function, the limit is found as that of the function at $+\\infty$. In addition, the factorial grows faster than any exponential."
+formula: "$\\ln n \\ll n^p \\ll b^n \\ll n! \\ll n^n$"
+ejemplo:
+  es: "$\\left(1 + \\dfrac{2}{n}\\right)^n \\to e^2$"
+  en: "$\\left(1 + \\dfrac{2}{n}\\right)^n \\to e^2$"
+alias: { es: ["orden de crecimiento", "límites notables"], en: ["order of growth", "standard limits"] }
+relacionados: [limite-de-una-sucesion, comparacion-de-infinitos, uno-elevado-a-infinito]
+errores:
+  - es: "Derivar respecto de $n$ una expresión con factoriales."
+    en: "Differentiating with respect to $n$ an expression with factorials."

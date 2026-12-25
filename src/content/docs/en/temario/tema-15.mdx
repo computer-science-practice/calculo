@@ -1,0 +1,184 @@
+---
+title: 'Topic 15. Sequences and their limits'
+description: 'Sequences: general term and recurrence, the definition of limit, induction, monotonic and bounded sequences, finding limits, the Stolz criterion and limits of recursive sequences.'
+sidebar:
+  label: '15. Sequences and their limits'
+  order: 15
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Grafica from '@computer-science-practice/toolkit/components/Grafica.astro';
+
+A sequence is an infinite list of numbers. It appears when a process is repeated: the cost of an algorithm depending on the size of the data, the approximations of Newton's method or the money in an account year after year. The usual
+question is where the list goes.
+
+## What a sequence is
+
+<Explica concepto="sucesion">
+
+A **sequence** $(a_n)$ assigns to each natural number $n \geq 1$ a real number $a_n$, its $n$-th **term**. It can be given in two ways:
+
+- by its **general term**: $a_n = \dfrac{n}{n + 1}$, that is, $\dfrac{1}{2}, \dfrac{2}{3}, \dfrac{3}{4}, \dots$;
+- by a **recurrence**, which tells how to get each term from the previous ones: $a_1 = 1$, $a_{n+1} = 2a_n + 1$, that is, $1, 3, 7, 15, \dots$
+
+Sometimes it is convenient to start at $n = 0$. The starting point is always stated.
+
+</Explica>
+
+<Explica concepto="induccion">
+
+To prove that a property $P(n)$ is true for **every** natural $n \geq n_0$:
+
+1. **Base case**: check $P(n_0)$.
+2. **Induction step**: assume $P(n)$ is true for some arbitrary $n \geq n_0$ (the **induction hypothesis**) and use it to prove $P(n + 1)$.
+
+It is like a row of dominoes: the first one falls and each one knocks over the next.
+
+**Example.** $1 + 2 + \dots + n = \dfrac{n(n + 1)}{2}$ for every $n \geq 1$.
+
+1. With $n = 1$, $1 = \dfrac{1 \cdot 2}{2}$.
+2. If it holds for $n$, then
+
+$$
+1 + 2 + \dots + n + (n + 1) = \frac{n(n + 1)}{2} + (n + 1) = \frac{(n + 1)(n + 2)}{2},
+$$
+
+which is the formula with $n + 1$ in place of $n$.
+
+**Checking the first cases proves nothing**: $n^2 + n + 41$ is prime from $n = 0$ to $n = 39$, and fails at $n = 40$, because it equals $41^2$.
+
+</Explica>
+
+## The limit
+
+<Explica concepto="limite-de-una-sucesion">
+
+$(a_n)$ **converges** to $L$, written $\displaystyle\lim_{n \to \infty} a_n = L$ or $a_n \to L$, if for each $\varepsilon > 0$ there is an $N$ such that
+
+$$
+n \geq N \implies |a_n - L| < \varepsilon.
+$$
+
+From some place on, **all** the terms are less than $\varepsilon$ away from $L$. If there is no such $L$, the sequence **diverges**: it may go to $+\infty$, to $-\infty$ or approach nothing.
+
+<Grafica
+	descripcion="The first twelve terms of the sequence 1 plus (−1)ⁿ/n, jumping above and below the line y = 1. From n = 5 on, they all lie between the lines y = 0.75 and y = 1.25."
+	x={[-0.5, 13]} y={[-0.3, 1.9]}
+	puntos={[{ x: 1, y: 0 }, { x: 2, y: 1.5 }, { x: 3, y: 0.6667 }, { x: 4, y: 1.25 }, { x: 5, y: 0.8 }, { x: 6, y: 1.1667 }, { x: 7, y: 0.8571 }, { x: 8, y: 1.125 }, { x: 9, y: 0.8889 }, { x: 10, y: 1.1 }, { x: 11, y: 0.9091 }, { x: 12, y: 1.0833 }]}
+	horizontales={[0.75, 1.25]}
+/>
+
+In the figure, $a_n = 1 + \dfrac{(-1)^n}{n}$ and $\varepsilon = 0{,}25$: $N = 5$ works.
+
+**Example.** With $a_n = \dfrac{2n + 1}{n + 3}$, $|a_n - 2| = \dfrac{5}{n + 3}$. For it to be less than $0{,}01$ we need $n + 3 > 500$: from $n = 498$ on.
+
+**Properties.**
+
+- The limit, if it exists, is unique, and the rules for sums, products, quotients and the [[teorema-del-sandwich|squeeze theorem]] hold.
+- Every convergent sequence is bounded. The converse is false: $(-1)^n$ is bounded and diverges.
+- If $a_n \to L$, every **subsequence** (what is left after choosing infinitely many terms in order) also tends to $L$. So, if the even and the odd terms have different limits, the sequence diverges.
+
+</Explica>
+
+<Explica concepto="sucesion-monotona-y-acotada">
+
+$(a_n)$ is **increasing** if $a_{n+1} \geq a_n$ for every $n$ and **decreasing** if $a_{n+1} \leq a_n$. In both cases it is **monotonic**. We study it through the sign of $a_{n+1} - a_n$ or, if the terms are positive, by comparing $\dfrac{a_{n+1}}{a_n}$ with $1$.
+
+**Monotone convergence theorem.** Every increasing sequence bounded above converges, to its supremum. Every decreasing sequence bounded below converges, to its infimum.
+
+**Where it comes from.** If it is increasing and bounded, it has a supremum $s$ (topic 1). Given $\varepsilon > 0$, $s - \varepsilon$ is no longer an upper bound, so there is some $a_N > s - \varepsilon$. As it is increasing, from there on $s - \varepsilon < a_n \leq s$.
+
+**Example.** $\left(1 + \dfrac{1}{n}\right)^n$ is increasing and does not exceed $3$; its limit is the number $e$.
+
+</Explica>
+
+## Finding limits
+
+<Explica concepto="limites-de-sucesiones">
+
+**With functions.** If $a_n = f(n)$ and $\displaystyle\lim_{x \to +\infty} f(x) = L$, then $a_n \to L$. The techniques of [[indeterminacion|topic 4]] apply and, switching to $x$, so does L'Hôpital's rule.
+
+The converse is false: $\operatorname{sen}(\pi n) = 0$ for every $n$, but $\operatorname{sen}(\pi x)$ has no limit.
+
+**Recurring limits**, with $a > 0$:
+
+$$
+r^n \to 0 \ \text{if}\ |r| < 1, \qquad \sqrt[n]{a} \to 1, \qquad \sqrt[n]{n} \to 1, \qquad \left(1 + \frac{a}{n}\right)^n \to e^a.
+$$
+
+**Order of growth.** With $p > 0$ and $b > 1$,
+
+$$
+\ln n \ \ll \ n^p \ \ll \ b^n \ \ll \ n! \ \ll \ n^n.
+$$
+
+**Squeezing.** $\dfrac{n!}{n^n} = \dfrac{1}{n} \cdot \dfrac{2}{n} \cdots \dfrac{n}{n} \leq \dfrac{1}{n}$, so it tends to $0$.
+
+</Explica>
+
+<Explica concepto="cociente-de-terminos">
+
+With $a_n > 0$, if $\dfrac{a_{n+1}}{a_n} \to L$:
+
+- if $L < 1$, $a_n \to 0$;
+- if $L > 1$ (or $L = +\infty$), $a_n \to +\infty$;
+- if $L = 1$, nothing is known;
+- in every case, $\sqrt[n]{a_n} \to L$.
+
+It is the most convenient way with factorials and powers.
+
+**Examples.**
+
+- $a_n = \dfrac{3^n}{n!}$: $\dfrac{a_{n+1}}{a_n} = \dfrac{3}{n + 1} \to 0$, so $a_n \to 0$.
+- $\sqrt[n]{n^2 + 1} \to 1$, because $\dfrac{(n + 1)^2 + 1}{n^2 + 1} \to 1$.
+
+</Explica>
+
+<Explica concepto="criterio-de-stolz">
+
+If $(b_n)$ is strictly increasing, $b_n \to +\infty$ and
+
+$$
+\lim_{n \to \infty} \frac{a_{n+1} - a_n}{b_{n+1} - b_n} = L,
+$$
+
+with $L$ finite or infinite, then $\dfrac{a_n}{b_n} \to L$. It does for sequences what L'Hôpital does for functions, and it is very useful when $a_n$ is a sum: subtracting leaves only the last term.
+
+**Example.** $\displaystyle\lim_{n \to \infty} \frac{1^2 + 2^2 + \dots + n^2}{n^3} = \lim_{n \to \infty} \frac{(n + 1)^2}{(n + 1)^3 - n^3} = \lim_{n \to \infty} \frac{(n + 1)^2}{3n^2 + 3n + 1} = \frac{1}{3}$.
+
+**The case of averages.** If $a_n \to L$, then $\dfrac{a_1 + a_2 + \dots + a_n}{n} \to L$ too.
+
+</Explica>
+
+## Recursive sequences
+
+<Explica concepto="limite-de-una-recurrencia">
+
+If $a_{n+1} = f(a_n)$, with $f$ continuous, and $a_n \to L$, taking limits on both sides gives
+
+$$
+L = f(L).
+$$
+
+That equation gives the **candidates**, but does not prove that there is a limit. The full method:
+
+1. Prove by induction that it is bounded.
+2. Prove that it is monotonic. Then it converges.
+3. Solve $L = f(L)$ and keep the solution that fits the bounds.
+
+**Example.** $a_1 = 1$, $a_{n+1} = \sqrt{2 + a_n}$.
+
+1. $0 < a_n < 2$: it is true for $a_1$, and if $a_n < 2$, $a_{n+1} < \sqrt{4} = 2$.
+2. $a_{n+1}^2 - a_n^2 = 2 + a_n - a_n^2 = (2 - a_n)(1 + a_n) > 0$: it is increasing.
+3. $L = \sqrt{2 + L}$ gives $L^2 - L - 2 = 0$, with solutions $2$ and $-1$. As the terms are positive, $L = 2$.
+
+**Without steps 1 and 2 we may go wrong.** With $a_1 = 1$ and $a_{n+1} = 2a_n + 1$, the equation gives $L = -1$, but the sequence goes to $+\infty$.
+
+</Explica>
+
+## Practice
+
+- Prove by induction that $1 + 3 + 5 + \dots + (2n - 1) = n^2$.
+- Find from which $n$ on $\left|\dfrac{3n}{n + 2} - 3\right| < 0{,}001$.
+- Find $\displaystyle\lim_{n \to \infty} \left(\frac{n + 3}{n + 1}\right)^{n}$ and $\displaystyle\lim_{n \to \infty} \frac{1 + \sqrt{2} + \dots + \sqrt{n}}{n\sqrt{n}}$.
+- Study the sequence $a_1 = 4$, $a_{n+1} = \dfrac{a_n}{2} + 1$.

@@ -1,0 +1,14 @@
+nombre: { es: "Teorema de la convergencia monótona", en: "Monotone convergence theorem" }
+tipo: teorema
+definicion:
+  es: "Una sucesión creciente y acotada superiormente converge a su supremo; una decreciente y acotada inferiormente, a su ínfimo."
+  en: "An increasing sequence bounded above converges to its supremum; a decreasing one bounded below, to its infimum."
+formula: "Creciente y $a_n \\leq M \\implies$ converge || Increasing and $a_n \\leq M \\implies$ converges"
+ejemplo:
+  es: "$\\left(1 + \\dfrac{1}{n}\\right)^n$ crece hacia $e$."
+  en: "$\\left(1 + \\dfrac{1}{n}\\right)^n$ increases towards $e$."
+alias: { es: ["sucesión creciente", "sucesión decreciente", "monótona", "acotada"], en: ["increasing sequence", "decreasing sequence", "monotonic", "bounded"] }
+relacionados: [limite-de-una-sucesion, axioma-del-supremo, limite-de-una-recurrencia]
+errores:
+  - es: "Creer que la cota que se ha encontrado es el límite."
+    en: "Thinking the bound we found is the limit."

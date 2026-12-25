@@ -53,7 +53,7 @@ Each topic builds on the previous ones, so it is best to follow the order.
 
 ### Sequences and series
 
-15. Sequences and their limits
+15. [Sequences and their limits](temario/tema-15/) · [summary](resumen/tema-15/) · [exercises](ejercicios/tema-15/) · [exam](ejercicios/tema-15/examen/)
 16. Progressions and linear recurrences
 17. Series
 

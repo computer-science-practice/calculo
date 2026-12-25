@@ -33,6 +33,6 @@ A condensed version of each topic, for revision.
 
 ## Sequences and series
 
-15. Sequences and their limits
+15. [Sequences and their limits](tema-15/)
 16. Progressions and linear recurrences
 17. Series

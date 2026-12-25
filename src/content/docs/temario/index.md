@@ -33,6 +33,6 @@ Explicación completa de cada tema de la asignatura.
 
 ## Sucesiones y series
 
-15. Sucesiones y sus límites
+15. [Sucesiones y sus límites](tema-15/)
 16. Progresiones y recurrencias lineales
 17. Series

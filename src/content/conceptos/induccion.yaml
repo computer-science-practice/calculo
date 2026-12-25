@@ -1,0 +1,14 @@
+nombre: { es: "Demostración por inducción", en: "Proof by induction" }
+tipo: metodo
+definicion:
+  es: "Demuestra una propiedad para todos los naturales desde uno: se comprueba el primero y se prueba que, si vale para $n$, vale para $n + 1$."
+  en: "It proves a property for all naturals from one on: check the first one and prove that, if it holds for $n$, it holds for $n + 1$."
+formula: "$P(n_0)$ y $\\left(P(n) \\implies P(n + 1)\\right)$ || $P(n_0)$ and $\\left(P(n) \\implies P(n + 1)\\right)$"
+ejemplo:
+  es: "$1 + 2 + \\dots + n = \\dfrac{n(n + 1)}{2}$"
+  en: "$1 + 2 + \\dots + n = \\dfrac{n(n + 1)}{2}$"
+alias: { es: ["hipótesis de inducción", "caso base", "paso de inducción"], en: ["induction hypothesis", "base case", "induction step"] }
+relacionados: [sucesion, sucesion-monotona-y-acotada]
+errores:
+  - es: "Olvidar el caso base, o dar por cierto lo que hay que probar."
+    en: "Forgetting the base case, or assuming what has to be proved."

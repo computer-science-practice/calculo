@@ -1,0 +1,14 @@
+nombre: { es: "Sucesión", en: "Sequence" }
+tipo: definicion
+definicion:
+  es: "Una lista infinita y ordenada de números reales, uno por cada número natural. Se da con una fórmula para el término general o con una recurrencia."
+  en: "An infinite ordered list of real numbers, one for each natural number. It is given by a formula for the general term or by a recurrence."
+formula: "$(a_n) = a_1, a_2, a_3, \\dots$"
+ejemplo:
+  es: "$a_1 = 1$, $a_{n+1} = 2a_n + 1$: $1, 3, 7, 15, \\dots$"
+  en: "$a_1 = 1$, $a_{n+1} = 2a_n + 1$: $1, 3, 7, 15, \\dots$"
+alias: { es: ["término general", "recurrencia", "término"], en: ["general term", "recurrence", "term"] }
+relacionados: [limite-de-una-sucesion, funcion]
+errores:
+  - es: "Confundir el lugar $n$ con el valor $a_n$."
+    en: "Mixing up the place $n$ and the value $a_n$."

@@ -1,0 +1,184 @@
+---
+title: 'Tema 15. Sucesiones y sus límites'
+description: 'Sucesiones: término general y recurrencia, la definición de límite, inducción, sucesiones monótonas y acotadas, cálculo de límites, el criterio de Stolz y los límites de sucesiones recurrentes.'
+sidebar:
+  label: '15. Sucesiones y sus límites'
+  order: 15
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Grafica from '@computer-science-practice/toolkit/components/Grafica.astro';
+
+Una sucesión es una lista infinita de números. Aparece al repetir un proceso: el coste de un algoritmo según el tamaño de los datos, las aproximaciones del método de Newton o el dinero de una cuenta año tras año. La pregunta
+de siempre es a dónde va la lista.
+
+## Qué es una sucesión
+
+<Explica concepto="sucesion">
+
+Una **sucesión** $(a_n)$ asigna a cada número natural $n \geq 1$ un número real $a_n$, su **término** de lugar $n$. Se puede dar de dos formas:
+
+- con el **término general**: $a_n = \dfrac{n}{n + 1}$, es decir, $\dfrac{1}{2}, \dfrac{2}{3}, \dfrac{3}{4}, \dots$;
+- con una **recurrencia**, que dice cómo se obtiene cada término de los anteriores: $a_1 = 1$, $a_{n+1} = 2a_n + 1$, es decir, $1, 3, 7, 15, \dots$
+
+A veces conviene empezar en $n = 0$. Se dice siempre desde dónde se empieza.
+
+</Explica>
+
+<Explica concepto="induccion">
+
+Para demostrar que una propiedad $P(n)$ es cierta para **todo** natural $n \geq n_0$:
+
+1. **Caso base**: se comprueba $P(n_0)$.
+2. **Paso de inducción**: se supone cierta $P(n)$ para un $n \geq n_0$ cualquiera (la **hipótesis de inducción**) y con ella se demuestra $P(n + 1)$.
+
+Es como una fila de fichas de dominó: cae la primera y cada una tira la siguiente.
+
+**Ejemplo.** $1 + 2 + \dots + n = \dfrac{n(n + 1)}{2}$ para todo $n \geq 1$.
+
+1. Con $n = 1$, $1 = \dfrac{1 \cdot 2}{2}$.
+2. Si vale para $n$, entonces
+
+$$
+1 + 2 + \dots + n + (n + 1) = \frac{n(n + 1)}{2} + (n + 1) = \frac{(n + 1)(n + 2)}{2},
+$$
+
+que es la fórmula con $n + 1$ en lugar de $n$.
+
+**Comprobar los primeros casos no demuestra nada**: $n^2 + n + 41$ es primo desde $n = 0$ hasta $n = 39$, y falla en $n = 40$, porque vale $41^2$.
+
+</Explica>
+
+## El límite
+
+<Explica concepto="limite-de-una-sucesion">
+
+$(a_n)$ **converge** a $L$, y se escribe $\displaystyle\lim_{n \to \infty} a_n = L$ o $a_n \to L$, si para cada $\varepsilon > 0$ hay un $N$ tal que
+
+$$
+n \geq N \implies |a_n - L| < \varepsilon.
+$$
+
+A partir de un lugar, **todos** los términos están a menos de $\varepsilon$ de $L$. Si no hay ningún $L$ así, la sucesión **diverge**: puede irse a $+\infty$, a $-\infty$ o no acercarse a nada.
+
+<Grafica
+	descripcion="Los primeros doce términos de la sucesión 1 más (−1)ⁿ/n, que saltan por encima y por debajo de la recta y = 1. Desde n = 5, todos quedan entre las rectas y = 0,75 e y = 1,25."
+	x={[-0.5, 13]} y={[-0.3, 1.9]}
+	puntos={[{ x: 1, y: 0 }, { x: 2, y: 1.5 }, { x: 3, y: 0.6667 }, { x: 4, y: 1.25 }, { x: 5, y: 0.8 }, { x: 6, y: 1.1667 }, { x: 7, y: 0.8571 }, { x: 8, y: 1.125 }, { x: 9, y: 0.8889 }, { x: 10, y: 1.1 }, { x: 11, y: 0.9091 }, { x: 12, y: 1.0833 }]}
+	horizontales={[0.75, 1.25]}
+/>
+
+En la figura, $a_n = 1 + \dfrac{(-1)^n}{n}$ y $\varepsilon = 0{,}25$: sirve $N = 5$.
+
+**Ejemplo.** Con $a_n = \dfrac{2n + 1}{n + 3}$, $|a_n - 2| = \dfrac{5}{n + 3}$. Para que sea menor que $0{,}01$ hace falta $n + 3 > 500$: desde $n = 498$.
+
+**Propiedades.**
+
+- El límite, si existe, es único, y valen las reglas de sumas, productos, cocientes y el [[teorema-del-sandwich|sándwich]].
+- Toda sucesión convergente está acotada. Al revés no: $(-1)^n$ está acotada y diverge.
+- Si $a_n \to L$, toda **subsucesión** (la que queda al elegir infinitos términos en orden) tiende también a $L$. Por eso, si los términos pares y los impares tienen límites distintos, la sucesión diverge.
+
+</Explica>
+
+<Explica concepto="sucesion-monotona-y-acotada">
+
+$(a_n)$ es **creciente** si $a_{n+1} \geq a_n$ para todo $n$ y **decreciente** si $a_{n+1} \leq a_n$. En los dos casos es **monótona**. Se estudia con el signo de $a_{n+1} - a_n$ o, si los términos son positivos, comparando $\dfrac{a_{n+1}}{a_n}$ con $1$.
+
+**Teorema de la convergencia monótona.** Toda sucesión creciente y acotada superiormente converge, a su supremo. Toda decreciente y acotada inferiormente converge, a su ínfimo.
+
+**De dónde sale.** Si es creciente y está acotada, tiene supremo $s$ (tema 1). Dado $\varepsilon > 0$, $s - \varepsilon$ ya no es cota superior, así que hay un $a_N > s - \varepsilon$. Como es creciente, desde ahí $s - \varepsilon < a_n \leq s$.
+
+**Ejemplo.** $\left(1 + \dfrac{1}{n}\right)^n$ es creciente y no pasa de $3$; su límite es el número $e$.
+
+</Explica>
+
+## Calcular límites
+
+<Explica concepto="limites-de-sucesiones">
+
+**Con funciones.** Si $a_n = f(n)$ y $\displaystyle\lim_{x \to +\infty} f(x) = L$, entonces $a_n \to L$. Valen las técnicas del [[indeterminacion|tema 4]] y, pasando a $x$, la regla de L'Hôpital.
+
+Lo contrario no vale: $\operatorname{sen}(\pi n) = 0$ para todo $n$, pero $\operatorname{sen}(\pi x)$ no tiene límite.
+
+**Límites que se repiten**, con $a > 0$:
+
+$$
+r^n \to 0 \ \text{si}\ |r| < 1, \qquad \sqrt[n]{a} \to 1, \qquad \sqrt[n]{n} \to 1, \qquad \left(1 + \frac{a}{n}\right)^n \to e^a.
+$$
+
+**Orden de crecimiento.** Con $p > 0$ y $b > 1$,
+
+$$
+\ln n \ \ll \ n^p \ \ll \ b^n \ \ll \ n! \ \ll \ n^n.
+$$
+
+**Con sándwich.** $\dfrac{n!}{n^n} = \dfrac{1}{n} \cdot \dfrac{2}{n} \cdots \dfrac{n}{n} \leq \dfrac{1}{n}$, así que tiende a $0$.
+
+</Explica>
+
+<Explica concepto="cociente-de-terminos">
+
+Con $a_n > 0$, si $\dfrac{a_{n+1}}{a_n} \to L$:
+
+- si $L < 1$, $a_n \to 0$;
+- si $L > 1$ (o $L = +\infty$), $a_n \to +\infty$;
+- si $L = 1$, no se sabe;
+- en todos los casos, $\sqrt[n]{a_n} \to L$.
+
+Es lo más cómodo con factoriales y potencias.
+
+**Ejemplos.**
+
+- $a_n = \dfrac{3^n}{n!}$: $\dfrac{a_{n+1}}{a_n} = \dfrac{3}{n + 1} \to 0$, así que $a_n \to 0$.
+- $\sqrt[n]{n^2 + 1} \to 1$, porque $\dfrac{(n + 1)^2 + 1}{n^2 + 1} \to 1$.
+
+</Explica>
+
+<Explica concepto="criterio-de-stolz">
+
+Si $(b_n)$ es estrictamente creciente, $b_n \to +\infty$ y
+
+$$
+\lim_{n \to \infty} \frac{a_{n+1} - a_n}{b_{n+1} - b_n} = L,
+$$
+
+con $L$ finito o infinito, entonces $\dfrac{a_n}{b_n} \to L$. Hace con las sucesiones lo que L'Hôpital con las funciones, y es muy útil cuando $a_n$ es una suma: al restar queda solo el último sumando.
+
+**Ejemplo.** $\displaystyle\lim_{n \to \infty} \frac{1^2 + 2^2 + \dots + n^2}{n^3} = \lim_{n \to \infty} \frac{(n + 1)^2}{(n + 1)^3 - n^3} = \lim_{n \to \infty} \frac{(n + 1)^2}{3n^2 + 3n + 1} = \frac{1}{3}$.
+
+**Caso de las medias.** Si $a_n \to L$, también $\dfrac{a_1 + a_2 + \dots + a_n}{n} \to L$.
+
+</Explica>
+
+## Sucesiones recurrentes
+
+<Explica concepto="limite-de-una-recurrencia">
+
+Si $a_{n+1} = f(a_n)$, con $f$ continua, y $a_n \to L$, al hacer el límite en los dos lados queda
+
+$$
+L = f(L).
+$$
+
+Esa ecuación da los **candidatos**, pero no prueba que haya límite. El método completo:
+
+1. Demostrar por inducción que está acotada.
+2. Demostrar que es monótona. Entonces converge.
+3. Resolver $L = f(L)$ y quedarse con la solución que cuadra con las cotas.
+
+**Ejemplo.** $a_1 = 1$, $a_{n+1} = \sqrt{2 + a_n}$.
+
+1. $0 < a_n < 2$: es cierto para $a_1$, y si $a_n < 2$, $a_{n+1} < \sqrt{4} = 2$.
+2. $a_{n+1}^2 - a_n^2 = 2 + a_n - a_n^2 = (2 - a_n)(1 + a_n) > 0$: es creciente.
+3. $L = \sqrt{2 + L}$ da $L^2 - L - 2 = 0$, con soluciones $2$ y $-1$. Como los términos son positivos, $L = 2$.
+
+**Sin el paso 1 y el 2 se puede fallar.** Con $a_1 = 1$ y $a_{n+1} = 2a_n + 1$, la ecuación da $L = -1$, pero la sucesión se va a $+\infty$.
+
+</Explica>
+
+## Practica
+
+- Demuestra por inducción que $1 + 3 + 5 + \dots + (2n - 1) = n^2$.
+- Halla desde qué $n$ se cumple $\left|\dfrac{3n}{n + 2} - 3\right| < 0{,}001$.
+- Calcula $\displaystyle\lim_{n \to \infty} \left(\frac{n + 3}{n + 1}\right)^{n}$ y $\displaystyle\lim_{n \to \infty} \frac{1 + \sqrt{2} + \dots + \sqrt{n}}{n\sqrt{n}}$.
+- Estudia la sucesión $a_1 = 4$, $a_{n+1} = \dfrac{a_n}{2} + 1$.

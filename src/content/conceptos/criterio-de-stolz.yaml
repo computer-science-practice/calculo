@@ -1,0 +1,14 @@
+nombre: { es: "Criterio de Stolz", en: "Stolz criterion" }
+tipo: teorema
+definicion:
+  es: "Cambia el límite de un cociente de sucesiones por el del cociente de sus diferencias, si el denominador crece hacia $+\\infty$."
+  en: "It replaces the limit of a quotient of sequences with that of the quotient of their differences, if the denominator increases to $+\\infty$."
+formula: "$\\displaystyle\\lim \\frac{a_n}{b_n} = \\lim \\frac{a_{n+1} - a_n}{b_{n+1} - b_n}$"
+ejemplo:
+  es: "$\\dfrac{1^2 + 2^2 + \\dots + n^2}{n^3} \\to \\dfrac{1}{3}$"
+  en: "$\\dfrac{1^2 + 2^2 + \\dots + n^2}{n^3} \\to \\dfrac{1}{3}$"
+alias: { es: ["Stolz-Cesàro", "límite de las medias"], en: ["Stolz-Cesàro theorem", "limit of averages"] }
+relacionados: [limites-de-sucesiones, regla-de-lhopital]
+errores:
+  - es: "Usarlo cuando $b_n$ no es creciente o no tiende a $+\\infty$."
+    en: "Using it when $b_n$ is not increasing or does not tend to $+\\infty$."
