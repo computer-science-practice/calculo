@@ -11,7 +11,7 @@ A full explanation of each topic in the subject.
 ## Functions and limits
 
 1. [The real numbers](tema-1/)
-2. Functions
+2. [Functions](tema-2/)
 3. The limit of a function
 4. Infinite limits, indeterminate forms and asymptotes
 5. Continuity

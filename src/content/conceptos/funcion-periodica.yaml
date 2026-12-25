@@ -1,0 +1,10 @@
+nombre: { es: "Función periódica", en: "Periodic function" }
+tipo: definicion
+definicion:
+  es: "La que se repite cada $T$ unidades: $f(x + T) = f(x)$. El menor $T$ positivo es el periodo."
+  en: "One that repeats every $T$ units: $f(x + T) = f(x)$. The smallest positive $T$ is the period."
+ejemplo:
+  es: "$\\operatorname{sen}(3x)$ tiene periodo $\\frac{2\\pi}{3}$ y $\\operatorname{tg} x$, $\\pi$."
+  en: "$\\operatorname{sen}(3x)$ has period $\\frac{2\\pi}{3}$ and $\\operatorname{tg} x$, $\\pi$."
+alias: { es: ["periodo"], en: ["period"] }
+relacionados: [funciones-trigonometricas]

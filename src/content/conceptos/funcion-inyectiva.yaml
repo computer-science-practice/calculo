@@ -1,0 +1,10 @@
+nombre: { es: "Función inyectiva", en: "Injective function" }
+tipo: definicion
+definicion:
+  es: "La que da valores distintos a números distintos. Una recta horizontal corta su gráfica como mucho una vez."
+  en: "One that gives different values to different numbers. A horizontal line cuts its graph at most once."
+ejemplo:
+  es: "$x^3$ es inyectiva; $x^2$, solo si se mira en $[0, +\\infty)$ o en $(-\\infty, 0]$."
+  en: "$x^3$ is injective; $x^2$ is so only on $[0, +\\infty)$ or on $(-\\infty, 0]$."
+alias: { es: ["uno a uno"], en: ["one-to-one"] }
+relacionados: [funcion-inversa, funcion-acotada]

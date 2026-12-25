@@ -1,0 +1,10 @@
+nombre: { es: "Función elemental", en: "Elementary function" }
+tipo: definicion
+definicion:
+  es: "La que se construye con polinomios, raíces, exponenciales, logaritmos y funciones trigonométricas, operando y componiendo."
+  en: "One built from polynomials, roots, exponentials, logarithms and trigonometric functions by operating and composing."
+ejemplo:
+  es: "$\\operatorname{sen}(e^{x^2}) + \\dfrac{\\ln x}{x}$"
+  en: "$\\operatorname{sen}(e^{x^2}) + \\dfrac{\\ln x}{x}$"
+alias: { es: ["función racional", "polinomio"], en: ["rational function", "polynomial"] }
+relacionados: [composicion-de-funciones, exponencial-y-logaritmo, funciones-trigonometricas]

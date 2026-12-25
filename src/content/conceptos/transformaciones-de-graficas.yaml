@@ -1,0 +1,13 @@
+nombre: { es: "Transformaciones de gráficas", en: "Graph transformations" }
+tipo: metodo
+definicion:
+  es: "Mover, estirar o reflejar una gráfica conocida para sacar otra: $f(x) + c$ la sube y $f(x + c)$ la mueve a la izquierda, si $c > 0$."
+  en: "Moving, stretching or reflecting a known graph to get another: $f(x) + c$ moves it up and $f(x + c)$ moves it to the left, if $c > 0$."
+ejemplo:
+  es: "$(x - 2)^2 + 1$ es la parábola $x^2$ movida $2$ a la derecha y $1$ hacia arriba."
+  en: "$(x - 2)^2 + 1$ is the parabola $x^2$ moved $2$ to the right and $1$ up."
+alias: { es: ["traslación", "reflexión"], en: ["translation", "reflection"] }
+relacionados: [funcion, simetria-de-una-funcion]
+errores:
+  - es: "Mover $f(x + 3)$ a la derecha: va a la izquierda."
+    en: "Moving $f(x + 3)$ to the right: it goes to the left."

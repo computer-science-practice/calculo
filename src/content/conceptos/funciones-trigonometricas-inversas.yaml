@@ -1,0 +1,10 @@
+nombre: { es: "Funciones trigonométricas inversas", en: "Inverse trigonometric functions" }
+tipo: definicion
+definicion:
+  es: "Dan el ángulo que tiene un seno, un coseno o una tangente, dentro de un trozo fijado: $\\operatorname{arcsen}$ y $\\operatorname{arctg}$, entre $-\\frac{\\pi}{2}$ y $\\frac{\\pi}{2}$; $\\arccos$, entre $0$ y $\\pi$."
+  en: "They give the angle with a given sine, cosine or tangent, within a fixed piece: $\\operatorname{arcsen}$ and $\\operatorname{arctg}$, between $-\\frac{\\pi}{2}$ and $\\frac{\\pi}{2}$; $\\arccos$, between $0$ and $\\pi$."
+ejemplo:
+  es: "$\\operatorname{arctg} 1 = \\frac{\\pi}{4}$ y $\\arccos(-1) = \\pi$."
+  en: "$\\operatorname{arctg} 1 = \\frac{\\pi}{4}$ and $\\arccos(-1) = \\pi$."
+alias: { es: ["arcoseno", "arcocoseno", "arcotangente"], en: ["arcsine", "arccosine", "arctangent"] }
+relacionados: [funciones-trigonometricas, funcion-inversa]

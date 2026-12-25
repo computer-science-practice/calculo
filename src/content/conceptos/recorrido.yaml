@@ -1,0 +1,10 @@
+nombre: { es: "Recorrido", en: "Range" }
+tipo: definicion
+definicion:
+  es: "Los valores que toma la función: los $y$ para los que $f(x) = y$ tiene solución."
+  en: "The values the function takes: the $y$ for which $f(x) = y$ has a solution."
+ejemplo:
+  es: "El de $x^2$ es $[0, +\\infty)$ y el de $\\operatorname{sen} x$, $[-1, 1]$."
+  en: "That of $x^2$ is $[0, +\\infty)$ and that of $\\operatorname{sen} x$, $[-1, 1]$."
+alias: { es: ["imagen"], en: ["image"] }
+relacionados: [dominio, funcion-inversa, funcion-acotada]

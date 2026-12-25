@@ -1,0 +1,13 @@
+nombre: { es: "Simetría de una función", en: "Symmetry of a function" }
+tipo: definicion
+definicion:
+  es: "Par si $f(-x) = f(x)$ (simétrica respecto al eje Y); impar si $f(-x) = -f(x)$ (simétrica respecto al origen)."
+  en: "Even if $f(-x) = f(x)$ (symmetric about the Y axis); odd if $f(-x) = -f(x)$ (symmetric about the origin)."
+ejemplo:
+  es: "$\\cos x$ es par; $x^3$ y $\\operatorname{sen} x$, impares."
+  en: "$\\cos x$ is even; $x^3$ and $\\operatorname{sen} x$ are odd."
+alias: { es: ["función par", "función impar"], en: ["even function", "odd function"] }
+relacionados: [funcion, transformaciones-de-graficas]
+errores:
+  - es: "Creer que toda función es par o impar: $x^2 + x$ no es ninguna de las dos cosas."
+    en: "Believing that every function is even or odd: $x^2 + x$ is neither."

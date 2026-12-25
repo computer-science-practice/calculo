@@ -1,0 +1,13 @@
+nombre: { es: "Función a trozos", en: "Piecewise function" }
+tipo: definicion
+definicion:
+  es: "La que usa una fórmula distinta en cada parte del dominio."
+  en: "One that uses a different formula on each part of the domain."
+ejemplo:
+  es: "$|x|$ vale $x$ si $x \\geq 0$ y $-x$ si $x < 0$."
+  en: "$|x|$ is $x$ if $x \\geq 0$ and $-x$ if $x < 0$."
+alias: { es: ["función definida a trozos"], en: ["function defined by cases"] }
+relacionados: [funcion, valor-absoluto]
+errores:
+  - es: "Usar la fórmula del trozo equivocado en el punto donde cambian."
+    en: "Using the formula of the wrong piece at the point where they change."

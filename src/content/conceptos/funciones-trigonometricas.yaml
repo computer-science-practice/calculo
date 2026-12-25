@@ -1,0 +1,14 @@
+nombre: { es: "Funciones trigonométricas", en: "Trigonometric functions" }
+tipo: definicion
+definicion:
+  es: "Seno, coseno y tangente de un ángulo en radianes. El seno y el coseno tienen periodo $2\\pi$ y valores entre $-1$ y $1$."
+  en: "Sine, cosine and tangent of an angle in radians. The sine and the cosine have period $2\\pi$ and values between $-1$ and $1$."
+formula: "$\\operatorname{sen}^2 x + \\cos^2 x = 1$"
+ejemplo:
+  es: "$\\operatorname{sen} \\frac{\\pi}{6} = \\frac{1}{2}$ y $\\cos \\pi = -1$."
+  en: "$\\operatorname{sen} \\frac{\\pi}{6} = \\frac{1}{2}$ and $\\cos \\pi = -1$."
+alias: { es: ["seno", "coseno", "tangente", "radianes"], en: ["sine", "cosine", "tangent", "radians"] }
+relacionados: [funcion-periodica, funciones-trigonometricas-inversas]
+errores:
+  - es: "Usar grados: las fórmulas del cálculo solo valen en radianes."
+    en: "Using degrees: the formulas of calculus only hold in radians."

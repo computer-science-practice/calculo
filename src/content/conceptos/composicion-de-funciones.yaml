@@ -1,0 +1,16 @@
+nombre: { es: "Composición de funciones", en: "Composition of functions" }
+tipo: definicion
+definicion:
+  es: "Aplicar una función al resultado de otra. En $g \\circ f$ se aplica primero $f$."
+  en: "Applying a function to the result of another. In $g \\circ f$, $f$ is applied first."
+formula: "$(g \\circ f)(x) = g(f(x))$"
+ejemplo:
+  es: "Con $f(x) = x^2 + 1$ y $g(x) = \\sqrt{x}$, $(g \\circ f)(x) = \\sqrt{x^2 + 1}$."
+  en: "With $f(x) = x^2 + 1$ and $g(x) = \\sqrt{x}$, $(g \\circ f)(x) = \\sqrt{x^2 + 1}$."
+alias: { es: ["función compuesta"], en: ["composite function"] }
+relacionados: [funcion-inversa, dominio]
+errores:
+  - es: "Cambiar el orden: $g \\circ f$ y $f \\circ g$ suelen ser distintas."
+    en: "Swapping the order: $g \\circ f$ and $f \\circ g$ are usually different."
+  - es: "Confundirla con el producto $f(x) \\cdot g(x)$."
+    en: "Confusing it with the product $f(x) \\cdot g(x)$."

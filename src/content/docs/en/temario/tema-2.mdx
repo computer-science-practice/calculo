@@ -1,0 +1,281 @@
+---
+title: 'Topic 2. Functions'
+description: 'Domain and range, composition, inverse function, symmetry and periodicity, elementary functions, piecewise functions and graph transformations.'
+sidebar:
+  label: '2. Functions'
+  order: 2
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Grafica from '@computer-science-practice/toolkit/components/Grafica.astro';
+
+A function relates two quantities: time and the position of a car, the size of an input and how long an algorithm takes to
+process it. Almost everything calculus does is done **to functions**: finding their limit, differentiating them or integrating them. This topic reviews what
+you need to know about them for the rest of the subject.
+
+If any of them feels unfamiliar,
+[Mathematics for Engineering](https://computer-science-practice.github.io/matematicas/en/temario/tema-6/) explains them at a slower pace.
+
+## What a function is
+
+<Explica concepto="funcion">
+
+A **real function of a real variable** is a rule $f$ that gives, for each number $x$ in a set, **exactly one** number $f(x)$. The $x$ is the
+independent variable and $f(x)$ (or $y$), the dependent one.
+
+Its **graph** is the set of points $(x, f(x))$. As each $x$ has a single value, a vertical line cuts it at most once: a
+circle is not the graph of a function.
+
+</Explica>
+
+<Explica concepto="dominio">
+
+The **domain** of $f$, $\operatorname{Dom} f$, is the set of the $x$ for which $f(x)$ can be calculated. Given a formula, we remove from
+$\mathbb{R}$ the numbers that cause problems:
+
+| If there is… | We must require |
+|---|---|
+| a denominator, $\dfrac{1}{u}$ | $u \neq 0$ |
+| an even root, $\sqrt{u}$ | $u \geq 0$ |
+| a logarithm, $\ln u$ | $u > 0$ |
+| a tangent, $\operatorname{tg} u$ | $\cos u \neq 0$ |
+| $\operatorname{arcsen} u$ or $\arccos u$ | $-1 \leq u \leq 1$ |
+
+If there are several conditions, they must all hold at once: the domain is the **intersection**.
+
+**Example.** $f(x) = \dfrac{\sqrt{x + 2}}{x - 3}$ requires $x + 2 \geq 0$ and $x \neq 3$. Its domain is $[-2, 3) \cup (3, +\infty)$.
+
+**Example.** $g(x) = \ln(4 - x^2)$ requires $4 - x^2 > 0$, that is, $|x| < 2$. Its domain is $(-2, 2)$.
+
+</Explica>
+
+<Explica concepto="recorrido">
+
+The **range** (or image) of $f$ is the set of values it takes. A number $y$ is in the range if the equation $f(x) = y$
+has some solution in the domain.
+
+The range of $f(x) = x^2$ is $[0, +\infty)$, because a square is not negative and any $y \geq 0$ is the square of
+$\sqrt{y}$. That of $\operatorname{sen} x$ is $[-1, 1]$.
+
+</Explica>
+
+<Explica concepto="funcion-acotada">
+
+A function is **bounded** if its range is: there is a number $K$ with $|f(x)| \leq K$ for every $x$ in the domain. The sine is bounded
+($K = 1$); $x^2$ is only bounded below.
+
+It is **increasing** on an interval if $f(x)$ grows as $x$ grows: if $x_1 < x_2$, then $f(x_1) < f(x_2)$. It is **decreasing** if
+$f(x_1) > f(x_2)$. A function that only increases or only decreases is **monotonic**.
+
+</Explica>
+
+<Explica concepto="simetria-de-una-funcion">
+
+A function is **even** if $f(-x) = f(x)$ for every $x$ in the domain, and its graph is symmetric about the Y axis. It is **odd** if
+$f(-x) = -f(x)$, and its graph is symmetric about the origin.
+
+- $x^4 - 3x^2$ is even: $(-x)^4 - 3(-x)^2 = x^4 - 3x^2$.
+- $x^3 - x$ is odd: $(-x)^3 - (-x) = -(x^3 - x)$.
+- $x^2 + x$ is neither: at $1$ it equals $2$ and at $-1$ it equals $0$.
+
+The cosine and $|x|$ are even; the sine and the tangent are odd.
+
+</Explica>
+
+<Explica concepto="funcion-periodica">
+
+A function is **periodic** with period $T > 0$ if $f(x + T) = f(x)$ for every $x$, and $T$ is the smallest positive number for which this holds. The sine and the
+cosine have period $2\pi$ and the tangent, $\pi$. Multiplying $x$ by $k > 0$ divides the period by $k$: that of $\operatorname{sen}(3x)$ is
+$\frac{2\pi}{3}$.
+
+</Explica>
+
+## Composing and inverting
+
+<Explica concepto="composicion-de-funciones">
+
+**Composing** two functions means applying one after the other. The composition of $f$ with $g$ applies $f$ first and then $g$:
+
+$$
+(g \circ f)(x) = g(f(x)).
+$$
+
+It is read "from the inside out". With $f(x) = x^2 + 1$ and $g(x) = \sqrt{x}$:
+
+$$
+(g \circ f)(x) = \sqrt{x^2 + 1}, \qquad (f \circ g)(x) = \left(\sqrt{x}\right)^2 + 1 = x + 1 \quad (x \geq 0).
+$$
+
+The order matters. And the domain changes too: to calculate $g(f(x))$, $x$ has to be in the domain of $f$ and $f(x)$ in
+that of $g$. That is why the second one only holds for $x \geq 0$, even though $x + 1$ can always be calculated.
+
+Being able to see a function as a composition is what you need to differentiate it with the chain rule: $e^{\operatorname{sen} x}$ is the
+exponential applied to the sine.
+
+</Explica>
+
+<Explica concepto="funcion-inyectiva">
+
+A function is **injective** (one-to-one) if it gives different values to different numbers: $f(x_1) = f(x_2)$ only if $x_1 = x_2$. On the graph, a
+**horizontal** line cuts it at most once.
+
+$x^3$ is injective; $x^2$ is not, because $2$ and $-2$ give the same value. If we only look at $[0, +\infty)$, $x^2$ is. A function that only
+increases, or only decreases, is always injective.
+
+</Explica>
+
+<Explica concepto="funcion-inversa">
+
+If $f$ is injective, its **inverse** $f^{-1}$ undoes what $f$ does:
+
+$$
+f^{-1}(y) = x \iff f(x) = y.
+$$
+
+Then $f^{-1}(f(x)) = x$ and $f(f^{-1}(y)) = y$. The domain of $f^{-1}$ is the range of $f$, and vice versa.
+
+**How to find it.** Write $y = f(x)$, solve for $x$ and swap the names. With $f(x) = \dfrac{2x + 1}{x - 3}$:
+
+1. $y(x - 3) = 2x + 1$, that is, $xy - 2x = 3y + 1$.
+2. Take out the common factor: $x(y - 2) = 3y + 1$, so $x = \dfrac{3y + 1}{y - 2}$.
+3. With the names swapped, $f^{-1}(x) = \dfrac{3x + 1}{x - 2}$.
+
+The graphs of $f$ and $f^{-1}$ are symmetric about the line $y = x$, because one has the points $(a, b)$ and the other, the points $(b, a)$.
+
+<Grafica
+	descripcion="The exponential and the natural logarithm, symmetric about the line y = x."
+	x={[-3, 4]} y={[-3, 4]} igual
+	curvas={[
+		{ f: 'e^x', etiqueta: '$f(x) = e^x$' },
+		{ f: 'ln(x)', etiqueta: '$f^{-1}(x) = \\ln x$' },
+		{ f: 'x', etiqueta: '$y = x$', discontinua: true },
+	]}
+/>
+
+Do not confuse $f^{-1}(x)$ with $\dfrac{1}{f(x)}$: the inverse of $x + 1$ is $x - 1$, not $\dfrac{1}{x + 1}$.
+
+</Explica>
+
+## Elementary functions
+
+<Explica concepto="funcion-elemental">
+
+**Elementary functions** are those built from these pieces by adding, subtracting, multiplying, dividing and composing them:
+
+- **Polynomials**: $3x^2 - x + 1$. Their domain is $\mathbb{R}$. Their quotients are the **rational** functions, such as $\dfrac{x}{x^2 - 1}$.
+- **Powers and roots**: $x^{1/2} = \sqrt{x}$, $x^{-3} = \dfrac{1}{x^3}$.
+- **Exponentials and logarithms**: $e^x$, $2^x$, $\ln x$.
+- **Trigonometric** functions and their inverses: $\operatorname{sen} x$, $\cos x$, $\operatorname{tg} x$, $\operatorname{arctg} x$.
+
+$\operatorname{sen}(e^{x^2}) + \dfrac{\ln x}{x}$ is elementary. Almost everything calculated in this subject is a limit, derivative or integral of
+elementary functions.
+
+</Explica>
+
+<Explica concepto="exponencial-y-logaritmo">
+
+The **exponential** function with base $a$ (with $a > 0$ and $a \neq 1$) is $a^x$. Its domain is $\mathbb{R}$ and it is always positive. It increases if $a > 1$ and decreases
+if $0 < a < 1$. The most common base is $e \approx 2{,}718$.
+
+The **logarithm** is its inverse: $\log_a x$ is the number to which $a$ must be raised to get $x$. It only exists if $x > 0$. The **natural** logarithm,
+$\ln x$, is the one with base $e$:
+
+$$
+e^{\ln x} = x \ \ (x > 0), \qquad \ln(e^x) = x.
+$$
+
+The most used rules:
+
+$$
+\ln(ab) = \ln a + \ln b, \qquad \ln\frac{a}{b} = \ln a - \ln b, \qquad \ln(a^r) = r \ln a.
+$$
+
+Any power can be written with base $e$: $a^x = e^{x \ln a}$. It is a trick that will come up in limits and derivatives.
+There is no rule for $\ln(a + b)$.
+
+</Explica>
+
+<Explica concepto="funciones-trigonometricas">
+
+In calculus angles are always measured in **radians**: a full turn is $2\pi$ and $180°$ is $\pi$. With them, $\operatorname{sen} x$ and $\cos x$ can be
+calculated for any number, have period $2\pi$ and take values between $-1$ and $1$. The tangent is $\operatorname{tg} x = \dfrac{\operatorname{sen} x}{\cos x}$.
+
+| $x$ | $0$ | $\frac{\pi}{6}$ | $\frac{\pi}{4}$ | $\frac{\pi}{3}$ | $\frac{\pi}{2}$ | $\pi$ |
+|---|---|---|---|---|---|---|
+| $\operatorname{sen} x$ | $0$ | $\frac{1}{2}$ | $\frac{\sqrt{2}}{2}$ | $\frac{\sqrt{3}}{2}$ | $1$ | $0$ |
+| $\cos x$ | $1$ | $\frac{\sqrt{3}}{2}$ | $\frac{\sqrt{2}}{2}$ | $\frac{1}{2}$ | $0$ | $-1$ |
+| $\operatorname{tg} x$ | $0$ | $\frac{\sqrt{3}}{3}$ | $1$ | $\sqrt{3}$ | does not exist | $0$ |
+
+The identities most used in the subject:
+
+$$
+\operatorname{sen}^2 x + \cos^2 x = 1, \qquad \operatorname{sen}(2x) = 2 \operatorname{sen} x \cos x, \qquad \cos(2x) = \cos^2 x - \operatorname{sen}^2 x.
+$$
+
+This site follows the notation used in Spain: `sen` and `tg` are what calculators, programs and English-language books write as `sin` and `tan`.
+
+</Explica>
+
+<Explica concepto="funciones-trigonometricas-inversas">
+
+The sine is not injective, so to invert it we have to keep a piece on which it is:
+
+| Function | Domain | Range |
+|---|---|---|
+| $\operatorname{arcsen} x$ | $[-1, 1]$ | $\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]$ |
+| $\arccos x$ | $[-1, 1]$ | $[0, \pi]$ |
+| $\operatorname{arctg} x$ | $\mathbb{R}$ | $\left(-\frac{\pi}{2}, \frac{\pi}{2}\right)$ |
+
+$\operatorname{arcsen} \frac{1}{2} = \frac{\pi}{6}$: it is **the** angle between $-\frac{\pi}{2}$ and $\frac{\pi}{2}$ with sine $\frac{1}{2}$, even though there are others outside that piece. The arctangent
+is bounded: however large $x$ is, it never reaches $\frac{\pi}{2}$.
+
+</Explica>
+
+## Piecewise functions and transformations
+
+<Explica concepto="funcion-a-trozos">
+
+A **piecewise function** uses a different formula on each part of the domain:
+
+$$
+f(x) = \begin{cases} x^2 & \text{if } x < 1 \\ 3 - x & \text{if } x \geq 1 \end{cases}
+$$
+
+To calculate a value, first look at which piece it falls in: $f(0) = 0$, with the first formula, and $f(1) = 2$, with the second. The absolute
+value is a piecewise function. The points where the formula changes are the ones to look at carefully in the topics on limits, continuity and
+derivatives.
+
+<Grafica
+	descripcion="A piecewise function: the parabola x² up to x = 1, with an open circle at (1, 1), and the line 3 − x from (1, 2)."
+	x={[-2, 4]} y={[-1, 4]}
+	curvas={[{ f: 'x^2', hasta: 1, color: 0 }, { f: '3 - x', desde: 1, color: 0 }]}
+	puntos={[{ x: 1, y: 1, abierto: true }, { x: 1, y: 2 }]}
+/>
+
+</Explica>
+
+<Explica concepto="transformaciones-de-graficas">
+
+From the graph of $f$ we can get that of other functions, with $c > 0$:
+
+| Function | What happens to the graph |
+|---|---|
+| $f(x) + c$ | moves up $c$ units |
+| $f(x + c)$ | moves $c$ units to the **left** |
+| $c \cdot f(x)$ | stretches vertically (if $c > 1$) |
+| $f(cx)$ | shrinks horizontally (if $c > 1$) |
+| $-f(x)$ | is reflected in the X axis |
+| $f(-x)$ | is reflected in the Y axis |
+| $\vert f(x)\vert$ | what was below the X axis is reflected upwards |
+
+$f(x + c)$ seems to go the wrong way, but it makes sense: the value $f$ took at $0$ is now taken at $x = -c$. The graph of
+$(x - 2)^2 + 1$ is the parabola $x^2$ moved $2$ to the right and $1$ up.
+
+</Explica>
+
+## Practice
+
+- Find the domain of $\dfrac{\ln(x + 1)}{\sqrt{9 - x^2}}$.
+- With $f(x) = \dfrac{1}{x}$ and $g(x) = x - 2$, find $f \circ g$ and $g \circ f$, and state their domains.
+- Find the inverse of $f(x) = \ln(x - 1) + 2$, and its domain.
+- Is $f(x) = x \cdot \operatorname{sen} x$ even, odd or neither? And the product of any two odd functions?

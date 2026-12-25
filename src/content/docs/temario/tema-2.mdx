@@ -1,0 +1,281 @@
+---
+title: 'Tema 2. Funciones'
+description: 'Dominio y recorrido, composición, función inversa, simetría y periodicidad, funciones elementales, funciones a trozos y transformaciones de gráficas.'
+sidebar:
+  label: '2. Funciones'
+  order: 2
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Grafica from '@computer-science-practice/toolkit/components/Grafica.astro';
+
+Una función relaciona dos cantidades: el tiempo y la posición de un coche, el tamaño de una entrada y lo que tarda un algoritmo en
+procesarla. Casi todo lo que hace el cálculo se hace **a funciones**: buscar su límite, derivarlas o integrarlas. Este tema repasa lo que hay
+que saber de ellas para el resto de la asignatura.
+
+Si alguna te suena poco, en
+[Matemáticas para la Ingeniería](https://computer-science-practice.github.io/matematicas/temario/tema-6/) se explican con más calma.
+
+## Qué es una función
+
+<Explica concepto="funcion">
+
+Una **función real de variable real** es una regla $f$ que da, para cada número $x$ de un conjunto, **un único** número $f(x)$. La $x$ es la
+variable independiente y $f(x)$ (o $y$), la dependiente.
+
+Su **gráfica** son los puntos $(x, f(x))$. Como cada $x$ tiene un solo valor, una recta vertical la corta como mucho una vez: una
+circunferencia no es la gráfica de una función.
+
+</Explica>
+
+<Explica concepto="dominio">
+
+El **dominio** de $f$, $\operatorname{Dom} f$, es el conjunto de los $x$ para los que se puede calcular $f(x)$. Con una fórmula, se quitan de
+$\mathbb{R}$ los números que dan problemas:
+
+| Si aparece… | Hay que pedir |
+|---|---|
+| un denominador, $\dfrac{1}{u}$ | $u \neq 0$ |
+| una raíz de índice par, $\sqrt{u}$ | $u \geq 0$ |
+| un logaritmo, $\ln u$ | $u > 0$ |
+| una tangente, $\operatorname{tg} u$ | $\cos u \neq 0$ |
+| $\operatorname{arcsen} u$ o $\arccos u$ | $-1 \leq u \leq 1$ |
+
+Si hay varias condiciones, tienen que cumplirse todas a la vez: el dominio es la **intersección**.
+
+**Ejemplo.** $f(x) = \dfrac{\sqrt{x + 2}}{x - 3}$ pide $x + 2 \geq 0$ y $x \neq 3$. Su dominio es $[-2, 3) \cup (3, +\infty)$.
+
+**Ejemplo.** $g(x) = \ln(4 - x^2)$ pide $4 - x^2 > 0$, es decir, $|x| < 2$. Su dominio es $(-2, 2)$.
+
+</Explica>
+
+<Explica concepto="recorrido">
+
+El **recorrido** (o imagen) de $f$ es el conjunto de los valores que toma. Un número $y$ está en el recorrido si la ecuación $f(x) = y$
+tiene alguna solución en el dominio.
+
+El recorrido de $f(x) = x^2$ es $[0, +\infty)$, porque un cuadrado no es negativo y cualquier $y \geq 0$ es el cuadrado de
+$\sqrt{y}$. El de $\operatorname{sen} x$ es $[-1, 1]$.
+
+</Explica>
+
+<Explica concepto="funcion-acotada">
+
+Una función está **acotada** si su recorrido lo está: hay un número $K$ con $|f(x)| \leq K$ para todo $x$ del dominio. El seno está acotado
+($K = 1$); $x^2$ solo lo está inferiormente.
+
+Es **creciente** en un intervalo si al aumentar $x$ aumenta $f(x)$: si $x_1 < x_2$, entonces $f(x_1) < f(x_2)$. Es **decreciente** si
+$f(x_1) > f(x_2)$. Una función que solo crece o solo decrece es **monótona**.
+
+</Explica>
+
+<Explica concepto="simetria-de-una-funcion">
+
+Una función es **par** si $f(-x) = f(x)$ para todo $x$ del dominio, y su gráfica es simétrica respecto al eje Y. Es **impar** si
+$f(-x) = -f(x)$, y su gráfica es simétrica respecto al origen.
+
+- $x^4 - 3x^2$ es par: $(-x)^4 - 3(-x)^2 = x^4 - 3x^2$.
+- $x^3 - x$ es impar: $(-x)^3 - (-x) = -(x^3 - x)$.
+- $x^2 + x$ no es ninguna de las dos cosas: en $1$ vale $2$ y en $-1$ vale $0$.
+
+El coseno y $|x|$ son pares; el seno y la tangente, impares.
+
+</Explica>
+
+<Explica concepto="funcion-periodica">
+
+Una función es **periódica** de periodo $T > 0$ si $f(x + T) = f(x)$ para todo $x$, y $T$ es el menor número positivo que lo cumple. El seno y el
+coseno tienen periodo $2\pi$ y la tangente, $\pi$. Al multiplicar la $x$ por $k > 0$, el periodo se divide entre $k$: el de $\operatorname{sen}(3x)$ es
+$\frac{2\pi}{3}$.
+
+</Explica>
+
+## Componer e invertir
+
+<Explica concepto="composicion-de-funciones">
+
+**Componer** dos funciones es aplicar una después de otra. La composición de $f$ con $g$ aplica primero $f$ y luego $g$:
+
+$$
+(g \circ f)(x) = g(f(x)).
+$$
+
+Se lee "de dentro afuera". Con $f(x) = x^2 + 1$ y $g(x) = \sqrt{x}$:
+
+$$
+(g \circ f)(x) = \sqrt{x^2 + 1}, \qquad (f \circ g)(x) = \left(\sqrt{x}\right)^2 + 1 = x + 1 \quad (x \geq 0).
+$$
+
+El orden importa. Y el dominio también cambia: para calcular $g(f(x))$ hace falta que $x$ esté en el dominio de $f$ y que $f(x)$ esté en
+el de $g$. Por eso la segunda solo vale para $x \geq 0$, aunque $x + 1$ se pueda calcular siempre.
+
+Saber ver una función como una composición es lo que hace falta para derivarla con la regla de la cadena: $e^{\operatorname{sen} x}$ es la
+exponencial aplicada al seno.
+
+</Explica>
+
+<Explica concepto="funcion-inyectiva">
+
+Una función es **inyectiva** si a números distintos les da valores distintos: $f(x_1) = f(x_2)$ solo si $x_1 = x_2$. En la gráfica, una recta
+**horizontal** la corta como mucho una vez.
+
+$x^3$ es inyectiva; $x^2$ no, porque $2$ y $-2$ dan lo mismo. Si se mira solo en $[0, +\infty)$, $x^2$ sí lo es. Una función que solo
+crece, o que solo decrece, es siempre inyectiva.
+
+</Explica>
+
+<Explica concepto="funcion-inversa">
+
+Si $f$ es inyectiva, su **inversa** $f^{-1}$ deshace lo que hace $f$:
+
+$$
+f^{-1}(y) = x \iff f(x) = y.
+$$
+
+Entonces $f^{-1}(f(x)) = x$ y $f(f^{-1}(y)) = y$. El dominio de $f^{-1}$ es el recorrido de $f$, y al revés.
+
+**Cómo se calcula.** Se escribe $y = f(x)$, se despeja $x$ y se cambian los nombres. Con $f(x) = \dfrac{2x + 1}{x - 3}$:
+
+1. $y(x - 3) = 2x + 1$, es decir, $xy - 2x = 3y + 1$.
+2. Se saca factor común: $x(y - 2) = 3y + 1$, así que $x = \dfrac{3y + 1}{y - 2}$.
+3. Con los nombres cambiados, $f^{-1}(x) = \dfrac{3x + 1}{x - 2}$.
+
+Las gráficas de $f$ y $f^{-1}$ son simétricas respecto a la recta $y = x$, porque una tiene los puntos $(a, b)$ y la otra, los $(b, a)$.
+
+<Grafica
+	descripcion="La exponencial y el logaritmo neperiano, simétricos respecto a la recta y = x."
+	x={[-3, 4]} y={[-3, 4]} igual
+	curvas={[
+		{ f: 'e^x', etiqueta: '$f(x) = e^x$' },
+		{ f: 'ln(x)', etiqueta: '$f^{-1}(x) = \\ln x$' },
+		{ f: 'x', etiqueta: '$y = x$', discontinua: true },
+	]}
+/>
+
+No confundas $f^{-1}(x)$ con $\dfrac{1}{f(x)}$: la inversa de $x + 1$ es $x - 1$, no $\dfrac{1}{x + 1}$.
+
+</Explica>
+
+## Funciones elementales
+
+<Explica concepto="funcion-elemental">
+
+Las **funciones elementales** son las que se construyen con estas piezas, sumándolas, restándolas, multiplicándolas, dividiéndolas y componiéndolas:
+
+- **Polinomios**: $3x^2 - x + 1$. Su dominio es $\mathbb{R}$. Sus cocientes son las funciones **racionales**, como $\dfrac{x}{x^2 - 1}$.
+- **Potencias y raíces**: $x^{1/2} = \sqrt{x}$, $x^{-3} = \dfrac{1}{x^3}$.
+- **Exponenciales y logaritmos**: $e^x$, $2^x$, $\ln x$.
+- **Trigonométricas** y sus inversas: $\operatorname{sen} x$, $\cos x$, $\operatorname{tg} x$, $\operatorname{arctg} x$.
+
+$\operatorname{sen}(e^{x^2}) + \dfrac{\ln x}{x}$ es elemental. Casi todo lo que se calcula en esta asignatura son límites, derivadas e integrales de
+funciones elementales.
+
+</Explica>
+
+<Explica concepto="exponencial-y-logaritmo">
+
+La función **exponencial** de base $a$ (con $a > 0$ y $a \neq 1$) es $a^x$. Su dominio es $\mathbb{R}$ y siempre es positiva. Crece si $a > 1$ y decrece
+si $0 < a < 1$. La base más usada es $e \approx 2{,}718$.
+
+El **logaritmo** es su inversa: $\log_a x$ es el número al que hay que elevar $a$ para que salga $x$. Solo existe si $x > 0$. El **neperiano**,
+$\ln x$, es el de base $e$:
+
+$$
+e^{\ln x} = x \ \ (x > 0), \qquad \ln(e^x) = x.
+$$
+
+Las reglas que más se usan:
+
+$$
+\ln(ab) = \ln a + \ln b, \qquad \ln\frac{a}{b} = \ln a - \ln b, \qquad \ln(a^r) = r \ln a.
+$$
+
+Cualquier potencia se puede escribir con base $e$: $a^x = e^{x \ln a}$. Es un truco que aparecerá en los límites y en las derivadas.
+No hay ninguna regla para $\ln(a + b)$.
+
+</Explica>
+
+<Explica concepto="funciones-trigonometricas">
+
+En cálculo los ángulos se miden siempre en **radianes**: una vuelta son $2\pi$ y $180°$ son $\pi$. Con ellos, $\operatorname{sen} x$ y $\cos x$ se pueden
+calcular para cualquier número, tienen periodo $2\pi$ y valores entre $-1$ y $1$. La tangente es $\operatorname{tg} x = \dfrac{\operatorname{sen} x}{\cos x}$.
+
+| $x$ | $0$ | $\frac{\pi}{6}$ | $\frac{\pi}{4}$ | $\frac{\pi}{3}$ | $\frac{\pi}{2}$ | $\pi$ |
+|---|---|---|---|---|---|---|
+| $\operatorname{sen} x$ | $0$ | $\frac{1}{2}$ | $\frac{\sqrt{2}}{2}$ | $\frac{\sqrt{3}}{2}$ | $1$ | $0$ |
+| $\cos x$ | $1$ | $\frac{\sqrt{3}}{2}$ | $\frac{\sqrt{2}}{2}$ | $\frac{1}{2}$ | $0$ | $-1$ |
+| $\operatorname{tg} x$ | $0$ | $\frac{\sqrt{3}}{3}$ | $1$ | $\sqrt{3}$ | no existe | $0$ |
+
+Las identidades que más se usan en la asignatura:
+
+$$
+\operatorname{sen}^2 x + \cos^2 x = 1, \qquad \operatorname{sen}(2x) = 2 \operatorname{sen} x \cos x, \qquad \cos(2x) = \cos^2 x - \operatorname{sen}^2 x.
+$$
+
+Las calculadoras, los programas y muchos libros escriben `sin` y `tan` en lugar de `sen` y `tg`.
+
+</Explica>
+
+<Explica concepto="funciones-trigonometricas-inversas">
+
+El seno no es inyectivo, así que para invertirlo hay que quedarse con un trozo en el que lo sea:
+
+| Función | Dominio | Recorrido |
+|---|---|---|
+| $\operatorname{arcsen} x$ | $[-1, 1]$ | $\left[-\frac{\pi}{2}, \frac{\pi}{2}\right]$ |
+| $\arccos x$ | $[-1, 1]$ | $[0, \pi]$ |
+| $\operatorname{arctg} x$ | $\mathbb{R}$ | $\left(-\frac{\pi}{2}, \frac{\pi}{2}\right)$ |
+
+$\operatorname{arcsen} \frac{1}{2} = \frac{\pi}{6}$: es **el** ángulo entre $-\frac{\pi}{2}$ y $\frac{\pi}{2}$ con seno $\frac{1}{2}$, aunque haya otros fuera de ese trozo. El arcotangente
+está acotado: por grande que sea $x$, no llega a $\frac{\pi}{2}$.
+
+</Explica>
+
+## Funciones a trozos y transformaciones
+
+<Explica concepto="funcion-a-trozos">
+
+Una **función a trozos** usa una fórmula distinta en cada parte del dominio:
+
+$$
+f(x) = \begin{cases} x^2 & \text{si } x < 1 \\ 3 - x & \text{si } x \geq 1 \end{cases}
+$$
+
+Para calcular un valor se mira primero en qué trozo cae: $f(0) = 0$, con la primera fórmula, y $f(1) = 2$, con la segunda. El valor
+absoluto es una función a trozos. Los puntos donde cambia la fórmula son los que habrá que mirar con cuidado en los temas de límites, continuidad y
+derivadas.
+
+<Grafica
+	descripcion="Una función a trozos: la parábola x² hasta x = 1, con un círculo vacío en (1, 1), y la recta 3 − x desde (1, 2)."
+	x={[-2, 4]} y={[-1, 4]}
+	curvas={[{ f: 'x^2', hasta: 1, color: 0 }, { f: '3 - x', desde: 1, color: 0 }]}
+	puntos={[{ x: 1, y: 1, abierto: true }, { x: 1, y: 2 }]}
+/>
+
+</Explica>
+
+<Explica concepto="transformaciones-de-graficas">
+
+A partir de la gráfica de $f$ se saca la de otras funciones, con $c > 0$:
+
+| Función | Qué le pasa a la gráfica |
+|---|---|
+| $f(x) + c$ | sube $c$ unidades |
+| $f(x + c)$ | se mueve $c$ unidades a la **izquierda** |
+| $c \cdot f(x)$ | se estira en vertical (si $c > 1$) |
+| $f(cx)$ | se encoge en horizontal (si $c > 1$) |
+| $-f(x)$ | se refleja en el eje X |
+| $f(-x)$ | se refleja en el eje Y |
+| $\vert f(x)\vert$ | lo que estaba bajo el eje X se refleja hacia arriba |
+
+Lo de $f(x + c)$ parece al revés, pero tiene sentido: el valor que $f$ tomaba en $0$ se toma ahora en $x = -c$. La gráfica de
+$(x - 2)^2 + 1$ es la parábola $x^2$ movida $2$ a la derecha y $1$ hacia arriba.
+
+</Explica>
+
+## Para practicar
+
+- Halla el dominio de $\dfrac{\ln(x + 1)}{\sqrt{9 - x^2}}$.
+- Con $f(x) = \dfrac{1}{x}$ y $g(x) = x - 2$, calcula $f \circ g$ y $g \circ f$, y di sus dominios.
+- Halla la inversa de $f(x) = \ln(x - 1) + 2$, y su dominio.
+- ¿Es par, impar o ninguna de las dos cosas $f(x) = x \cdot \operatorname{sen} x$? ¿Y el producto de dos funciones impares cualesquiera?

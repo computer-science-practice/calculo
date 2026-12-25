@@ -1,0 +1,14 @@
+nombre: { es: "Exponencial y logaritmo", en: "Exponential and logarithm" }
+tipo: definicion
+definicion:
+  es: "La exponencial $a^x$ es siempre positiva y existe para todo $x$. El logaritmo es su inversa y solo existe para números positivos."
+  en: "The exponential $a^x$ is always positive and exists for every $x$. The logarithm is its inverse and only exists for positive numbers."
+formula: "$\\ln(a^r) = r \\ln a$"
+ejemplo:
+  es: "$\\ln(e^3) = 3$ y $2^x = e^{x \\ln 2}$."
+  en: "$\\ln(e^3) = 3$ and $2^x = e^{x \\ln 2}$."
+alias: { es: ["logaritmo neperiano", "número e"], en: ["natural logarithm", "number e"] }
+relacionados: [funcion-inversa, funcion-elemental]
+errores:
+  - es: "Repartir el logaritmo de una suma: $\\ln(a + b)$ no es $\\ln a + \\ln b$."
+    en: "Splitting the logarithm of a sum: $\\ln(a + b)$ is not $\\ln a + \\ln b$."

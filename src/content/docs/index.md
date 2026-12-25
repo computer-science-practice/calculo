@@ -31,7 +31,7 @@ Cada tema se apoya en los anteriores, así que lo mejor es seguir el orden.
 ### Funciones y límites
 
 1. [Los números reales](temario/tema-1/) · [resumen](resumen/tema-1/) · [ejercicios](ejercicios/tema-1/) · [examen](ejercicios/tema-1/examen/)
-2. Funciones
+2. [Funciones](temario/tema-2/) · [resumen](resumen/tema-2/) · [ejercicios](ejercicios/tema-2/) · [examen](ejercicios/tema-2/examen/)
 3. El límite de una función
 4. Límites infinitos, indeterminaciones y asíntotas
 5. Continuidad

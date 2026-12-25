@@ -1,0 +1,13 @@
+nombre: { es: "Función inversa", en: "Inverse function" }
+tipo: definicion
+definicion:
+  es: "La que deshace lo que hace una función inyectiva: si $f(a) = b$, entonces $f^{-1}(b) = a$."
+  en: "The one that undoes what an injective function does: if $f(a) = b$, then $f^{-1}(b) = a$."
+formula: "$f^{-1}(f(x)) = x$"
+ejemplo:
+  es: "La de $2x + 6$ es $\\dfrac{x - 6}{2}$; la de $e^x$, $\\ln x$."
+  en: "That of $2x + 6$ is $\\dfrac{x - 6}{2}$; that of $e^x$, $\\ln x$."
+relacionados: [funcion-inyectiva, composicion-de-funciones, exponencial-y-logaritmo]
+errores:
+  - es: "Confundir $f^{-1}(x)$ con $\\dfrac{1}{f(x)}$."
+    en: "Confusing $f^{-1}(x)$ with $\\dfrac{1}{f(x)}$."

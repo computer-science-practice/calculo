@@ -1,0 +1,14 @@
+nombre: { es: "Dominio", en: "Domain" }
+tipo: definicion
+definicion:
+  es: "Los números para los que se puede calcular la función."
+  en: "The numbers for which the function can be calculated."
+formula: "$\\operatorname{Dom} f$"
+ejemplo:
+  es: "El de $\\dfrac{\\sqrt{x + 2}}{x - 3}$ es $[-2, 3) \\cup (3, +\\infty)$."
+  en: "That of $\\dfrac{\\sqrt{x + 2}}{x - 3}$ is $[-2, 3) \\cup (3, +\\infty)$."
+alias: { es: ["campo de existencia"], en: ["domain of definition"] }
+relacionados: [recorrido, funcion, intervalo]
+errores:
+  - es: "Simplificar antes de mirar el dominio: $\\dfrac{x^2}{x}$ no existe en $0$, aunque se simplifique a $x$."
+    en: "Simplifying before looking at the domain: $\\dfrac{x^2}{x}$ does not exist at $0$, even though it simplifies to $x$."

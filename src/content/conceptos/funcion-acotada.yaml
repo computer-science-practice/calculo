@@ -1,0 +1,10 @@
+nombre: { es: "Función acotada", en: "Bounded function" }
+tipo: definicion
+definicion:
+  es: "La que no pasa de cierto valor, ni por arriba ni por abajo: hay un $K$ con $|f(x)| \\leq K$ en todo el dominio."
+  en: "One that never goes beyond a certain value, above or below: there is a $K$ with $|f(x)| \\leq K$ on the whole domain."
+ejemplo:
+  es: "$\\operatorname{sen} x$ y $\\operatorname{arctg} x$ están acotadas; $x^2$ y $e^x$, no."
+  en: "$\\operatorname{sen} x$ and $\\operatorname{arctg} x$ are bounded; $x^2$ and $e^x$ are not."
+alias: { es: ["función monótona", "función creciente", "función decreciente"], en: ["monotonic function", "increasing function", "decreasing function"] }
+relacionados: [recorrido, conjunto-acotado]

@@ -1,0 +1,10 @@
+nombre: { es: "Función", en: "Function" }
+tipo: definicion
+definicion:
+  es: "Regla que da un único número $f(x)$ para cada número $x$ de un conjunto."
+  en: "A rule that gives exactly one number $f(x)$ for each number $x$ in a set."
+ejemplo:
+  es: "$f(x) = x^2$ da $9$ para $x = 3$ y también para $x = -3$."
+  en: "$f(x) = x^2$ gives $9$ for $x = 3$ and also for $x = -3$."
+alias: { es: ["función real", "gráfica de una función"], en: ["real function", "graph of a function"] }
+relacionados: [dominio, recorrido, funcion-elemental]
