@@ -39,7 +39,7 @@ Each topic builds on the previous ones, so it is best to follow the order.
 ### Derivatives
 
 6. [The derivative](temario/tema-6/) · [summary](resumen/tema-6/) · [exercises](ejercicios/tema-6/) · [exam](ejercicios/tema-6/examen/)
-7. Mean value theorem and L'Hôpital's rule
+7. [Mean value theorem and L'Hôpital's rule](temario/tema-7/) · [summary](resumen/tema-7/) · [exercises](ejercicios/tema-7/) · [exam](ejercicios/tema-7/examen/)
 8. Extrema, optimisation and curve sketching
 9. Taylor polynomials and Newton's method
 

@@ -1,0 +1,14 @@
+nombre: { es: "Teorema del valor medio", en: "Mean value theorem" }
+tipo: teorema
+definicion:
+  es: "Si una función es continua en un intervalo cerrado y derivable dentro, en algún punto interior su derivada es la tasa de variación media entre los extremos."
+  en: "If a function is continuous on a closed interval and differentiable inside, at some inner point its derivative equals the average rate of change between the ends."
+formula: "$f'(c) = \\dfrac{f(b) - f(a)}{b - a}$"
+ejemplo:
+  es: "Con $x^3$ en $[0, 3]$, $3c^2 = 9$ y $c = \\sqrt{3}$."
+  en: "With $x^3$ on $[0, 3]$, $3c^2 = 9$ and $c = \\sqrt{3}$."
+alias: { es: ["TVM de Lagrange", "teorema de Lagrange", "teorema de los incrementos finitos"], en: ["Lagrange's theorem", "MVT"] }
+relacionados: [teorema-de-rolle, tasa-de-variacion-media, acotar-con-la-derivada]
+errores:
+  - es: "Dar un $c$ que está fuera del intervalo."
+    en: "Giving a $c$ outside the interval."

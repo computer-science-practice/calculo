@@ -1,0 +1,11 @@
+nombre: { es: "Derivada nula en un intervalo", en: "Zero derivative on an interval" }
+tipo: teorema
+definicion:
+  es: "Si la derivada es cero en todo un intervalo, la función es constante en él. Dos funciones con la misma derivada en un intervalo se diferencian en un número."
+  en: "If the derivative is zero on a whole interval, the function is constant on it. Two functions with the same derivative on an interval differ by a number."
+formula: "$f' = g' \\implies f = g + C$"
+ejemplo:
+  es: "$\\operatorname{arcsen} x + \\arccos x$ vale siempre $\\dfrac{\\pi}{2}$."
+  en: "$\\operatorname{arcsen} x + \\arccos x$ always equals $\\dfrac{\\pi}{2}$."
+alias: { es: ["función constante"], en: ["constant function"] }
+relacionados: [teorema-del-valor-medio]

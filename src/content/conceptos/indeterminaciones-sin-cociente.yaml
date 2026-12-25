@@ -1,0 +1,14 @@
+nombre: { es: "Indeterminaciones que no son cocientes", en: "Indeterminate forms that are not quotients" }
+tipo: metodo
+definicion:
+  es: "Se transforman para poder usar L'Hôpital: el producto se escribe como cociente, y en las potencias se calcula el límite del logaritmo."
+  en: "They are transformed so that L'Hôpital can be used: a product is written as a quotient, and for powers we find the limit of the logarithm."
+formula: "$g(x) \\ln f(x) \\to L \\implies f(x)^{g(x)} \\to e^L$"
+ejemplo:
+  es: "$\\displaystyle\\lim_{x \\to 0^+} x^x = e^0 = 1$"
+  en: "$\\displaystyle\\lim_{x \\to 0^+} x^x = e^0 = 1$"
+alias: { es: ["cero por infinito", "cero elevado a cero", "infinito elevado a cero"], en: ["zero times infinity", "zero to the zero", "infinity to the zero"] }
+relacionados: [regla-de-lhopital, uno-elevado-a-infinito, indeterminacion]
+errores:
+  - es: "Dejar como resultado el límite del logaritmo, sin deshacerlo."
+    en: "Leaving the limit of the logarithm as the result, without undoing it."

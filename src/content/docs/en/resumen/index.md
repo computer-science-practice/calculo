@@ -19,7 +19,7 @@ A condensed version of each topic, for revision.
 ## Derivatives
 
 6. [The derivative](tema-6/)
-7. Mean value theorem and L'Hôpital's rule
+7. [Mean value theorem and L'Hôpital's rule](tema-7/)
 8. Extrema, optimisation and curve sketching
 9. Taylor polynomials and Newton's method
 

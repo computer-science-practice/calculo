@@ -1,0 +1,162 @@
+---
+title: 'Tema 7. Teorema del valor medio y regla de L''Hôpital'
+description: 'Teorema de Rolle, teorema del valor medio y sus consecuencias (funciones constantes, cotas y número de soluciones), y regla de L''Hôpital para las indeterminaciones.'
+sidebar:
+  label: '7. Teorema del valor medio y regla de L''Hôpital'
+  order: 7
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Grafica from '@computer-science-practice/toolkit/components/Grafica.astro';
+
+La derivada habla de un punto; estos teoremas la conectan con lo que hace la función en todo un intervalo. De ellos salen casi todas las aplicaciones de la derivada: saber dónde crece una función,
+cuántas soluciones tiene una ecuación o cuánto vale un límite difícil.
+
+## El teorema de Rolle
+
+<Explica concepto="teorema-de-rolle">
+
+Si $f$ es **continua en $[a, b]$**, **derivable en $(a, b)$** y **$f(a) = f(b)$**, entonces hay al menos un $c$ entre $a$ y $b$ con
+
+$$
+f'(c) = 0.
+$$
+
+Es decir, si la función empieza y acaba a la misma altura, en algún punto intermedio la tangente es horizontal.
+
+**De dónde sale.**
+
+1. Por el teorema de Weierstrass (tema 5), $f$ alcanza un máximo y un mínimo en $[a, b]$.
+2. Si los dos están en los extremos, valen lo mismo, así que $f$ es constante y su derivada es $0$ en todos los puntos.
+3. Si no, alguno está en un punto $c$ de dentro. Si es un máximo, el cociente $\dfrac{f(x) - f(c)}{x - c}$ es positivo o cero a la izquierda y negativo o cero a la derecha. Los dos lados tienen el mismo límite, $f'(c)$, que solo puede
+   ser $0$. Con un mínimo es igual, con los signos cambiados.
+
+**Ejemplo.** $f(x) = x^2 - 4x$ cumple $f(0) = f(4) = 0$, y $f'(x) = 2x - 4$ se anula en $c = 2$.
+
+Las tres condiciones hacen falta. $|x|$ en $[-1, 1]$ vale lo mismo en los extremos, pero no es derivable en $0$, y su derivada no se anula nunca.
+
+</Explica>
+
+## El teorema del valor medio
+
+<Explica concepto="teorema-del-valor-medio">
+
+Si $f$ es continua en $[a, b]$ y derivable en $(a, b)$, hay al menos un $c$ entre $a$ y $b$ con
+
+$$
+f'(c) = \frac{f(b) - f(a)}{b - a}.
+$$
+
+A la derecha está la pendiente de la recta que une los extremos: el teorema dice que en algún punto **la tangente es paralela a esa secante**. Con velocidades: si un coche hace $120$ km en una hora, en
+algún instante el velocímetro marcó exactamente $120$ km/h.
+
+**De dónde sale.** Se resta a $f$ la recta secante. La diferencia vale $0$ en los dos extremos, y al aplicarle Rolle sale el resultado.
+
+**Ejemplo.** Con $f(x) = x^3$ en $[0, 3]$, la pendiente de la secante es $\dfrac{27 - 0}{3} = 9$. De $3c^2 = 9$ sale $c = \sqrt{3}$; la otra solución, $-\sqrt{3}$, está fuera del intervalo.
+
+<Grafica
+	descripcion="La curva y = x³/9 entre 0 y 3, la recta secante que une sus extremos y la tangente paralela a ella en x = √3."
+	x={[-0.5, 4]} y={[-1.5, 4]}
+	curvas={[
+		{ f: 'x^3/9', desde: 0, hasta: 3, etiqueta: '$f(x)$' },
+		{ f: 'x', etiqueta: 'Secante', color: 2, discontinua: true },
+		{ f: 'x - 1.1547', etiqueta: 'Tangente en $c$', color: 1 },
+	]}
+	puntos={[{ x: 0, y: 0 }, { x: 3, y: 3 }, { x: 1.732, y: 0.5774, etiqueta: '$c$' }]}
+/>
+
+</Explica>
+
+## Para qué sirven
+
+<Explica concepto="derivada-nula-en-un-intervalo">
+
+**Si $f'(x) = 0$ en todos los puntos de un intervalo, $f$ es constante en él.** Por el teorema del valor medio, entre dos puntos cualesquiera $f(b) - f(a) = f'(c)(b - a) = 0$.
+
+De ahí sale otra consecuencia: **si $f' = g'$ en un intervalo, $f$ y $g$ se diferencian en un número**, porque la derivada de $f - g$ es $0$. Será la base del cálculo de primitivas (tema 10).
+
+**Ejemplo.** $\operatorname{arcsen} x + \arccos x$ tiene derivada $0$ en $(-1, 1)$, así que es constante. En $x = 0$ vale $\dfrac{\pi}{2}$: ese es siempre su valor.
+
+Hace falta que sea un intervalo: $\dfrac{|x|}{x}$ tiene derivada $0$ en todo su dominio y no es constante, porque el dominio tiene dos trozos.
+
+</Explica>
+
+<Explica concepto="acotar-con-la-derivada">
+
+Si $|f'(x)| \leq M$ en un intervalo, entonces para dos puntos cualesquiera de él
+
+$$
+|f(b) - f(a)| \leq M |b - a|.
+$$
+
+Una cota de la velocidad da una cota de la distancia recorrida.
+
+**Ejemplo.** La derivada de $\operatorname{sen} x$ es $\cos x$, que nunca pasa de $1$ en valor absoluto. Por eso $|\operatorname{sen} b - \operatorname{sen} a| \leq |b - a|$ para todo $a$ y $b$.
+
+</Explica>
+
+<Explica concepto="numero-de-soluciones">
+
+Rolle sirve para decir cuántas soluciones puede tener $f(x) = 0$ en un intervalo: **entre dos soluciones de $f(x) = 0$ siempre hay una de $f'(x) = 0$**. Por tanto,
+
+- si $f'$ no se anula nunca, $f$ se anula **como mucho una vez**;
+- si $f'$ se anula $n$ veces, $f$ se anula como mucho $n + 1$ veces.
+
+Con Bolzano se demuestra que hay alguna y con Rolle, que no hay más.
+
+**Ejemplo.** $x^3 + x - 1 = 0$ tiene exactamente una solución real. Hay alguna entre $0$ y $1$ (tema 5) y no puede haber dos, porque $3x^2 + 1$ no se anula.
+
+</Explica>
+
+## La regla de L'Hôpital
+
+<Explica concepto="regla-de-lhopital">
+
+Si $\dfrac{f(x)}{g(x)}$ da $\dfrac{0}{0}$ o $\dfrac{\infty}{\infty}$, las dos son derivables cerca del punto, $g'$ no se anula ahí cerca y existe el límite de $\dfrac{f'(x)}{g'(x)}$ (número o infinito), entonces
+
+$$
+\lim \frac{f(x)}{g(x)} = \lim \frac{f'(x)}{g'(x)}.
+$$
+
+Vale cuando $x$ tiende a un número, por un lado o por los dos, y también a $+\infty$ o $-\infty$.
+
+**Por qué, en el caso sencillo.** Si $f(a) = g(a) = 0$ y $g'(a) \neq 0$, se divide arriba y abajo por $x - a$ y quedan dos derivadas:
+
+$$
+\frac{f(x)}{g(x)} = \frac{\frac{f(x) - f(a)}{x - a}}{\frac{g(x) - g(a)}{x - a}}.
+$$
+
+El límite de la derecha es $\dfrac{f'(a)}{g'(a)}$.
+
+**Ejemplos.**
+
+- $\displaystyle\lim_{x \to 0} \frac{e^x - 1}{\operatorname{sen}(2x)} = \lim_{x \to 0} \frac{e^x}{2\cos(2x)} = \frac{1}{2}$.
+- $\displaystyle\lim_{x \to 0} \frac{x - \operatorname{sen} x}{x^3} = \lim_{x \to 0} \frac{1 - \cos x}{3x^2} = \lim_{x \to 0} \frac{\operatorname{sen} x}{6x} = \frac{1}{6}$. Se puede repetir mientras siga la indeterminación.
+- $\displaystyle\lim_{x \to +\infty} \frac{\ln x}{x} = \lim_{x \to +\infty} \frac{1/x}{1} = 0$. Así se demuestra el orden de los infinitos del tema 4.
+
+**Tres errores habituales.**
+
+1. Usarla sin indeterminación: $\dfrac{x + 1}{x + 2}$ en $0$ tiende a $\dfrac{1}{2}$, y derivando saldría $1$.
+2. Derivar el cociente con su regla: se derivan **por separado** el numerador y el denominador.
+3. Creer que, si el límite de $\dfrac{f'}{g'}$ no existe, el otro tampoco. $\dfrac{x + \operatorname{sen} x}{x}$ tiende a $1$ en $+\infty$, y $\dfrac{1 + \cos x}{1}$ no tiene límite.
+
+</Explica>
+
+<Explica concepto="indeterminaciones-sin-cociente">
+
+L'Hôpital solo sirve para cocientes. Las otras indeterminaciones se transforman antes:
+
+- **$0 \cdot \infty$**: se pasa una de las dos al denominador. $\displaystyle\lim_{x \to 0^+} x \ln x = \lim_{x \to 0^+} \frac{\ln x}{1/x} = \lim_{x \to 0^+} \frac{1/x}{-1/x^2} = \lim_{x \to 0^+} (-x) = 0$.
+- **$\infty - \infty$**: se restan las fracciones.
+- **$1^\infty$, $0^0$, $\infty^0$**: se calcula el límite del logaritmo y se deshace con $e$. Si $\ln f(x)^{g(x)} = g(x) \ln f(x) \to L$, entonces $f(x)^{g(x)} \to e^L$.
+
+**Ejemplo.** En $\displaystyle\lim_{x \to 0^+} x^x$ sale $0^0$. El logaritmo es $x \ln x$, que tiende a $0$, así que el límite es $e^0 = 1$.
+
+</Explica>
+
+## Para practicar
+
+- Comprueba si se puede aplicar Rolle a $f(x) = x^3 - 4x$ en $[-2, 2]$ y halla todos los $c$.
+- Demuestra que $2x + \cos x = 0$ tiene exactamente una solución real.
+- Calcula $\displaystyle\lim_{x \to 0} \frac{e^x - 1 - x}{x^2}$, $\displaystyle\lim_{x \to +\infty} x\left(e^{1/x} - 1\right)$ y $\displaystyle\lim_{x \to +\infty} x^{1/x}$.
+- Halla $a$ para que $\displaystyle\lim_{x \to 0} \frac{\operatorname{sen}(ax) - 2x}{x^3}$ sea un número, y calcula ese número.

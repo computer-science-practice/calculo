@@ -1,0 +1,14 @@
+nombre: { es: "Regla de L'Hôpital", en: "L'Hôpital's rule" }
+tipo: teorema
+definicion:
+  es: "En una indeterminación de cero entre cero o infinito entre infinito, el límite del cociente es el del cociente de las derivadas, si este existe."
+  en: "In an indeterminate form zero over zero or infinity over infinity, the limit of the quotient is that of the quotient of the derivatives, if the latter exists."
+formula: "$\\lim \\dfrac{f(x)}{g(x)} = \\lim \\dfrac{f'(x)}{g'(x)}$"
+ejemplo:
+  es: "$\\displaystyle\\lim_{x \\to 0} \\frac{e^x - 1}{x} = \\lim_{x \\to 0} \\frac{e^x}{1} = 1$"
+  en: "$\\displaystyle\\lim_{x \\to 0} \\frac{e^x - 1}{x} = \\lim_{x \\to 0} \\frac{e^x}{1} = 1$"
+alias: { es: ["L'Hôpital", "regla de Bernoulli-L'Hôpital", "LHopital"], en: ["L'Hospital's rule", "Bernoulli's rule"] }
+relacionados: [indeterminacion, indeterminacion-cero-cero, infinito-entre-infinito, indeterminaciones-sin-cociente]
+errores:
+  - es: "Aplicarla sin indeterminación, o derivar con la regla del cociente."
+    en: "Applying it without an indeterminate form, or differentiating with the quotient rule."

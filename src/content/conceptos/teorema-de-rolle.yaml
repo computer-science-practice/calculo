@@ -1,0 +1,13 @@
+nombre: { es: "Teorema de Rolle", en: "Rolle's theorem" }
+tipo: teorema
+definicion:
+  es: "Si una función continua en un intervalo cerrado y derivable dentro vale lo mismo en los dos extremos, su derivada se anula en algún punto interior."
+  en: "If a function that is continuous on a closed interval and differentiable inside has the same value at both ends, its derivative vanishes at some inner point."
+formula: "$f(a) = f(b) \\implies f'(c) = 0$"
+ejemplo:
+  es: "$x^2 - 4x$ vale $0$ en $0$ y en $4$, y su derivada se anula en $2$."
+  en: "$x^2 - 4x$ equals $0$ at $0$ and at $4$, and its derivative vanishes at $2$."
+relacionados: [teorema-del-valor-medio, teorema-de-weierstrass, numero-de-soluciones]
+errores:
+  - es: "Aplicarlo sin comprobar la derivabilidad: $|x|$ en $[-1, 1]$ no cumple la conclusión."
+    en: "Applying it without checking differentiability: $|x|$ on $[-1, 1]$ does not satisfy the conclusion."

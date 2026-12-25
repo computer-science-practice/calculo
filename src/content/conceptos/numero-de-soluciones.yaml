@@ -1,0 +1,13 @@
+nombre: { es: "Número de soluciones de una ecuación", en: "Number of solutions of an equation" }
+tipo: metodo
+definicion:
+  es: "Entre dos soluciones de $f(x) = 0$ hay una de $f'(x) = 0$. Si $f'$ no se anula, hay como mucho una solución; con Bolzano se ve si existe."
+  en: "Between two solutions of $f(x) = 0$ there is one of $f'(x) = 0$. If $f'$ never vanishes, there is at most one solution; Bolzano shows whether it exists."
+ejemplo:
+  es: "$x^3 + x - 1 = 0$ tiene exactamente una solución, porque $3x^2 + 1$ no se anula."
+  en: "$x^3 + x - 1 = 0$ has exactly one solution, because $3x^2 + 1$ never vanishes."
+alias: { es: ["unicidad de la solución", "solución única"], en: ["uniqueness of the solution", "unique solution"] }
+relacionados: [teorema-de-rolle, teorema-de-bolzano]
+errores:
+  - es: "Decir que hay exactamente una sin demostrar que hay alguna."
+    en: "Saying that there is exactly one without proving that there is any."

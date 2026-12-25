@@ -19,7 +19,7 @@ Versión condensada de cada tema, pensada para repasar.
 ## Derivadas
 
 6. [La derivada](tema-6/)
-7. Teorema del valor medio y regla de L'Hôpital
+7. [Teorema del valor medio y regla de L'Hôpital](tema-7/)
 8. Extremos, optimización y representación de funciones
 9. Polinomio de Taylor y método de Newton
 

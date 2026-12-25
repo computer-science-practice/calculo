@@ -1,0 +1,11 @@
+nombre: { es: "Acotar con la derivada", en: "Bounding with the derivative" }
+tipo: metodo
+definicion:
+  es: "Si la derivada no pasa de $M$ en valor absoluto en un intervalo, la función no puede cambiar más que $M$ por la distancia entre los puntos."
+  en: "If the derivative does not exceed $M$ in absolute value on an interval, the function cannot change by more than $M$ times the distance between the points."
+formula: "$|f(b) - f(a)| \\leq M |b - a|$"
+ejemplo:
+  es: "$|\\operatorname{sen} b - \\operatorname{sen} a| \\leq |b - a|$"
+  en: "$|\\operatorname{sen} b - \\operatorname{sen} a| \\leq |b - a|$"
+alias: { es: ["desigualdad del valor medio"], en: ["mean value inequality"] }
+relacionados: [teorema-del-valor-medio, funcion-acotada]

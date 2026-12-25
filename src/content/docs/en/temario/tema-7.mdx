@@ -1,0 +1,162 @@
+---
+title: 'Topic 7. Mean value theorem and L''Hôpital''s rule'
+description: 'Rolle''s theorem, the mean value theorem and its consequences (constant functions, bounds and number of solutions), and L''Hôpital''s rule for indeterminate forms.'
+sidebar:
+  label: '7. Mean value theorem and L''Hôpital''s rule'
+  order: 7
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Grafica from '@computer-science-practice/toolkit/components/Grafica.astro';
+
+The derivative speaks about a point; these theorems connect it with what the function does on a whole interval. Almost every application of the derivative comes from them: knowing where a function increases,
+how many solutions an equation has or what a difficult limit is worth.
+
+## Rolle's theorem
+
+<Explica concepto="teorema-de-rolle">
+
+If $f$ is **continuous on $[a, b]$**, **differentiable on $(a, b)$** and **$f(a) = f(b)$**, then there is at least one $c$ between $a$ and $b$ with
+
+$$
+f'(c) = 0.
+$$
+
+That is, if the function starts and ends at the same height, at some point in between the tangent is horizontal.
+
+**Where it comes from.**
+
+1. By the Weierstrass theorem (topic 5), $f$ attains a maximum and a minimum on $[a, b]$.
+2. If both are at the ends, they are equal, so $f$ is constant and its derivative is $0$ at every point.
+3. Otherwise, one of them is at an inner point $c$. If it is a maximum, the quotient $\dfrac{f(x) - f(c)}{x - c}$ is positive or zero on the left and negative or zero on the right. Both sides have the same limit, $f'(c)$, which can only
+   be $0$. With a minimum it is the same, with the signs changed.
+
+**Example.** $f(x) = x^2 - 4x$ satisfies $f(0) = f(4) = 0$, and $f'(x) = 2x - 4$ vanishes at $c = 2$.
+
+All three conditions are needed. $|x|$ on $[-1, 1]$ has the same value at both ends, but it is not differentiable at $0$, and its derivative never vanishes.
+
+</Explica>
+
+## The mean value theorem
+
+<Explica concepto="teorema-del-valor-medio">
+
+If $f$ is continuous on $[a, b]$ and differentiable on $(a, b)$, there is at least one $c$ between $a$ and $b$ with
+
+$$
+f'(c) = \frac{f(b) - f(a)}{b - a}.
+$$
+
+On the right is the slope of the line joining the ends: the theorem says that at some point **the tangent is parallel to that secant**. With velocities: if a car covers $120$ km in one hour, at
+some instant the speedometer showed exactly $120$ km/h.
+
+**Where it comes from.** Subtract the secant line from $f$. The difference is $0$ at both ends, and applying Rolle to it gives the result.
+
+**Example.** With $f(x) = x^3$ on $[0, 3]$, the slope of the secant is $\dfrac{27 - 0}{3} = 9$. From $3c^2 = 9$ we get $c = \sqrt{3}$; the other solution, $-\sqrt{3}$, is outside the interval.
+
+<Grafica
+	descripcion="The curve y = x³/9 between 0 and 3, the secant line joining its ends and the tangent parallel to it at x = √3."
+	x={[-0.5, 4]} y={[-1.5, 4]}
+	curvas={[
+		{ f: 'x^3/9', desde: 0, hasta: 3, etiqueta: '$f(x)$' },
+		{ f: 'x', etiqueta: 'Secant', color: 2, discontinua: true },
+		{ f: 'x - 1.1547', etiqueta: 'Tangent at $c$', color: 1 },
+	]}
+	puntos={[{ x: 0, y: 0 }, { x: 3, y: 3 }, { x: 1.732, y: 0.5774, etiqueta: '$c$' }]}
+/>
+
+</Explica>
+
+## What they are for
+
+<Explica concepto="derivada-nula-en-un-intervalo">
+
+**If $f'(x) = 0$ at every point of an interval, $f$ is constant on it.** By the mean value theorem, between any two points $f(b) - f(a) = f'(c)(b - a) = 0$.
+
+Another consequence follows: **if $f' = g'$ on an interval, $f$ and $g$ differ by a number**, because the derivative of $f - g$ is $0$. It will be the basis for calculating antiderivatives (topic 10).
+
+**Example.** $\operatorname{arcsen} x + \arccos x$ has derivative $0$ on $(-1, 1)$, so it is constant. At $x = 0$ it equals $\dfrac{\pi}{2}$: that is always its value.
+
+It has to be an interval: $\dfrac{|x|}{x}$ has derivative $0$ on its whole domain and is not constant, because the domain has two pieces.
+
+</Explica>
+
+<Explica concepto="acotar-con-la-derivada">
+
+If $|f'(x)| \leq M$ on an interval, then for any two of its points
+
+$$
+|f(b) - f(a)| \leq M |b - a|.
+$$
+
+A bound on the speed gives a bound on the distance travelled.
+
+**Example.** The derivative of $\operatorname{sen} x$ is $\cos x$, which never exceeds $1$ in absolute value. That is why $|\operatorname{sen} b - \operatorname{sen} a| \leq |b - a|$ for all $a$ and $b$.
+
+</Explica>
+
+<Explica concepto="numero-de-soluciones">
+
+Rolle helps us say how many solutions $f(x) = 0$ can have on an interval: **between two solutions of $f(x) = 0$ there is always one of $f'(x) = 0$**. Therefore,
+
+- if $f'$ never vanishes, $f$ vanishes **at most once**;
+- if $f'$ vanishes $n$ times, $f$ vanishes at most $n + 1$ times.
+
+Bolzano proves that there is at least one, and Rolle that there are no more.
+
+**Example.** $x^3 + x - 1 = 0$ has exactly one real solution. There is one between $0$ and $1$ (topic 5) and there cannot be two, because $3x^2 + 1$ never vanishes.
+
+</Explica>
+
+## L'Hôpital's rule
+
+<Explica concepto="regla-de-lhopital">
+
+If $\dfrac{f(x)}{g(x)}$ gives $\dfrac{0}{0}$ or $\dfrac{\infty}{\infty}$, both are differentiable near the point, $g'$ does not vanish near it and the limit of $\dfrac{f'(x)}{g'(x)}$ exists (a number or infinity), then
+
+$$
+\lim \frac{f(x)}{g(x)} = \lim \frac{f'(x)}{g'(x)}.
+$$
+
+It works when $x$ tends to a number, from one side or both, and also to $+\infty$ or $-\infty$.
+
+**Why, in the simple case.** If $f(a) = g(a) = 0$ and $g'(a) \neq 0$, divide top and bottom by $x - a$ and two derivatives appear:
+
+$$
+\frac{f(x)}{g(x)} = \frac{\frac{f(x) - f(a)}{x - a}}{\frac{g(x) - g(a)}{x - a}}.
+$$
+
+The limit of the right-hand side is $\dfrac{f'(a)}{g'(a)}$.
+
+**Examples.**
+
+- $\displaystyle\lim_{x \to 0} \frac{e^x - 1}{\operatorname{sen}(2x)} = \lim_{x \to 0} \frac{e^x}{2\cos(2x)} = \frac{1}{2}$.
+- $\displaystyle\lim_{x \to 0} \frac{x - \operatorname{sen} x}{x^3} = \lim_{x \to 0} \frac{1 - \cos x}{3x^2} = \lim_{x \to 0} \frac{\operatorname{sen} x}{6x} = \frac{1}{6}$. It can be repeated as long as the indeterminate form remains.
+- $\displaystyle\lim_{x \to +\infty} \frac{\ln x}{x} = \lim_{x \to +\infty} \frac{1/x}{1} = 0$. This is how the order of infinities in topic 4 is proved.
+
+**Three common mistakes.**
+
+1. Using it without an indeterminate form: $\dfrac{x + 1}{x + 2}$ at $0$ tends to $\dfrac{1}{2}$, and differentiating would give $1$.
+2. Differentiating the quotient with the quotient rule: the numerator and the denominator are differentiated **separately**.
+3. Believing that, if the limit of $\dfrac{f'}{g'}$ does not exist, neither does the other. $\dfrac{x + \operatorname{sen} x}{x}$ tends to $1$ at $+\infty$, and $\dfrac{1 + \cos x}{1}$ has no limit.
+
+</Explica>
+
+<Explica concepto="indeterminaciones-sin-cociente">
+
+L'Hôpital only works for quotients. The other indeterminate forms are transformed first:
+
+- **$0 \cdot \infty$**: move one of the two to the denominator. $\displaystyle\lim_{x \to 0^+} x \ln x = \lim_{x \to 0^+} \frac{\ln x}{1/x} = \lim_{x \to 0^+} \frac{1/x}{-1/x^2} = \lim_{x \to 0^+} (-x) = 0$.
+- **$\infty - \infty$**: subtract the fractions.
+- **$1^\infty$, $0^0$, $\infty^0$**: find the limit of the logarithm and undo it with $e$. If $\ln f(x)^{g(x)} = g(x) \ln f(x) \to L$, then $f(x)^{g(x)} \to e^L$.
+
+**Example.** $\displaystyle\lim_{x \to 0^+} x^x$ gives $0^0$. The logarithm is $x \ln x$, which tends to $0$, so the limit is $e^0 = 1$.
+
+</Explica>
+
+## Practice
+
+- Check whether Rolle can be applied to $f(x) = x^3 - 4x$ on $[-2, 2]$ and find every $c$.
+- Prove that $2x + \cos x = 0$ has exactly one real solution.
+- Find $\displaystyle\lim_{x \to 0} \frac{e^x - 1 - x}{x^2}$, $\displaystyle\lim_{x \to +\infty} x\left(e^{1/x} - 1\right)$ and $\displaystyle\lim_{x \to +\infty} x^{1/x}$.
+- Find $a$ so that $\displaystyle\lim_{x \to 0} \frac{\operatorname{sen}(ax) - 2x}{x^3}$ is a number, and calculate that number.
