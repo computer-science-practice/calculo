@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- criterios-de-extremos
+enunciado:
+  es: ¿En qué valor de $x$ tiene $f(x) = x^3 - 3x^2 - 9x + 2$ un máximo relativo?
+  en: At which value of $x$ does $f(x) = x^3 - 3x^2 - 9x + 2$ have a relative maximum?
+respuesta:
+  valor: '-1'
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: Halla los puntos críticos y mira qué hay en cada uno.
+  en: Find the critical points and see what there is at each one.
+explicacion:
+  es: '$f''(x) = 3(x + 1)(x - 3)$ pasa de positiva a negativa en $-1$: ahí hay un máximo relativo, de
+    valor $7$ ([[criterios-de-extremos|criterios]]).'
+  en: '$f''(x) = 3(x + 1)(x - 3)$ goes from positive to negative at $-1$: there is a relative maximum
+    there, with value $7$ ([[criterios-de-extremos|tests]]).'

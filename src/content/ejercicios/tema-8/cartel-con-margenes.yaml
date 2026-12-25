@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- optimizacion
+enunciado:
+  es: Un cartel tiene que llevar $384$ cm² de texto, con márgenes de $6$ cm arriba y abajo y de $4$ cm
+    a los lados. ¿Cuál es la menor área total, en cm²?
+  en: A poster must hold $384$ cm² of text, with margins of $6$ cm at the top and bottom and $4$ cm at
+    the sides. What is the smallest total area, in cm²?
+respuesta:
+  valor: '864'
+pistas:
+- es: Llama $x$ al ancho del texto.
+  en: Call the width of the text $x$.
+explicacion:
+  es: 'El área total es $(x + 8)\left(\dfrac{384}{x} + 12\right) = 480 + 12x + \dfrac{3072}{x}$. Su derivada,
+    $12 - \dfrac{3072}{x^2}$, se anula en $16$: el texto mide $16 \times 24$ y el cartel, $24 \times 36
+    = 864$ ([[optimizacion|optimización]]).'
+  en: 'The total area is $(x + 8)\left(\dfrac{384}{x} + 12\right) = 480 + 12x + \dfrac{3072}{x}$. Its
+    derivative, $12 - \dfrac{3072}{x^2}$, vanishes at $16$: the text measures $16 \times 24$ and the poster,
+    $24 \times 36 = 864$ ([[optimizacion|optimisation]]).'

@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- extremos-relativos
+enunciado:
+  es: $g$ es derivable, $g(x) > 0$ y tiene un máximo relativo en $x = 2$. ¿Qué tiene $\dfrac{1}{g(x)}$
+    en $x = 2$?
+  en: $g$ is differentiable, $g(x) > 0$, and it has a relative maximum at $x = 2$. What does $\dfrac{1}{g(x)}$
+    have at $x = 2$?
+opciones:
+- texto:
+    es: Un punto de inflexión
+    en: An inflection point
+  porque:
+    es: El extremo se conserva, aunque cambie de tipo.
+    en: The extremum is kept, although its type changes.
+- texto:
+    es: Un máximo relativo
+    en: A relative maximum
+  porque:
+    es: El signo de la derivada se cambia.
+    en: The sign of the derivative changes.
+- texto:
+    es: Un mínimo relativo
+    en: A relative minimum
+  correcta: true
+  porque:
+    es: Cuanto mayor es $g$, menor es $\frac{1}{g}$.
+    en: The larger $g$ is, the smaller $\frac{1}{g}$ is.
+- texto:
+    es: No se puede saber
+    en: It cannot be known
+  porque:
+    es: Basta con el signo de la derivada.
+    en: The sign of the derivative is enough.
+pistas:
+- es: $\left(\dfrac{1}{g}\right)' = -\dfrac{g'}{g^2}$.
+  en: $\left(\dfrac{1}{g}\right)' = -\dfrac{g'}{g^2}$.
+explicacion:
+  es: '$-\dfrac{g''}{g^2}$ tiene el signo contrario que $g''$: donde $g$ sube, $\dfrac{1}{g}$ baja. El
+    máximo pasa a ser [[extremos-relativos|mínimo]].'
+  en: '$-\dfrac{g''}{g^2}$ has the opposite sign to $g''$: where $g$ rises, $\dfrac{1}{g}$ falls. The
+    maximum becomes a [[extremos-relativos|minimum]].'

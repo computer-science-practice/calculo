@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- extremos-absolutos
+enunciado:
+  es: ¿Cuál es el valor máximo de $f(x) = x^2 - 4x$ en $[0, 5]$?
+  en: What is the maximum value of $f(x) = x^2 - 4x$ on $[0, 5]$?
+respuesta:
+  valor: '5'
+pistas:
+- es: Compara los puntos críticos de dentro y los dos extremos.
+  en: Compare the critical points inside and both ends.
+explicacion:
+  es: '$f''(x)$ se anula en $2$. Los valores son $f(0) = 0$, $f(2) = -4$ y $f(5) = 5$: el máximo es $5$
+    ([[extremos-absolutos|extremos absolutos]]).'
+  en: '$f''(x)$ vanishes at $2$. The values are $f(0) = 0$, $f(2) = -4$ and $f(5) = 5$: the maximum is
+    $5$ ([[extremos-absolutos|absolute extrema]]).'

@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- convexidad
+enunciado:
+  es: ¿Dónde es cóncava ($\cap$) $f(x) = x^4 - 2x^3 - 12x^2$? Escribe el intervalo abierto.
+  en: Where is $f(x) = x^4 - 2x^3 - 12x^2$ concave ($\cap$)? Write the open interval.
+respuesta:
+  intervalo: (-1; 2)
+pistas:
+- es: Deriva dos veces y factoriza.
+  en: Differentiate twice and factorise.
+explicacion:
+  es: $f''(x) = 12(x + 1)(x - 2)$ es negativa justo en ese intervalo ([[convexidad|convexidad]]).
+  en: $f''(x) = 12(x + 1)(x - 2)$ is negative exactly on that interval ([[convexidad|convexity]]).

@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- optimizacion
+enunciado:
+  es: ¿Qué valor de $x$ hace mínima $(x - 2)^2 + (x - 3)^2 + (x - 10)^2$?
+  en: Which value of $x$ minimises $(x - 2)^2 + (x - 3)^2 + (x - 10)^2$?
+respuesta:
+  valor: '5'
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: Deriva cada sumando.
+  en: Differentiate each term.
+explicacion:
+  es: La derivada es $2(x - 2) + 2(x - 3) + 2(x - 10) = 6x - 30$, que se anula en $5$. Es la media de
+    $2$, $3$ y $10$, y pasa lo mismo con cualquier lista de números ([[optimizacion|optimización]]).
+  en: The derivative is $2(x - 2) + 2(x - 3) + 2(x - 10) = 6x - 30$, which vanishes at $5$. It is the
+    mean of $2$, $3$ and $10$, and the same happens with any list of numbers ([[optimizacion|optimisation]]).

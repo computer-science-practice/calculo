@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- punto-de-inflexion
+enunciado:
+  es: ¿En qué valor de $x$ tiene $f(x) = 2x^3 + 6x^2 - x$ su punto de inflexión?
+  en: At which value of $x$ does $f(x) = 2x^3 + 6x^2 - x$ have its inflection point?
+respuesta:
+  valor: '-1'
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: Busca dónde cambia de signo $f''$.
+  en: Find where $f''$ changes sign.
+explicacion:
+  es: '$f''''(x) = 12(x + 1)$ se anula en $-1$ y cambia de signo ahí: es un [[punto-de-inflexion|punto
+    de inflexión]].'
+  en: '$f''''(x) = 12(x + 1)$ vanishes at $-1$ and changes sign there: it is an [[punto-de-inflexion|inflection
+    point]].'

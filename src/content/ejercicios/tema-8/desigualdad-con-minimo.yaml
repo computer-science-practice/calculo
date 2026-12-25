@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- extremos-absolutos
+enunciado:
+  es: ¿Cuál es el mayor $k$ para el que $e^x \geq kx$ para todo $x > 0$?
+  en: What is the largest $k$ for which $e^x \geq kx$ for every $x > 0$?
+respuesta:
+  valor: e
+etiqueta:
+  es: $k =$
+  en: $k =$
+pistas:
+- es: Equivale a que $k$ no pase del mínimo de $\dfrac{e^x}{x}$.
+  en: It is equivalent to $k$ not exceeding the minimum of $\dfrac{e^x}{x}$.
+explicacion:
+  es: '$g(x) = \dfrac{e^x}{x}$ tiene derivada $\dfrac{(x - 1)e^x}{x^2}$: decrece hasta $1$ y crece después.
+    Su mínimo es $g(1) = e$, así que $k = e$ ([[extremos-absolutos|extremos absolutos]]).'
+  en: '$g(x) = \dfrac{e^x}{x}$ has derivative $\dfrac{(x - 1)e^x}{x^2}$: it decreases until $1$ and increases
+    afterwards. Its minimum is $g(1) = e$, so $k = e$ ([[extremos-absolutos|absolute extrema]]).'

@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- optimizacion
+enunciado:
+  es: ¿Qué valor de $x$ tiene el punto de la curva $y = \sqrt{x}$ más cercano a $(4, 0)$?
+  en: What is the $x$-coordinate of the point on the curve $y = \sqrt{x}$ closest to $(4, 0)$?
+respuesta:
+  valor: 7/2
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: Escribe el cuadrado de la distancia.
+  en: Write the square of the distance.
+explicacion:
+  es: '$d^2 = (x - 4)^2 + x = x^2 - 7x + 16$, con derivada $2x - 7$, que se anula en $\dfrac{7}{2}$: es
+    un mínimo ([[optimizacion|optimización]]).'
+  en: '$d^2 = (x - 4)^2 + x = x^2 - 7x + 16$, with derivative $2x - 7$, which vanishes at $\dfrac{7}{2}$:
+    it is a minimum ([[optimizacion|optimisation]]).'

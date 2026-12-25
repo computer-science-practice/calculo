@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- extremos-absolutos
+enunciado:
+  es: Con $k > 0$, ¿cuál es el valor mínimo de $f(x) = x + \dfrac{k}{x}$ en $(0, +\infty)$? Escríbelo
+    con $k$.
+  en: With $k > 0$, what is the minimum value of $f(x) = x + \dfrac{k}{x}$ on $(0, +\infty)$? Write it
+    in terms of $k$.
+respuesta:
+  valor: 2raiz(k)
+variables:
+- k
+pistas:
+- es: El punto crítico también depende de $k$.
+  en: The critical point also depends on $k$.
+explicacion:
+  es: $f'(x) = 1 - \dfrac{k}{x^2}$ se anula en $x = \sqrt{k}$, un mínimo. $f(\sqrt{k}) = \sqrt{k} + \dfrac{k}{\sqrt{k}}
+    = 2\sqrt{k}$ ([[extremos-absolutos|extremos absolutos]]).
+  en: $f'(x) = 1 - \dfrac{k}{x^2}$ vanishes at $x = \sqrt{k}$, a minimum. $f(\sqrt{k}) = \sqrt{k} + \dfrac{k}{\sqrt{k}}
+    = 2\sqrt{k}$ ([[extremos-absolutos|absolute extrema]]).

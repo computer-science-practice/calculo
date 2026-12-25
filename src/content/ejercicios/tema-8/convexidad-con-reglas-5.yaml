@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- convexidad
+enunciado:
+  es: ¿Dónde es convexa ($\cup$) $f(x) = x^2 \ln x$? Escribe el intervalo abierto.
+  en: Where is $f(x) = x^2 \ln x$ convex ($\cup$)? Write the open interval.
+respuesta:
+  intervalo: (e^(-3/2); +inf)
+pistas:
+- es: Deriva dos veces y factoriza.
+  en: Differentiate twice and factorise.
+explicacion:
+  es: $f''(x) = 2 \ln x + 3$ es positiva justo en ese intervalo ([[convexidad|convexidad]]).
+  en: $f''(x) = 2 \ln x + 3$ is positive exactly on that interval ([[convexidad|convexity]]).

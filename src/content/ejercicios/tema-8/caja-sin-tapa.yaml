@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- optimizacion
+enunciado:
+  es: De una cartulina cuadrada de $30$ cm de lado se cortan cuatro cuadrados iguales en las esquinas
+    y se dobla para hacer una caja sin tapa. ¿Cuánto debe medir el lado de cada cuadrado, en cm, para
+    que la caja tenga el mayor volumen?
+  en: Four equal squares are cut from the corners of a square card with side $30$ cm, and it is folded
+    to make an open box. How long must the side of each square be, in cm, for the box to have the largest
+    volume?
+respuesta:
+  valor: '5'
+pistas:
+- es: La base mide $30 - 2x$ de lado y la altura, $x$.
+  en: The base has side $30 - 2x$ and the height is $x$.
+explicacion:
+  es: $V(x) = x(30 - 2x)^2$ con $0 \leq x \leq 15$. $V'(x) = (30 - 2x)(30 - 6x)$ se anula en $15$, donde
+    el volumen es $0$, y en $5$, donde es máximo ([[optimizacion|optimización]]).
+  en: $V(x) = x(30 - 2x)^2$ with $0 \leq x \leq 15$. $V'(x) = (30 - 2x)(30 - 6x)$ vanishes at $15$, where
+    the volume is $0$, and at $5$, where it is largest ([[optimizacion|optimisation]]).

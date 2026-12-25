@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- representacion-de-funciones
+enunciado:
+  es: ¿Cuál de estas descripciones es la de la gráfica de $f(x) = \dfrac{x^2}{x - 1}$?
+  en: Which of these descriptions fits the graph of $f(x) = \dfrac{x^2}{x - 1}$?
+opciones:
+- texto:
+    es: Máximo relativo en $0$, mínimo en $2$ y asíntotas $x = 1$ e $y = x + 1$
+    en: Relative maximum at $0$, minimum at $2$ and asymptotes $x = 1$ and $y = x + 1$
+  correcta: true
+  porque:
+    es: $f'(x) = \frac{x(x - 2)}{(x - 1)^2}$.
+    en: $f'(x) = \frac{x(x - 2)}{(x - 1)^2}$.
+- texto:
+    es: Sin extremos relativos, y con asíntotas $x = 1$ e $y = x - 1$
+    en: No relative extrema, and asymptotes $x = 1$ and $y = x - 1$
+  porque:
+    es: La derivada se anula en $0$ y en $2$.
+    en: The derivative vanishes at $0$ and at $2$.
+- texto:
+    es: Máximo relativo en $0$, mínimo en $2$ y asíntotas $x = 1$ e $y = 1$
+    en: Relative maximum at $0$, minimum at $2$ and asymptotes $x = 1$ and $y = 1$
+  porque:
+    es: 'El grado de arriba es mayor: no hay horizontal.'
+    en: 'The top degree is larger: there is no horizontal one.'
+- texto:
+    es: Mínimo relativo en $0$, máximo en $2$ y asíntotas $x = 1$ e $y = x + 1$
+    en: Relative minimum at $0$, maximum at $2$ and asymptotes $x = 1$ and $y = x + 1$
+  porque:
+    es: Antes de $0$ la derivada es positiva.
+    en: Before $0$ the derivative is positive.
+pistas:
+- es: Calcula la derivada y las asíntotas.
+  en: Find the derivative and the asymptotes.
+explicacion:
+  es: $f'(x) = \dfrac{x(x - 2)}{(x - 1)^2}$ es positiva, negativa (con un corte en $1$) y positiva. Y
+    $f(x) - x = \dfrac{x}{x - 1} \to 1$ ([[representacion-de-funciones|representación]]).
+  en: $f'(x) = \dfrac{x(x - 2)}{(x - 1)^2}$ is positive, negative (with a break at $1$) and positive.
+    And $f(x) - x = \dfrac{x}{x - 1} \to 1$ ([[representacion-de-funciones|sketching]]).

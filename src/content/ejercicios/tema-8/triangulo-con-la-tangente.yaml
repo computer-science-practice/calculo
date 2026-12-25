@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- optimizacion
+enunciado:
+  es: La tangente a $y = 9 - x^2$ en un punto con $0 < x \leq 3$ forma un triángulo con los ejes. ¿En
+    qué $x$ es menor su área?
+  en: The tangent to $y = 9 - x^2$ at a point with $0 < x \leq 3$ forms a triangle with the axes. At which
+    $x$ is its area smallest?
+respuesta:
+  valor: raiz(3)
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: Escribe la tangente en el punto $a$ y halla sus cortes con los ejes.
+  en: Write the tangent at the point $a$ and find where it crosses the axes.
+explicacion:
+  es: 'La tangente en $a$, $y = 9 - a^2 - 2a(x - a)$, corta a los ejes en $\left(0, 9 + a^2\right)$ y
+    $\left(\dfrac{9 + a^2}{2a}, 0\right)$. El área es $\dfrac{(9 + a^2)^2}{4a}$ y su derivada tiene el
+    signo de $4a^2 - (9 + a^2) = 3a^2 - 9$: el mínimo está en $\sqrt{3}$ ([[optimizacion|optimización]]).'
+  en: 'The tangent at $a$, $y = 9 - a^2 - 2a(x - a)$, crosses the axes at $\left(0, 9 + a^2\right)$ and
+    $\left(\dfrac{9 + a^2}{2a}, 0\right)$. The area is $\dfrac{(9 + a^2)^2}{4a}$ and its derivative has
+    the sign of $4a^2 - (9 + a^2) = 3a^2 - 9$: the minimum is at $\sqrt{3}$ ([[optimizacion|optimisation]]).'

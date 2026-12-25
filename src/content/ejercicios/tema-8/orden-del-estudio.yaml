@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- representacion-de-funciones
+enunciado:
+  es: Al representar una función, ¿qué se calcula con la derivada segunda?
+  en: When sketching a function, what is calculated with the second derivative?
+opciones:
+- texto:
+    es: La convexidad y los puntos de inflexión
+    en: Convexity and inflection points
+  correcta: true
+  porque:
+    es: $f''$ dice cómo se curva.
+    en: $f''$ tells how it bends.
+- texto:
+    es: Las asíntotas verticales y horizontales
+    en: The vertical and horizontal asymptotes
+  porque:
+    es: Se calculan con límites.
+    en: They are calculated with limits.
+- texto:
+    es: Los cortes con los ejes de coordenadas
+    en: The crossings with the coordinate axes
+  porque:
+    es: Se calculan con la propia función.
+    en: They are calculated with the function itself.
+- texto:
+    es: El dominio y las simetrías de la función
+    en: The domain and symmetries of the function
+  porque:
+    es: Se ven en la fórmula.
+    en: They are seen in the formula.
+pistas:
+- es: ¿Qué mide el cambio de las pendientes?
+  en: What measures the change in the slopes?
+explicacion:
+  es: $f'$ da el crecimiento y los extremos, y $f''$, la forma de la curva ([[representacion-de-funciones|representación]]).
+  en: $f'$ gives increase and extrema, and $f''$, the shape of the curve ([[representacion-de-funciones|sketching]]).

@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- extremos-relativos
+enunciado:
+  es: ¿Para qué valor de $k$ el mínimo relativo de $f(x) = x^3 - 3x + k$ vale $5$?
+  en: For which value of $k$ is the relative minimum of $f(x) = x^3 - 3x + k$ equal to $5$?
+respuesta:
+  valor: '7'
+etiqueta:
+  es: $k =$
+  en: $k =$
+pistas:
+- es: El valor de $k$ no cambia dónde está el mínimo.
+  en: The value of $k$ does not change where the minimum is.
+explicacion:
+  es: $f'(x) = 3x^2 - 3$ da el mínimo en $x = 1$, sea cual sea $k$. Solo queda igualar $f(1)$ a $5$ y
+    despejar ([[extremos-relativos|extremos relativos]]).
+  en: $f'(x) = 3x^2 - 3$ gives the minimum at $x = 1$, whatever $k$ is. It only remains to set $f(1)$
+    equal to $5$ and solve ([[extremos-relativos|relative extrema]]).

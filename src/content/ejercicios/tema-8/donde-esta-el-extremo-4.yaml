@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- criterios-de-extremos
+enunciado:
+  es: ¿En qué valor de $x$ tiene $f(x) = x + \dfrac{4}{x}$ un mínimo relativo?
+  en: At which value of $x$ does $f(x) = x + \dfrac{4}{x}$ have a relative minimum?
+respuesta:
+  valor: '2'
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: Halla los puntos críticos y mira qué hay en cada uno.
+  en: Find the critical points and see what there is at each one.
+explicacion:
+  es: '$f''(x) = \dfrac{x^2 - 4}{x^2}$ pasa de negativa a positiva en $2$: ahí hay un mínimo relativo,
+    de valor $4$ ([[criterios-de-extremos|criterios]]).'
+  en: '$f''(x) = \dfrac{x^2 - 4}{x^2}$ goes from negative to positive at $2$: there is a relative minimum
+    there, with value $4$ ([[criterios-de-extremos|tests]]).'

@@ -1,0 +1,30 @@
+tipo: test
+dificultad: media
+conceptos:
+- monotonia
+enunciado:
+  es: ¿Verdadero o falso? $f(x) = \dfrac{1}{x}$ tiene derivada negativa en todo su dominio, así que $f(-1)
+    > f(1)$.
+  en: True or false? $f(x) = \dfrac{1}{x}$ has negative derivative on its whole domain, so $f(-1) > f(1)$.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: Calcula los dos valores.
+  en: Calculate both values.
+explicacion:
+  es: $f(-1) = -1$ y $f(1) = 1$. El signo de $f'$ da el [[monotonia|decrecimiento]] en cada intervalo
+    por separado, y el dominio tiene dos.
+  en: $f(-1) = -1$ and $f(1) = 1$. The sign of $f'$ gives the [[monotonia|decrease]] on each interval
+    separately, and the domain has two.

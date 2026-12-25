@@ -1,0 +1,33 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- monotonia
+enunciado:
+  es: ¿Dónde es decreciente esta función? Escribe el intervalo abierto.
+  en: Where is this function decreasing? Write the open interval.
+figura:
+  grafica:
+    descripcion:
+      es: Curva que sube hasta (−2, 3), baja hasta (1, −1) y vuelve a subir.
+      en: Curve that rises to (−2, 3), falls to (1, −1) and rises again.
+    x:
+    - -5
+    - 5
+    y:
+    - -5
+    - 6
+    curvas:
+    - f: (8x^3 + 12x^2 - 48x + 1)/27
+    puntos:
+    - x: -2
+      y: 3
+    - x: 1
+      y: -1
+respuesta:
+  intervalo: (-2; 1)
+pistas:
+- es: Se contesta con valores de $x$, no de $y$.
+  en: Answer with values of $x$, not of $y$.
+explicacion:
+  es: La curva baja desde $x = -2$ hasta $x = 1$ ([[monotonia|decrecimiento]]).
+  en: The curve falls from $x = -2$ to $x = 1$ ([[monotonia|decrease]]).

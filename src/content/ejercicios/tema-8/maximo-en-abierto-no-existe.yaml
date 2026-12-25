@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- extremos-absolutos
+enunciado:
+  es: ¿Cuál de estas funciones **no** tiene máximo absoluto en $(0, +\infty)$?
+  en: Which of these functions has **no** absolute maximum on $(0, +\infty)$?
+opciones:
+- texto:
+    es: La función $\dfrac{x}{x + 1}$
+    en: The function $\dfrac{x}{x + 1}$
+  correcta: true
+  porque:
+    es: Crece siempre hacia $1$ sin llegar.
+    en: It always increases towards $1$ without reaching it.
+- texto:
+    es: La función $\dfrac{x}{x^2 + 1}$
+    en: The function $\dfrac{x}{x^2 + 1}$
+  porque:
+    es: Lo tiene en $1$.
+    en: It has it at $1$.
+- texto:
+    es: La función $\dfrac{\ln x}{x}$
+    en: The function $\dfrac{\ln x}{x}$
+  porque:
+    es: Lo tiene en $e$.
+    en: It has it at $e$.
+- texto:
+    es: La función $xe^{-x}$
+    en: The function $xe^{-x}$
+  porque:
+    es: Lo tiene en $1$.
+    en: It has it at $1$.
+pistas:
+- es: Busca la que crece siempre.
+  en: Look for the one that always increases.
+explicacion:
+  es: '$\left(\dfrac{x}{x + 1}\right)'' = \dfrac{1}{(x + 1)^2} > 0$: se acerca a $1$ y no lo alcanza.
+    En las otras, un único punto crítico que es máximo ([[extremos-absolutos|extremos absolutos]]).'
+  en: '$\left(\dfrac{x}{x + 1}\right)'' = \dfrac{1}{(x + 1)^2} > 0$: it approaches $1$ and does not reach
+    it. In the others, there is a single critical point, which is a maximum ([[extremos-absolutos|absolute
+    extrema]]).'

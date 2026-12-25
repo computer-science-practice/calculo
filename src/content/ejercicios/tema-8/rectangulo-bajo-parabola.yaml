@@ -1,0 +1,56 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- optimizacion
+enunciado:
+  es: Un rectángulo tiene la base en el eje X y los otros dos vértices en la parábola $y = 12 - x^2$,
+    por encima del eje. ¿Cuál es su mayor área?
+  en: A rectangle has its base on the X axis and its other two vertices on the parabola $y = 12 - x^2$,
+    above the axis. What is its largest area?
+figura:
+  grafica:
+    descripcion:
+      es: La parábola y = 12 − x² con un rectángulo de base en el eje horizontal y los vértices de arriba
+        en la curva.
+      en: The parabola y = 12 − x² with a rectangle whose base is on the horizontal axis and whose top
+        vertices lie on the curve.
+    x:
+    - -5
+    - 5
+    y:
+    - -2
+    - 13
+    curvas:
+    - f: 12 - x^2
+    paso:
+    - 1
+    - 2
+    segmentos:
+    - desde:
+      - -2.5
+      - 0
+      hasta:
+      - -2.5
+      - 5.75
+    - desde:
+      - 2.5
+      - 0
+      hasta:
+      - 2.5
+      - 5.75
+    - desde:
+      - -2.5
+      - 5.75
+      hasta:
+      - 2.5
+      - 5.75
+respuesta:
+  valor: '32'
+pistas:
+- es: Si el vértice de la derecha es $(x, 12 - x^2)$, la base mide $2x$.
+  en: If the right-hand vertex is $(x, 12 - x^2)$, the base measures $2x$.
+explicacion:
+  es: $A(x) = 2x(12 - x^2) = 24x - 2x^3$, con $0 \leq x \leq \sqrt{12}$. $A'(x) = 24 - 6x^2$ se anula
+    en $2$, y $A(2) = 4 \cdot 8 = 32$ ([[optimizacion|optimización]]).
+  en: $A(x) = 2x(12 - x^2) = 24x - 2x^3$, with $0 \leq x \leq \sqrt{12}$. $A'(x) = 24 - 6x^2$ vanishes
+    at $2$, and $A(2) = 4 \cdot 8 = 32$ ([[optimizacion|optimisation]]).

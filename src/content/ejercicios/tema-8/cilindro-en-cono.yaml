@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- optimizacion
+enunciado:
+  es: En un cono de radio $6$ y altura $12$ se mete un cilindro con la misma base de apoyo. ¿Qué radio
+    le da el mayor volumen?
+  en: A cylinder resting on the same base is placed inside a cone with radius $6$ and height $12$. Which
+    radius gives it the largest volume?
+respuesta:
+  valor: '4'
+etiqueta:
+  es: $r =$
+  en: $r =$
+pistas:
+- es: La altura del cilindro baja de $12$ a $0$ al crecer el radio.
+  en: The height of the cylinder goes from $12$ down to $0$ as the radius grows.
+explicacion:
+  es: 'Por semejanza, $h = 12 - 2r$. $V(r) = \pi r^2(12 - 2r)$ y $V''(r) = \pi(24r - 6r^2) = 6\pi r(4
+    - r)$: el máximo está en $r = 4$ ([[optimizacion|optimización]]).'
+  en: 'By similarity, $h = 12 - 2r$. $V(r) = \pi r^2(12 - 2r)$ and $V''(r) = \pi(24r - 6r^2) = 6\pi r(4
+    - r)$: the maximum is at $r = 4$ ([[optimizacion|optimisation]]).'

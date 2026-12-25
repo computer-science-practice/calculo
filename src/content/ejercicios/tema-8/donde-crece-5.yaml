@@ -1,0 +1,16 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- monotonia
+enunciado:
+  es: ¿Dónde es creciente $f(x) = e^x - x$? Escribe los intervalos abiertos, unidos con U si son varios.
+  en: Where is $f(x) = e^x - x$ increasing? Write the open intervals, joined with U if there are several.
+respuesta:
+  intervalo: (0; +inf)
+pistas:
+- es: Estudia el signo de la derivada.
+  en: Study the sign of the derivative.
+explicacion:
+  es: $f'(x) = e^x - 1$ es positiva en ese conjunto y tiene el otro signo en el resto ([[monotonia|crecimiento]]).
+  en: $f'(x) = e^x - 1$ is positive on that set and has the other sign elsewhere ([[monotonia|increase
+    and decrease]]).

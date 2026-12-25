@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- extremos-absolutos
+enunciado:
+  es: ¿Cuál es el valor mínimo de $f(x) = x + \dfrac{1}{x}$ en $[\dfrac{1}{2}, 3]$?
+  en: What is the minimum value of $f(x) = x + \dfrac{1}{x}$ on $[\dfrac{1}{2}, 3]$?
+respuesta:
+  valor: '2'
+pistas:
+- es: Calcula $f$ en los puntos críticos de dentro y en los extremos.
+  en: Calculate $f$ at the critical points inside and at the ends.
+explicacion:
+  es: El punto crítico de dentro es $1$. Al comparar $f$ ahí y en los extremos ($f(\dfrac{1}{2}) = \dfrac{5}{2}$
+    y $f(3) = \dfrac{10}{3}$), el mínimo es $2$ ([[extremos-absolutos|extremos absolutos]]).
+  en: The critical point inside is $1$. Comparing $f$ there and at the ends ($f(\dfrac{1}{2}) = \dfrac{5}{2}$
+    and $f(3) = \dfrac{10}{3}$), the minimum is $2$ ([[extremos-absolutos|absolute extrema]]).

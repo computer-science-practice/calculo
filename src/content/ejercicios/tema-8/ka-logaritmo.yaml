@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- extremos-relativos
+enunciado:
+  es: ¿Para qué valor de $k$ tiene $f(x) = kx - \ln x$ su mínimo en $x = \dfrac{1}{4}$?
+  en: For which value of $k$ does $f(x) = kx - \ln x$ have its minimum at $x = \dfrac{1}{4}$?
+respuesta:
+  valor: '4'
+etiqueta:
+  es: $k =$
+  en: $k =$
+pistas:
+- es: Deriva con $k$ como si fuera un número.
+  en: Differentiate treating $k$ as a number.
+explicacion:
+  es: '$f''(x) = k - \dfrac{1}{x}$ se anula en $\dfrac{1}{4}$ si $k = 4$. $f''''(x) = \dfrac{1}{x^2} >
+    0$: es un mínimo ([[extremos-relativos|extremos relativos]]).'
+  en: '$f''(x) = k - \dfrac{1}{x}$ vanishes at $\dfrac{1}{4}$ if $k = 4$. $f''''(x) = \dfrac{1}{x^2} >
+    0$: it is a minimum ([[extremos-relativos|relative extrema]]).'

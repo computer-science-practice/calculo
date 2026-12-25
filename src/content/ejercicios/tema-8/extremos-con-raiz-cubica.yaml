@@ -1,0 +1,44 @@
+tipo: test
+dificultad: alta
+conceptos:
+- extremos-relativos
+- criterios-de-extremos
+enunciado:
+  es: $f(x) = \sqrt[3]{x^2}(x - 5)$ tiene derivada $f'(x) = \dfrac{5(x - 2)}{3\sqrt[3]{x}}$. ¿Qué hay
+    en $x = 0$?
+  en: $f(x) = \sqrt[3]{x^2}(x - 5)$ has derivative $f'(x) = \dfrac{5(x - 2)}{3\sqrt[3]{x}}$. What is there
+    at $x = 0$?
+opciones:
+- texto:
+    es: Un máximo relativo, sin derivada en el punto
+    en: A relative maximum, with no derivative at the point
+  correcta: true
+  porque:
+    es: $f'$ pasa de positiva a negativa.
+    en: $f'$ goes from positive to negative.
+- texto:
+    es: Un mínimo relativo, sin derivada en el punto
+    en: A relative minimum, with no derivative at the point
+  porque:
+    es: Justo antes de $0$, $f'$ es positiva.
+    en: Just before $0$, $f'$ is positive.
+- texto:
+    es: Un punto de inflexión con tangente vertical
+    en: An inflection point with a vertical tangent
+  porque:
+    es: 'La función sube y luego baja: es un extremo.'
+    en: 'The function rises and then falls: it is an extremum.'
+- texto:
+    es: Ningún extremo, porque la derivada no existe
+    en: No extremum, because the derivative does not exist
+  porque:
+    es: También puede haber extremos donde no hay derivada.
+    en: There can also be extrema where there is no derivative.
+pistas:
+- es: Mira el signo de $f'$ a cada lado de $0$.
+  en: Check the sign of $f'$ on each side of $0$.
+explicacion:
+  es: 'Para $x < 0$, arriba y abajo hay negativos: $f'' > 0$. Para $0 < x < 2$, arriba es negativo y abajo
+    positivo: $f'' < 0$. $f$ es continua en $0$, así que hay un máximo relativo ([[criterios-de-extremos|criterios]]).'
+  en: 'For $x < 0$, both top and bottom are negative: $f'' > 0$. For $0 < x < 2$, the top is negative
+    and the bottom positive: $f'' < 0$. $f$ is continuous at $0$, so there is a relative maximum ([[criterios-de-extremos|tests]]).'

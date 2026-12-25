@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- extremos-absolutos
+enunciado:
+  es: ¿Cuál es el valor máximo de $f(x) = x^3 - 3x$ en $[0, 2]$?
+  en: What is the maximum value of $f(x) = x^3 - 3x$ on $[0, 2]$?
+respuesta:
+  valor: '2'
+pistas:
+- es: Compara los puntos críticos de dentro y los dos extremos.
+  en: Compare the critical points inside and both ends.
+explicacion:
+  es: '$f''(x)$ se anula en $1$. Los valores son $f(0) = 0$, $f(1) = -2$ y $f(2) = 2$: el máximo es $2$
+    ([[extremos-absolutos|extremos absolutos]]).'
+  en: '$f''(x)$ vanishes at $1$. The values are $f(0) = 0$, $f(1) = -2$ and $f(2) = 2$: the maximum is
+    $2$ ([[extremos-absolutos|absolute extrema]]).'

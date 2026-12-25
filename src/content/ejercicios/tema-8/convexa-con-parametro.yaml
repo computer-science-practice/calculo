@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- convexidad
+enunciado:
+  es: ¿Para qué valores de $k$ es convexa ($f'' \geq 0$) en todo $\mathbb{R}$ la función $f(x) = x^4 +
+    4x^3 + kx^2$? Escribe el intervalo.
+  en: For which values of $k$ is the function $f(x) = x^4 + 4x^3 + kx^2$ convex ($f'' \geq 0$) on all
+    of $\mathbb{R}$? Write the interval.
+respuesta:
+  intervalo: '[6; +inf)'
+pistas:
+- es: '$f''''$ es una parábola: usa su discriminante.'
+  en: '$f''''$ is a parabola: use its discriminant.'
+explicacion:
+  es: '$f''''(x) = 12x^2 + 24x + 2k$ no es negativa nunca si $24^2 - 4 \cdot 12 \cdot 2k \leq 0$, es decir,
+    $576 \leq 96k$: $k \geq 6$ ([[convexidad|convexidad]]).'
+  en: '$f''''(x) = 12x^2 + 24x + 2k$ is never negative if $24^2 - 4 \cdot 12 \cdot 2k \leq 0$, that is,
+    $576 \leq 96k$: $k \geq 6$ ([[convexidad|convexity]]).'

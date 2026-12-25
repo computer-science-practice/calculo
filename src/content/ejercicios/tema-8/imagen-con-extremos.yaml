@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- extremos-absolutos
+enunciado:
+  es: ¿Qué valores toma $f(x) = \dfrac{4x}{x^2 + 1}$? Escribe el intervalo.
+  en: Which values does $f(x) = \dfrac{4x}{x^2 + 1}$ take? Write the interval.
+respuesta:
+  intervalo: '[-2; 2]'
+pistas:
+- es: Halla los extremos y los límites en el infinito.
+  en: Find the extrema and the limits at infinity.
+explicacion:
+  es: $f'(x) = \dfrac{4(1 - x^2)}{(x^2 + 1)^2}$ se anula en $\pm 1$, con $f(-1) = -2$ y $f(1) = 2$. En
+    los dos infinitos tiende a $0$, así que esos son los [[extremos-absolutos|extremos absolutos]].
+  en: $f'(x) = \dfrac{4(1 - x^2)}{(x^2 + 1)^2}$ vanishes at $\pm 1$, with $f(-1) = -2$ and $f(1) = 2$.
+    At both infinities it tends to $0$, so those are the [[extremos-absolutos|absolute extrema]].

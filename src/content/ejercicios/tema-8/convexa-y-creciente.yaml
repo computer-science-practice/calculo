@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- convexidad
+- monotonia
+enunciado:
+  es: Una función con $f'(x) < 0$ y $f''(x) > 0$ en todo un intervalo, ¿cómo es ahí?
+  en: A function with $f'(x) < 0$ and $f''(x) > 0$ on a whole interval, what is it like there?
+opciones:
+- texto:
+    es: Decreciente y cóncava ($\cap$)
+    en: Decreasing and concave ($\cap$)
+  porque:
+    es: La derivada segunda es positiva.
+    en: The second derivative is positive.
+- texto:
+    es: Decreciente y convexa ($\cup$)
+    en: Decreasing and convex ($\cup$)
+  correcta: true
+  porque:
+    es: Baja cada vez más despacio.
+    en: It falls more and more slowly.
+- texto:
+    es: Creciente y convexa ($\cup$)
+    en: Increasing and convex ($\cup$)
+  porque:
+    es: La derivada primera es negativa.
+    en: The first derivative is negative.
+- texto:
+    es: Creciente y cóncava ($\cap$)
+    en: Increasing and concave ($\cap$)
+  porque:
+    es: Los dos signos son los contrarios.
+    en: Both signs are the opposite.
+pistas:
+- es: Cada signo dice una cosa.
+  en: Each sign says one thing.
+explicacion:
+  es: '$f'' < 0$: [[monotonia|decrece]]. $f'''' > 0$: es [[convexidad|convexa]]. Es el caso de $e^{-x}$.'
+  en: '$f'' < 0$: it [[monotonia|decreases]]. $f'''' > 0$: it is [[convexidad|convex]]. This is the case
+    of $e^{-x}$.'

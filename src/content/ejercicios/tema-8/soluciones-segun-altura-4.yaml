@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- extremos-relativos
+- representacion-de-funciones
+enunciado:
+  es: ¿Para qué valores de $k$ no tiene solución la ecuación $x + \dfrac{4}{x} = k$? Escribe el intervalo.
+  en: For which values of $k$ does the equation $x + \dfrac{4}{x} = k$ have no solution? Write the interval.
+respuesta:
+  intervalo: (-4; 4)
+pistas:
+- es: Haz un esbozo de la función y mueve una recta horizontal.
+  en: Sketch the function and move a horizontal line.
+explicacion:
+  es: 'Con $f''(x) = 1 - \dfrac{4}{x^2}$ se hallan los extremos, y con los límites, los lados: la recta
+    $y = k$ corta a la curva ese número de veces solo si $k$ está en el intervalo ([[representacion-de-funciones|representación]]).'
+  en: 'With $f''(x) = 1 - \dfrac{4}{x^2}$ we find the extrema, and with the limits, the sides: the line
+    $y = k$ meets the curve that number of times only if $k$ is in the interval ([[representacion-de-funciones|sketching]]).'

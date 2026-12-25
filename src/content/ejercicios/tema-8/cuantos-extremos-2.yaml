@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- extremos-relativos
+enunciado:
+  es: ¿Cuántos extremos relativos tiene $f(x) = x^3 - 3x$?
+  en: How many relative extrema does $f(x) = x^3 - 3x$ have?
+respuesta:
+  valor: '2'
+naturales:
+- n
+variables:
+- n
+pistas:
+- es: Cuenta los puntos donde la derivada cambia de signo.
+  en: Count the points where the derivative changes sign.
+explicacion:
+  es: $f'(x) = 3x^2 - 3$ cambia de signo en $-1$, $1$ ([[extremos-relativos|extremos relativos]]).
+  en: $f'(x) = 3x^2 - 3$ changes sign at $-1$, $1$ ([[extremos-relativos|relative extrema]]).

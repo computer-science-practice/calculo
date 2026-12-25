@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- optimizacion
+enunciado:
+  es: Dos números positivos tienen producto $50$. ¿Cuál es el menor valor de la suma del primero más el
+    doble del segundo?
+  en: Two positive numbers have product $50$. What is the smallest value of the first plus twice the second?
+respuesta:
+  valor: '20'
+pistas:
+- es: Si el primero es $x$, el segundo es $\dfrac{50}{x}$.
+  en: If the first is $x$, the second is $\dfrac{50}{x}$.
+explicacion:
+  es: $S(x) = x + \dfrac{100}{x}$ tiene derivada $1 - \dfrac{100}{x^2}$, que se anula en $10$. Es un mínimo
+    ($S'' > 0$) y $S(10) = 20$ ([[optimizacion|optimización]]).
+  en: $S(x) = x + \dfrac{100}{x}$ has derivative $1 - \dfrac{100}{x^2}$, which vanishes at $10$. It is
+    a minimum ($S'' > 0$) and $S(10) = 20$ ([[optimizacion|optimisation]]).

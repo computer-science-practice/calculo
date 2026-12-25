@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- extremos-absolutos
+enunciado:
+  es: ¿Cuál es el valor máximo de $f(x) = xe^{-x}$ en $[0, 3]$?
+  en: What is the maximum value of $f(x) = xe^{-x}$ on $[0, 3]$?
+respuesta:
+  valor: 1/e
+pistas:
+- es: Calcula $f$ en los puntos críticos de dentro y en los extremos.
+  en: Calculate $f$ at the critical points inside and at the ends.
+explicacion:
+  es: El punto crítico de dentro es $1$. Al comparar $f$ ahí y en los extremos ($f(0) = 0$ y $f(3) = 3e^{-3}$),
+    el máximo es $\dfrac{1}{e}$ ([[extremos-absolutos|extremos absolutos]]).
+  en: The critical point inside is $1$. Comparing $f$ there and at the ends ($f(0) = 0$ and $f(3) = 3e^{-3}$),
+    the maximum is $\dfrac{1}{e}$ ([[extremos-absolutos|absolute extrema]]).

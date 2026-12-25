@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- convexidad
+enunciado:
+  es: ¿Dónde es convexa ($\cup$) $f(x) = xe^x$? Escribe el intervalo abierto.
+  en: Where is $f(x) = xe^x$ convex ($\cup$)? Write the open interval.
+respuesta:
+  intervalo: (-2; +inf)
+pistas:
+- es: Deriva dos veces y factoriza.
+  en: Differentiate twice and factorise.
+explicacion:
+  es: $f''(x) = (x + 2)e^x$ es positiva justo en ese intervalo ([[convexidad|convexidad]]).
+  en: $f''(x) = (x + 2)e^x$ is positive exactly on that interval ([[convexidad|convexity]]).

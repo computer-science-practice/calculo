@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- punto-de-inflexion
+enunciado:
+  es: $f(x) = x^3 + ax^2 - x$ tiene un punto de inflexión en $x = -2$. ¿Cuánto vale $a$?
+  en: $f(x) = x^3 + ax^2 - x$ has an inflection point at $x = -2$. What is $a$?
+respuesta:
+  valor: '6'
+etiqueta:
+  es: $a =$
+  en: $a =$
+pistas:
+- es: Usa la derivada segunda.
+  en: Use the second derivative.
+explicacion:
+  es: '$f''''(x) = 6x + 2a$ y $f''''(-2) = -12 + 2a = 0$: $a = 6$ ([[punto-de-inflexion|punto de inflexión]]).'
+  en: '$f''''(x) = 6x + 2a$ and $f''''(-2) = -12 + 2a = 0$: $a = 6$ ([[punto-de-inflexion|inflection point]]).'

@@ -1,0 +1,44 @@
+tipo: test
+dificultad: baja
+conceptos:
+- monotonia
+- criterios-de-extremos
+enunciado:
+  es: $f'$ es positiva en $(-\infty, 0)$, negativa en $(0, 4)$ y positiva en $(4, +\infty)$, y $f$ es
+    continua. ¿Qué extremos relativos tiene?
+  en: $f'$ is positive on $(-\infty, 0)$, negative on $(0, 4)$ and positive on $(4, +\infty)$, and $f$
+    is continuous. Which relative extrema does it have?
+opciones:
+- texto:
+    es: Un mínimo en $0$ y un máximo en $4$
+    en: A minimum at $0$ and a maximum at $4$
+  porque:
+    es: 'Al revés: antes de $0$ sube.'
+    en: 'The opposite: before $0$ it rises.'
+- texto:
+    es: Ninguno, porque la derivada no se conoce
+    en: None, because the derivative is not known
+  porque:
+    es: Basta con su signo.
+    en: Its sign is enough.
+- texto:
+    es: Un máximo en $0$ y un mínimo en $4$
+    en: A maximum at $0$ and a minimum at $4$
+  correcta: true
+  porque:
+    es: Sube, baja y vuelve a subir.
+    en: It rises, falls and rises again.
+- texto:
+    es: Un máximo en $0$ y otro en $4$
+    en: A maximum at $0$ and another at $4$
+  porque:
+    es: Entre los dos baja, así que $4$ es un mínimo.
+    en: Between them it falls, so $4$ is a minimum.
+pistas:
+- es: Dibuja un esquema con flechas.
+  en: Draw a sketch with arrows.
+explicacion:
+  es: De subir a bajar, máximo; de bajar a subir, mínimo ([[criterios-de-extremos|criterio de la derivada
+    primera]]).
+  en: From rising to falling, maximum; from falling to rising, minimum ([[criterios-de-extremos|first
+    derivative test]]).

@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- extremos-relativos
+- criterios-de-extremos
+enunciado:
+  es: ¿En qué valor de $x$ tiene su único extremo relativo $f(x) = x - e^x$?
+  en: At which value of $x$ does $f(x) = x - e^x$ have its only relative extremum?
+respuesta:
+  valor: '0'
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: La derivada tiene que ser $0$.
+  en: The derivative must be $0$.
+explicacion:
+  es: '$f''(x) = 1 - e^x$ se anula en $0$, y $f''''(0) = -1$: es un máximo ([[criterios-de-extremos|criterio
+    de la derivada segunda]]).'
+  en: '$f''(x) = 1 - e^x$ vanishes at $0$, and $f''''(0) = -1$: it is a maximum ([[criterios-de-extremos|second
+    derivative test]]).'

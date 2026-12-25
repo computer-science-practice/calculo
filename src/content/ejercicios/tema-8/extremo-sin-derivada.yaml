@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- extremos-relativos
+enunciado:
+  es: ¿Cuál de estas funciones tiene un mínimo relativo en $0$ sin ser derivable ahí?
+  en: Which of these functions has a relative minimum at $0$ without being differentiable there?
+opciones:
+- texto:
+    es: La función $x^3$
+    en: The function $x^3$
+  porque:
+    es: No tiene ningún extremo.
+    en: It has no extremum.
+- texto:
+    es: La función $x^2$
+    en: The function $x^2$
+  porque:
+    es: Tiene un mínimo, pero es derivable.
+    en: It has a minimum, but it is differentiable.
+- texto:
+    es: La función $\dfrac{1}{x}$
+    en: The function $\dfrac{1}{x}$
+  porque:
+    es: No está definida en $0$.
+    en: It is not defined at $0$.
+- texto:
+    es: La función $|x|$
+    en: The function $|x|$
+  correcta: true
+  porque:
+    es: Baja y luego sube, con un punto anguloso.
+    en: It falls and then rises, with a corner.
+pistas:
+- es: Los puntos críticos no son solo los de derivada cero.
+  en: Critical points are not only those with zero derivative.
+explicacion:
+  es: $|x|$ vale $0$ en $0$ y más en cualquier otro punto. También hay que mirar donde no existe la derivada
+    ([[extremos-relativos|puntos críticos]]).
+  en: $|x|$ equals $0$ at $0$ and more at any other point. We must also check where the derivative does
+    not exist ([[extremos-relativos|critical points]]).

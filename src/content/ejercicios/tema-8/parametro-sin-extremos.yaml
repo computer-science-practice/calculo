@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- extremos-relativos
+enunciado:
+  es: ¿Para qué valores de $k$ **no** tiene extremos relativos $f(x) = x^3 + kx^2 + 12x$? Escribe el intervalo.
+  en: For which values of $k$ does $f(x) = x^3 + kx^2 + 12x$ have **no** relative extrema? Write the interval.
+respuesta:
+  intervalo: '[-6; 6]'
+pistas:
+- es: $f'$ no debe cambiar de signo.
+  en: $f'$ must not change sign.
+explicacion:
+  es: '$f''(x) = 3x^2 + 2kx + 12$ no cambia de signo si su discriminante, $4k^2 - 144$, es negativo o
+    cero: $k^2 \leq 36$. Con $k = \pm 6$ la derivada se anula en un punto, pero sin cambiar de signo ([[extremos-relativos|extremos
+    relativos]]).'
+  en: '$f''(x) = 3x^2 + 2kx + 12$ does not change sign if its discriminant, $4k^2 - 144$, is negative
+    or zero: $k^2 \leq 36$. With $k = \pm 6$ the derivative vanishes at one point, but without changing
+    sign ([[extremos-relativos|relative extrema]]).'

@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- punto-de-inflexion
+enunciado:
+  es: ¿En qué valores de $x$ tiene $f(x) = e^{-\frac{x^2}{2}}$ puntos de inflexión? Escríbelos todos.
+  en: At which values of $x$ does $f(x) = e^{-\frac{x^2}{2}}$ have inflection points? Write them all.
+respuesta:
+  soluciones:
+  - '1'
+  - '-1'
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: 'No basta con que $f''''$ sea $0$: tiene que cambiar de signo.'
+  en: '$f''''$ being $0$ is not enough: it must change sign.'
+explicacion:
+  es: $f''(x) = (x^2 - 1)e^{-\frac{x^2}{2}}$, y cambia de signo en $1$ y en $-1$ ([[punto-de-inflexion|puntos
+    de inflexión]]).
+  en: $f''(x) = (x^2 - 1)e^{-\frac{x^2}{2}}$, and it changes sign at $1$ and at $-1$ ([[punto-de-inflexion|inflection
+    points]]).

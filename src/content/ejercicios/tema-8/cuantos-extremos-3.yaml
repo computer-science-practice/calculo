@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- extremos-relativos
+enunciado:
+  es: ¿Cuántos extremos relativos tiene $f(x) = x^4 + x^2$?
+  en: How many relative extrema does $f(x) = x^4 + x^2$ have?
+respuesta:
+  valor: '1'
+naturales:
+- n
+variables:
+- n
+pistas:
+- es: Cuenta los puntos donde la derivada cambia de signo.
+  en: Count the points where the derivative changes sign.
+explicacion:
+  es: $f'(x) = 4x^3 + 2x$ cambia de signo en $0$ ([[extremos-relativos|extremos relativos]]).
+  en: $f'(x) = 4x^3 + 2x$ changes sign at $0$ ([[extremos-relativos|relative extrema]]).

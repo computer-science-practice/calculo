@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- extremos-relativos
+enunciado:
+  es: ¿Para qué valor de $k$ el mínimo relativo de $f(x) = x^2 - 6x + k$ vale $1$?
+  en: For which value of $k$ is the relative minimum of $f(x) = x^2 - 6x + k$ equal to $1$?
+respuesta:
+  valor: '10'
+etiqueta:
+  es: $k =$
+  en: $k =$
+pistas:
+- es: El valor de $k$ no cambia dónde está el mínimo.
+  en: The value of $k$ does not change where the minimum is.
+explicacion:
+  es: $f'(x) = 2x - 6$ da el mínimo en $x = 3$, sea cual sea $k$. Solo queda igualar $f(3)$ a $1$ y despejar
+    ([[extremos-relativos|extremos relativos]]).
+  en: $f'(x) = 2x - 6$ gives the minimum at $x = 3$, whatever $k$ is. It only remains to set $f(3)$ equal
+    to $1$ and solve ([[extremos-relativos|relative extrema]]).

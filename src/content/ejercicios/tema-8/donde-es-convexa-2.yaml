@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- convexidad
+enunciado:
+  es: ¿Dónde es cóncava ($\cap$) $f(x) = x^4 - 6x^2$? Escribe el intervalo abierto.
+  en: Where is $f(x) = x^4 - 6x^2$ concave ($\cap$)? Write the open interval.
+respuesta:
+  intervalo: (-1; 1)
+pistas:
+- es: Mira el signo de la derivada segunda.
+  en: Check the sign of the second derivative.
+explicacion:
+  es: $f''(x) = 12(x^2 - 1)$ es negativa justo en ese intervalo ([[convexidad|convexidad]]).
+  en: $f''(x) = 12(x^2 - 1)$ is negative exactly on that interval ([[convexidad|convexity]]).

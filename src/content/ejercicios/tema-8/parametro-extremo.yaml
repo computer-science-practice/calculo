@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- extremos-relativos
+enunciado:
+  es: ¿Para qué valor de $a$ tiene $f(x) = x^3 + ax^2 + 5$ un extremo relativo en $x = 2$?
+  en: For which value of $a$ does $f(x) = x^3 + ax^2 + 5$ have a relative extremum at $x = 2$?
+respuesta:
+  valor: '-3'
+etiqueta:
+  es: $a =$
+  en: $a =$
+pistas:
+- es: La derivada en $2$ tiene que ser $0$.
+  en: The derivative at $2$ must be $0$.
+explicacion:
+  es: '$f''(2) = 12 + 4a = 0$ da $a = -3$. Entonces $f''''(2) = 12 - 6 = 6 > 0$: es un mínimo ([[extremos-relativos|extremos
+    relativos]]).'
+  en: '$f''(2) = 12 + 4a = 0$ gives $a = -3$. Then $f''''(2) = 12 - 6 = 6 > 0$: it is a minimum ([[extremos-relativos|relative
+    extrema]]).'

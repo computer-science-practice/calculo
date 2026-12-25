@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- monotonia
+enunciado:
+  es: ¿Dónde es creciente $f(x) = x^4 - 4x^3$? Escribe los intervalos abiertos, unidos con U si son varios.
+  en: Where is $f(x) = x^4 - 4x^3$ increasing? Write the open intervals, joined with U if there are several.
+respuesta:
+  intervalo: (3; +inf)
+pistas:
+- es: 'Deriva y factoriza: así se ve el signo.'
+  en: 'Differentiate and factorise: that shows the sign.'
+- es: Ten en cuenta el dominio.
+  en: Take the domain into account.
+explicacion:
+  es: $f'(x) = 4x^2(x - 3)$, que es positiva en ese conjunto ([[monotonia|crecimiento]]).
+  en: $f'(x) = 4x^2(x - 3)$, which is positive on that set ([[monotonia|increase and decrease]]).

@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- extremos-relativos
+enunciado:
+  es: ¿Para qué valor de $k$ el mínimo relativo de $f(x) = x^4 - 4x + k$ vale $-2$?
+  en: For which value of $k$ is the relative minimum of $f(x) = x^4 - 4x + k$ equal to $-2$?
+respuesta:
+  valor: '1'
+etiqueta:
+  es: $k =$
+  en: $k =$
+pistas:
+- es: El valor de $k$ no cambia dónde está el mínimo.
+  en: The value of $k$ does not change where the minimum is.
+explicacion:
+  es: $f'(x) = 4x^3 - 4$ da el mínimo en $x = 1$, sea cual sea $k$. Solo queda igualar $f(1)$ a $-2$ y
+    despejar ([[extremos-relativos|extremos relativos]]).
+  en: $f'(x) = 4x^3 - 4$ gives the minimum at $x = 1$, whatever $k$ is. It only remains to set $f(1)$
+    equal to $-2$ and solve ([[extremos-relativos|relative extrema]]).

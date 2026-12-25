@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- criterios-de-extremos
+enunciado:
+  es: ¿En qué valor de $x$ tiene $f(x) = x - 2 \sqrt{x}$ un mínimo relativo?
+  en: At which value of $x$ does $f(x) = x - 2 \sqrt{x}$ have a relative minimum?
+respuesta:
+  valor: '1'
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: Halla los puntos críticos y mira qué hay en cada uno.
+  en: Find the critical points and see what there is at each one.
+explicacion:
+  es: '$f''(x) = 1 - \dfrac{1}{\sqrt{x}}$ pasa de negativa a positiva en $1$: ahí hay un mínimo relativo,
+    de valor $-1$ ([[criterios-de-extremos|criterios]]).'
+  en: '$f''(x) = 1 - \dfrac{1}{\sqrt{x}}$ goes from negative to positive at $1$: there is a relative minimum
+    there, with value $-1$ ([[criterios-de-extremos|tests]]).'

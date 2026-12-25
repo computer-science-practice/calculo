@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- monotonia
+enunciado:
+  es: ¿Para qué valores de $k$ es $f(x) = x^3 + 3x^2 + kx$ creciente en todo $\mathbb{R}$? Escribe el
+    intervalo.
+  en: For which values of $k$ is $f(x) = x^3 + 3x^2 + kx$ increasing on all of $\mathbb{R}$? Write the
+    interval.
+respuesta:
+  intervalo: '[3; +inf)'
+pistas:
+- es: $f'$ es una parábola que no debe tener valores negativos.
+  en: $f'$ is a parabola that must take no negative values.
+explicacion:
+  es: $f'(x) = 3x^2 + 6x + k$ no es negativa nunca si su discriminante cumple $36 - 12k \leq 0$, es decir,
+    $k \geq 3$. Con $k = 3$ se anula solo en un punto y sigue siendo creciente ([[monotonia|crecimiento]]).
+  en: $f'(x) = 3x^2 + 6x + k$ is never negative if its discriminant satisfies $36 - 12k \leq 0$, that
+    is, $k \geq 3$. With $k = 3$ it vanishes at a single point and is still increasing ([[monotonia|increase]]).

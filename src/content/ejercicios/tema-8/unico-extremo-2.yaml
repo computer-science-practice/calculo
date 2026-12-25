@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- extremos-relativos
+- criterios-de-extremos
+enunciado:
+  es: ¿En qué valor de $x$ tiene su único extremo relativo $f(x) = 5 + 2x - x^2$?
+  en: At which value of $x$ does $f(x) = 5 + 2x - x^2$ have its only relative extremum?
+respuesta:
+  valor: '1'
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: La derivada tiene que ser $0$.
+  en: The derivative must be $0$.
+explicacion:
+  es: '$f''(x) = 2 - 2x$ se anula en $1$, y $f''''(1) = -2$: es un máximo ([[criterios-de-extremos|criterio
+    de la derivada segunda]]).'
+  en: '$f''(x) = 2 - 2x$ vanishes at $1$, and $f''''(1) = -2$: it is a maximum ([[criterios-de-extremos|second
+    derivative test]]).'

@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- punto-de-inflexion
+enunciado:
+  es: ¿En qué valores de $x$ tiene $f(x) = x^4 - 6x^2 + 5$ puntos de inflexión? Escríbelos todos.
+  en: At which values of $x$ does $f(x) = x^4 - 6x^2 + 5$ have inflection points? Write them all.
+respuesta:
+  soluciones:
+  - '1'
+  - '-1'
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: 'No basta con que $f''''$ sea $0$: tiene que cambiar de signo.'
+  en: '$f''''$ being $0$ is not enough: it must change sign.'
+explicacion:
+  es: $f''(x) = 12(x^2 - 1)$, y cambia de signo en $1$ y en $-1$ ([[punto-de-inflexion|puntos de inflexión]]).
+  en: $f''(x) = 12(x^2 - 1)$, and it changes sign at $1$ and at $-1$ ([[punto-de-inflexion|inflection
+    points]]).

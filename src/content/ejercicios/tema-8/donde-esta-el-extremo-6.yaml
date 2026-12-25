@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- criterios-de-extremos
+enunciado:
+  es: ¿En qué valor de $x$ tiene $f(x) = x^4 - 8x^2$ un máximo relativo?
+  en: At which value of $x$ does $f(x) = x^4 - 8x^2$ have a relative maximum?
+respuesta:
+  valor: '0'
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: Halla los puntos críticos y mira qué hay en cada uno.
+  en: Find the critical points and see what there is at each one.
+explicacion:
+  es: '$f''(x) = 4x(x - 2)(x + 2)$ pasa de positiva a negativa en $0$: ahí hay un máximo relativo, de
+    valor $0$ ([[criterios-de-extremos|criterios]]).'
+  en: '$f''(x) = 4x(x - 2)(x + 2)$ goes from positive to negative at $0$: there is a relative maximum
+    there, with value $0$ ([[criterios-de-extremos|tests]]).'

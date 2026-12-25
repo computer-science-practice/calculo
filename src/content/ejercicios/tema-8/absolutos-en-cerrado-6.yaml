@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- extremos-absolutos
+enunciado:
+  es: ¿Cuál es el valor máximo de $f(x) = \operatorname{sen} x + \cos x$ en $[0, \pi]$?
+  en: What is the maximum value of $f(x) = \operatorname{sen} x + \cos x$ on $[0, \pi]$?
+respuesta:
+  valor: raiz(2)
+pistas:
+- es: Calcula $f$ en los puntos críticos de dentro y en los extremos.
+  en: Calculate $f$ at the critical points inside and at the ends.
+explicacion:
+  es: El punto crítico de dentro es $\frac{\pi}{4}$. Al comparar $f$ ahí y en los extremos ($f(0) = 1$
+    y $f(\pi) = -1$), el máximo es $\sqrt{2}$ ([[extremos-absolutos|extremos absolutos]]).
+  en: The critical point inside is $\frac{\pi}{4}$. Comparing $f$ there and at the ends ($f(0) = 1$ and
+    $f(\pi) = -1$), the maximum is $\sqrt{2}$ ([[extremos-absolutos|absolute extrema]]).

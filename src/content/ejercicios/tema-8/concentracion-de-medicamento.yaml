@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- optimizacion
+enunciado:
+  es: La concentración de un medicamento en sangre es $C(t) = 12te^{-t/3}$, con $t$ en horas. ¿A las cuántas
+    horas es máxima?
+  en: The concentration of a drug in the blood is $C(t) = 12te^{-t/3}$, with $t$ in hours. After how many
+    hours is it highest?
+respuesta:
+  valor: '3'
+etiqueta:
+  es: $t =$
+  en: $t =$
+pistas:
+- es: Deriva el producto y saca factor común.
+  en: Differentiate the product and take out the common factor.
+explicacion:
+  es: '$C''(t) = 12e^{-t/3}\left(1 - \dfrac{t}{3}\right)$ es positiva antes de $3$ y negativa después:
+    el máximo está en $t = 3$ ([[optimizacion|optimización]]).'
+  en: '$C''(t) = 12e^{-t/3}\left(1 - \dfrac{t}{3}\right)$ is positive before $3$ and negative after: the
+    maximum is at $t = 3$ ([[optimizacion|optimisation]]).'

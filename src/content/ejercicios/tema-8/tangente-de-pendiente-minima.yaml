@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- optimizacion
+enunciado:
+  es: ¿Cuál es la menor pendiente que tiene una tangente a $y = x^3 - 6x^2 + 5x$?
+  en: What is the smallest slope of a tangent to $y = x^3 - 6x^2 + 5x$?
+respuesta:
+  valor: '-7'
+pistas:
+- es: Hay que hacer mínima la derivada, no la función.
+  en: The derivative must be minimised, not the function.
+explicacion:
+  es: La pendiente es $m(x) = 3x^2 - 12x + 5$, con derivada $6x - 12$, que se anula en $2$. $m(2) = -7$;
+    es justo el punto de inflexión de la curva ([[optimizacion|optimización]]).
+  en: The slope is $m(x) = 3x^2 - 12x + 5$, with derivative $6x - 12$, which vanishes at $2$. $m(2) =
+    -7$; it is exactly the inflection point of the curve ([[optimizacion|optimisation]]).

@@ -22,3 +22,4 @@ exact result is given ($\sqrt{2}$, not $1{,}41$).
 
 6. [The derivative](tema-6/) · [exam](tema-6/examen/)
 7. [Mean value theorem and L'Hôpital's rule](tema-7/) · [exam](tema-7/examen/)
+8. [Extrema, optimisation and curve sketching](tema-8/) · [exam](tema-8/examen/)

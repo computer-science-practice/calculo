@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- optimizacion
+enunciado:
+  es: Un rectángulo está inscrito en una circunferencia de radio $5$. ¿Cuál es su mayor área?
+  en: A rectangle is inscribed in a circle of radius $5$. What is its largest area?
+respuesta:
+  valor: '50'
+pistas:
+- es: La diagonal del rectángulo es el diámetro.
+  en: The diagonal of the rectangle is the diameter.
+- es: Puedes hacer máximo el cuadrado del área.
+  en: You can maximise the square of the area.
+explicacion:
+  es: 'Con base $x$, la altura es $\sqrt{100 - x^2}$. El cuadrado del área, $100x^2 - x^4$, tiene derivada
+    $200x - 4x^3$, que se anula en $x = \sqrt{50}$: es un cuadrado, de área $50$ ([[optimizacion|optimización]]).'
+  en: 'With base $x$, the height is $\sqrt{100 - x^2}$. The square of the area, $100x^2 - x^4$, has derivative
+    $200x - 4x^3$, which vanishes at $x = \sqrt{50}$: it is a square, with area $50$ ([[optimizacion|optimisation]]).'

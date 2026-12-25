@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- monotonia
+enunciado:
+  es: ¿Dónde es decreciente $f(x) = x + \dfrac{9}{x}$? Escribe los intervalos abiertos, unidos con U si
+    son varios.
+  en: Where is $f(x) = x + \dfrac{9}{x}$ decreasing? Write the open intervals, joined with U if there
+    are several.
+respuesta:
+  intervalo: (-3; 0) U (0; 3)
+pistas:
+- es: 'Deriva y factoriza: así se ve el signo.'
+  en: 'Differentiate and factorise: that shows the sign.'
+- es: Ten en cuenta el dominio.
+  en: Take the domain into account.
+explicacion:
+  es: $f'(x) = \dfrac{x^2 - 9}{x^2}$, que es negativa en ese conjunto ([[monotonia|crecimiento]]).
+  en: $f'(x) = \dfrac{x^2 - 9}{x^2}$, which is negative on that set ([[monotonia|increase and decrease]]).

@@ -1,0 +1,33 @@
+tipo: test
+dificultad: media
+conceptos:
+- extremos-absolutos
+enunciado:
+  es: ¿Verdadero o falso? $f$ es derivable en $(0, +\infty)$ y su único punto crítico, $x = 4$, es un
+    mínimo relativo. Entonces también es el mínimo absoluto.
+  en: True or false? $f$ is differentiable on $(0, +\infty)$ and its only critical point, $x = 4$, is
+    a relative minimum. Then it is also the absolute minimum.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+pistas:
+- es: ¿Podría volver a bajar sin que hubiera otro punto crítico?
+  en: Could it fall again without there being another critical point?
+explicacion:
+  es: 'Antes de $4$ la función decrece y después crece, sin más cambios: para bajar de nuevo necesitaría
+    otro punto crítico. Por eso, en muchos problemas basta con un punto crítico ([[extremos-absolutos|extremos
+    absolutos]]).'
+  en: 'Before $4$ the function decreases and afterwards it increases, with no more changes: to fall again
+    it would need another critical point. That is why one critical point is enough in many problems ([[extremos-absolutos|absolute
+    extrema]]).'

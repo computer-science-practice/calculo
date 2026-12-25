@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- optimizacion
+enunciado:
+  es: A $10$ € la entrada, van $300$ personas. Por cada euro que sube, van $20$ menos. ¿Qué precio, en
+    euros, da más ingresos?
+  en: At €$10$ a ticket, $300$ people come. For each euro it goes up, $20$ fewer come. Which price, in
+    euros, brings in the most money?
+respuesta:
+  valor: 12,5
+pistas:
+- es: Llama $x$ a los euros que sube el precio.
+  en: Call $x$ the number of euros the price goes up.
+explicacion:
+  es: Los ingresos son $I(x) = (10 + x)(300 - 20x) = 3000 + 100x - 20x^2$. $I'(x) = 100 - 40x$ se anula
+    en $2{,}5$, un máximo. El precio es $12{,}5$ € ([[optimizacion|optimización]]).
+  en: The income is $I(x) = (10 + x)(300 - 20x) = 3000 + 100x - 20x^2$. $I'(x) = 100 - 40x$ vanishes at
+    $2{,}5$, a maximum. The price is €$12{,}5$ ([[optimizacion|optimisation]]).

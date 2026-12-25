@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- monotonia
+enunciado:
+  es: ¿Cómo se demuestra que $x - \ln(1 + x) > 0$ si $x > 0$?
+  en: How do we prove that $x - \ln(1 + x) > 0$ if $x > 0$?
+opciones:
+- texto:
+    es: Su derivada segunda en $0$ es $1$, que es positiva
+    en: Its second derivative at $0$ is $1$, which is positive
+  porque:
+    es: Eso solo habla de lo que pasa cerca de $0$.
+    en: That only speaks about what happens near $0$.
+- texto:
+    es: Su derivada, $\dfrac{x}{1 + x}$, tiende a $1$ cuando $x \to +\infty$
+    en: Its derivative, $\dfrac{x}{1 + x}$, tends to $1$ when $x \to +\infty$
+  porque:
+    es: Eso no dice nada del signo de la función.
+    en: That says nothing about the sign of the function.
+- texto:
+    es: Vale $0$ en $0$ y su derivada, $\dfrac{x}{1 + x}$, es positiva
+    en: It equals $0$ at $0$ and its derivative, $\dfrac{x}{1 + x}$, is positive
+  correcta: true
+  porque:
+    es: Crece desde $0$.
+    en: It increases from $0$.
+- texto:
+    es: Vale $0$ en $0$ y su límite en el infinito es $+\infty$
+    en: It equals $0$ at $0$ and its limit at infinity is $+\infty$
+  porque:
+    es: En medio podría ser negativa.
+    en: In between it could be negative.
+pistas:
+- es: Estudia el crecimiento de la función en $[0, +\infty)$.
+  en: Study where the function increases on $[0, +\infty)$.
+explicacion:
+  es: '$g(x) = x - \ln(1 + x)$ cumple $g(0) = 0$ y $g''(x) = 1 - \dfrac{1}{1 + x} = \dfrac{x}{1 + x} >
+    0$ si $x > 0$: es [[monotonia|creciente]], así que $g(x) > 0$.'
+  en: '$g(x) = x - \ln(1 + x)$ satisfies $g(0) = 0$ and $g''(x) = 1 - \dfrac{1}{1 + x} = \dfrac{x}{1 +
+    x} > 0$ if $x > 0$: it is [[monotonia|increasing]], so $g(x) > 0$.'

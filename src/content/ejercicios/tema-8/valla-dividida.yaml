@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- optimizacion
+enunciado:
+  es: Con $120$ m de valla se cerca un terreno rectangular y se divide en dos con otra valla paralela
+    a un lado. ¿Cuál es la mayor área posible, en m²?
+  en: With $120$ m of fence we enclose a rectangular field and divide it in two with another fence parallel
+    to one side. What is the largest possible area, in m²?
+respuesta:
+  valor: '600'
+pistas:
+- es: Hay tres tramos iguales a un lado y dos iguales al otro.
+  en: There are three stretches equal to one side and two equal to the other.
+explicacion:
+  es: $3x + 2y = 120$, así que $y = 60 - \dfrac{3x}{2}$ y $A(x) = 60x - \dfrac{3x^2}{2}$. $A'(x) = 60
+    - 3x$ se anula en $20$; entonces $y = 30$ y el área es $600$ m² ([[optimizacion|optimización]]).
+  en: $3x + 2y = 120$, so $y = 60 - \dfrac{3x}{2}$ and $A(x) = 60x - \dfrac{3x^2}{2}$. $A'(x) = 60 - 3x$
+    vanishes at $20$; then $y = 30$ and the area is $600$ m² ([[optimizacion|optimisation]]).

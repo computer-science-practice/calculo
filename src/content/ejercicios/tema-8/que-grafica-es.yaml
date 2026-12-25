@@ -1,0 +1,62 @@
+tipo: test
+dificultad: media
+conceptos:
+- representacion-de-funciones
+enunciado:
+  es: ¿De qué función es esta gráfica?
+  en: Which function does this graph belong to?
+figura:
+  grafica:
+    descripcion:
+      es: Curva que sube deprisa desde valores muy bajos por la izquierda, pasa por el origen, llega a
+        un máximo en (1; 0,37) y después baja acercándose al eje horizontal.
+      en: Curve that rises quickly from very low values on the left, passes through the origin, reaches
+        a maximum at (1; 0,37) and then falls approaching the horizontal axis.
+    x:
+    - -2
+    - 6
+    y:
+    - -2
+    - 1
+    curvas:
+    - f: x e^(-x)
+    paso:
+    - 1
+    - 0.5
+    puntos:
+    - x: 1
+      y: 0.3679
+opciones:
+- texto:
+    es: De $xe^{x}$
+    en: Of $xe^{x}$
+  porque:
+    es: Tiene un mínimo en $-1$ y crece sin tope a la derecha.
+    en: It has a minimum at $-1$ and grows without bound on the right.
+- texto:
+    es: De $xe^{-x}$
+    en: Of $xe^{-x}$
+  correcta: true
+  porque:
+    es: Pasa por el origen y tiene el máximo en $1$.
+    en: It passes through the origin and has its maximum at $1$.
+- texto:
+    es: De $x^2 e^{-x}$
+    en: Of $x^2 e^{-x}$
+  porque:
+    es: No toma valores negativos.
+    en: It takes no negative values.
+- texto:
+    es: De $e^{-x}$
+    en: Of $e^{-x}$
+  porque:
+    es: No pasa por el origen ni tiene extremos.
+    en: It does not pass through the origin and has no extrema.
+pistas:
+- es: Mira por dónde pasa y dónde está el extremo.
+  en: See where it passes and where the extremum is.
+explicacion:
+  es: $f'(x) = (1 - x)e^{-x}$ se anula en $1$, un máximo de valor $\dfrac{1}{e} \approx 0{,}37$, y $f(x)
+    \to 0$ cuando $x \to +\infty$ ([[representacion-de-funciones|representación]]).
+  en: $f'(x) = (1 - x)e^{-x}$ vanishes at $1$, a maximum with value $\dfrac{1}{e} \approx 0{,}37$, and
+    $f(x) \to 0$ when $x \to +\infty$ ([[representacion-de-funciones|sketching]]).

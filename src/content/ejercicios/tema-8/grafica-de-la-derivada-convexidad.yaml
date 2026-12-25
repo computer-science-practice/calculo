@@ -1,0 +1,33 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- convexidad
+enunciado:
+  es: La figura es la gráfica de $f'$. ¿Dónde es convexa ($\cup$) $f$? Escribe el intervalo abierto.
+  en: The figure is the graph of $f'$. Where is $f$ convex ($\cup$)? Write the open interval.
+figura:
+  grafica:
+    descripcion:
+      es: 'Gráfica de la derivada: una parábola abierta hacia arriba con el vértice en (1, −4).'
+      en: 'Graph of the derivative: a parabola opening upwards with vertex at (1, −4).'
+    x:
+    - -4
+    - 6
+    y:
+    - -5
+    - 7
+    curvas:
+    - f: (x + 1)(x - 3)
+      etiqueta: $f'$
+    puntos:
+    - x: 1
+      y: -4
+respuesta:
+  intervalo: (1; +inf)
+pistas:
+- es: $f$ es convexa donde $f'$ crece.
+  en: $f$ is convex where $f'$ increases.
+explicacion:
+  es: $f'' > 0$ quiere decir que $f'$ es creciente, y la parábola crece a partir de su vértice, en $1$
+    ([[convexidad|convexidad]]).
+  en: $f'' > 0$ means that $f'$ is increasing, and the parabola increases from its vertex, at $1$ ([[convexidad|convexity]]).

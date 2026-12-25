@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- optimizacion
+enunciado:
+  es: Una ventana es un rectángulo con un semicírculo encima, y su contorno mide $6$ m. ¿Cuánto debe medir
+    el radio, en m, para que entre la mayor luz?
+  en: A window is a rectangle with a semicircle on top, and its outline measures $6$ m. What must the
+    radius be, in m, to let in the most light?
+respuesta:
+  valor: 6/(4 + pi)
+etiqueta:
+  es: $r =$
+  en: $r =$
+pistas:
+- es: El contorno es la base, dos lados y media circunferencia.
+  en: The outline is the base, two sides and half a circumference.
+explicacion:
+  es: $2r + 2h + \pi r = 6$ y $A = 2rh + \dfrac{\pi r^2}{2} = 6r - 2r^2 - \dfrac{\pi r^2}{2}$. $A'(r)
+    = 6 - 4r - \pi r = 0$ da $r = \dfrac{6}{4 + \pi}$, un máximo porque $A'' < 0$ ([[optimizacion|optimización]]).
+  en: $2r + 2h + \pi r = 6$ and $A = 2rh + \dfrac{\pi r^2}{2} = 6r - 2r^2 - \dfrac{\pi r^2}{2}$. $A'(r)
+    = 6 - 4r - \pi r = 0$ gives $r = \dfrac{6}{4 + \pi}$, a maximum because $A'' < 0$ ([[optimizacion|optimisation]]).

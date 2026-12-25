@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- optimizacion
+enunciado:
+  es: Una escalera pasa por encima de un muro de $8$ m de alto que está a $1$ m de la pared, y se apoya
+    en el suelo y en la pared. ¿A cuántos metros del muro se apoya en el suelo la escalera más corta posible?
+  en: A ladder goes over an $8$ m high wall that stands $1$ m from a building, and rests on the ground
+    and on the building. How many metres from the wall does the shortest possible ladder touch the ground?
+respuesta:
+  valor: '4'
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: Si el pie está a $x$ m del muro, la escalera sube $\dfrac{8}{x}$ por metro.
+  en: If the foot is $x$ m from the wall, the ladder rises $\dfrac{8}{x}$ per metre.
+- es: Haz mínimo el cuadrado de la longitud.
+  en: Minimise the square of the length.
+explicacion:
+  es: 'La base mide $x + 1$ y la altura, $\dfrac{8(x + 1)}{x}$: $L^2 = (x + 1)^2\left(1 + \dfrac{64}{x^2}\right)$.
+    Su derivada es $\dfrac{2(x + 1)(x^3 - 64)}{x^3}$, que se anula en $4$: es un mínimo ([[optimizacion|optimización]]).'
+  en: 'The base measures $x + 1$ and the height, $\dfrac{8(x + 1)}{x}$: $L^2 = (x + 1)^2\left(1 + \dfrac{64}{x^2}\right)$.
+    Its derivative is $\dfrac{2(x + 1)(x^3 - 64)}{x^3}$, which vanishes at $4$: it is a minimum ([[optimizacion|optimisation]]).'

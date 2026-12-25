@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- convexidad
+enunciado:
+  es: ¿Dónde es convexa ($\cup$) $f(x) = x^3 - 6x^2$? Escribe el intervalo abierto.
+  en: Where is $f(x) = x^3 - 6x^2$ convex ($\cup$)? Write the open interval.
+respuesta:
+  intervalo: (2; +inf)
+pistas:
+- es: Mira el signo de la derivada segunda.
+  en: Check the sign of the second derivative.
+explicacion:
+  es: $f''(x) = 6(x - 2)$ es positiva justo en ese intervalo ([[convexidad|convexidad]]).
+  en: $f''(x) = 6(x - 2)$ is positive exactly on that interval ([[convexidad|convexity]]).

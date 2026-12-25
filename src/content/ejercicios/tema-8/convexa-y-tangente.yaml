@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- convexidad
+enunciado:
+  es: $f$ es convexa ($f'' > 0$) en $\mathbb{R}$, $f(1) = 3$ y $f'(1) = 2$. ¿Qué se puede asegurar de
+    $f(4)$?
+  en: $f$ is convex ($f'' > 0$) on $\mathbb{R}$, $f(1) = 3$ and $f'(1) = 2$. What can be guaranteed about
+    $f(4)$?
+opciones:
+- texto:
+    es: Que es igual a $9$
+    en: That it is equal to $9$
+  porque:
+    es: Solo si fuera la recta tangente.
+    en: Only if it were the tangent line.
+- texto:
+    es: Que es mayor que $3$, y nada más
+    en: That it is greater than $3$, and nothing else
+  porque:
+    es: 'Se puede decir más: la pendiente aumenta desde $2$.'
+    en: 'More can be said: the slope increases from $2$.'
+- texto:
+    es: Que es menor que $9$
+    en: That it is less than $9$
+  porque:
+    es: Eso pasaría si fuera cóncava.
+    en: That would happen if it were concave.
+- texto:
+    es: Que es mayor que $9$
+    en: That it is greater than $9$
+  correcta: true
+  porque:
+    es: La curva queda por encima de su tangente, $3 + 2(x - 1)$.
+    en: The curve lies above its tangent, $3 + 2(x - 1)$.
+pistas:
+- es: Compara la curva con su tangente en $1$.
+  en: Compare the curve with its tangent at $1$.
+explicacion:
+  es: La tangente en $1$ vale $3 + 2 \cdot 3 = 9$ en $x = 4$. Si $f'' > 0$, la pendiente después de $1$
+    es mayor que $2$ y la curva queda por encima ([[convexidad|convexidad]]).
+  en: The tangent at $1$ equals $3 + 2 \cdot 3 = 9$ at $x = 4$. If $f'' > 0$, the slope after $1$ is greater
+    than $2$ and the curve lies above it ([[convexidad|convexity]]).

@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- monotonia
+enunciado:
+  es: ¿Dónde es creciente $f(x) = \dfrac{\ln x}{x}$? Escribe los intervalos abiertos, unidos con U si
+    son varios.
+  en: Where is $f(x) = \dfrac{\ln x}{x}$ increasing? Write the open intervals, joined with U if there
+    are several.
+respuesta:
+  intervalo: (0; e)
+pistas:
+- es: 'Deriva y factoriza: así se ve el signo.'
+  en: 'Differentiate and factorise: that shows the sign.'
+- es: Ten en cuenta el dominio.
+  en: Take the domain into account.
+explicacion:
+  es: $f'(x) = \dfrac{1 - \ln x}{x^2}$, que es positiva en ese conjunto ([[monotonia|crecimiento]]).
+  en: $f'(x) = \dfrac{1 - \ln x}{x^2}$, which is positive on that set ([[monotonia|increase and decrease]]).

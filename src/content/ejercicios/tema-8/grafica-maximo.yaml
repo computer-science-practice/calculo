@@ -1,0 +1,38 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- extremos-relativos
+enunciado:
+  es: ¿En qué valor de $x$ tiene esta función un máximo relativo?
+  en: At which value of $x$ does this function have a relative maximum?
+figura:
+  grafica:
+    descripcion:
+      es: Curva que sube hasta (−2, 3), baja hasta (1, −1) y vuelve a subir.
+      en: Curve that rises to (−2, 3), falls to (1, −1) and rises again.
+    x:
+    - -5
+    - 5
+    y:
+    - -5
+    - 6
+    curvas:
+    - f: (8x^3 + 12x^2 - 48x + 1)/27
+    puntos:
+    - x: -2
+      y: 3
+    - x: 1
+      y: -1
+respuesta:
+  valor: '-2'
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: Busca el punto más alto de su entorno y lee la $x$.
+  en: Look for the highest point of its neighbourhood and read $x$.
+explicacion:
+  es: En $x = -2$ la curva deja de subir y empieza a bajar. El valor máximo relativo es $3$, y se alcanza
+    en $-2$ ([[extremos-relativos|extremos relativos]]).
+  en: At $x = -2$ the curve stops rising and starts falling. The relative maximum value is $3$, attained
+    at $-2$ ([[extremos-relativos|relative extrema]]).

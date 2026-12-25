@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- convexidad
+enunciado:
+  es: ¿Dónde es cóncava ($\cap$) $f(x) = x^3 + 9x^2 + x$? Escribe el intervalo abierto.
+  en: Where is $f(x) = x^3 + 9x^2 + x$ concave ($\cap$)? Write the open interval.
+respuesta:
+  intervalo: (-inf; -3)
+pistas:
+- es: Mira el signo de la derivada segunda.
+  en: Check the sign of the second derivative.
+explicacion:
+  es: $f''(x) = 6(x + 3)$ es negativa justo en ese intervalo ([[convexidad|convexidad]]).
+  en: $f''(x) = 6(x + 3)$ is negative exactly on that interval ([[convexidad|convexity]]).

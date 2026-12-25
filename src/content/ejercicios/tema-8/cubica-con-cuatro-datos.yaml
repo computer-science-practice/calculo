@@ -1,0 +1,26 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- extremos-relativos
+- punto-de-inflexion
+enunciado:
+  es: $f(x) = ax^3 + bx^2 + cx$ tiene un extremo relativo en $x = 1$, una inflexión en $x = 2$ y $f(1)
+    = 4$. Halla $a$, $b$ y $c$.
+  en: $f(x) = ax^3 + bx^2 + cx$ has a relative extremum at $x = 1$, an inflection at $x = 2$ and $f(1)
+    = 4$. Find $a$, $b$ and $c$.
+respuesta:
+  punto:
+  - '1'
+  - '-6'
+  - '9'
+etiqueta:
+  es: $(a, b, c) =$
+  en: $(a, b, c) =$
+pistas:
+- es: Cada dato es una ecuación con $f$, $f'$ o $f''$.
+  en: Each fact is an equation with $f$, $f'$ or $f''$.
+explicacion:
+  es: $f'(1) = 3a + 2b + c = 0$, $f''(2) = 12a + 2b = 0$ y $f(1) = a + b + c = 4$. De la segunda, $b =
+    -6a$; de la primera, $c = 9a$; y $4a = 4$ ([[extremos-relativos|extremos]] e [[punto-de-inflexion|inflexión]]).
+  en: $f'(1) = 3a + 2b + c = 0$, $f''(2) = 12a + 2b = 0$ and $f(1) = a + b + c = 4$. From the second,
+    $b = -6a$; from the first, $c = 9a$; and $4a = 4$ ([[extremos-relativos|extrema]] and [[punto-de-inflexion|inflection]]).

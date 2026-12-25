@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- extremos-relativos
+- criterios-de-extremos
+enunciado:
+  es: ¿En qué valor de $x$ tiene su único extremo relativo $f(x) = 3x^2 + 6x$?
+  en: At which value of $x$ does $f(x) = 3x^2 + 6x$ have its only relative extremum?
+respuesta:
+  valor: '-1'
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: La derivada tiene que ser $0$.
+  en: The derivative must be $0$.
+explicacion:
+  es: '$f''(x) = 6x + 6$ se anula en $-1$, y $f''''(-1) = 6$: es un mínimo ([[criterios-de-extremos|criterio
+    de la derivada segunda]]).'
+  en: '$f''(x) = 6x + 6$ vanishes at $-1$, and $f''''(-1) = 6$: it is a minimum ([[criterios-de-extremos|second
+    derivative test]]).'

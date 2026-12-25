@@ -1,0 +1,41 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- punto-de-inflexion
+- convexidad
+enunciado:
+  es: La figura es la gráfica de $f''$. ¿En qué valor de $x$ tiene $f$ su único punto de inflexión?
+  en: The figure is the graph of $f''$. At which value of $x$ does $f$ have its only inflection point?
+figura:
+  grafica:
+    descripcion:
+      es: 'Gráfica de la derivada segunda: toca el eje horizontal en −2 sin cruzarlo y lo cruza en 1.'
+      en: 'Graph of the second derivative: it touches the horizontal axis at −2 without crossing it and
+        crosses it at 1.'
+    x:
+    - -4
+    - 3
+    y:
+    - -5
+    - 5
+    curvas:
+    - f: (x + 2)^2(x - 1)
+      etiqueta: $f''$
+    puntos:
+    - x: -2
+      y: 0
+    - x: 1
+      y: 0
+respuesta:
+  valor: '1'
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: No basta con que $f''$ valga $0$.
+  en: $f''$ being $0$ is not enough.
+explicacion:
+  es: 'En $-2$, $f''''$ toca el eje y sigue negativa: la curvatura no cambia. En $1$ pasa de negativa
+    a positiva ([[punto-de-inflexion|punto de inflexión]]).'
+  en: 'At $-2$, $f''''$ touches the axis and stays negative: the curvature does not change. At $1$ it
+    goes from negative to positive ([[punto-de-inflexion|inflection point]]).'

@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- punto-de-inflexion
+enunciado:
+  es: ¿En qué valor de $x$ tiene $f(x) = x^3 - x^2$ su punto de inflexión?
+  en: At which value of $x$ does $f(x) = x^3 - x^2$ have its inflection point?
+respuesta:
+  valor: 1/3
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: Busca dónde cambia de signo $f''$.
+  en: Find where $f''$ changes sign.
+explicacion:
+  es: '$f''''(x) = 2(3x - 1)$ se anula en $\dfrac{1}{3}$ y cambia de signo ahí: es un [[punto-de-inflexion|punto
+    de inflexión]].'
+  en: '$f''''(x) = 2(3x - 1)$ vanishes at $\dfrac{1}{3}$ and changes sign there: it is an [[punto-de-inflexion|inflection
+    point]].'

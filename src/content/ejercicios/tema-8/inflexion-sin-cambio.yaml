@@ -1,0 +1,29 @@
+tipo: test
+dificultad: baja
+conceptos:
+- punto-de-inflexion
+enunciado:
+  es: ¿Verdadero o falso? $f(x) = x^4$ tiene un punto de inflexión en $0$, porque $f''(0) = 0$.
+  en: True or false? $f(x) = x^4$ has an inflection point at $0$, because $f''(0) = 0$.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿Cambia de signo $f''(x) = 12x^2$?
+  en: Does $f''(x) = 12x^2$ change sign?
+explicacion:
+  es: '$12x^2$ es positiva a los dos lados de $0$: la curva es convexa antes y después. No hay [[punto-de-inflexion|inflexión]],
+    sino un mínimo.'
+  en: '$12x^2$ is positive on both sides of $0$: the curve is convex before and after. There is no [[punto-de-inflexion|inflection]],
+    but a minimum.'

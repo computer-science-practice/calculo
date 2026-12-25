@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- punto-de-inflexion
+enunciado:
+  es: Halla la recta tangente a $y = x^3 - 3x^2 + 4$ en su punto de inflexión.
+  en: Find the tangent line to $y = x^3 - 3x^2 + 4$ at its inflection point.
+respuesta:
+  valor: 5 - 3x
+etiqueta:
+  es: $y =$
+  en: $y =$
+variables:
+- x
+pistas:
+- es: Primero, el punto donde cambia la curvatura.
+  en: First, the point where the curvature changes.
+explicacion:
+  es: '$f''''(x) = 6x - 6$ cambia de signo en $1$. $f(1) = 2$ y $f''(1) = -3$: $y = 2 - 3(x - 1) = 5 -
+    3x$ ([[punto-de-inflexion|punto de inflexión]]).'
+  en: '$f''''(x) = 6x - 6$ changes sign at $1$. $f(1) = 2$ and $f''(1) = -3$: $y = 2 - 3(x - 1) = 5 -
+    3x$ ([[punto-de-inflexion|inflection point]]).'

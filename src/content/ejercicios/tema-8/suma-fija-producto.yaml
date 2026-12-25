@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- optimizacion
+enunciado:
+  es: Dos números suman $20$. ¿Cuál es el mayor valor que puede tener su producto?
+  en: Two numbers add up to $20$. What is the largest value their product can have?
+respuesta:
+  valor: '100'
+pistas:
+- es: Si uno es $x$, el otro es $20 - x$.
+  en: If one is $x$, the other is $20 - x$.
+explicacion:
+  es: $P(x) = x(20 - x)$ tiene derivada $20 - 2x$, que se anula en $10$. Es un máximo, y el producto es
+    $10 \cdot 10 = 100$ ([[optimizacion|optimización]]).
+  en: $P(x) = x(20 - x)$ has derivative $20 - 2x$, which vanishes at $10$. It is a maximum, and the product
+    is $10 \cdot 10 = 100$ ([[optimizacion|optimisation]]).

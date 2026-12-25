@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- extremos-absolutos
+- optimizacion
+enunciado:
+  es: Con el mismo alambre de $1$ m (un trozo para un cuadrado y otro para una circunferencia), ¿cuántos
+    metros van al cuadrado si se quiere la **mayor** suma de áreas? Se puede dar todo a una figura.
+  en: With the same $1$ m wire (one piece for a square and another for a circle), how many metres go to
+    the square if we want the **largest** sum of areas? All of it may go to one figure.
+respuesta:
+  valor: '0'
+pistas:
+- es: 'El punto crítico es un mínimo: mira los extremos del intervalo.'
+  en: 'The critical point is a minimum: check the ends of the interval.'
+explicacion:
+  es: 'En $[0, 1]$, el único punto crítico es un mínimo, así que el máximo está en un extremo: todo círculo
+    da $\dfrac{1}{4\pi} \approx 0{,}08$ y todo cuadrado, $\dfrac{1}{16} \approx 0{,}06$ ([[extremos-absolutos|extremos
+    absolutos]]).'
+  en: 'On $[0, 1]$, the only critical point is a minimum, so the maximum is at an end: all circle gives
+    $\dfrac{1}{4\pi} \approx 0{,}08$ and all square, $\dfrac{1}{16} \approx 0{,}06$ ([[extremos-absolutos|absolute
+    extrema]]).'

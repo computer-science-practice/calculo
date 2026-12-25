@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- optimizacion
+enunciado:
+  es: Una lata cilíndrica con tapa tiene un volumen fijo. ¿Cuánto vale $\dfrac{h}{r}$ (altura entre radio)
+    cuando gasta la menor cantidad de chapa?
+  en: A cylindrical can with a lid has a fixed volume. What is $\dfrac{h}{r}$ (height over radius) when
+    it uses the least metal?
+respuesta:
+  valor: '2'
+pistas:
+- es: La superficie es $2\pi r^2 + 2\pi rh$ y el volumen, $V = \pi r^2 h$.
+  en: The surface is $2\pi r^2 + 2\pi rh$ and the volume, $V = \pi r^2 h$.
+- es: Despeja $h$ del volumen; $V$ es un número fijo.
+  en: Solve for $h$ in the volume; $V$ is a fixed number.
+explicacion:
+  es: '$S(r) = 2\pi r^2 + \dfrac{2V}{r}$ y $S''(r) = 4\pi r - \dfrac{2V}{r^2} = 0$ da $V = 2\pi r^3$.
+    Como $V = \pi r^2 h$, $h = 2r$: la altura es igual al diámetro ([[optimizacion|optimización]]).'
+  en: '$S(r) = 2\pi r^2 + \dfrac{2V}{r}$ and $S''(r) = 4\pi r - \dfrac{2V}{r^2} = 0$ gives $V = 2\pi r^3$.
+    As $V = \pi r^2 h$, $h = 2r$: the height equals the diameter ([[optimizacion|optimisation]]).'

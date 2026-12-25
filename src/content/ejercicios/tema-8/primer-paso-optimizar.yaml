@@ -1,0 +1,43 @@
+tipo: test
+dificultad: baja
+conceptos:
+- optimizacion
+enunciado:
+  es: Se busca el rectángulo de área $36$ cm² con el menor perímetro. ¿Qué función hay que hacer mínima,
+    si $x$ es un lado?
+  en: We want the rectangle with area $36$ cm² and the smallest perimeter. Which function must be minimised,
+    if $x$ is one side?
+opciones:
+- texto:
+    es: La función $2x + \dfrac{72}{x}$
+    en: The function $2x + \dfrac{72}{x}$
+  correcta: true
+  porque:
+    es: El otro lado es $\frac{36}{x}$.
+    en: The other side is $\frac{36}{x}$.
+- texto:
+    es: La función $x + \dfrac{36}{x}$
+    en: The function $x + \dfrac{36}{x}$
+  porque:
+    es: Eso es la mitad del perímetro.
+    en: That is half the perimeter.
+- texto:
+    es: La función $2x + 72x$
+    en: The function $2x + 72x$
+  porque:
+    es: El otro lado es $\frac{36}{x}$, no $36x$.
+    en: The other side is $\frac{36}{x}$, not $36x$.
+- texto:
+    es: La función $x \cdot \dfrac{36}{x}$
+    en: The function $x \cdot \dfrac{36}{x}$
+  porque:
+    es: Eso es el área, que siempre vale $36$.
+    en: That is the area, which always equals $36$.
+pistas:
+- es: Usa el área para escribir el otro lado con $x$.
+  en: Use the area to write the other side in terms of $x$.
+explicacion:
+  es: 'El perímetro es $2x + 2y$ y la condición, $xy = 36$: $y = \dfrac{36}{x}$, y queda $2x + \dfrac{72}{x}$
+    ([[optimizacion|optimización]]).'
+  en: 'The perimeter is $2x + 2y$ and the condition, $xy = 36$: $y = \dfrac{36}{x}$, which gives $2x +
+    \dfrac{72}{x}$ ([[optimizacion|optimisation]]).'

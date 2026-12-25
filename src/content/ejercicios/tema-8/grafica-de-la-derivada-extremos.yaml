@@ -1,0 +1,37 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- monotonia
+- criterios-de-extremos
+enunciado:
+  es: La figura es la gráfica de $f'$. ¿En qué valor de $x$ tiene $f$ un máximo relativo?
+  en: The figure is the graph of $f'$. At which value of $x$ does $f$ have a relative maximum?
+figura:
+  grafica:
+    descripcion:
+      es: 'Gráfica de la derivada: una parábola abierta hacia arriba que corta al eje horizontal en −1
+        y en 3.'
+      en: 'Graph of the derivative: a parabola opening upwards that crosses the horizontal axis at −1
+        and at 3.'
+    x:
+    - -4
+    - 6
+    y:
+    - -5
+    - 7
+    curvas:
+    - f: (x + 1)(x - 3)
+      etiqueta: $f'$
+respuesta:
+  valor: '-1'
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: Busca dónde pasa $f'$ de positiva a negativa.
+  en: Look for where $f'$ goes from positive to negative.
+explicacion:
+  es: '$f''$ es positiva antes de $-1$ y negativa después: $f$ sube y luego baja ([[criterios-de-extremos|criterio
+    de la derivada primera]]). En $3$ hay un mínimo.'
+  en: '$f''$ is positive before $-1$ and negative after: $f$ rises and then falls ([[criterios-de-extremos|first
+    derivative test]]). At $3$ there is a minimum.'

@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- monotonia
+enunciado:
+  es: Con el máximo de $\dfrac{\ln x}{x}$, ¿qué se deduce al comparar $e^\pi$ y $\pi^e$?
+  en: Using the maximum of $\dfrac{\ln x}{x}$, what follows on comparing $e^\pi$ and $\pi^e$?
+opciones:
+- texto:
+    es: Que $e^\pi > \pi^e$
+    en: That $e^\pi > \pi^e$
+  correcta: true
+  porque:
+    es: $\frac{\ln \pi}{\pi} < \frac{\ln e}{e}$.
+    en: $\frac{\ln \pi}{\pi} < \frac{\ln e}{e}$.
+- texto:
+    es: Que $e^\pi = \pi^e$
+    en: That $e^\pi = \pi^e$
+  porque:
+    es: El máximo se alcanza en un solo punto.
+    en: The maximum is attained at a single point.
+- texto:
+    es: Que $e^\pi < \pi^e$
+    en: That $e^\pi < \pi^e$
+  porque:
+    es: El máximo está en $e$, no en $\pi$.
+    en: The maximum is at $e$, not at $\pi$.
+- texto:
+    es: Que no se pueden comparar
+    en: That they cannot be compared
+  porque:
+    es: Se toman logaritmos y se compara.
+    en: Take logarithms and compare.
+pistas:
+- es: Toma logaritmos en las dos potencias.
+  en: Take logarithms of both powers.
+explicacion:
+  es: $\dfrac{\ln x}{x}$ tiene su máximo en $e$, así que $\dfrac{\ln \pi}{\pi} < \dfrac{1}{e}$. Entonces
+    $e\ln \pi < \pi$, es decir, $\pi^e < e^\pi$ ([[monotonia|crecimiento]]).
+  en: $\dfrac{\ln x}{x}$ has its maximum at $e$, so $\dfrac{\ln \pi}{\pi} < \dfrac{1}{e}$. So $e\ln \pi
+    < \pi$, that is, $\pi^e < e^\pi$ ([[monotonia|increase and decrease]]).

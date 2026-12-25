@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- convexidad
+enunciado:
+  es: Si $f$ es convexa ($\cup$) y derivable en un intervalo, ¿qué les pasa a sus pendientes?
+  en: If $f$ is convex ($\cup$) and differentiable on an interval, what happens to its slopes?
+opciones:
+- texto:
+    es: Aumentan de izquierda a derecha
+    en: They increase from left to right
+  correcta: true
+  porque:
+    es: Es decir, $f'$ es creciente.
+    en: That is, $f'$ is increasing.
+- texto:
+    es: Disminuyen de izquierda a derecha
+    en: They decrease from left to right
+  porque:
+    es: Eso pasa si es cóncava.
+    en: That happens if it is concave.
+- texto:
+    es: Son todas positivas
+    en: They are all positive
+  porque:
+    es: $x^2$ es convexa y tiene pendientes negativas si $x < 0$.
+    en: $x^2$ is convex and has negative slopes if $x < 0$.
+- texto:
+    es: Son todas iguales
+    en: They are all equal
+  porque:
+    es: Eso solo pasa en una recta.
+    en: That only happens on a line.
+pistas:
+- es: Piensa en las tangentes de $x^2$.
+  en: Think of the tangents of $x^2$.
+explicacion:
+  es: 'En $x^2$ las pendientes pasan de negativas a positivas: siempre aumentan ([[convexidad|convexidad]]).'
+  en: 'On $x^2$ the slopes go from negative to positive: they always increase ([[convexidad|convexity]]).'

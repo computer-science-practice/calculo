@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- criterios-de-extremos
+enunciado:
+  es: ¿En qué valor de $x$ tiene $f(x) = xe^{-2x}$ un máximo relativo?
+  en: At which value of $x$ does $f(x) = xe^{-2x}$ have a relative maximum?
+respuesta:
+  valor: 1/2
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: Halla los puntos críticos y mira qué hay en cada uno.
+  en: Find the critical points and see what there is at each one.
+explicacion:
+  es: '$f''(x) = (1 - 2x)e^{-2x}$ pasa de positiva a negativa en $\dfrac{1}{2}$: ahí hay un máximo relativo,
+    de valor $\dfrac{1}{2e}$ ([[criterios-de-extremos|criterios]]).'
+  en: '$f''(x) = (1 - 2x)e^{-2x}$ goes from positive to negative at $\dfrac{1}{2}$: there is a relative
+    maximum there, with value $\dfrac{1}{2e}$ ([[criterios-de-extremos|tests]]).'

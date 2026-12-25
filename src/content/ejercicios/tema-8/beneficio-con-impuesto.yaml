@@ -1,0 +1,26 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- optimizacion
+enunciado:
+  es: Una empresa vende $x$ unidades a $60 - x$ € cada una; hacer cada unidad cuesta $10$ € y paga además
+    un impuesto de $t$ € por unidad. ¿Qué $t$ hace máxima la recaudación, si la empresa siempre elige
+    el $x$ de mayor beneficio?
+  en: A company sells $x$ units at €$(60 - x)$ each; making each unit costs €$10$, and it also pays a
+    tax of €$t$ per unit. Which $t$ maximises the tax collected, if the company always chooses the $x$
+    with the highest profit?
+respuesta:
+  valor: '25'
+etiqueta:
+  es: $t =$
+  en: $t =$
+pistas:
+- es: Primero, el $x$ de la empresa en función de $t$.
+  en: First, the company's $x$ in terms of $t$.
+- es: La recaudación es $t \cdot x$.
+  en: The tax collected is $t \cdot x$.
+explicacion:
+  es: '$B(x) = (60 - x)x - (10 + t)x$ y $B''(x) = 50 - t - 2x = 0$ da $x = \dfrac{50 - t}{2}$. La recaudación
+    es $R(t) = \dfrac{t(50 - t)}{2}$, con $R''(t) = 25 - t$: $t = 25$ ([[optimizacion|optimización]]).'
+  en: '$B(x) = (60 - x)x - (10 + t)x$ and $B''(x) = 50 - t - 2x = 0$ gives $x = \dfrac{50 - t}{2}$. The
+    tax collected is $R(t) = \dfrac{t(50 - t)}{2}$, with $R''(t) = 25 - t$: $t = 25$ ([[optimizacion|optimisation]]).'

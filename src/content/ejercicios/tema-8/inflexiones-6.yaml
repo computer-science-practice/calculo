@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- punto-de-inflexion
+enunciado:
+  es: ¿En qué valores de $x$ tiene $f(x) = x^5 - 5x^4$ puntos de inflexión? Escríbelos todos.
+  en: At which values of $x$ does $f(x) = x^5 - 5x^4$ have inflection points? Write them all.
+respuesta:
+  soluciones:
+  - '3'
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: 'No basta con que $f''''$ sea $0$: tiene que cambiar de signo.'
+  en: '$f''''$ being $0$ is not enough: it must change sign.'
+explicacion:
+  es: $f''(x) = 20x^2(x - 3)$, y cambia de signo en $3$. En $0$ se anula, pero no cambia de signo ([[punto-de-inflexion|puntos
+    de inflexión]]).
+  en: $f''(x) = 20x^2(x - 3)$, and it changes sign at $3$. At $0$ it vanishes, but does not change sign
+    ([[punto-de-inflexion|inflection points]]).

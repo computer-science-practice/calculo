@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- optimizacion
+enunciado:
+  es: Fabricar $x$ piezas cuesta $C(x) = x^2 + 10x + 400$ euros. ¿Cuántas piezas hay que hacer para que
+    el coste medio por pieza sea mínimo?
+  en: Making $x$ parts costs $C(x) = x^2 + 10x + 400$ euros. How many parts must be made for the average
+    cost per part to be lowest?
+respuesta:
+  valor: '20'
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: El coste medio es $\dfrac{C(x)}{x}$.
+  en: The average cost is $\dfrac{C(x)}{x}$.
+explicacion:
+  es: '$\dfrac{C(x)}{x} = x + 10 + \dfrac{400}{x}$, con derivada $1 - \dfrac{400}{x^2}$, que se anula
+    en $20$. Es un mínimo: cada pieza sale a $50$ € ([[optimizacion|optimización]]).'
+  en: '$\dfrac{C(x)}{x} = x + 10 + \dfrac{400}{x}$, with derivative $1 - \dfrac{400}{x^2}$, which vanishes
+    at $20$. It is a minimum: each part costs €$50$ ([[optimizacion|optimisation]]).'

@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- extremos-relativos
+- criterios-de-extremos
+enunciado:
+  es: ¿En qué valor de $x$ tiene su único extremo relativo $f(x) = x^2 - 8x + 3$?
+  en: At which value of $x$ does $f(x) = x^2 - 8x + 3$ have its only relative extremum?
+respuesta:
+  valor: '4'
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: La derivada tiene que ser $0$.
+  en: The derivative must be $0$.
+explicacion:
+  es: '$f''(x) = 2x - 8$ se anula en $4$, y $f''''(4) = 2$: es un mínimo ([[criterios-de-extremos|criterio
+    de la derivada segunda]]).'
+  en: '$f''(x) = 2x - 8$ vanishes at $4$, and $f''''(4) = 2$: it is a minimum ([[criterios-de-extremos|second
+    derivative test]]).'

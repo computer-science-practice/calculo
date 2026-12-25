@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- extremos-absolutos
+enunciado:
+  es: ¿Cuál es el valor mínimo de $f(x) = x^2 - 4|x - 1|$ en $\mathbb{R}$?
+  en: What is the minimum value of $f(x) = x^2 - 4|x - 1|$ on $\mathbb{R}$?
+respuesta:
+  valor: '-8'
+pistas:
+- es: 'Estudia cada trozo: antes y después de $1$.'
+  en: 'Study each piece: before and after $1$.'
+explicacion:
+  es: Si $x < 1$, $f(x) = x^2 + 4x - 4$, con mínimo en $-2$, de valor $-8$. Si $x \geq 1$, $f(x) = x^2
+    - 4x + 4$, con mínimo en $2$, de valor $0$. El menor es $-8$ ([[extremos-absolutos|extremos absolutos]]).
+  en: If $x < 1$, $f(x) = x^2 + 4x - 4$, with its minimum at $-2$, with value $-8$. If $x \geq 1$, $f(x)
+    = x^2 - 4x + 4$, with its minimum at $2$, with value $0$. The smallest is $-8$ ([[extremos-absolutos|absolute
+    extrema]]).

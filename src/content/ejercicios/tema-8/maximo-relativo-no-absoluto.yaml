@@ -1,0 +1,30 @@
+tipo: test
+dificultad: baja
+conceptos:
+- extremos-relativos
+- extremos-absolutos
+enunciado:
+  es: ¿Verdadero o falso? Un máximo relativo de $f$ siempre es su máximo absoluto.
+  en: True or false? A relative maximum of $f$ is always its absolute maximum.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: El relativo solo se compara con los puntos cercanos.
+  en: The relative one is only compared with nearby points.
+explicacion:
+  es: $x^3 - 3x$ tiene un máximo relativo en $-1$, de valor $2$, y toma valores mayores, como $f(3) =
+    18$ ([[extremos-absolutos|extremos absolutos]]).
+  en: $x^3 - 3x$ has a relative maximum at $-1$, with value $2$, and takes larger values, such as $f(3)
+    = 18$ ([[extremos-absolutos|absolute extrema]]).

@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- optimizacion
+enunciado:
+  es: ¿Cuál es el mayor volumen de un cilindro inscrito en una esfera de radio $3$?
+  en: What is the largest volume of a cylinder inscribed in a sphere of radius $3$?
+respuesta:
+  valor: 12raiz(3)pi
+pistas:
+- es: Si la mitad de la altura es $x$, el radio cumple $r^2 = 9 - x^2$.
+  en: If half the height is $x$, the radius satisfies $r^2 = 9 - x^2$.
+explicacion:
+  es: $V(x) = \pi(9 - x^2) \cdot 2x = 18\pi x - 2\pi x^3$. $V'(x) = 18\pi - 6\pi x^2$ se anula en $\sqrt{3}$,
+    y $V(\sqrt{3}) = 6 \cdot 2\sqrt{3}\pi = 12\sqrt{3}\pi$ ([[optimizacion|optimización]]).
+  en: $V(x) = \pi(9 - x^2) \cdot 2x = 18\pi x - 2\pi x^3$. $V'(x) = 18\pi - 6\pi x^2$ vanishes at $\sqrt{3}$,
+    and $V(\sqrt{3}) = 6 \cdot 2\sqrt{3}\pi = 12\sqrt{3}\pi$ ([[optimizacion|optimisation]]).

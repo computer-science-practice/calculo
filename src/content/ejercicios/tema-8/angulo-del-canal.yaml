@@ -1,0 +1,26 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- optimizacion
+enunciado:
+  es: 'Un canal se hace doblando una plancha: fondo de $1$ m y dos paredes de $1$ m abiertas un ángulo
+    $\theta$ desde la vertical, con $0 \leq \theta < \dfrac{\pi}{2}$. La sección mide $S(\theta) = \cos\theta(1
+    + \operatorname{sen}\theta)$. ¿Qué ángulo la hace máxima, en radianes?'
+  en: 'A channel is made by bending a sheet: a $1$ m bottom and two $1$ m walls opened an angle $\theta$
+    from the vertical, with $0 \leq \theta < \dfrac{\pi}{2}$. The cross-section is $S(\theta) = \cos\theta(1
+    + \operatorname{sen}\theta)$. Which angle maximises it, in radians?'
+respuesta:
+  valor: pi/6
+etiqueta:
+  es: $\theta =$
+  en: $\theta =$
+pistas:
+- es: Deja la derivada solo con senos, con $\cos^2\theta = 1 - \operatorname{sen}^2\theta$.
+  en: Write the derivative using only sines, with $\cos^2\theta = 1 - \operatorname{sen}^2\theta$.
+explicacion:
+  es: '$S''(\theta) = -\operatorname{sen}\theta - \operatorname{sen}^2\theta + \cos^2\theta = 1 - \operatorname{sen}\theta
+    - 2\operatorname{sen}^2\theta$. Con $s = \operatorname{sen}\theta$, $2s^2 + s - 1 = 0$ da $s = \dfrac{1}{2}$
+    (y $-1$, que no vale): $\theta = \dfrac{\pi}{6}$ ([[optimizacion|optimización]]).'
+  en: '$S''(\theta) = -\operatorname{sen}\theta - \operatorname{sen}^2\theta + \cos^2\theta = 1 - \operatorname{sen}\theta
+    - 2\operatorname{sen}^2\theta$. With $s = \operatorname{sen}\theta$, $2s^2 + s - 1 = 0$ gives $s =
+    \dfrac{1}{2}$ (and $-1$, which is not valid): $\theta = \dfrac{\pi}{6}$ ([[optimizacion|optimisation]]).'

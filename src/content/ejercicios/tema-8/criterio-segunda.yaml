@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- criterios-de-extremos
+enunciado:
+  es: $f'(3) = 0$ y $f''(3) = -5$. ¿Qué hay en $x = 3$?
+  en: $f'(3) = 0$ and $f''(3) = -5$. What is there at $x = 3$?
+opciones:
+- texto:
+    es: No se puede saber
+    en: It cannot be known
+  porque:
+    es: $f''(3) \neq 0$ sí decide.
+    en: $f''(3) \neq 0$ does decide.
+- texto:
+    es: Un punto de inflexión
+    en: An inflection point
+  porque:
+    es: $f''(3)$ no es $0$.
+    en: $f''(3)$ is not $0$.
+- texto:
+    es: Un mínimo relativo
+    en: A relative minimum
+  porque:
+    es: Haría falta $f''(3) > 0$.
+    en: $f''(3) > 0$ would be needed.
+- texto:
+    es: Un máximo relativo
+    en: A relative maximum
+  correcta: true
+  porque:
+    es: La curva es cóncava ahí.
+    en: The curve is concave there.
+pistas:
+- es: ¿Cómo se curva la gráfica si $f'' < 0$?
+  en: How does the graph bend if $f'' < 0$?
+explicacion:
+  es: 'Tangente horizontal y curva abierta hacia abajo: es un máximo ([[criterios-de-extremos|criterio
+    de la derivada segunda]]).'
+  en: 'Horizontal tangent and curve opening downwards: it is a maximum ([[criterios-de-extremos|second
+    derivative test]]).'

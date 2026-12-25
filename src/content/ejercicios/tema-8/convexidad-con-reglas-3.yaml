@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- convexidad
+enunciado:
+  es: ¿Dónde es cóncava ($\cap$) $f(x) = \dfrac{1}{x^2 + 3}$? Escribe el intervalo abierto.
+  en: Where is $f(x) = \dfrac{1}{x^2 + 3}$ concave ($\cap$)? Write the open interval.
+respuesta:
+  intervalo: (-1; 1)
+pistas:
+- es: Deriva dos veces y factoriza.
+  en: Differentiate twice and factorise.
+explicacion:
+  es: $f''(x) = \dfrac{6(x^2 - 1)}{(x^2 + 3)^3}$ es negativa justo en ese intervalo ([[convexidad|convexidad]]).
+  en: $f''(x) = \dfrac{6(x^2 - 1)}{(x^2 + 3)^3}$ is negative exactly on that interval ([[convexidad|convexity]]).

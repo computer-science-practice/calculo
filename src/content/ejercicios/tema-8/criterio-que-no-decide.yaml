@@ -1,0 +1,29 @@
+tipo: test
+dificultad: baja
+conceptos:
+- criterios-de-extremos
+enunciado:
+  es: ¿Verdadero o falso? Si $f'(2) = 0$ y $f''(2) = 0$, entonces $f$ no tiene extremo en $2$.
+  en: True or false? If $f'(2) = 0$ and $f''(2) = 0$, then $f$ has no extremum at $2$.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: Prueba con $(x - 2)^4$.
+  en: Try $(x - 2)^4$.
+explicacion:
+  es: '$(x - 2)^4$ cumple las dos cosas y tiene un mínimo en $2$. Si $f''''$ es $0$, el [[criterios-de-extremos|criterio]]
+    no decide: hay que mirar el signo de $f''$.'
+  en: '$(x - 2)^4$ satisfies both and has a minimum at $2$. If $f''''$ is $0$, the [[criterios-de-extremos|test]]
+    does not decide: we must check the sign of $f''$.'

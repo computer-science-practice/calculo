@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- extremos-absolutos
+enunciado:
+  es: ¿Cuál es el valor máximo de $f(x) = 6x - x^2$ en $[1, 4]$?
+  en: What is the maximum value of $f(x) = 6x - x^2$ on $[1, 4]$?
+respuesta:
+  valor: '9'
+pistas:
+- es: Compara los puntos críticos de dentro y los dos extremos.
+  en: Compare the critical points inside and both ends.
+explicacion:
+  es: '$f''(x)$ se anula en $3$. Los valores son $f(1) = 5$, $f(3) = 9$ y $f(4) = 8$: el máximo es $9$
+    ([[extremos-absolutos|extremos absolutos]]).'
+  en: '$f''(x)$ vanishes at $3$. The values are $f(1) = 5$, $f(3) = 9$ and $f(4) = 8$: the maximum is
+    $9$ ([[extremos-absolutos|absolute extrema]]).'

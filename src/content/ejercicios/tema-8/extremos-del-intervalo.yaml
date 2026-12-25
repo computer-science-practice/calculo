@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- extremos-absolutos
+enunciado:
+  es: ¿Dónde puede estar el máximo absoluto de una función derivable en $[a, b]$?
+  en: Where can the absolute maximum of a differentiable function on $[a, b]$ be?
+opciones:
+- texto:
+    es: Solo donde $f' = 0$, dentro del intervalo
+    en: Only where $f' = 0$, inside the interval
+  porque:
+    es: En $x$ en $[0, 1]$ está en el extremo $1$.
+    en: For $x$ on $[0, 1]$ it is at the end $1$.
+- texto:
+    es: Donde $f'' = 0$, dentro del intervalo
+    en: Where $f'' = 0$, inside the interval
+  porque:
+    es: Esos son candidatos a inflexión.
+    en: Those are candidates for inflection.
+- texto:
+    es: Solo en los extremos $a$ y $b$
+    en: Only at the ends $a$ and $b$
+  porque:
+    es: Puede estar dentro, como en $4x - x^2$ en $[0, 4]$.
+    en: It can be inside, as for $4x - x^2$ on $[0, 4]$.
+- texto:
+    es: Donde $f' = 0$ o en los extremos $a$ y $b$
+    en: Where $f' = 0$ or at the ends $a$ and $b$
+  correcta: true
+  porque:
+    es: No hay más candidatos.
+    en: There are no other candidates.
+pistas:
+- es: Repasa el método para intervalos cerrados.
+  en: Go over the method for closed intervals.
+explicacion:
+  es: Dentro, un extremo obliga a que $f' = 0$; en $a$ y en $b$ no hace falta. Se comparan todos esos
+    valores ([[extremos-absolutos|extremos absolutos]]).
+  en: Inside, an extremum forces $f' = 0$; at $a$ and at $b$ it does not. All those values are compared
+    ([[extremos-absolutos|absolute extrema]]).

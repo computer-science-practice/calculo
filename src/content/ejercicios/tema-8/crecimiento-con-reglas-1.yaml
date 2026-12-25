@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- monotonia
+enunciado:
+  es: ¿Dónde es creciente $f(x) = x^2e^{-x}$? Escribe los intervalos abiertos, unidos con U si son varios.
+  en: Where is $f(x) = x^2e^{-x}$ increasing? Write the open intervals, joined with U if there are several.
+respuesta:
+  intervalo: (0; 2)
+pistas:
+- es: 'Deriva y factoriza: así se ve el signo.'
+  en: 'Differentiate and factorise: that shows the sign.'
+- es: Ten en cuenta el dominio.
+  en: Take the domain into account.
+explicacion:
+  es: $f'(x) = x(2 - x)e^{-x}$, que es positiva en ese conjunto ([[monotonia|crecimiento]]).
+  en: $f'(x) = x(2 - x)e^{-x}$, which is positive on that set ([[monotonia|increase and decrease]]).

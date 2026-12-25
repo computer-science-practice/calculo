@@ -1,0 +1,58 @@
+tipo: test
+dificultad: media
+conceptos:
+- representacion-de-funciones
+enunciado:
+  es: ¿Cuál puede ser la derivada de la función de la figura?
+  en: Which one can be the derivative of the function in the figure?
+figura:
+  grafica:
+    descripcion:
+      es: Curva con un mínimo en (0, −1) y un máximo en (2, 3), que baja después sin tope.
+      en: Curve with a minimum at (0, −1) and a maximum at (2, 3), which then falls without bound.
+    x:
+    - -3
+    - 5
+    y:
+    - -4
+    - 6
+    curvas:
+    - f: -x^3 + 3x^2 - 1
+    puntos:
+    - x: 0
+      y: -1
+    - x: 2
+      y: 3
+opciones:
+- texto:
+    es: La función $-3(x - 2)$
+    en: The function $-3(x - 2)$
+  porque:
+    es: No se anula en $0$, y ahí hay un mínimo.
+    en: It does not vanish at $0$, where there is a minimum.
+- texto:
+    es: La función $-3x(x - 2)$
+    en: The function $-3x(x - 2)$
+  correcta: true
+  porque:
+    es: Positiva solo entre $0$ y $2$.
+    en: Positive only between $0$ and $2$.
+- texto:
+    es: La función $-3x(x + 2)$
+    en: The function $-3x(x + 2)$
+  porque:
+    es: Se anula en $-2$, y ahí no hay extremo.
+    en: It vanishes at $-2$, where there is no extremum.
+- texto:
+    es: La función $3x(x - 2)$
+    en: The function $3x(x - 2)$
+  porque:
+    es: Sería negativa entre $0$ y $2$, y ahí la curva sube.
+    en: It would be negative between $0$ and $2$, where the curve rises.
+pistas:
+- es: Busca una función que se anule en los dos extremos y con el signo correcto.
+  en: Look for a function that vanishes at both extrema and has the right sign.
+explicacion:
+  es: 'La curva baja, sube entre $0$ y $2$, y baja: la derivada es negativa, positiva y negativa ([[representacion-de-funciones|representación]]).'
+  en: 'The curve falls, rises between $0$ and $2$, and falls: the derivative is negative, positive and
+    negative ([[representacion-de-funciones|sketching]]).'

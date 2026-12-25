@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- extremos-absolutos
+enunciado:
+  es: ¿Cuál es el valor máximo de $f(x) = \ln x - x$ en $[\dfrac{1}{2}, 4]$?
+  en: What is the maximum value of $f(x) = \ln x - x$ on $[\dfrac{1}{2}, 4]$?
+respuesta:
+  valor: '-1'
+pistas:
+- es: Calcula $f$ en los puntos críticos de dentro y en los extremos.
+  en: Calculate $f$ at the critical points inside and at the ends.
+explicacion:
+  es: El punto crítico de dentro es $1$. Al comparar $f$ ahí y en los extremos ($f(\dfrac{1}{2}) = -\ln
+    2 - \dfrac{1}{2}$ y $f(4) = -4 + \ln 4$), el máximo es $-1$ ([[extremos-absolutos|extremos absolutos]]).
+  en: The critical point inside is $1$. Comparing $f$ there and at the ends ($f(\dfrac{1}{2}) = -\ln 2
+    - \dfrac{1}{2}$ and $f(4) = -4 + \ln 4$), the maximum is $-1$ ([[extremos-absolutos|absolute extrema]]).

@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- convexidad
+enunciado:
+  es: ¿Dónde es cóncava ($\cap$) $f(x) = \dfrac{\ln x}{x}$? Escribe el intervalo abierto.
+  en: Where is $f(x) = \dfrac{\ln x}{x}$ concave ($\cap$)? Write the open interval.
+respuesta:
+  intervalo: (0; e^(3/2))
+pistas:
+- es: Deriva dos veces y factoriza.
+  en: Differentiate twice and factorise.
+explicacion:
+  es: $f''(x) = \dfrac{2 \ln x - 3}{x^3}$ es negativa justo en ese intervalo ([[convexidad|convexidad]]).
+  en: $f''(x) = \dfrac{2 \ln x - 3}{x^3}$ is negative exactly on that interval ([[convexidad|convexity]]).

@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- extremos-relativos
+enunciado:
+  es: $f(x) = ax^2 + bx + 1$ tiene un extremo relativo en el punto $(3, 10)$. Halla $a$ y $b$.
+  en: $f(x) = ax^2 + bx + 1$ has a relative extremum at the point $(3, 10)$. Find $a$ and $b$.
+respuesta:
+  punto:
+  - '-1'
+  - '6'
+etiqueta:
+  es: $(a, b) =$
+  en: $(a, b) =$
+pistas:
+- es: 'El punto da dos ecuaciones: el valor y la derivada.'
+  en: 'The point gives two equations: the value and the derivative.'
+explicacion:
+  es: '$f(3) = 9a + 3b + 1 = 10$ y $f''(3) = 6a + b = 0$. De la segunda, $b = -6a$, y queda $-9a = 9$:
+    $a = -1$ y $b = 6$ ([[extremos-relativos|extremos relativos]]).'
+  en: '$f(3) = 9a + 3b + 1 = 10$ and $f''(3) = 6a + b = 0$. From the second, $b = -6a$, leaving $-9a =
+    9$: $a = -1$ and $b = 6$ ([[extremos-relativos|relative extrema]]).'

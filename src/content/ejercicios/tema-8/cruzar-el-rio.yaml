@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- optimizacion
+enunciado:
+  es: Un cable va de una caseta en la orilla de un río a una casa en la otra orilla, $3$ km río abajo.
+    El río mide $1$ km de ancho. Tender bajo el agua cuesta $5$ mil € por km y por tierra, $4$ mil €.
+    ¿Cuántos km río abajo tiene que salir del agua para gastar lo menos posible?
+  en: A cable runs from a hut on one bank of a river to a house on the other bank, $3$ km downstream.
+    The river is $1$ km wide. Laying it under water costs €$5$ thousand per km and on land, €$4$ thousand.
+    How many km downstream must it leave the water to cost as little as possible?
+respuesta:
+  valor: 4/3
+pistas:
+- es: Si sale a $x$ km, bajo el agua recorre $\sqrt{x^2 + 1}$.
+  en: If it leaves at $x$ km, it travels $\sqrt{x^2 + 1}$ under water.
+explicacion:
+  es: '$C(x) = 5\sqrt{x^2 + 1} + 4(3 - x)$ y $C''(x) = \dfrac{5x}{\sqrt{x^2 + 1}} - 4 = 0$ da $25x^2 =
+    16x^2 + 16$: $x = \dfrac{4}{3}$. Antes $C'' < 0$ y después $C'' > 0$: es el mínimo ([[optimizacion|optimización]]).'
+  en: '$C(x) = 5\sqrt{x^2 + 1} + 4(3 - x)$ and $C''(x) = \dfrac{5x}{\sqrt{x^2 + 1}} - 4 = 0$ gives $25x^2
+    = 16x^2 + 16$: $x = \dfrac{4}{3}$. Before it $C'' < 0$ and after it $C'' > 0$: it is the minimum ([[optimizacion|optimisation]]).'

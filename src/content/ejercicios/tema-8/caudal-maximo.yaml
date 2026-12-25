@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- optimizacion
+enunciado:
+  es: El agua que entra en un depósito, en litros por minuto, es $q(t) = -t^3 + 9t^2 + 21t$, con $0 \leq
+    t \leq 9$. ¿En qué minuto entra más deprisa?
+  en: The water entering a tank, in litres per minute, is $q(t) = -t^3 + 9t^2 + 21t$, with $0 \leq t \leq
+    9$. At which minute does it enter fastest?
+respuesta:
+  valor: '7'
+etiqueta:
+  es: $t =$
+  en: $t =$
+pistas:
+- es: $q$ ya es la velocidad de entrada.
+  en: $q$ is already the rate of entry.
+explicacion:
+  es: 'Hay que hacer máxima $q$: $q''(t) = -3t^2 + 18t + 21 = -3(t - 7)(t + 1)$, que en el intervalo se
+    anula en $7$. $q(7) = 245$ es mayor que $q(0) = 0$ y $q(9) = 189$ ([[extremos-absolutos|extremos absolutos]]).'
+  en: 'We must maximise $q$: $q''(t) = -3t^2 + 18t + 21 = -3(t - 7)(t + 1)$, which vanishes on the interval
+    at $7$. $q(7) = 245$ is greater than $q(0) = 0$ and $q(9) = 189$ ([[extremos-absolutos|absolute extrema]]).'

@@ -1,0 +1,16 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- monotonia
+enunciado:
+  es: ¿Dónde es decreciente $f(x) = x^3 - 12x$? Escribe los intervalos abiertos, unidos con U si son varios.
+  en: Where is $f(x) = x^3 - 12x$ decreasing? Write the open intervals, joined with U if there are several.
+respuesta:
+  intervalo: (-2; 2)
+pistas:
+- es: Estudia el signo de la derivada.
+  en: Study the sign of the derivative.
+explicacion:
+  es: $f'(x) = 3x^2 - 12$ es negativa en ese conjunto y tiene el otro signo en el resto ([[monotonia|crecimiento]]).
+  en: $f'(x) = 3x^2 - 12$ is negative on that set and has the other sign elsewhere ([[monotonia|increase
+    and decrease]]).

@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- optimizacion
+enunciado:
+  es: 'Un alambre de $1$ m se corta en dos: con un trozo se hace un cuadrado y con el otro, una circunferencia.
+    ¿Cuántos metros hay que dar al cuadrado para que la suma de las áreas sea mínima?'
+  en: 'A $1$ m wire is cut in two: one piece makes a square and the other a circle. How many metres must
+    go to the square for the sum of the areas to be smallest?'
+respuesta:
+  valor: 4/(4 + pi)
+pistas:
+- es: Un trozo de longitud $L$ encierra $\dfrac{L^2}{16}$ en cuadrado y $\dfrac{L^2}{4\pi}$ en círculo.
+  en: A piece of length $L$ encloses $\dfrac{L^2}{16}$ as a square and $\dfrac{L^2}{4\pi}$ as a circle.
+explicacion:
+  es: '$A(x) = \dfrac{x^2}{16} + \dfrac{(1 - x)^2}{4\pi}$ y $A''(x) = \dfrac{x}{8} - \dfrac{1 - x}{2\pi}
+    = 0$ da $\pi x = 4 - 4x$: $x = \dfrac{4}{4 + \pi}$. Es un mínimo porque $A'''' > 0$ ([[optimizacion|optimización]]).'
+  en: '$A(x) = \dfrac{x^2}{16} + \dfrac{(1 - x)^2}{4\pi}$ and $A''(x) = \dfrac{x}{8} - \dfrac{1 - x}{2\pi}
+    = 0$ gives $\pi x = 4 - 4x$: $x = \dfrac{4}{4 + \pi}$. It is a minimum because $A'''' > 0$ ([[optimizacion|optimisation]]).'

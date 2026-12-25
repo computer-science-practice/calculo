@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- punto-de-inflexion
+enunciado:
+  es: ¿En qué valores de $x$ tiene $f(x) = xe^{-x}$ puntos de inflexión? Escríbelos todos.
+  en: At which values of $x$ does $f(x) = xe^{-x}$ have inflection points? Write them all.
+respuesta:
+  soluciones:
+  - '2'
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: 'No basta con que $f''''$ sea $0$: tiene que cambiar de signo.'
+  en: '$f''''$ being $0$ is not enough: it must change sign.'
+explicacion:
+  es: $f''(x) = (x - 2)e^{-x}$, y cambia de signo en $2$ ([[punto-de-inflexion|puntos de inflexión]]).
+  en: $f''(x) = (x - 2)e^{-x}$, and it changes sign at $2$ ([[punto-de-inflexion|inflection points]]).
