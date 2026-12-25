@@ -1,0 +1,14 @@
+nombre: { es: "Polinomio de Maclaurin", en: "Maclaurin polynomial" }
+tipo: definicion
+definicion:
+  es: "El polinomio de Taylor en el punto $0$. Los de $e^x$, el seno, el coseno, el logaritmo y $\\dfrac{1}{1 - x}$ sirven para obtener muchos otros."
+  en: "The Taylor polynomial at the point $0$. Those of $e^x$, sine, cosine, logarithm and $\\dfrac{1}{1 - x}$ can be used to obtain many others."
+formula: "$e^x \\approx 1 + x + \\dfrac{x^2}{2!} + \\dots + \\dfrac{x^n}{n!}$"
+ejemplo:
+  es: "$e^{-x^2} \\approx 1 - x^2 + \\dfrac{x^4}{2}$, poniendo $-x^2$ en el de $e^x$."
+  en: "$e^{-x^2} \\approx 1 - x^2 + \\dfrac{x^4}{2}$, putting $-x^2$ into that of $e^x$."
+alias: { es: ["desarrollo en cero", "Maclaurin"], en: ["expansion at zero", "Maclaurin"] }
+relacionados: [polinomio-de-taylor, limites-con-taylor]
+errores:
+  - es: "Poner factoriales en el del logaritmo."
+    en: "Putting factorials in the logarithm's one."

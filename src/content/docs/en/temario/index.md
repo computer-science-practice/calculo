@@ -21,7 +21,7 @@ A full explanation of each topic in the subject.
 6. [The derivative](tema-6/)
 7. [Mean value theorem and L'Hôpital's rule](tema-7/)
 8. [Extrema, optimisation and curve sketching](tema-8/)
-9. Taylor polynomials and Newton's method
+9. [Taylor polynomials and Newton's method](tema-9/)
 
 ## Integrals
 

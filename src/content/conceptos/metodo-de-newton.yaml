@@ -1,0 +1,14 @@
+nombre: { es: "Método de Newton", en: "Newton's method" }
+tipo: metodo
+definicion:
+  es: "Aproxima una solución de una ecuación cambiando la curva por su tangente y tomando el corte con el eje, una y otra vez."
+  en: "Approximates a solution of an equation by replacing the curve with its tangent and taking the point where it crosses the axis, again and again."
+formula: "$x_{n+1} = x_n - \\dfrac{f(x_n)}{f'(x_n)}$"
+ejemplo:
+  es: "Con $x^2 - 2$ y $x_0 = 2$: $1{,}5$; $1{,}416667$; $1{,}414216$."
+  en: "With $x^2 - 2$ and $x_0 = 2$: $1{,}5$; $1{,}416667$; $1{,}414216$."
+alias: { es: ["Newton-Raphson", "método de la tangente"], en: ["Newton-Raphson", "tangent method"] }
+relacionados: [recta-tangente, metodo-de-biseccion, teorema-de-bolzano]
+errores:
+  - es: "Empezar donde la derivada es casi cero, o demasiado lejos de la solución."
+    en: "Starting where the derivative is almost zero, or too far from the solution."

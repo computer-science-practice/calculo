@@ -1,0 +1,169 @@
+---
+title: 'Topic 9. Taylor polynomials and Newton''s method'
+description: 'The Taylor polynomial of a function, the expansions worth knowing, the error bound, limits using expansions, and Newton''s method for approximating solutions.'
+sidebar:
+  label: '9. Taylor polynomials and Newton''s method'
+  order: 9
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Grafica from '@computer-science-practice/toolkit/components/Grafica.astro';
+
+A calculator can only add and multiply. How does it find $e^{0{,}1}$? By replacing the function with a polynomial that is very similar to it near a point. This topic tells which polynomial that is, how large its
+error is, and how to use a similar idea to solve equations where the unknown cannot be isolated.
+
+## The Taylor polynomial
+
+<Explica concepto="polinomio-de-taylor">
+
+The tangent line at $a$ is the polynomial of degree $1$ that matches $f$ in value and in first derivative. If we ask the following derivatives to match as well, we get the
+**Taylor polynomial of degree $n$ at $a$**:
+
+$$
+P_n(x) = f(a) + f'(a)(x - a) + \frac{f''(a)}{2!}(x - a)^2 + \dots + \frac{f^{(n)}(a)}{n!}(x - a)^n.
+$$
+
+**Where the factorials come from.** Differentiating $c(x - a)^k$ a total of $k$ times leaves $k!\, c$. For that to equal $f^{(k)}(a)$, we need $c = \dfrac{f^{(k)}(a)}{k!}$.
+
+**Example.** $f(x) = \sqrt{x}$ at $a = 1$, with degree $2$. The derivatives are $f'(x) = \dfrac{1}{2\sqrt{x}}$ and $f''(x) = -\dfrac{1}{4x\sqrt{x}}$; at $1$ they equal $\dfrac{1}{2}$ and $-\dfrac{1}{4}$. So
+
+$$
+P_2(x) = 1 + \frac{1}{2}(x - 1) - \frac{1}{8}(x - 1)^2.
+$$
+
+With it, $\sqrt{1{,}1} \approx 1 + 0{,}05 - 0{,}00125 = 1{,}04875$. The exact value starts with $1{,}04880$.
+
+If some coefficient is $0$, the polynomial has a degree lower than $n$; it is still said to be of degree (or order) $n$.
+
+</Explica>
+
+## Expansions at 0
+
+<Explica concepto="polinomio-de-maclaurin">
+
+With $a = 0$ it is also called the **Maclaurin polynomial**: $P_n(x) = f(0) + f'(0)x + \dfrac{f''(0)}{2!}x^2 + \dots$ These are used so often that they are worth knowing:
+
+| Function | Expansion at $0$ |
+|---|---|
+| $e^x$ | $1 + x + \dfrac{x^2}{2!} + \dfrac{x^3}{3!} + \dots$ |
+| $\operatorname{sen} x$ | $x - \dfrac{x^3}{3!} + \dfrac{x^5}{5!} - \dots$ |
+| $\cos x$ | $1 - \dfrac{x^2}{2!} + \dfrac{x^4}{4!} - \dots$ |
+| $\ln(1 + x)$ | $x - \dfrac{x^2}{2} + \dfrac{x^3}{3} - \dots$ |
+| $\dfrac{1}{1 - x}$ | $1 + x + x^2 + x^3 + \dots$ |
+
+The logarithm has **no** factorials. The sine only has odd powers and the cosine, even ones.
+
+<Grafica
+	descripcion="The sine and its Taylor polynomials of degrees 1, 3 and 5 at the origin: the higher the degree, the longer they stay close to the curve."
+	x={[-5, 5]} y={[-3, 3]}
+	curvas={[
+		{ f: 'sen(x)', etiqueta: '$\\operatorname{sen} x$' },
+		{ f: 'x', etiqueta: '$P_1$', color: 2, discontinua: true },
+		{ f: 'x - x^3/6', etiqueta: '$P_3$', color: 3, discontinua: true },
+		{ f: 'x - x^3/6 + x^5/120', etiqueta: '$P_5$', color: 1, discontinua: true },
+	]}
+/>
+
+**Getting others without differentiating.** Many more come from a known expansion:
+
+- **Substituting**: $e^{-x^2} = 1 - x^2 + \dfrac{x^4}{2} - \dots$, putting $-x^2$ where $x$ was.
+- **Multiplying**: $x\operatorname{sen} x = x^2 - \dfrac{x^4}{6} + \dots$
+- **Adding**: $e^x + \cos x = 2 + x + \dfrac{x^3}{6} + \dots$, because the terms in $x^2$ cancel out.
+
+When substituting, what we put in must equal $0$ when $x = 0$.
+
+</Explica>
+
+## How large the error is
+
+<Explica concepto="resto-de-taylor">
+
+The error is the difference $R_n(x) = f(x) - P_n(x)$, and it is called the **remainder**. If $f$ has $n + 1$ derivatives between $a$ and $x$, there is a point $c$ between them with
+
+$$
+R_n(x) = \frac{f^{(n+1)}(c)}{(n + 1)!}(x - a)^{n+1}.
+$$
+
+It is like the next term of the polynomial, but with the derivative at $c$ and not at $a$. With $n = 0$ it is the mean value theorem.
+
+We do not know what $c$ is, but it is enough to **bound** it: if $|f^{(n+1)}|$ does not exceed $M$ between $a$ and $x$,
+
+$$
+|R_n(x)| \leq \frac{M}{(n + 1)!}|x - a|^{n+1}.
+$$
+
+**Example.** What error do we make when approximating $\operatorname{sen}(0{,}2)$ with $P_3(x) = x - \dfrac{x^3}{6}$? The fourth derivative of the sine is the sine, which does not exceed $1$, so the error is less than
+$\dfrac{0{,}2^4}{4!} \approx 0{,}00007$.
+
+A detail: for the sine, $P_3$ and $P_4$ are the same polynomial. Using the remainder of degree $4$, the bound improves: $\dfrac{0{,}2^5}{5!} \approx 0{,}000003$.
+
+**Choosing the degree.** To calculate $e$ with an error below $0{,}001$ we use $e^x$ at $x = 1$. The derivatives do not exceed $e < 3$ between $0$ and $1$, so it is enough that $\dfrac{3}{(n + 1)!} < 0{,}001$, that is,
+$(n + 1)! > 3000$. As $6! = 720$ and $7! = 5040$, $n = 6$ works.
+
+</Explica>
+
+## Limits using expansions
+
+<Explica concepto="limites-con-taylor">
+
+Near $0$, high powers are negligible compared with low ones. In a $\dfrac{0}{0}$ limit we replace each function with its expansion and **the first term that does not cancel decides**.
+
+**Example.** In $\displaystyle\lim_{x \to 0} \frac{e^x - 1 - x}{x^2}$, the top becomes $\dfrac{x^2}{2} + \dfrac{x^3}{6} + \dots$ Dividing by $x^2$ gives $\dfrac{1}{2} + \dfrac{x}{6} + \dots$, which tends to $\dfrac{1}{2}$.
+
+**Up to which degree.** Until one term survives at the top and another at the bottom. In $\dfrac{x - \operatorname{sen} x}{x^3}$, $\operatorname{sen} x \approx x$ is not enough, as it would give $\dfrac{0}{x^3}$; we must go up to
+$x - \dfrac{x^3}{6}$, and the limit is $\dfrac{1}{6}$.
+
+The first term also tells what there is at a critical point. If $f'(a) = 0$ and the first term left after $f(a)$ is $k(x - a)^m$, there is an extremum if $m$ is even (minimum with $k > 0$, maximum with $k < 0$) and there is
+none if $m$ is odd.
+
+</Explica>
+
+## Newton's method
+
+<Explica concepto="metodo-de-newton">
+
+It approximates a solution of $f(x) = 0$. We start from a nearby value $x_0$, replace the curve with its tangent at that point and take the point where the tangent crosses the axis:
+
+$$
+x_{n+1} = x_n - \frac{f(x_n)}{f'(x_n)}.
+$$
+
+**Where it comes from.** The tangent at $x_n$ is $y = f(x_n) + f'(x_n)(x - x_n)$; setting $y = 0$ and solving for $x$ gives the formula. It is repeated until the decimals we care about stop changing.
+
+<Grafica
+	descripcion="The parabola y = x² − 2, its tangent at x = 2 and the point 1,5 where the tangent crosses the axis, closer to the solution."
+	x={[0, 3]} y={[-2.5, 4]}
+	curvas={[
+		{ f: 'x^2 - 2', etiqueta: '$f(x)$' },
+		{ f: '4x - 6', etiqueta: 'Tangent at $x_0$', color: 1, discontinua: true },
+	]}
+	puntos={[{ x: 2, y: 2 }, { x: 2, y: 0, etiqueta: '$x_0$' }, { x: 1.5, y: 0, etiqueta: '$x_1$' }]}
+/>
+
+**Example.** $\sqrt{2}$ is a solution of $x^2 - 2 = 0$. With $x_0 = 2$:
+
+| $n$ | $x_n$ |
+|---|---|
+| $0$ | $2$ |
+| $1$ | $2 - \dfrac{2}{4} = 1{,}5$ |
+| $2$ | $1{,}5 - \dfrac{0{,}25}{3} \approx 1{,}416667$ |
+| $3$ | $\approx 1{,}414216$ |
+
+As $\sqrt{2} = 1{,}414213\dots$, in three steps there are already five correct decimals. Near the solution, each step usually **doubles** the number of correct decimals.
+
+**When it fails.**
+
+- If $f'(x_n) = 0$, the tangent is horizontal and does not cross the axis.
+- If we start far away, it may go to another solution, go round in circles or move away. With $\sqrt[3]{x}$, each step gives $-2$ times the previous one.
+
+Compared with [[metodo-de-biseccion|bisection]] (topic 5), Newton needs far fewer steps: going from an interval of length $1$ to $0{,}001$ takes bisection $10$ steps and Newton, often, $3$ or $4$. In exchange,
+bisection cannot fail. They are usually combined: first Bolzano is used to find a small interval containing a solution, and $x_0$ is taken there.
+
+</Explica>
+
+## Practice
+
+- Find the Taylor polynomial of degree $3$ of $f(x) = \ln x$ at $a = 1$ and use it to approximate $\ln(1{,}2)$.
+- Bound the error in the previous item.
+- Find $\displaystyle\lim_{x \to 0} \frac{\cos x - e^{-x^2/2}}{x^4}$ using expansions.
+- Take two steps of Newton's method for $x^3 + x - 1 = 0$ with $x_0 = 1$.

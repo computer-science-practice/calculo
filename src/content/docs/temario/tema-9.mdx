@@ -1,0 +1,169 @@
+---
+title: 'Tema 9. Polinomio de Taylor y método de Newton'
+description: 'El polinomio de Taylor de una función, los desarrollos que conviene conocer, la cota del error, el cálculo de límites con desarrollos y el método de Newton para aproximar soluciones.'
+sidebar:
+  label: '9. Polinomio de Taylor y método de Newton'
+  order: 9
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Grafica from '@computer-science-practice/toolkit/components/Grafica.astro';
+
+Una calculadora solo sabe sumar y multiplicar. ¿Cómo calcula $e^{0{,}1}$? Sustituyendo la función por un polinomio que se le parece mucho cerca de un punto. Este tema dice cuál es ese polinomio, cuánto se
+equivoca y cómo usar una idea parecida para resolver ecuaciones que no se pueden despejar.
+
+## El polinomio de Taylor
+
+<Explica concepto="polinomio-de-taylor">
+
+La recta tangente en $a$ es el polinomio de grado $1$ que coincide con $f$ en el valor y en la primera derivada. Si se pide que coincidan también las siguientes derivadas, sale el
+**polinomio de Taylor de grado $n$ en $a$**:
+
+$$
+P_n(x) = f(a) + f'(a)(x - a) + \frac{f''(a)}{2!}(x - a)^2 + \dots + \frac{f^{(n)}(a)}{n!}(x - a)^n.
+$$
+
+**De dónde salen los factoriales.** Al derivar $c(x - a)^k$ un total de $k$ veces queda $k!\, c$. Para que eso valga $f^{(k)}(a)$, tiene que ser $c = \dfrac{f^{(k)}(a)}{k!}$.
+
+**Ejemplo.** $f(x) = \sqrt{x}$ en $a = 1$, con grado $2$. Las derivadas son $f'(x) = \dfrac{1}{2\sqrt{x}}$ y $f''(x) = -\dfrac{1}{4x\sqrt{x}}$; en $1$ valen $\dfrac{1}{2}$ y $-\dfrac{1}{4}$. Entonces
+
+$$
+P_2(x) = 1 + \frac{1}{2}(x - 1) - \frac{1}{8}(x - 1)^2.
+$$
+
+Con él, $\sqrt{1{,}1} \approx 1 + 0{,}05 - 0{,}00125 = 1{,}04875$. El valor exacto empieza por $1{,}04880$.
+
+Si algún coeficiente es $0$, el polinomio tiene un grado menor que $n$; se sigue llamando de grado (u orden) $n$.
+
+</Explica>
+
+## Los desarrollos en 0
+
+<Explica concepto="polinomio-de-maclaurin">
+
+Con $a = 0$ se llama también **polinomio de Maclaurin**: $P_n(x) = f(0) + f'(0)x + \dfrac{f''(0)}{2!}x^2 + \dots$ Estos se usan tanto que conviene saberlos:
+
+| Función | Desarrollo en $0$ |
+|---|---|
+| $e^x$ | $1 + x + \dfrac{x^2}{2!} + \dfrac{x^3}{3!} + \dots$ |
+| $\operatorname{sen} x$ | $x - \dfrac{x^3}{3!} + \dfrac{x^5}{5!} - \dots$ |
+| $\cos x$ | $1 - \dfrac{x^2}{2!} + \dfrac{x^4}{4!} - \dots$ |
+| $\ln(1 + x)$ | $x - \dfrac{x^2}{2} + \dfrac{x^3}{3} - \dots$ |
+| $\dfrac{1}{1 - x}$ | $1 + x + x^2 + x^3 + \dots$ |
+
+El logaritmo **no** lleva factoriales. El seno solo tiene potencias impares y el coseno, pares.
+
+<Grafica
+	descripcion="El seno y sus polinomios de Taylor de grados 1, 3 y 5 en el origen: cuanto mayor es el grado, más tiempo van pegados a la curva."
+	x={[-5, 5]} y={[-3, 3]}
+	curvas={[
+		{ f: 'sen(x)', etiqueta: '$\\operatorname{sen} x$' },
+		{ f: 'x', etiqueta: '$P_1$', color: 2, discontinua: true },
+		{ f: 'x - x^3/6', etiqueta: '$P_3$', color: 3, discontinua: true },
+		{ f: 'x - x^3/6 + x^5/120', etiqueta: '$P_5$', color: 1, discontinua: true },
+	]}
+/>
+
+**Obtener otros sin derivar.** De un desarrollo conocido salen muchos más:
+
+- **Sustituyendo**: $e^{-x^2} = 1 - x^2 + \dfrac{x^4}{2} - \dots$, poniendo $-x^2$ donde había $x$.
+- **Multiplicando**: $x\operatorname{sen} x = x^2 - \dfrac{x^4}{6} + \dots$
+- **Sumando**: $e^x + \cos x = 2 + x + \dfrac{x^3}{6} + \dots$, porque los términos en $x^2$ se anulan.
+
+Al sustituir, lo que se pone tiene que valer $0$ cuando $x = 0$.
+
+</Explica>
+
+## Cuánto se equivoca
+
+<Explica concepto="resto-de-taylor">
+
+El error es la diferencia $R_n(x) = f(x) - P_n(x)$, y se llama **resto**. Si $f$ tiene $n + 1$ derivadas entre $a$ y $x$, hay un punto $c$ entre los dos con
+
+$$
+R_n(x) = \frac{f^{(n+1)}(c)}{(n + 1)!}(x - a)^{n+1}.
+$$
+
+Es como el término siguiente del polinomio, pero con la derivada en $c$ y no en $a$. Con $n = 0$ es el teorema del valor medio.
+
+No se sabe cuánto vale $c$, pero basta con **acotar**: si $|f^{(n+1)}|$ no pasa de $M$ entre $a$ y $x$,
+
+$$
+|R_n(x)| \leq \frac{M}{(n + 1)!}|x - a|^{n+1}.
+$$
+
+**Ejemplo.** ¿Qué error se comete al aproximar $\operatorname{sen}(0{,}2)$ con $P_3(x) = x - \dfrac{x^3}{6}$? La derivada cuarta del seno es el seno, que no pasa de $1$, así que el error es menor que
+$\dfrac{0{,}2^4}{4!} \approx 0{,}00007$.
+
+Un detalle: en el seno, $P_3$ y $P_4$ son el mismo polinomio. Usando el resto de grado $4$, la cota mejora: $\dfrac{0{,}2^5}{5!} \approx 0{,}000003$.
+
+**Elegir el grado.** Para calcular $e$ con error menor que $0{,}001$ se usa $e^x$ en $x = 1$. Las derivadas no pasan de $e < 3$ entre $0$ y $1$, así que basta con que $\dfrac{3}{(n + 1)!} < 0{,}001$, es decir,
+$(n + 1)! > 3000$. Como $6! = 720$ y $7! = 5040$, sirve $n = 6$.
+
+</Explica>
+
+## Límites con desarrollos
+
+<Explica concepto="limites-con-taylor">
+
+Cerca de $0$, las potencias altas son despreciables frente a las bajas. En un límite $\dfrac{0}{0}$ se cambia cada función por su desarrollo y **manda el primer término que no se anula**.
+
+**Ejemplo.** En $\displaystyle\lim_{x \to 0} \frac{e^x - 1 - x}{x^2}$, arriba queda $\dfrac{x^2}{2} + \dfrac{x^3}{6} + \dots$ Al dividir por $x^2$ sale $\dfrac{1}{2} + \dfrac{x}{6} + \dots$, que tiende a $\dfrac{1}{2}$.
+
+**Hasta qué grado.** Hasta que quede un término sin anular arriba y otro abajo. En $\dfrac{x - \operatorname{sen} x}{x^3}$ no basta con $\operatorname{sen} x \approx x$, que daría $\dfrac{0}{x^3}$; hay que llegar a
+$x - \dfrac{x^3}{6}$, y el límite es $\dfrac{1}{6}$.
+
+El primer término también dice qué hay en un punto crítico. Si $f'(a) = 0$ y el primer término que queda después de $f(a)$ es $k(x - a)^m$, hay un extremo si $m$ es par (mínimo con $k > 0$, máximo con $k < 0$) y no lo
+hay si $m$ es impar.
+
+</Explica>
+
+## El método de Newton
+
+<Explica concepto="metodo-de-newton">
+
+Sirve para aproximar una solución de $f(x) = 0$. Se parte de un valor $x_0$ cercano, se cambia la curva por su tangente en ese punto y se toma el corte de la tangente con el eje:
+
+$$
+x_{n+1} = x_n - \frac{f(x_n)}{f'(x_n)}.
+$$
+
+**De dónde sale.** La tangente en $x_n$ es $y = f(x_n) + f'(x_n)(x - x_n)$; al poner $y = 0$ y despejar $x$ sale la fórmula. Se repite hasta que los decimales que interesan dejan de cambiar.
+
+<Grafica
+	descripcion="La parábola y = x² − 2, su tangente en x = 2 y el corte de la tangente con el eje en 1,5, más cerca de la solución."
+	x={[0, 3]} y={[-2.5, 4]}
+	curvas={[
+		{ f: 'x^2 - 2', etiqueta: '$f(x)$' },
+		{ f: '4x - 6', etiqueta: 'Tangente en $x_0$', color: 1, discontinua: true },
+	]}
+	puntos={[{ x: 2, y: 2 }, { x: 2, y: 0, etiqueta: '$x_0$' }, { x: 1.5, y: 0, etiqueta: '$x_1$' }]}
+/>
+
+**Ejemplo.** $\sqrt{2}$ es solución de $x^2 - 2 = 0$. Con $x_0 = 2$:
+
+| $n$ | $x_n$ |
+|---|---|
+| $0$ | $2$ |
+| $1$ | $2 - \dfrac{2}{4} = 1{,}5$ |
+| $2$ | $1{,}5 - \dfrac{0{,}25}{3} \approx 1{,}416667$ |
+| $3$ | $\approx 1{,}414216$ |
+
+Como $\sqrt{2} = 1{,}414213\dots$, en tres pasos ya hay cinco decimales correctos. Cerca de la solución, cada paso suele **doblar** los decimales correctos.
+
+**Cuándo falla.**
+
+- Si $f'(x_n) = 0$, la tangente es horizontal y no corta al eje.
+- Si se empieza lejos, puede ir a otra solución, dar vueltas o alejarse. Con $\sqrt[3]{x}$, cada paso da $-2$ veces el anterior.
+
+Frente a la [[metodo-de-biseccion|bisección]] (tema 5), Newton necesita muchos menos pasos: para bajar de un intervalo de longitud $1$ a $0{,}001$ la bisección da $10$ y Newton, a menudo, $3$ o $4$. A cambio, la
+bisección no puede fallar. Lo normal es combinarlos: primero se busca con Bolzano un intervalo pequeño donde haya una solución y se toma ahí $x_0$.
+
+</Explica>
+
+## Practica
+
+- Halla el polinomio de Taylor de grado $3$ de $f(x) = \ln x$ en $a = 1$ y úsalo para aproximar $\ln(1{,}2)$.
+- Acota el error del apartado anterior.
+- Calcula $\displaystyle\lim_{x \to 0} \frac{\cos x - e^{-x^2/2}}{x^4}$ con desarrollos.
+- Da dos pasos del método de Newton para $x^3 + x - 1 = 0$ con $x_0 = 1$.

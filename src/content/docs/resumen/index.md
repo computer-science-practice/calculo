@@ -21,7 +21,7 @@ Versión condensada de cada tema, pensada para repasar.
 6. [La derivada](tema-6/)
 7. [Teorema del valor medio y regla de L'Hôpital](tema-7/)
 8. [Extremos, optimización y representación de funciones](tema-8/)
-9. Polinomio de Taylor y método de Newton
+9. [Polinomio de Taylor y método de Newton](tema-9/)
 
 ## Integrales
 

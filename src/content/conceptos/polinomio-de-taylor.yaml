@@ -1,0 +1,14 @@
+nombre: { es: "Polinomio de Taylor", en: "Taylor polynomial" }
+tipo: definicion
+definicion:
+  es: "El polinomio que coincide con una función en un punto en el valor y en las primeras derivadas. Cerca de ese punto se parece mucho a la función."
+  en: "The polynomial that matches a function at a point in value and in its first derivatives. Near that point it is very similar to the function."
+formula: "$P_n(x) = f(a) + f'(a)(x - a) + \\dots + \\dfrac{f^{(n)}(a)}{n!}(x - a)^n$"
+ejemplo:
+  es: "El de $\\sqrt{x}$ en $1$, de grado $2$: $1 + \\dfrac{1}{2}(x - 1) - \\dfrac{1}{8}(x - 1)^2$."
+  en: "That of $\\sqrt{x}$ at $1$, of degree $2$: $1 + \\dfrac{1}{2}(x - 1) - \\dfrac{1}{8}(x - 1)^2$."
+alias: { es: ["desarrollo de Taylor", "aproximación de Taylor"], en: ["Taylor expansion", "Taylor approximation"] }
+relacionados: [polinomio-de-maclaurin, resto-de-taylor, recta-tangente, derivadas-sucesivas]
+errores:
+  - es: "Olvidar los factoriales, o usar $f^{(k)}(x)$ en vez de $f^{(k)}(a)$."
+    en: "Forgetting the factorials, or using $f^{(k)}(x)$ instead of $f^{(k)}(a)$."

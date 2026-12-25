@@ -1,0 +1,13 @@
+nombre: { es: "Límites con desarrollos", en: "Limits using expansions" }
+tipo: metodo
+definicion:
+  es: "En una indeterminación en $0$, se cambia cada función por su desarrollo; el primer término que no se anula arriba y abajo da el límite."
+  en: "In an indeterminate form at $0$, each function is replaced with its expansion; the first term that does not cancel at the top and at the bottom gives the limit."
+ejemplo:
+  es: "$\\dfrac{x - \\operatorname{sen} x}{x^3} = \\dfrac{1}{6} - \\dots \\to \\dfrac{1}{6}$"
+  en: "$\\dfrac{x - \\operatorname{sen} x}{x^3} = \\dfrac{1}{6} - \\dots \\to \\dfrac{1}{6}$"
+alias: { es: ["límites por Taylor", "infinitésimos"], en: ["Taylor limits", "infinitesimals"] }
+relacionados: [polinomio-de-maclaurin, regla-de-lhopital, indeterminacion-cero-cero]
+errores:
+  - es: "Parar el desarrollo demasiado pronto, cuando todo se ha anulado."
+    en: "Stopping the expansion too soon, when everything has cancelled out."

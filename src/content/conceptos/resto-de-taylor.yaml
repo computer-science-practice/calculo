@@ -1,0 +1,14 @@
+nombre: { es: "Resto de Taylor", en: "Taylor remainder" }
+tipo: teorema
+definicion:
+  es: "El error que se comete al cambiar una función por su polinomio de Taylor. Se acota con la derivada siguiente."
+  en: "The error made when replacing a function with its Taylor polynomial. It is bounded with the next derivative."
+formula: "$|R_n(x)| \\leq \\dfrac{M}{(n + 1)!}|x - a|^{n+1}$"
+ejemplo:
+  es: "Con $\\operatorname{sen} x \\approx x - \\dfrac{x^3}{6}$ en $0{,}2$, el error es menor que $\\dfrac{0{,}2^4}{24}$."
+  en: "With $\\operatorname{sen} x \\approx x - \\dfrac{x^3}{6}$ at $0{,}2$, the error is less than $\\dfrac{0{,}2^4}{24}$."
+alias: { es: ["error de Taylor", "resto de Lagrange", "cota del error"], en: ["Taylor error", "Lagrange remainder", "error bound"] }
+relacionados: [polinomio-de-taylor, teorema-del-valor-medio, acotar-con-la-derivada]
+errores:
+  - es: "Acotar la derivada solo en $a$, y no en todo el intervalo entre $a$ y $x$."
+    en: "Bounding the derivative only at $a$, and not on the whole interval between $a$ and $x$."
