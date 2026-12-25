@@ -1,0 +1,14 @@
+nombre: { es: "Recurrencia de un algoritmo", en: "Recurrence of an algorithm" }
+tipo: metodo
+definicion:
+  es: "Ecuación que da el tiempo de un algoritmo recursivo a partir del de los trozos en que divide los datos."
+  en: "An equation giving the time of a recursive algorithm from that of the pieces it splits the data into."
+formula: "$T(n) = 2T\\left(\\dfrac{n}{2}\\right) + n \\implies T(n) = n\\,T(1) + n\\log_2 n$"
+ejemplo:
+  es: "$T(n) = T(n - 1) + n$ crece como $n^2$."
+  en: "$T(n) = T(n - 1) + n$ grows like $n^2$."
+alias: { es: ["divide y vencerás", "ordenación por mezcla", "coste"], en: ["divide and conquer", "merge sort", "cost"] }
+relacionados: [recurrencia-no-homogenea, limites-de-sucesiones]
+errores:
+  - es: "Olvidar que el cambio $n = 2^k$ solo vale para las potencias de $2$."
+    en: "Forgetting that the substitution $n = 2^k$ only works for powers of $2$."

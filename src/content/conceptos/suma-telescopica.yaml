@@ -1,0 +1,14 @@
+nombre: { es: "Suma telescópica", en: "Telescoping sum" }
+tipo: metodo
+definicion:
+  es: "Suma en la que cada término es una resta y se anulan todos menos el primero y el último."
+  en: "A sum where each term is a difference and all cancel except the first and the last."
+formula: "$\\displaystyle\\sum_{i=1}^{n} (b_{i+1} - b_i) = b_{n+1} - b_1$"
+ejemplo:
+  es: "$\\displaystyle\\sum_{i=1}^{n} \\frac{1}{i(i + 1)} = \\frac{n}{n + 1}$"
+  en: "$\\displaystyle\\sum_{i=1}^{n} \\frac{1}{i(i + 1)} = \\frac{n}{n + 1}$"
+alias: { es: ["serie telescópica"], en: ["telescoping series"] }
+relacionados: [fracciones-simples, progresion-geometrica]
+errores:
+  - es: "Dejar solo un término al principio y otro al final cuando la resta salta dos lugares: quedan dos de cada."
+    en: "Keeping only one term at the start and one at the end when the difference skips two places: two of each remain."

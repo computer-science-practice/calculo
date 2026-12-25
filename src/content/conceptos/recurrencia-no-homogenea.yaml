@@ -1,0 +1,14 @@
+nombre: { es: "Recurrencia no homogénea", en: "Non-homogeneous recurrence" }
+tipo: metodo
+definicion:
+  es: "Recurrencia lineal con un término añadido que depende de $n$. Su solución es la de la recurrencia sin ese término más una solución particular."
+  en: "A linear recurrence with an added term depending on $n$. Its solution is that of the recurrence without it plus a particular solution."
+formula: "$a_n = a_n^{\\text{hom}} + a_n^{\\text{part}}$"
+ejemplo:
+  es: "$a_{n+1} = 3a_n + 2^n$: $a_n = A \\cdot 3^n - 2^n$"
+  en: "$a_{n+1} = 3a_n + 2^n$: $a_n = A \\cdot 3^n - 2^n$"
+alias: { es: ["solución particular", "solución homogénea"], en: ["particular solution", "homogeneous solution"] }
+relacionados: [ecuacion-caracteristica, recurrencia-de-primer-orden]
+errores:
+  - es: "Hallar $A$ y $B$ antes de sumar la solución particular."
+    en: "Finding $A$ and $B$ before adding the particular solution."

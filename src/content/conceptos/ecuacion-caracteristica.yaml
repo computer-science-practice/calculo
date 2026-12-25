@@ -1,0 +1,14 @@
+nombre: { es: "Ecuación característica", en: "Characteristic equation" }
+tipo: metodo
+definicion:
+  es: "Ecuación de segundo grado cuyas raíces dan la fórmula de una recurrencia lineal de segundo orden."
+  en: "A quadratic equation whose roots give the formula of a second order linear recurrence."
+formula: "$r^2 = pr + q$"
+ejemplo:
+  es: "$a_{n+2} = 5a_{n+1} - 6a_n$: $a_n = A \\cdot 2^n + B \\cdot 3^n$"
+  en: "$a_{n+2} = 5a_{n+1} - 6a_n$: $a_n = A \\cdot 2^n + B \\cdot 3^n$"
+alias: { es: ["recurrencia de segundo orden", "Fibonacci", "número áureo", "raíz doble"], en: ["second order recurrence", "Fibonacci", "golden ratio", "double root"] }
+relacionados: [recurrencia-de-primer-orden, recurrencia-no-homogenea]
+errores:
+  - es: "Con una raíz doble, escribir $Ar^n + Br^n$ y olvidar la $n$."
+    en: "With a double root, writing $Ar^n + Br^n$ and forgetting the $n$."

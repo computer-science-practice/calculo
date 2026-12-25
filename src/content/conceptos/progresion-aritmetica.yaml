@@ -1,0 +1,14 @@
+nombre: { es: "Progresión aritmética", en: "Arithmetic progression" }
+tipo: definicion
+definicion:
+  es: "Sucesión en la que cada término es el anterior más un número fijo, la diferencia."
+  en: "A sequence where each term is the previous one plus a fixed number, the common difference."
+formula: "$a_n = a_1 + (n - 1)d$, $\\ S_n = \\dfrac{(a_1 + a_n)n}{2}$"
+ejemplo:
+  es: "$5, 8, 11, \\dots$: $a_n = 3n + 2$"
+  en: "$5, 8, 11, \\dots$: $a_n = 3n + 2$"
+alias: { es: ["diferencia", "suma aritmética"], en: ["common difference", "arithmetic series"] }
+relacionados: [sucesion, progresion-geometrica]
+errores:
+  - es: "Sumar $d$ $n$ veces en lugar de $n - 1$."
+    en: "Adding $d$ $n$ times instead of $n - 1$."

@@ -1,0 +1,165 @@
+---
+title: 'Tema 16. Progresiones y recurrencias lineales'
+description: 'Progresiones aritméticas y geométricas y sus sumas, sumas telescópicas, recurrencias lineales de primer y segundo orden y las recurrencias que salen al contar los pasos de un algoritmo.'
+sidebar:
+  label: '16. Progresiones y recurrencias lineales'
+  order: 16
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+Una recurrencia dice cómo pasar de un término al siguiente, pero para saber el término un millón hace falta una fórmula. Este tema busca esa fórmula en los casos en que siempre se encuentra: cuando cada término sale de los
+anteriores con sumas y multiplicaciones por números fijos.
+
+## Progresiones
+
+<Explica concepto="progresion-aritmetica">
+
+Cada término sale de **sumar** un número fijo $d$, la **diferencia**, al anterior: $a_{n+1} = a_n + d$. Hasta $a_n$ se suma $n - 1$ veces:
+
+$$
+a_n = a_1 + (n - 1)d.
+$$
+
+**Suma de los $n$ primeros:**
+
+$$
+S_n = \frac{(a_1 + a_n)\,n}{2}.
+$$
+
+**De dónde sale.** Se escribe la suma dos veces, la segunda del revés. Cada pareja, $a_1 + a_n$, $a_2 + a_{n-1}$…, suma lo mismo, porque una sube $d$ y la otra baja $d$. Hay $n$ parejas, y eso es el doble de $S_n$.
+
+**Ejemplo.** $5, 8, 11, \dots$ tiene $d = 3$ y $a_n = 3n + 2$. Con $a_{20} = 62$, $S_{20} = \dfrac{(5 + 62) \cdot 20}{2} = 670$.
+
+</Explica>
+
+<Explica concepto="progresion-geometrica">
+
+Cada término sale de **multiplicar** el anterior por un número fijo $r$, la **razón**: $a_{n+1} = r\,a_n$. Por eso
+
+$$
+a_n = a_1 r^{n-1}.
+$$
+
+**Suma de los $n$ primeros**, si $r \neq 1$:
+
+$$
+S_n = a_1\,\frac{r^n - 1}{r - 1} = a_1\,\frac{1 - r^n}{1 - r}.
+$$
+
+**De dónde sale.** $rS_n$ tiene los mismos sumandos que $S_n$ corridos un lugar. Al restar, $rS_n - S_n = a_1 r^n - a_1$, y se despeja $S_n$. Si $r = 1$, todos los términos son iguales y $S_n = n a_1$.
+
+**Límite.** Si $|r| < 1$, $a_n \to 0$. Si $r > 1$, $|a_n| \to +\infty$ (salvo si $a_1 = 0$). Si $r \leq -1$ y $a_1 \neq 0$, diverge cambiando de signo.
+
+**Ejemplo.** $1 + 2 + 4 + \dots + 2^{n-1} = 2^n - 1$: es el mayor número que se puede escribir con $n$ bits.
+
+**Interés compuesto.** Un capital $C$ al $i\,\%$ anual se multiplica cada año por $1 + \dfrac{i}{100}$. A los $n$ años hay $C\left(1 + \dfrac{i}{100}\right)^n$.
+
+</Explica>
+
+<Explica concepto="suma-telescopica">
+
+Si cada sumando se puede escribir como una resta $b_{i+1} - b_i$, al sumar se anulan todos los de en medio:
+
+$$
+\sum_{i=1}^{n} (b_{i+1} - b_i) = b_{n+1} - b_1.
+$$
+
+**Ejemplo.** En fracciones simples (tema 11), $\dfrac{1}{i(i + 1)} = \dfrac{1}{i} - \dfrac{1}{i + 1}$, así que
+
+$$
+\sum_{i=1}^{n} \frac{1}{i(i + 1)} = 1 - \frac{1}{n + 1} = \frac{n}{n + 1}.
+$$
+
+</Explica>
+
+## Recurrencias lineales
+
+<Explica concepto="recurrencia-de-primer-orden">
+
+$a_{n+1} = r\,a_n + b$, con $r$ y $b$ fijos y $r \neq 1$. Mezcla las dos progresiones. Se resuelve en dos pasos:
+
+1. Se busca una solución constante: $c = rc + b$ da $c = \dfrac{b}{1 - r}$.
+2. La distancia a esa constante es una progresión geométrica: $a_{n+1} - c = r(a_n - c)$. Por tanto,
+
+$$
+a_n = c + (a_1 - c)\,r^{n-1}.
+$$
+
+**Ejemplo.** $a_1 = 1$, $a_{n+1} = 2a_n + 1$. Sale $c = -1$ y $a_n = -1 + 2 \cdot 2^{n-1} = 2^n - 1$. Son los movimientos de las torres de Hanói con $n$ discos.
+
+**Límite.** Si $|r| < 1$, $a_n \to c$ se empiece donde se empiece. Si $|r| > 1$ y $a_1 \neq c$, diverge.
+
+</Explica>
+
+<Explica concepto="ecuacion-caracteristica">
+
+$a_{n+2} = p\,a_{n+1} + q\,a_n$, con $p$ y $q$ fijos y $q \neq 0$. Se prueba con $a_n = r^n$, $r \neq 0$. Al dividir entre $r^n$ queda la **ecuación característica**:
+
+$$
+r^2 = p\,r + q.
+$$
+
+- **Dos raíces reales distintas** $r_1$ y $r_2$: $a_n = A\,r_1^n + B\,r_2^n$.
+- **Una raíz doble** $r$: $a_n = (A + Bn)\,r^n$.
+
+$A$ y $B$ se hallan con los dos primeros términos, con un sistema de dos ecuaciones. (Si las raíces no son reales, la solución lleva senos y cosenos; aquí no se verá.)
+
+**Por qué valen todas.** Si dos sucesiones cumplen la recurrencia, también la cumple cualquier combinación suya, porque la recurrencia es lineal. Y con $a_1$ y $a_2$ dados, los demás términos ya no se pueden elegir: hay una única solución, así que basta con encontrar una.
+
+**Ejemplo.** $a_{n+2} = 5a_{n+1} - 6a_n$, con $a_0 = 1$ y $a_1 = 4$. $r^2 - 5r + 6 = 0$ da $2$ y $3$. De $A + B = 1$ y $2A + 3B = 4$ salen $A = -1$ y $B = 2$:
+
+$$
+a_n = 2 \cdot 3^n - 2^n.
+$$
+
+**Fibonacci.** $r^2 = r + 1$ da $\varphi = \dfrac{1 + \sqrt{5}}{2}$ y $\psi = \dfrac{1 - \sqrt{5}}{2}$. Con $F_1 = F_2 = 1$, $F_n = \dfrac{\varphi^n - \psi^n}{\sqrt{5}}$.
+
+</Explica>
+
+<Explica concepto="recurrencia-no-homogenea">
+
+Si a la recurrencia se le añade un término que depende de $n$, $a_{n+2} = p\,a_{n+1} + q\,a_n + g(n)$, la solución es
+
+$$
+a_n = \text{(solución sin}\ g) + \text{(una solución particular)}.
+$$
+
+La particular se busca con la misma forma que $g$:
+
+| $g(n)$ | Se prueba con |
+|---|---|
+| Un número | Un número $C$ |
+| $\alpha n + \beta$ | $Cn + D$ |
+| $k\,s^n$ | $C\,s^n$ |
+
+Si lo que se prueba ya es solución sin $g$, se multiplica por $n$ (o por $n^2$ si hace falta). Las constantes $A$ y $B$ se hallan **al final**, con la solución completa. Con las de primer orden se hace igual.
+
+**Ejemplo.** $a_{n+1} = 3a_n + 2^n$, con $a_0 = 1$. Sin $2^n$: $A \cdot 3^n$. Se prueba $C \cdot 2^n$: $2C \cdot 2^n = 3C \cdot 2^n + 2^n$ da $C = -1$. Con $a_0 = 1$, $A = 2$, y $a_n = 2 \cdot 3^n - 2^n$.
+
+</Explica>
+
+## Contar los pasos de un algoritmo
+
+<Explica concepto="recurrencia-de-un-algoritmo">
+
+El tiempo $T(n)$ de un algoritmo recursivo con datos de tamaño $n$ cumple una recurrencia. Dos tipos muy frecuentes:
+
+**Quitar un dato:** $T(n) = T(n - 1) + n$. Al desplegarla queda $T(n) = T(0) + 1 + 2 + \dots + n = T(0) + \dfrac{n(n + 1)}{2}$: crece como $n^2$.
+
+**Partir por la mitad:** $T(n) = 2T\left(\dfrac{n}{2}\right) + n$, con $n = 2^k$. Se llama $a_k = T(2^k)$ y queda una recurrencia lineal: $a_k = 2a_{k-1} + 2^k$. Al dividir entre $2^k$,
+
+$$
+\frac{a_k}{2^k} = \frac{a_{k-1}}{2^{k-1}} + 1 \implies \frac{a_k}{2^k} = T(1) + k \implies T(n) = n\,T(1) + n\log_2 n.
+$$
+
+Es lo que tarda la ordenación por mezcla, y para $n$ grande es muchísimo menos que $n^2$.
+
+</Explica>
+
+## Practica
+
+- Suma todos los múltiplos de $7$ entre $1$ y $1000$.
+- Resuelve $a_{n+1} = \dfrac{a_n}{2} + 3$ con $a_1 = 10$ y calcula su límite.
+- Resuelve $a_{n+2} = 4a_{n+1} - 4a_n$ con $a_0 = 1$ y $a_1 = 6$.
+- Resuelve $T(n) = T\left(\dfrac{n}{2}\right) + 1$ con $T(1) = 1$ y $n = 2^k$.

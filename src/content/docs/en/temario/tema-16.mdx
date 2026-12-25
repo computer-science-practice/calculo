@@ -1,0 +1,165 @@
+---
+title: 'Topic 16. Progressions and linear recurrences'
+description: 'Arithmetic and geometric progressions and their sums, telescoping sums, first and second order linear recurrences and the recurrences that arise when counting the steps of an algorithm.'
+sidebar:
+  label: '16. Progressions and linear recurrences'
+  order: 16
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+
+A recurrence tells how to go from one term to the next, but to know the millionth term we need a formula. This topic looks for that formula in the cases where it can always be found: when each term comes from the
+previous ones through sums and multiplications by fixed numbers.
+
+## Progressions
+
+<Explica concepto="progresion-aritmetica">
+
+Each term comes from **adding** a fixed number $d$, the **common difference**, to the previous one: $a_{n+1} = a_n + d$. Up to $a_n$ it is added $n - 1$ times:
+
+$$
+a_n = a_1 + (n - 1)d.
+$$
+
+**Sum of the first $n$:**
+
+$$
+S_n = \frac{(a_1 + a_n)\,n}{2}.
+$$
+
+**Where it comes from.** Write the sum twice, the second time backwards. Each pair, $a_1 + a_n$, $a_2 + a_{n-1}$…, adds up to the same, because one goes up by $d$ and the other goes down by $d$. There are $n$ pairs, and that is twice $S_n$.
+
+**Example.** $5, 8, 11, \dots$ has $d = 3$ and $a_n = 3n + 2$. With $a_{20} = 62$, $S_{20} = \dfrac{(5 + 62) \cdot 20}{2} = 670$.
+
+</Explica>
+
+<Explica concepto="progresion-geometrica">
+
+Each term comes from **multiplying** the previous one by a fixed number $r$, the **common ratio**: $a_{n+1} = r\,a_n$. Therefore
+
+$$
+a_n = a_1 r^{n-1}.
+$$
+
+**Sum of the first $n$**, if $r \neq 1$:
+
+$$
+S_n = a_1\,\frac{r^n - 1}{r - 1} = a_1\,\frac{1 - r^n}{1 - r}.
+$$
+
+**Where it comes from.** $rS_n$ has the same terms as $S_n$ shifted one place. Subtracting, $rS_n - S_n = a_1 r^n - a_1$, and we solve for $S_n$. If $r = 1$, all the terms are equal and $S_n = n a_1$.
+
+**Limit.** If $|r| < 1$, $a_n \to 0$. If $r > 1$, $|a_n| \to +\infty$ (unless $a_1 = 0$). If $r \leq -1$ and $a_1 \neq 0$, it diverges changing sign.
+
+**Example.** $1 + 2 + 4 + \dots + 2^{n-1} = 2^n - 1$: it is the largest number that can be written with $n$ bits.
+
+**Compound interest.** A principal $C$ at $i\,\%$ per year is multiplied each year by $1 + \dfrac{i}{100}$. After $n$ years there is $C\left(1 + \dfrac{i}{100}\right)^n$.
+
+</Explica>
+
+<Explica concepto="suma-telescopica">
+
+If each term can be written as a difference $b_{i+1} - b_i$, all the middle ones cancel when adding:
+
+$$
+\sum_{i=1}^{n} (b_{i+1} - b_i) = b_{n+1} - b_1.
+$$
+
+**Example.** With partial fractions (topic 11), $\dfrac{1}{i(i + 1)} = \dfrac{1}{i} - \dfrac{1}{i + 1}$, so
+
+$$
+\sum_{i=1}^{n} \frac{1}{i(i + 1)} = 1 - \frac{1}{n + 1} = \frac{n}{n + 1}.
+$$
+
+</Explica>
+
+## Linear recurrences
+
+<Explica concepto="recurrencia-de-primer-orden">
+
+$a_{n+1} = r\,a_n + b$, with $r$ and $b$ fixed and $r \neq 1$. It mixes both progressions. It is solved in two steps:
+
+1. Look for a constant solution: $c = rc + b$ gives $c = \dfrac{b}{1 - r}$.
+2. The distance to that constant is a geometric progression: $a_{n+1} - c = r(a_n - c)$. Therefore,
+
+$$
+a_n = c + (a_1 - c)\,r^{n-1}.
+$$
+
+**Example.** $a_1 = 1$, $a_{n+1} = 2a_n + 1$. We get $c = -1$ and $a_n = -1 + 2 \cdot 2^{n-1} = 2^n - 1$. These are the moves of the Towers of Hanoi with $n$ discs.
+
+**Limit.** If $|r| < 1$, $a_n \to c$ wherever we start. If $|r| > 1$ and $a_1 \neq c$, it diverges.
+
+</Explica>
+
+<Explica concepto="ecuacion-caracteristica">
+
+$a_{n+2} = p\,a_{n+1} + q\,a_n$, with $p$ and $q$ fixed and $q \neq 0$. Try $a_n = r^n$, $r \neq 0$. Dividing by $r^n$ gives the **characteristic equation**:
+
+$$
+r^2 = p\,r + q.
+$$
+
+- **Two different real roots** $r_1$ and $r_2$: $a_n = A\,r_1^n + B\,r_2^n$.
+- **One double root** $r$: $a_n = (A + Bn)\,r^n$.
+
+$A$ and $B$ are found from the first two terms, with a system of two equations. (If the roots are not real, the solution involves sines and cosines; that will not be covered here.)
+
+**Why these are all of them.** If two sequences satisfy the recurrence, so does any combination of them, because the recurrence is linear. And with $a_1$ and $a_2$ given, the other terms can no longer be chosen: there is only one solution, so finding one is enough.
+
+**Example.** $a_{n+2} = 5a_{n+1} - 6a_n$, with $a_0 = 1$ and $a_1 = 4$. $r^2 - 5r + 6 = 0$ gives $2$ and $3$. From $A + B = 1$ and $2A + 3B = 4$ we get $A = -1$ and $B = 2$:
+
+$$
+a_n = 2 \cdot 3^n - 2^n.
+$$
+
+**Fibonacci.** $r^2 = r + 1$ gives $\varphi = \dfrac{1 + \sqrt{5}}{2}$ and $\psi = \dfrac{1 - \sqrt{5}}{2}$. With $F_1 = F_2 = 1$, $F_n = \dfrac{\varphi^n - \psi^n}{\sqrt{5}}$.
+
+</Explica>
+
+<Explica concepto="recurrencia-no-homogenea">
+
+If a term depending on $n$ is added to the recurrence, $a_{n+2} = p\,a_{n+1} + q\,a_n + g(n)$, the solution is
+
+$$
+a_n = \text{(solution without}\ g) + \text{(a particular solution)}.
+$$
+
+The particular one is sought with the same form as $g$:
+
+| $g(n)$ | Try |
+|---|---|
+| A number | A number $C$ |
+| $\alpha n + \beta$ | $Cn + D$ |
+| $k\,s^n$ | $C\,s^n$ |
+
+If what we try is already a solution without $g$, multiply it by $n$ (or by $n^2$ if needed). The constants $A$ and $B$ are found **at the end**, with the full solution. First order ones work the same way.
+
+**Example.** $a_{n+1} = 3a_n + 2^n$, with $a_0 = 1$. Without $2^n$: $A \cdot 3^n$. Try $C \cdot 2^n$: $2C \cdot 2^n = 3C \cdot 2^n + 2^n$ gives $C = -1$. With $a_0 = 1$, $A = 2$, and $a_n = 2 \cdot 3^n - 2^n$.
+
+</Explica>
+
+## Counting the steps of an algorithm
+
+<Explica concepto="recurrencia-de-un-algoritmo">
+
+The time $T(n)$ of a recursive algorithm with data of size $n$ satisfies a recurrence. Two very common types:
+
+**Removing one item:** $T(n) = T(n - 1) + n$. Unrolling it gives $T(n) = T(0) + 1 + 2 + \dots + n = T(0) + \dfrac{n(n + 1)}{2}$: it grows like $n^2$.
+
+**Splitting in half:** $T(n) = 2T\left(\dfrac{n}{2}\right) + n$, with $n = 2^k$. Write $a_k = T(2^k)$ to get a linear recurrence: $a_k = 2a_{k-1} + 2^k$. Dividing by $2^k$,
+
+$$
+\frac{a_k}{2^k} = \frac{a_{k-1}}{2^{k-1}} + 1 \implies \frac{a_k}{2^k} = T(1) + k \implies T(n) = n\,T(1) + n\log_2 n.
+$$
+
+That is what merge sort takes, and for large $n$ it is far less than $n^2$.
+
+</Explica>
+
+## Practice
+
+- Add all the multiples of $7$ between $1$ and $1000$.
+- Solve $a_{n+1} = \dfrac{a_n}{2} + 3$ with $a_1 = 10$ and find its limit.
+- Solve $a_{n+2} = 4a_{n+1} - 4a_n$ with $a_0 = 1$ and $a_1 = 6$.
+- Solve $T(n) = T\left(\dfrac{n}{2}\right) + 1$ with $T(1) = 1$ and $n = 2^k$.

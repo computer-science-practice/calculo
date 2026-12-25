@@ -34,5 +34,5 @@ A full explanation of each topic in the subject.
 ## Sequences and series
 
 15. [Sequences and their limits](tema-15/)
-16. Progressions and linear recurrences
+16. [Progressions and linear recurrences](tema-16/)
 17. Series

@@ -1,0 +1,14 @@
+nombre: { es: "Recurrencia lineal de primer orden", en: "First order linear recurrence" }
+tipo: metodo
+definicion:
+  es: "Cada término es el anterior por un número más otro. Al restar la solución constante queda una progresión geométrica."
+  en: "Each term is the previous one times a number plus another. Subtracting the constant solution leaves a geometric progression."
+formula: "$a_n = c + (a_1 - c)r^{n-1}$, con $c = \\dfrac{b}{1 - r}$ || $a_n = c + (a_1 - c)r^{n-1}$, with $c = \\dfrac{b}{1 - r}$"
+ejemplo:
+  es: "$a_1 = 1$, $a_{n+1} = 2a_n + 1$: $a_n = 2^n - 1$"
+  en: "$a_1 = 1$, $a_{n+1} = 2a_n + 1$: $a_n = 2^n - 1$"
+alias: { es: ["torres de Hanói", "solución constante"], en: ["Towers of Hanoi", "constant solution"] }
+relacionados: [progresion-geometrica, limite-de-una-recurrencia, recurrencia-no-homogenea]
+errores:
+  - es: "Creer que $a_n = a_1 r^{n-1} + b$."
+    en: "Thinking that $a_n = a_1 r^{n-1} + b$."
