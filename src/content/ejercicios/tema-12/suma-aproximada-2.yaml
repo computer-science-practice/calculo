@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- sumas-de-riemann
+enunciado:
+  es: Aproxima $\displaystyle\int_{1}^{2} \dfrac{1}{x}\,dx$ con $4$ rectángulos de la misma base y la
+    altura en el extremo derecho. Escribe el resultado con $4$ decimales.
+  en: Approximate $\displaystyle\int_{1}^{2} \dfrac{1}{x}\,dx$ with $4$ rectangles of equal base and their
+    height at the right end. Write the result to $4$ decimal places.
+respuesta:
+  valor: 0,6345
+decimales: 4
+pistas:
+- es: Cada base mide $\dfrac{1}{4}$.
+  en: Each base measures $\dfrac{1}{4}$.
+explicacion:
+  es: La suma de las alturas es $2{,}538095$; por la base, $0{,}634524$. La integral vale $0{,}693147$
+    ([[sumas-de-riemann|sumas de Riemann]]).
+  en: The sum of the heights is $2{,}538095$; times the base, $0{,}634524$. The integral equals $0{,}693147$
+    ([[sumas-de-riemann|Riemann sums]]).

@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- propiedades-de-la-integral
+enunciado:
+  es: Sin calcularla, ¿qué cotas son correctas para $I = \displaystyle\int_0^1 \frac{dx}{\sqrt{1 + x^4}}$?
+  en: Without calculating it, which bounds are right for $I = \displaystyle\int_0^1 \frac{dx}{\sqrt{1
+    + x^4}}$?
+opciones:
+- texto:
+    es: $0 \leq I \leq \dfrac{1}{\sqrt{2}}$, porque la función es decreciente
+    en: $0 \leq I \leq \dfrac{1}{\sqrt{2}}$, because the function is decreasing
+  porque:
+    es: $\frac{1}{\sqrt{2}}$ es su valor más pequeño.
+    en: $\frac{1}{\sqrt{2}}$ is its smallest value.
+- texto:
+    es: $1 \leq I \leq \sqrt{2}$, porque el denominador va de $1$ a $\sqrt{2}$
+    en: $1 \leq I \leq \sqrt{2}$, because the denominator goes from $1$ to $\sqrt{2}$
+  porque:
+    es: Hay que mirar la función, no su denominador.
+    en: We must look at the function, not at its denominator.
+- texto:
+    es: $\dfrac{1}{\sqrt{2}} \leq I \leq 1$, porque la función va de $1$ a $\dfrac{1}{\sqrt{2}}$
+    en: $\dfrac{1}{\sqrt{2}} \leq I \leq 1$, because the function goes from $1$ to $\dfrac{1}{\sqrt{2}}$
+  correcta: true
+  porque:
+    es: Es decreciente en $[0, 1]$.
+    en: It is decreasing on $[0, 1]$.
+- texto:
+    es: $\dfrac{1}{2} \leq I \leq \dfrac{1}{\sqrt{2}}$, porque $1 + x^4 \leq 2$
+    en: $\dfrac{1}{2} \leq I \leq \dfrac{1}{\sqrt{2}}$, because $1 + x^4 \leq 2$
+  porque:
+    es: La función vale más que $\frac{1}{\sqrt{2}}$ salvo en $1$.
+    en: The function exceeds $\frac{1}{\sqrt{2}}$ except at $1$.
+pistas:
+- es: Halla el máximo y el mínimo de la función en $[0, 1]$.
+  en: Find the maximum and minimum of the function on $[0, 1]$.
+explicacion:
+  es: $m(b - a) \leq I \leq M(b - a)$ con $m = \dfrac{1}{\sqrt{2}}$, $M = 1$ y $b - a = 1$ ([[propiedades-de-la-integral|propiedad
+    del orden]]).
+  en: $m(b - a) \leq I \leq M(b - a)$ with $m = \dfrac{1}{\sqrt{2}}$, $M = 1$ and $b - a = 1$ ([[propiedades-de-la-integral|order
+    property]]).

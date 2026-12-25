@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- integral-definida
+enunciado:
+  es: Calcula $\displaystyle\lim_{n \to \infty} \frac{1}{n}\sum_{i=1}^{n} e^{i/n}$ viéndolo como una integral.
+  en: Find $\displaystyle\lim_{n \to \infty} \frac{1}{n}\sum_{i=1}^{n} e^{i/n}$ by seeing it as an integral.
+respuesta:
+  valor: e - 1
+pistas:
+- es: Busca $\Delta x = \dfrac{b - a}{n}$ y escribe el resto como $f(x_i)$.
+  en: Find $\Delta x = \dfrac{b - a}{n}$ and write the rest as $f(x_i)$.
+explicacion:
+  es: Es la suma de Riemann con extremos derechos de $e^x$ en $[0, 1]$. El límite es $\displaystyle\int_{0}^{1}
+    e^x\,dx = e - 1$ ([[integral-definida|integral definida]]).
+  en: It is the Riemann sum with right ends of $e^x$ on $[0, 1]$. The limit is $\displaystyle\int_{0}^{1}
+    e^x\,dx = e - 1$ ([[integral-definida|definite integral]]).

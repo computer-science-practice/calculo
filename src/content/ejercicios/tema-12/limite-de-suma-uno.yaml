@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- integral-definida
+enunciado:
+  es: ¿Qué integral es $\displaystyle\lim_{n \to \infty} \sum_{i=1}^{n} \frac{1}{n}\sqrt{\frac{i}{n}}$?
+  en: Which integral is $\displaystyle\lim_{n \to \infty} \sum_{i=1}^{n} \frac{1}{n}\sqrt{\frac{i}{n}}$?
+opciones:
+- texto:
+    es: La integral $\displaystyle\int_0^1 \frac{dx}{\sqrt{x}}$
+    en: The integral $\displaystyle\int_0^1 \frac{dx}{\sqrt{x}}$
+  porque:
+    es: La altura es la raíz, no su inverso.
+    en: The height is the root, not its inverse.
+- texto:
+    es: La integral $\displaystyle\int_0^1 \sqrt{x}\,dx$
+    en: The integral $\displaystyle\int_0^1 \sqrt{x}\,dx$
+  correcta: true
+  porque:
+    es: $\Delta x = \frac{1}{n}$ y $c_i = \frac{i}{n}$.
+    en: $\Delta x = \frac{1}{n}$ and $c_i = \frac{i}{n}$.
+- texto:
+    es: La integral $\displaystyle\int_1^2 \sqrt{x}\,dx$
+    en: The integral $\displaystyle\int_1^2 \sqrt{x}\,dx$
+  porque:
+    es: $\frac{i}{n}$ va de casi $0$ a $1$.
+    en: $\frac{i}{n}$ goes from almost $0$ to $1$.
+- texto:
+    es: La integral $\displaystyle\int_0^1 x\sqrt{x}\,dx$
+    en: The integral $\displaystyle\int_0^1 x\sqrt{x}\,dx$
+  porque:
+    es: El $\frac{1}{n}$ es la base, no una altura.
+    en: The $\frac{1}{n}$ is the base, not a height.
+pistas:
+- es: Busca la base y la altura de cada rectángulo.
+  en: Look for the base and the height of each rectangle.
+explicacion:
+  es: Es la suma con extremos derechos de $\sqrt{x}$ en $[0, 1]$; el límite vale $\dfrac{2}{3}$ ([[integral-definida|integral
+    definida]]).
+  en: It is the sum with right ends of $\sqrt{x}$ on $[0, 1]$; the limit is $\dfrac{2}{3}$ ([[integral-definida|definite
+    integral]]).

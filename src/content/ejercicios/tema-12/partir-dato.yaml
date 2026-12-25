@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- propiedades-de-la-integral
+enunciado:
+  es: $\displaystyle\int_0^5 f = 12$ y $\displaystyle\int_0^2 f = 7$. ¿Cuánto vale $\displaystyle\int_2^5
+    f$?
+  en: $\displaystyle\int_0^5 f = 12$ and $\displaystyle\int_0^2 f = 7$. What is $\displaystyle\int_2^5
+    f$?
+respuesta:
+  valor: '5'
+pistas:
+- es: Parte el intervalo $[0, 5]$ en $2$.
+  en: Split the interval $[0, 5]$ at $2$.
+explicacion:
+  es: $\displaystyle\int_0^5 f = \int_0^2 f + \int_2^5 f$, así que es $12 - 7 = 5$ ([[propiedades-de-la-integral|propiedades]]).
+  en: $\displaystyle\int_0^5 f = \int_0^2 f + \int_2^5 f$, so it is $12 - 7 = 5$ ([[propiedades-de-la-integral|properties]]).

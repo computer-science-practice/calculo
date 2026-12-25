@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- teorema-fundamental-del-calculo
+enunciado:
+  es: $F(x) = \displaystyle\int_0^x e^{-t^2}dt$. ¿En qué $x$ tiene su punto de inflexión?
+  en: $F(x) = \displaystyle\int_0^x e^{-t^2}dt$. At which $x$ does it have its inflection point?
+respuesta:
+  valor: '0'
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: Hace falta $F''$.
+  en: We need $F''$.
+explicacion:
+  es: '$F''(x) = e^{-x^2}$ y $F''''(x) = -2xe^{-x^2}$, que cambia de signo en $0$. $F$ siempre crece:
+    convexa antes y cóncava después ([[teorema-fundamental-del-calculo|teorema fundamental]]).'
+  en: '$F''(x) = e^{-x^2}$ and $F''''(x) = -2xe^{-x^2}$, which changes sign at $0$. $F$ always increases:
+    convex before and concave after ([[teorema-fundamental-del-calculo|fundamental theorem]]).'

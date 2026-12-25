@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- valor-medio-de-una-funcion
+enunciado:
+  es: ¿Cuál es el valor medio de $f(x) = \operatorname{sen} x$ en $[0, \pi]$?
+  en: What is the mean value of $f(x) = \operatorname{sen} x$ on $[0, \pi]$?
+respuesta:
+  valor: 2/pi
+pistas:
+- es: Divide la integral entre la longitud del intervalo.
+  en: Divide the integral by the length of the interval.
+explicacion:
+  es: 'La integral es $2$ y el intervalo mide $\pi$: el [[valor-medio-de-una-funcion|valor medio]] es
+    $\dfrac{2}{\pi}$.'
+  en: 'The integral is $2$ and the interval measures $\pi$: the [[valor-medio-de-una-funcion|mean value]]
+    is $\dfrac{2}{\pi}$.'

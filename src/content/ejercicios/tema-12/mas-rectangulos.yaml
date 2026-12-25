@@ -1,0 +1,29 @@
+tipo: test
+dificultad: baja
+conceptos:
+- sumas-de-riemann
+enunciado:
+  es: ¿Verdadero o falso? Si $f$ es continua en $[a, b]$, al aumentar $n$ la suma superior y la inferior
+    se acercan al mismo número.
+  en: True or false? If $f$ is continuous on $[a, b]$, as $n$ increases the upper and lower sums approach
+    the same number.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+pistas:
+- es: Es lo que significa que sea integrable.
+  en: That is what being integrable means.
+explicacion:
+  es: Las funciones continuas son [[integral-definida|integrables]], y ese número es la integral.
+  en: Continuous functions are [[integral-definida|integrable]], and that number is the integral.

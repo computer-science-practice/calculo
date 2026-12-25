@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- propiedades-de-la-integral
+enunciado:
+  es: $f$ es continua y tiene periodo $5$, y $\displaystyle\int_0^5 f = 4$. ¿Cuánto vale $\displaystyle\int_3^{18}
+    f$?
+  en: $f$ is continuous with period $5$, and $\displaystyle\int_0^5 f = 4$. What is $\displaystyle\int_3^{18}
+    f$?
+respuesta:
+  valor: '12'
+pistas:
+- es: ¿Cuántos periodos caben entre $3$ y $18$?
+  en: How many periods fit between $3$ and $18$?
+explicacion:
+  es: 'En cualquier intervalo de longitud $5$ la integral es la misma, y $18 - 3 = 15$ son tres periodos:
+    $3 \cdot 4 = 12$ ([[propiedades-de-la-integral|propiedades]]).'
+  en: 'On any interval of length $5$ the integral is the same, and $18 - 3 = 15$ is three periods: $3
+    \cdot 4 = 12$ ([[propiedades-de-la-integral|properties]]).'

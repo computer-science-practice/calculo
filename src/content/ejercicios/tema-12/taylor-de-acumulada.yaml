@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- teorema-fundamental-del-calculo
+enunciado:
+  es: Escribe el polinomio de Taylor de grado $3$ en $0$ de $F(x) = \displaystyle\int_0^x e^{t^2}dt$.
+  en: Write the Taylor polynomial of degree $3$ at $0$ of $F(x) = \displaystyle\int_0^x e^{t^2}dt$.
+respuesta:
+  valor: x + x^3/3
+etiqueta:
+  es: $P_3(x) =$
+  en: $P_3(x) =$
+variables:
+- x
+pistas:
+- es: $F(0) = 0$ y $F'(x) = e^{x^2}$.
+  en: $F(0) = 0$ and $F'(x) = e^{x^2}$.
+explicacion:
+  es: '$F''(0) = 1$, $F''''(x) = 2xe^{x^2}$, $F''''(0) = 0$, y $F^{(3)}(0) = 2$: queda $x + \dfrac{2}{3!}x^3$
+    ([[teorema-fundamental-del-calculo|teorema fundamental]] y [[polinomio-de-taylor|polinomio de Taylor]]).'
+  en: '$F''(0) = 1$, $F''''(x) = 2xe^{x^2}$, $F''''(0) = 0$, and $F^{(3)}(0) = 2$: we get $x + \dfrac{2}{3!}x^3$
+    ([[teorema-fundamental-del-calculo|fundamental theorem]] and [[polinomio-de-taylor|Taylor polynomial]]).'

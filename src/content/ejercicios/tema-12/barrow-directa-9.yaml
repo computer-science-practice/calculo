@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- regla-de-barrow
+enunciado:
+  es: Calcula $\displaystyle\int_{0}^{1} \left(\dfrac{1}{1 + x^2}\right)\,dx$.
+  en: Find $\displaystyle\int_{0}^{1} \left(\dfrac{1}{1 + x^2}\right)\,dx$.
+respuesta:
+  valor: pi/4
+pistas:
+- es: Halla una primitiva y resta sus valores en los extremos.
+  en: Find an antiderivative and subtract its values at the ends.
+explicacion:
+  es: 'Con la primitiva $\operatorname{arctg} x$: $\dfrac{\pi}{4}$ sale de restar el valor en $1$, $\dfrac{\pi}{4}$,
+    y el valor en $0$, $0$ ([[regla-de-barrow|regla de Barrow]]).'
+  en: 'With the antiderivative $\operatorname{arctg} x$: $\dfrac{\pi}{4}$ comes from subtracting the value
+    at $1$, $\dfrac{\pi}{4}$, and the value at $0$, $0$ ([[regla-de-barrow|Barrow''s rule]]).'

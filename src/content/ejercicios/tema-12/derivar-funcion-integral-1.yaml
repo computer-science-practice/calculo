@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- teorema-fundamental-del-calculo
+enunciado:
+  es: ¿Cuál es la derivada de $F(x) = \displaystyle\int_{0}^{x} e^{-t^2}\,dt$?
+  en: What is the derivative of $F(x) = \displaystyle\int_{0}^{x} e^{-t^2}\,dt$?
+respuesta:
+  valor: e^(-x^2)
+etiqueta:
+  es: $F'(x) =$
+  en: $F'(x) =$
+variables:
+- x
+pistas:
+- es: No hace falta calcular la integral.
+  en: There is no need to calculate the integral.
+explicacion:
+  es: 'Por el [[teorema-fundamental-del-calculo|teorema fundamental]], la derivada es la función de dentro,
+    con $x$ en lugar de $t$: $e^{-x^2}$.'
+  en: 'By the [[teorema-fundamental-del-calculo|fundamental theorem]], the derivative is the function
+    inside, with $x$ in place of $t$: $e^{-x^2}$.'

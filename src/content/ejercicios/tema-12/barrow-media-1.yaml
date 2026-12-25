@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- regla-de-barrow
+enunciado:
+  es: Calcula $\displaystyle\int_{0}^{1} xe^{x^2}\,dx$.
+  en: Find $\displaystyle\int_{0}^{1} xe^{x^2}\,dx$.
+respuesta:
+  valor: (e - 1)/2
+pistas:
+- es: Primero la primitiva, con el método que haga falta.
+  en: First the antiderivative, with whatever method is needed.
+explicacion:
+  es: Una primitiva es $\dfrac{e^{x^2}}{2}$. En $1$ vale $\dfrac{e}{2}$ y en $0$, $\dfrac{1}{2}$; la resta
+    es $\dfrac{e - 1}{2}$ ([[regla-de-barrow|regla de Barrow]]).
+  en: One antiderivative is $\dfrac{e^{x^2}}{2}$. At $1$ it equals $\dfrac{e}{2}$ and at $0$, $\dfrac{1}{2}$;
+    the difference is $\dfrac{e - 1}{2}$ ([[regla-de-barrow|Barrow's rule]]).

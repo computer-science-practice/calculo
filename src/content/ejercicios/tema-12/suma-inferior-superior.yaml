@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- sumas-de-riemann
+enunciado:
+  es: $f(x) = \dfrac{12}{x}$ en $[1, 4]$, con $3$ trozos iguales. ¿Cuánto vale la suma inferior?
+  en: $f(x) = \dfrac{12}{x}$ on $[1, 4]$, with $3$ equal pieces. What is the lower sum?
+respuesta:
+  valor: '13'
+pistas:
+- es: 'La función es decreciente: ¿dónde está el valor más pequeño de cada trozo?'
+  en: 'The function is decreasing: where is the smallest value of each piece?'
+explicacion:
+  es: 'En cada trozo, el menor valor está a la derecha: $f(2) + f(3) + f(4) = 6 + 4 + 3 = 13$. La superior
+    es $12 + 6 + 4 = 22$, y la integral, $12\ln 4 \approx 16{,}64$ ([[sumas-de-riemann|sumas de Riemann]]).'
+  en: 'On each piece the smallest value is on the right: $f(2) + f(3) + f(4) = 6 + 4 + 3 = 13$. The upper
+    one is $12 + 6 + 4 = 22$, and the integral, $12\ln 4 \approx 16{,}64$ ([[sumas-de-riemann|Riemann
+    sums]]).'

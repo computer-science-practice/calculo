@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- regla-de-barrow
+enunciado:
+  es: Calcula $\displaystyle\int_{1}^{2} 3x^2\,dx$.
+  en: Find $\displaystyle\int_{1}^{2} 3x^2\,dx$.
+respuesta:
+  valor: '7'
+pistas:
+- es: Halla una primitiva y resta sus valores en los extremos.
+  en: Find an antiderivative and subtract its values at the ends.
+explicacion:
+  es: 'Con la primitiva $x^3$: $7$ sale de restar el valor en $2$, $8$, y el valor en $1$, $1$ ([[regla-de-barrow|regla
+    de Barrow]]).'
+  en: 'With the antiderivative $x^3$: $7$ comes from subtracting the value at $2$, $8$, and the value
+    at $1$, $1$ ([[regla-de-barrow|Barrow''s rule]]).'

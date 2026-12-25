@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- regla-de-barrow
+enunciado:
+  es: Calcula $\displaystyle\int_{0}^{3} \dfrac{x}{x^2 + 1}\,dx$.
+  en: Find $\displaystyle\int_{0}^{3} \dfrac{x}{x^2 + 1}\,dx$.
+respuesta:
+  valor: ln(10)/2
+pistas:
+- es: Primero la primitiva, con el método que haga falta.
+  en: First the antiderivative, with whatever method is needed.
+explicacion:
+  es: Una primitiva es $\dfrac{\ln(x^2 + 1)}{2}$. En $3$ vale $\dfrac{\ln 10}{2}$ y en $0$, $0$; la resta
+    es $\dfrac{\ln 10}{2}$ ([[regla-de-barrow|regla de Barrow]]).
+  en: One antiderivative is $\dfrac{\ln(x^2 + 1)}{2}$. At $3$ it equals $\dfrac{\ln 10}{2}$ and at $0$,
+    $0$; the difference is $\dfrac{\ln 10}{2}$ ([[regla-de-barrow|Barrow's rule]]).

@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- teorema-fundamental-del-calculo
+enunciado:
+  es: $f$ es continua y $\displaystyle\int_0^x f(t)\,dt = x^2 e^x$ para todo $x$. ¿Quién es $f(x)$?
+  en: $f$ is continuous and $\displaystyle\int_0^x f(t)\,dt = x^2 e^x$ for every $x$. What is $f(x)$?
+respuesta:
+  valor: (x^2 + 2x)e^x
+etiqueta:
+  es: $f(x) =$
+  en: $f(x) =$
+variables:
+- x
+pistas:
+- es: Deriva los dos lados.
+  en: Differentiate both sides.
+explicacion:
+  es: A la izquierda, el [[teorema-fundamental-del-calculo|teorema fundamental]] da $f(x)$; a la derecha,
+    $2xe^x + x^2e^x$.
+  en: On the left, the [[teorema-fundamental-del-calculo|fundamental theorem]] gives $f(x)$; on the right,
+    $2xe^x + x^2e^x$.

@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- teorema-fundamental-del-calculo
+enunciado:
+  es: ¿Cuál es el valor máximo de $F(x) = \displaystyle\int_0^x (3t^2 - 12t + 9)\,dt$ en $[0, 3]$?
+  en: What is the maximum value of $F(x) = \displaystyle\int_0^x (3t^2 - 12t + 9)\,dt$ on $[0, 3]$?
+respuesta:
+  valor: '4'
+pistas:
+- es: Halla los puntos críticos con $F'$ y compara.
+  en: Find the critical points with $F'$ and compare.
+explicacion:
+  es: '$F''(x) = 3(x - 1)(x - 3)$ se anula en $1$ y en $3$. $F(x) = x^3 - 6x^2 + 9x$: $F(0) = 0$, $F(1)
+    = 4$ y $F(3) = 0$ ([[teorema-fundamental-del-calculo|teorema fundamental]]).'
+  en: '$F''(x) = 3(x - 1)(x - 3)$ vanishes at $1$ and at $3$. $F(x) = x^3 - 6x^2 + 9x$: $F(0) = 0$, $F(1)
+    = 4$ and $F(3) = 0$ ([[teorema-fundamental-del-calculo|fundamental theorem]]).'

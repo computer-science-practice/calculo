@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- integral-definida
+enunciado:
+  es: Calcula $\displaystyle\lim_{n \to \infty} \sum_{i=1}^{n} \frac{n}{n^2 + i^2}$ viéndolo como una
+    integral.
+  en: Find $\displaystyle\lim_{n \to \infty} \sum_{i=1}^{n} \frac{n}{n^2 + i^2}$ by seeing it as an integral.
+respuesta:
+  valor: pi/4
+pistas:
+- es: Busca $\Delta x = \dfrac{b - a}{n}$ y escribe el resto como $f(x_i)$.
+  en: Find $\Delta x = \dfrac{b - a}{n}$ and write the rest as $f(x_i)$.
+explicacion:
+  es: Es la suma de Riemann con extremos derechos de $\dfrac{1}{1 + x^2}$ en $[0, 1]$. El límite es $\displaystyle\int_{0}^{1}
+    \dfrac{1}{1 + x^2}\,dx = \dfrac{\pi}{4}$ ([[integral-definida|integral definida]]).
+  en: It is the Riemann sum with right ends of $\dfrac{1}{1 + x^2}$ on $[0, 1]$. The limit is $\displaystyle\int_{0}^{1}
+    \dfrac{1}{1 + x^2}\,dx = \dfrac{\pi}{4}$ ([[integral-definida|definite integral]]).

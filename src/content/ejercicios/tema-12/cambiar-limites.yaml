@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- regla-de-barrow
+enunciado:
+  es: En $\displaystyle\int_1^3 (2x + 1)^4 dx$ se hace $t = 2x + 1$. ¿Cuáles son los nuevos límites?
+  en: In $\displaystyle\int_1^3 (2x + 1)^4 dx$ we substitute $t = 2x + 1$. What are the new limits?
+opciones:
+- texto:
+    es: Los límites $1$ y $3$
+    en: The limits $1$ and $3$
+  porque:
+    es: Esos son los de $x$.
+    en: Those are the ones of $x$.
+- texto:
+    es: Los límites $0$ y $1$
+    en: The limits $0$ and $1$
+  porque:
+    es: Se despejó la $x$ en vez de sustituir.
+    en: $x$ was isolated instead of substituted.
+- texto:
+    es: Los límites $2$ y $6$
+    en: The limits $2$ and $6$
+  porque:
+    es: Falta sumar $1$.
+    en: Adding $1$ is missing.
+- texto:
+    es: Los límites $3$ y $7$
+    en: The limits $3$ and $7$
+  correcta: true
+  porque:
+    es: $2 \cdot 1 + 1$ y $2 \cdot 3 + 1$.
+    en: $2 \cdot 1 + 1$ and $2 \cdot 3 + 1$.
+pistas:
+- es: Sustituye cada límite en $t = 2x + 1$.
+  en: Substitute each limit in $t = 2x + 1$.
+explicacion:
+  es: Con $x = 1$, $t = 3$, y con $x = 3$, $t = 7$ ([[regla-de-barrow|Barrow con cambio de variable]]).
+  en: With $x = 1$, $t = 3$, and with $x = 3$, $t = 7$ ([[regla-de-barrow|Barrow with a substitution]]).

@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- teorema-fundamental-del-calculo
+enunciado:
+  es: Con $L(x) = \displaystyle\int_1^x \frac{dt}{t}$, ¿cómo se demuestra que $L(ax) = L(a) + L(x)$ para
+    $a, x > 0$?
+  en: With $L(x) = \displaystyle\int_1^x \frac{dt}{t}$, how do we prove that $L(ax) = L(a) + L(x)$ for
+    $a, x > 0$?
+opciones:
+- texto:
+    es: $L$ es creciente y no está acotada
+    en: $L$ is increasing and is not bounded
+  porque:
+    es: Es verdad, pero no da la igualdad.
+    en: It is true, but does not give the equality.
+- texto:
+    es: Las dos tienen la misma derivada, $\dfrac{1}{x}$, y coinciden en $x = 1$
+    en: Both have the same derivative, $\dfrac{1}{x}$, and match at $x = 1$
+  correcta: true
+  porque:
+    es: $(L(ax))' = a \cdot \frac{1}{ax}$.
+    en: $(L(ax))' = a \cdot \frac{1}{ax}$.
+- texto:
+    es: La integral de un producto es el producto de las integrales
+    en: The integral of a product is the product of the integrals
+  porque:
+    es: Eso es falso.
+    en: That is false.
+- texto:
+    es: Las dos tienen el mismo límite cuando $x \to +\infty$
+    en: Both have the same limit when $x \to +\infty$
+  porque:
+    es: 'Eso no basta: $x$ y $2x$ también.'
+    en: 'That is not enough: so do $x$ and $2x$.'
+pistas:
+- es: Deriva los dos lados como funciones de $x$.
+  en: Differentiate both sides as functions of $x$.
+explicacion:
+  es: Con la misma derivada, se diferencian en una constante; en $x = 1$ valen $L(a)$ y $L(a) + 0$, así
+    que la constante es $0$ ([[derivada-nula-en-un-intervalo|derivada nula]] y [[teorema-fundamental-del-calculo|teorema
+    fundamental]]).
+  en: With the same derivative, they differ by a constant; at $x = 1$ they equal $L(a)$ and $L(a) + 0$,
+    so the constant is $0$ ([[derivada-nula-en-un-intervalo|zero derivative]] and [[teorema-fundamental-del-calculo|fundamental
+    theorem]]).

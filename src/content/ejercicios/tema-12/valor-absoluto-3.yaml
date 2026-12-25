@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- propiedades-de-la-integral
+enunciado:
+  es: Calcula $\displaystyle\int_{0}^{\pi} |\cos x|\,dx$.
+  en: Find $\displaystyle\int_{0}^{\pi} |\cos x|\,dx$.
+respuesta:
+  valor: '2'
+pistas:
+- es: Parte el intervalo donde cambia de signo lo de dentro del valor absoluto.
+  en: Split the interval where the inside of the absolute value changes sign.
+explicacion:
+  es: Se parte en $\dfrac{\pi}{2}$ y se quita el valor absoluto en cada trozo. Las dos integrales dan
+    $1 + 1 = 2$ ([[propiedades-de-la-integral|partir el intervalo]]).
+  en: Split it at $\dfrac{\pi}{2}$ and remove the absolute value on each piece. The two integrals give
+    $1 + 1 = 2$ ([[propiedades-de-la-integral|splitting the interval]]).

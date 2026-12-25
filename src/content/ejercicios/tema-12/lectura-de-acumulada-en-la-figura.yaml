@@ -1,0 +1,44 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- integral-definida
+enunciado:
+  es: La figura es la gráfica de $f$ y $F(x) = \displaystyle\int_0^x f(t)\,dt$. ¿Cuánto vale $F(4)$?
+  en: The figure is the graph of $f$ and $F(x) = \displaystyle\int_0^x f(t)\,dt$. What is $F(4)$?
+figura:
+  grafica:
+    descripcion:
+      es: 'Recta y = 2 − x entre 0 y 4: por encima del eje hasta x = 2 y por debajo después.'
+      en: 'Line y = 2 − x between 0 and 4: above the axis until x = 2 and below it afterwards.'
+    x:
+    - -1
+    - 5
+    y:
+    - -3
+    - 3
+    curvas:
+    - f: 2 - x
+      desde: 0
+      hasta: 4
+      etiqueta: $f$
+    areas:
+    - f: 2 - x
+      g: '0'
+      desde: 0
+      hasta: 2
+    - f: 2 - x
+      g: '0'
+      desde: 2
+      hasta: 4
+      color: 2
+respuesta:
+  valor: '0'
+etiqueta:
+  es: $F(4) =$
+  en: $F(4) =$
+pistas:
+- es: Lo que queda por debajo del eje resta.
+  en: What lies below the axis is subtracted.
+explicacion:
+  es: 'Los dos triángulos tienen área $2$: uno suma y el otro resta ([[integral-definida|integral definida]]).'
+  en: 'Both triangles have area $2$: one adds and the other subtracts ([[integral-definida|definite integral]]).'

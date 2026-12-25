@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- regla-de-barrow
+enunciado:
+  es: Calcula $\displaystyle\int_{0}^{3} \dfrac{x}{\sqrt{x + 1}}\,dx$ con el cambio $t = \sqrt{x + 1}$.
+  en: Find $\displaystyle\int_{0}^{3} \dfrac{x}{\sqrt{x + 1}}\,dx$ with the substitution $t = \sqrt{x
+    + 1}$.
+respuesta:
+  valor: 8/3
+pistas:
+- es: Cambia también los límites.
+  en: Change the limits too.
+explicacion:
+  es: 'Los límites pasan a ser $1$ y $2$: $\displaystyle\int_{1}^{2} \left(2t^2 - 2\right)\,dt = \dfrac{8}{3}$
+    ([[regla-de-barrow|Barrow con cambio de variable]]).'
+  en: 'The limits become $1$ and $2$: $\displaystyle\int_{1}^{2} \left(2t^2 - 2\right)\,dt = \dfrac{8}{3}$
+    ([[regla-de-barrow|Barrow with a substitution]]).'

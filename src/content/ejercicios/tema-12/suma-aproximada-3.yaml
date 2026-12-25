@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- sumas-de-riemann
+enunciado:
+  es: Aproxima $\displaystyle\int_{0}^{4} \sqrt{x}\,dx$ con $4$ rectángulos de la misma base y la altura
+    en el extremo derecho. Escribe el resultado con $4$ decimales.
+  en: Approximate $\displaystyle\int_{0}^{4} \sqrt{x}\,dx$ with $4$ rectangles of equal base and their
+    height at the right end. Write the result to $4$ decimal places.
+respuesta:
+  valor: 6,1463
+decimales: 4
+pistas:
+- es: Cada base mide $1$.
+  en: Each base measures $1$.
+explicacion:
+  es: La suma de las alturas es $6{,}146264$; por la base, $6{,}146264$. La integral vale $5{,}333333$
+    ([[sumas-de-riemann|sumas de Riemann]]).
+  en: The sum of the heights is $6{,}146264$; times the base, $6{,}146264$. The integral equals $5{,}333333$
+    ([[sumas-de-riemann|Riemann sums]]).

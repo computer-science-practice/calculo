@@ -1,0 +1,36 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- sumas-de-riemann
+enunciado:
+  es: Calcula la suma de las áreas de los rectángulos de la figura.
+  en: Find the sum of the areas of the rectangles in the figure.
+figura:
+  grafica:
+    descripcion:
+      es: La recta y = x + 1 entre 0 y 3 con tres rectángulos de base 1 y alturas 1, 2 y 3.
+      en: The line y = x + 1 between 0 and 3 with three rectangles of base 1 and heights 1, 2 and 3.
+    x:
+    - -0.5
+    - 3.5
+    y:
+    - -0.5
+    - 4.5
+    curvas:
+    - f: x + 1
+    sumas:
+    - f: x + 1
+      desde: 0
+      hasta: 3
+      n: 3
+      punto: izquierda
+respuesta:
+  valor: '6'
+pistas:
+- es: Las bases miden $1$.
+  en: The bases measure $1$.
+explicacion:
+  es: 'Las alturas son $f(0) = 1$, $f(1) = 2$ y $f(2) = 3$: $1 + 2 + 3 = 6$, menos que la integral, $\dfrac{15}{2}$
+    ([[sumas-de-riemann|sumas de Riemann]]).'
+  en: 'The heights are $f(0) = 1$, $f(1) = 2$ and $f(2) = 3$: $1 + 2 + 3 = 6$, less than the integral,
+    $\dfrac{15}{2}$ ([[sumas-de-riemann|Riemann sums]]).'

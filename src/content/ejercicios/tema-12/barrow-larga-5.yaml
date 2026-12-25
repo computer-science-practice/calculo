@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- regla-de-barrow
+enunciado:
+  es: Calcula $\displaystyle\int_{0}^{1} e^{\sqrt{x}}\,dx$.
+  en: Find $\displaystyle\int_{0}^{1} e^{\sqrt{x}}\,dx$.
+respuesta:
+  valor: '2'
+pistas:
+- es: 'Decide antes el método: partes, cambio o fracciones simples.'
+  en: 'Decide on the method first: parts, substitution or partial fractions.'
+explicacion:
+  es: Con $t = \sqrt{x}$ queda $\int_0^1 2te^t dt = \left[2(t - 1)e^t\right]_0^1$. El resultado es $2$
+    ([[regla-de-barrow|regla de Barrow]]).
+  en: With $t = \sqrt{x}$ we get $\int_0^1 2te^t dt = \left[2(t - 1)e^t\right]_0^1$. The result is $2$
+    ([[regla-de-barrow|Barrow's rule]]).

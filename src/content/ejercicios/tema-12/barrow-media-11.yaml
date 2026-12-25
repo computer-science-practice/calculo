@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- regla-de-barrow
+enunciado:
+  es: Calcula $\displaystyle\int_{0}^{\dfrac{\pi}{2}} \cos^3 x\,dx$.
+  en: Find $\displaystyle\int_{0}^{\dfrac{\pi}{2}} \cos^3 x\,dx$.
+respuesta:
+  valor: 2/3
+pistas:
+- es: Primero la primitiva, con el método que haga falta.
+  en: First the antiderivative, with whatever method is needed.
+explicacion:
+  es: Una primitiva es $\operatorname{sen} x - \dfrac{\operatorname{sen}^3 x}{3}$. En $\dfrac{\pi}{2}$
+    vale $\dfrac{2}{3}$ y en $0$, $0$; la resta es $\dfrac{2}{3}$ ([[regla-de-barrow|regla de Barrow]]).
+  en: One antiderivative is $\operatorname{sen} x - \dfrac{\operatorname{sen}^3 x}{3}$. At $\dfrac{\pi}{2}$
+    it equals $\dfrac{2}{3}$ and at $0$, $0$; the difference is $\dfrac{2}{3}$ ([[regla-de-barrow|Barrow's
+    rule]]).

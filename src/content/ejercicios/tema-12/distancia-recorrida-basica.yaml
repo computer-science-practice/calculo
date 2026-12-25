@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- regla-de-barrow
+enunciado:
+  es: Un ciclista va a $v(t) = 3t^2 + 2$ m/s. ¿Cuántos metros recorre entre $t = 0$ y $t = 3$?
+  en: A cyclist moves at $v(t) = 3t^2 + 2$ m/s. How many metres do they cover between $t = 0$ and $t =
+    3$?
+respuesta:
+  valor: '33'
+pistas:
+- es: La distancia es la integral de la velocidad.
+  en: The distance is the integral of the velocity.
+explicacion:
+  es: $\displaystyle\int_0^3 (3t^2 + 2)\,dt = \Big[t^3 + 2t\Big]_0^3 = 27 + 6 = 33$ ([[regla-de-barrow|regla
+    de Barrow]]).
+  en: $\displaystyle\int_0^3 (3t^2 + 2)\,dt = \Big[t^3 + 2t\Big]_0^3 = 27 + 6 = 33$ ([[regla-de-barrow|Barrow's
+    rule]]).

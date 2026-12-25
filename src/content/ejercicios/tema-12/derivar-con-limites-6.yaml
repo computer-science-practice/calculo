@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- teorema-fundamental-del-calculo
+enunciado:
+  es: Halla la derivada de $F(x) = \displaystyle\int_{0}^{\operatorname{tg} x} \dfrac{1}{1 + t^2}\,dt$.
+  en: Find the derivative of $F(x) = \displaystyle\int_{0}^{\operatorname{tg} x} \dfrac{1}{1 + t^2}\,dt$.
+respuesta:
+  valor: '1'
+etiqueta:
+  es: $F'(x) =$
+  en: $F'(x) =$
+variables:
+- x
+pistas:
+- es: Usa la regla de la cadena con cada límite que dependa de $x$.
+  en: Use the chain rule for each limit that depends on $x$.
+explicacion:
+  es: '$F''(x) = f(v)\,v'' - f(u)\,u''$, con $u = 0$ y $v = \operatorname{tg} x$: sale $1$ ([[teorema-fundamental-del-calculo|teorema
+    fundamental]]).'
+  en: '$F''(x) = f(v)\,v'' - f(u)\,u''$, with $u = 0$ and $v = \operatorname{tg} x$: we get $1$ ([[teorema-fundamental-del-calculo|fundamental
+    theorem]]).'

@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- teorema-fundamental-del-calculo
+enunciado:
+  es: $F(x) = \displaystyle\int_3^x \operatorname{sen}(t^2)\,dt$. ¿Cuánto vale $F(3)$?
+  en: $F(x) = \displaystyle\int_3^x \operatorname{sen}(t^2)\,dt$. What is $F(3)$?
+respuesta:
+  valor: '0'
+etiqueta:
+  es: $F(3) =$
+  en: $F(3) =$
+pistas:
+- es: Sustituye $x = 3$ en el límite.
+  en: Substitute $x = 3$ in the limit.
+explicacion:
+  es: 'Los dos límites son iguales: $\displaystyle\int_3^3 \operatorname{sen}(t^2)\,dt = 0$ ([[teorema-fundamental-del-calculo|función
+    integral]]).'
+  en: 'Both limits are equal: $\displaystyle\int_3^3 \operatorname{sen}(t^2)\,dt = 0$ ([[teorema-fundamental-del-calculo|integral
+    function]]).'

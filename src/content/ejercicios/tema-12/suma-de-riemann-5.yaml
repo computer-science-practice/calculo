@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- sumas-de-riemann
+enunciado:
+  es: Calcula la suma de Riemann de $f(x) = x^2 + 1$ en $[0, 2]$ con $2$ trozos iguales y los puntos medios.
+  en: Find the Riemann sum of $f(x) = x^2 + 1$ on $[0, 2]$ with $2$ equal pieces and the midpoints.
+respuesta:
+  valor: 9/2
+pistas:
+- es: La base de cada rectángulo mide $1$.
+  en: The base of each rectangle measures $1$.
+explicacion:
+  es: Las alturas son $\dfrac{5}{4}$, $\dfrac{13}{4}$. Se suman y se multiplican por la base, $1$ ([[sumas-de-riemann|sumas
+    de Riemann]]).
+  en: The heights are $\dfrac{5}{4}$, $\dfrac{13}{4}$. Add them and multiply by the base, $1$ ([[sumas-de-riemann|Riemann
+    sums]]).

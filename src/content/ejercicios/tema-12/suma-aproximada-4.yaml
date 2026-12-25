@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- sumas-de-riemann
+enunciado:
+  es: Aproxima $\displaystyle\int_{0}^{1} e^x\,dx$ con $2$ rectángulos de la misma base y la altura en
+    el punto medio. Escribe el resultado con $4$ decimales.
+  en: Approximate $\displaystyle\int_{0}^{1} e^x\,dx$ with $2$ rectangles of equal base and their height
+    at the midpoint. Write the result to $4$ decimal places.
+respuesta:
+  valor: 1,7005
+decimales: 4
+pistas:
+- es: Cada base mide $\dfrac{1}{2}$.
+  en: Each base measures $\dfrac{1}{2}$.
+explicacion:
+  es: La suma de las alturas es $3{,}401025$; por la base, $1{,}700513$. La integral vale $1{,}718282$
+    ([[sumas-de-riemann|sumas de Riemann]]).
+  en: The sum of the heights is $3{,}401025$; times the base, $1{,}700513$. The integral equals $1{,}718282$
+    ([[sumas-de-riemann|Riemann sums]]).

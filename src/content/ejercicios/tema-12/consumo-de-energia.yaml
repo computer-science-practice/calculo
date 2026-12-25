@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- regla-de-barrow
+enunciado:
+  es: Un servidor consume $P(t) = 200 + 50t$ vatios, con $t$ en horas desde las 8:00. ¿Cuántos vatios
+    hora gasta de 8:00 a 12:00?
+  en: A server consumes $P(t) = 200 + 50t$ watts, with $t$ in hours from 8:00. How many watt-hours does
+    it use from 8:00 to 12:00?
+respuesta:
+  valor: '1200'
+pistas:
+- es: La energía es la integral de la potencia.
+  en: Energy is the integral of power.
+explicacion:
+  es: $\displaystyle\int_0^4 (200 + 50t)\,dt = \Big[200t + 25t^2\Big]_0^4 = 800 + 400 = 1200$ ([[regla-de-barrow|regla
+    de Barrow]]).
+  en: $\displaystyle\int_0^4 (200 + 50t)\,dt = \Big[200t + 25t^2\Big]_0^4 = 800 + 400 = 1200$ ([[regla-de-barrow|Barrow's
+    rule]]).

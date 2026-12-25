@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- teorema-fundamental-del-calculo
+enunciado:
+  es: Halla la recta tangente a $F(x) = \displaystyle\int_2^x \sqrt{t^3 + 1}\,dt$ en $x = 2$.
+  en: Find the tangent line to $F(x) = \displaystyle\int_2^x \sqrt{t^3 + 1}\,dt$ at $x = 2$.
+respuesta:
+  valor: 3x - 6
+etiqueta:
+  es: $y =$
+  en: $y =$
+variables:
+- x
+pistas:
+- es: $F(2)$ y $F'(2)$ se ven sin integrar.
+  en: $F(2)$ and $F'(2)$ can be seen without integrating.
+explicacion:
+  es: '$F(2) = 0$ y $F''(2) = \sqrt{8 + 1} = 3$: $y = 3(x - 2)$ ([[teorema-fundamental-del-calculo|teorema
+    fundamental]]).'
+  en: '$F(2) = 0$ and $F''(2) = \sqrt{8 + 1} = 3$: $y = 3(x - 2)$ ([[teorema-fundamental-del-calculo|fundamental
+    theorem]]).'

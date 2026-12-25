@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- regla-de-barrow
+enunciado:
+  es: ¿Para qué $a$ es $\displaystyle\int_0^2 (ax^2 + 1)\,dx = 10$?
+  en: For which $a$ is $\displaystyle\int_0^2 (ax^2 + 1)\,dx = 10$?
+respuesta:
+  valor: '3'
+etiqueta:
+  es: $a =$
+  en: $a =$
+pistas:
+- es: Integra con $a$ como si fuera un número.
+  en: Integrate treating $a$ as a number.
+explicacion:
+  es: $\left[\dfrac{ax^3}{3} + x\right]_0^2 = \dfrac{8a}{3} + 2 = 10$, así que $a = 3$ ([[regla-de-barrow|regla
+    de Barrow]]).
+  en: $\left[\dfrac{ax^3}{3} + x\right]_0^2 = \dfrac{8a}{3} + 2 = 10$, so $a = 3$ ([[regla-de-barrow|Barrow's
+    rule]]).

@@ -1,0 +1,31 @@
+tipo: test
+dificultad: baja
+conceptos:
+- propiedades-de-la-integral
+enunciado:
+  es: ¿Verdadero o falso? $\displaystyle\int_0^1 f \cdot g = \int_0^1 f \cdot \int_0^1 g$ para todas las
+    funciones continuas.
+  en: True or false? $\displaystyle\int_0^1 f \cdot g = \int_0^1 f \cdot \int_0^1 g$ for all continuous
+    functions.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: Prueba con $f(x) = g(x) = x$.
+  en: Try $f(x) = g(x) = x$.
+explicacion:
+  es: $\displaystyle\int_0^1 x^2 dx = \frac{1}{3}$, y $\dfrac{1}{2} \cdot \dfrac{1}{2} = \dfrac{1}{4}$
+    ([[propiedades-de-la-integral|propiedades]]).
+  en: $\displaystyle\int_0^1 x^2 dx = \frac{1}{3}$, and $\dfrac{1}{2} \cdot \dfrac{1}{2} = \dfrac{1}{4}$
+    ([[propiedades-de-la-integral|properties]]).

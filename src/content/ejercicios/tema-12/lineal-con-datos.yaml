@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- propiedades-de-la-integral
+enunciado:
+  es: $\displaystyle\int_0^2 f = 5$ y $\displaystyle\int_0^2 g = -1$. ¿Cuánto vale $\displaystyle\int_0^2
+    (2f - 3g)$?
+  en: $\displaystyle\int_0^2 f = 5$ and $\displaystyle\int_0^2 g = -1$. What is $\displaystyle\int_0^2
+    (2f - 3g)$?
+respuesta:
+  valor: '13'
+pistas:
+- es: La integral respeta sumas y números.
+  en: The integral respects sums and numbers.
+explicacion:
+  es: $2 \cdot 5 - 3 \cdot (-1) = 13$ ([[propiedades-de-la-integral|propiedades]]).
+  en: $2 \cdot 5 - 3 \cdot (-1) = 13$ ([[propiedades-de-la-integral|properties]]).

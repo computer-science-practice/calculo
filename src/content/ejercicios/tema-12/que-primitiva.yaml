@@ -1,0 +1,29 @@
+tipo: test
+dificultad: baja
+conceptos:
+- regla-de-barrow
+enunciado:
+  es: ¿Verdadero o falso? Al aplicar la regla de Barrow hay que usar la primitiva que vale $0$ en el extremo
+    izquierdo.
+  en: True or false? Barrow's rule must be applied with the antiderivative that equals $0$ at the left
+    end.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: ¿Qué pasa con la constante al restar?
+  en: What happens to the constant when subtracting?
+explicacion:
+  es: 'Vale cualquiera: $(G(b) + C) - (G(a) + C) = G(b) - G(a)$ ([[regla-de-barrow|regla de Barrow]]).'
+  en: 'Any one works: $(G(b) + C) - (G(a) + C) = G(b) - G(a)$ ([[regla-de-barrow|Barrow''s rule]]).'

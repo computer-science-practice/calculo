@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- valor-medio-de-una-funcion
+enunciado:
+  es: ¿En qué $c$ de $[0, 2]$ alcanza $f(x) = 3x^2$ su valor medio en ese intervalo?
+  en: At which $c$ in $[0, 2]$ does $f(x) = 3x^2$ attain its mean value on that interval?
+respuesta:
+  valor: 2/raiz(3)
+etiqueta:
+  es: $c =$
+  en: $c =$
+pistas:
+- es: Calcula primero el valor medio.
+  en: Find the mean value first.
+explicacion:
+  es: $\bar{f} = \dfrac{1}{2} \cdot 8 = 4$, y $3c^2 = 4$ da $c = \dfrac{2}{\sqrt{3}}$ ([[valor-medio-de-una-funcion|valor
+    medio]]).
+  en: $\bar{f} = \dfrac{1}{2} \cdot 8 = 4$, and $3c^2 = 4$ gives $c = \dfrac{2}{\sqrt{3}}$ ([[valor-medio-de-una-funcion|mean
+    value]]).

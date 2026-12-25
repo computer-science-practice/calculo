@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- sumas-de-riemann
+enunciado:
+  es: $f$ es creciente en $[0, 4]$, con $f(0) = 1$ y $f(4) = 9$. Con $n$ trozos iguales, ¿cuánto vale
+    la suma superior menos la inferior? Escríbelo con $n$.
+  en: $f$ is increasing on $[0, 4]$, with $f(0) = 1$ and $f(4) = 9$. With $n$ equal pieces, what is the
+    upper sum minus the lower sum? Write it in terms of $n$.
+respuesta:
+  valor: 32/n
+naturales:
+- n
+variables:
+- n
+pistas:
+- es: Al restar, casi todos los rectángulos se anulan.
+  en: When subtracting, almost all rectangles cancel out.
+explicacion:
+  es: 'Queda $(f(4) - f(0))\Delta x = 8 \cdot \dfrac{4}{n} = \dfrac{32}{n}$, que tiende a $0$: por eso
+    las funciones crecientes son integrables ([[sumas-de-riemann|sumas de Riemann]]).'
+  en: 'What is left is $(f(4) - f(0))\Delta x = 8 \cdot \dfrac{4}{n} = \dfrac{32}{n}$, which tends to
+    $0$: that is why increasing functions are integrable ([[sumas-de-riemann|Riemann sums]]).'

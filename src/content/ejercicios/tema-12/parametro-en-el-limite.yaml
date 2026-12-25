@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- regla-de-barrow
+enunciado:
+  es: ¿Para qué $k > 0$ es $\displaystyle\int_0^k (2x + 1)\,dx = 12$?
+  en: For which $k > 0$ is $\displaystyle\int_0^k (2x + 1)\,dx = 12$?
+respuesta:
+  valor: '3'
+etiqueta:
+  es: $k =$
+  en: $k =$
+pistas:
+- es: Aplica Barrow y resuelve la ecuación.
+  en: Apply Barrow and solve the equation.
+explicacion:
+  es: $k^2 + k = 12$ da $k = 3$ o $k = -4$; solo vale el positivo ([[regla-de-barrow|regla de Barrow]]).
+  en: $k^2 + k = 12$ gives $k = 3$ or $k = -4$; only the positive one is valid ([[regla-de-barrow|Barrow's
+    rule]]).

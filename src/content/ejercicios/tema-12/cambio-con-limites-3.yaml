@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- regla-de-barrow
+enunciado:
+  es: Calcula $\displaystyle\int_{1}^{2} x(x - 1)^5\,dx$ con el cambio $t = x - 1$.
+  en: Find $\displaystyle\int_{1}^{2} x(x - 1)^5\,dx$ with the substitution $t = x - 1$.
+respuesta:
+  valor: 13/42
+pistas:
+- es: Cambia también los límites.
+  en: Change the limits too.
+explicacion:
+  es: 'Los límites pasan a ser $0$ y $1$: $\displaystyle\int_{0}^{1} \left(t^6 + t^5\right)\,dt = \dfrac{13}{42}$
+    ([[regla-de-barrow|Barrow con cambio de variable]]).'
+  en: 'The limits become $0$ and $1$: $\displaystyle\int_{0}^{1} \left(t^6 + t^5\right)\,dt = \dfrac{13}{42}$
+    ([[regla-de-barrow|Barrow with a substitution]]).'

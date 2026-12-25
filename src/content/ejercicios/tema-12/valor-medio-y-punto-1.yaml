@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- valor-medio-de-una-funcion
+enunciado:
+  es: Halla el valor medio de $f(x) = \sqrt{x}$ en $[0, 4]$ y el punto $c$ donde lo alcanza.
+  en: Find the mean value of $f(x) = \sqrt{x}$ on $[0, 4]$ and the point $c$ where it is attained.
+respuesta:
+  punto:
+  - 4/3
+  - 16/9
+etiqueta:
+  es: $(\bar{f}, c) =$
+  en: $(\bar{f}, c) =$
+pistas:
+- es: $\bar{f} = \dfrac{1}{b - a}\displaystyle\int_a^b f$; después, resuelve $f(c) = \bar{f}$.
+  en: $\bar{f} = \dfrac{1}{b - a}\displaystyle\int_a^b f$; then solve $f(c) = \bar{f}$.
+explicacion:
+  es: 'La integral es $\dfrac{16}{3}$ y el intervalo mide $4$: $\bar{f} = \dfrac{4}{3}$. De $f(c) = \dfrac{4}{3}$
+    sale $c = \dfrac{16}{9}$ ([[valor-medio-de-una-funcion|valor medio]]).'
+  en: 'The integral is $\dfrac{16}{3}$ and the interval measures $4$: $\bar{f} = \dfrac{4}{3}$. From $f(c)
+    = \dfrac{4}{3}$ we get $c = \dfrac{16}{9}$ ([[valor-medio-de-una-funcion|mean value]]).'

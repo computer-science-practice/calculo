@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- integral-definida
+enunciado:
+  es: En $[0, 4]$, el área entre la gráfica de $f$ y el eje es $5$ por encima y $2$ por debajo. ¿Cuánto
+    vale $\displaystyle\int_0^4 f(x)\,dx$?
+  en: On $[0, 4]$, the area between the graph of $f$ and the axis is $5$ above and $2$ below. What is
+    $\displaystyle\int_0^4 f(x)\,dx$?
+respuesta:
+  valor: '3'
+pistas:
+- es: Lo que queda por debajo cuenta en negativo.
+  en: What lies below counts as negative.
+explicacion:
+  es: 'Es el área de arriba menos la de abajo: $5 - 2 = 3$ ([[integral-definida|integral definida]]).'
+  en: 'It is the area above minus the area below: $5 - 2 = 3$ ([[integral-definida|definite integral]]).'

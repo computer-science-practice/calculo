@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- regla-de-barrow
+enunciado:
+  es: Calcula $\displaystyle\int_{0}^{\pi} \operatorname{sen}^2 x\,dx$.
+  en: Find $\displaystyle\int_{0}^{\pi} \operatorname{sen}^2 x\,dx$.
+respuesta:
+  valor: pi/2
+pistas:
+- es: Primero la primitiva, con el método que haga falta.
+  en: First the antiderivative, with whatever method is needed.
+explicacion:
+  es: Una primitiva es $\dfrac{x}{2} - \dfrac{\operatorname{sen}(2x)}{4}$. En $\pi$ vale $\dfrac{\pi}{2}$
+    y en $0$, $0$; la resta es $\dfrac{\pi}{2}$ ([[regla-de-barrow|regla de Barrow]]).
+  en: One antiderivative is $\dfrac{x}{2} - \dfrac{\operatorname{sen}(2x)}{4}$. At $\pi$ it equals $\dfrac{\pi}{2}$
+    and at $0$, $0$; the difference is $\dfrac{\pi}{2}$ ([[regla-de-barrow|Barrow's rule]]).

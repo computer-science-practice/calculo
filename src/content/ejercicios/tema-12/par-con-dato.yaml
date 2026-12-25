@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- propiedades-de-la-integral
+enunciado:
+  es: $f$ es par y $\displaystyle\int_{-4}^4 f = 10$. ¿Cuánto vale $\displaystyle\int_0^4 (f(x) + x)\,dx$?
+  en: $f$ is even and $\displaystyle\int_{-4}^4 f = 10$. What is $\displaystyle\int_0^4 (f(x) + x)\,dx$?
+respuesta:
+  valor: '13'
+pistas:
+- es: En una función par, las dos mitades son iguales.
+  en: For an even function, both halves are equal.
+explicacion:
+  es: $\displaystyle\int_0^4 f = 5$ y $\displaystyle\int_0^4 x\,dx = 8$ ([[propiedades-de-la-integral|simetría]]).
+  en: $\displaystyle\int_0^4 f = 5$ and $\displaystyle\int_0^4 x\,dx = 8$ ([[propiedades-de-la-integral|symmetry]]).

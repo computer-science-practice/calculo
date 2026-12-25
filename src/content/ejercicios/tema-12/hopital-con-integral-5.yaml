@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- teorema-fundamental-del-calculo
+enunciado:
+  es: Calcula $\displaystyle\lim_{x \to 0} \frac{1}{x^4}\int_0^x \operatorname{arctg}(t^3)\,dt$.
+  en: Find $\displaystyle\lim_{x \to 0} \frac{1}{x^4}\int_0^x \operatorname{arctg}(t^3)\,dt$.
+respuesta:
+  valor: 1/4
+pistas:
+- es: 'Es $\dfrac{0}{0}$: usa L''Hôpital y el teorema fundamental.'
+  en: 'It is $\dfrac{0}{0}$: use L''Hôpital and the fundamental theorem.'
+explicacion:
+  es: Al derivar arriba y abajo queda $\dfrac{\operatorname{arctg}(x^3)}{4x^3}$, que tiende a $\dfrac{1}{4}$
+    ([[teorema-fundamental-del-calculo|teorema fundamental]] y [[regla-de-lhopital|regla de L'Hôpital]]).
+  en: Differentiating top and bottom gives $\dfrac{\operatorname{arctg}(x^3)}{4x^3}$, which tends to $\dfrac{1}{4}$
+    ([[teorema-fundamental-del-calculo|fundamental theorem]] and [[regla-de-lhopital|L'Hôpital's rule]]).

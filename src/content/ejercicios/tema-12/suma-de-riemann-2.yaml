@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- sumas-de-riemann
+enunciado:
+  es: Calcula la suma de Riemann de $f(x) = x^2$ en $[0, 3]$ con $3$ trozos iguales y los extremos izquierdos.
+  en: Find the Riemann sum of $f(x) = x^2$ on $[0, 3]$ with $3$ equal pieces and the left ends.
+respuesta:
+  valor: '5'
+pistas:
+- es: La base de cada rectángulo mide $1$.
+  en: The base of each rectangle measures $1$.
+explicacion:
+  es: Las alturas son $0$, $1$, $4$. Se suman y se multiplican por la base, $1$ ([[sumas-de-riemann|sumas
+    de Riemann]]).
+  en: The heights are $0$, $1$, $4$. Add them and multiply by the base, $1$ ([[sumas-de-riemann|Riemann
+    sums]]).

@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- propiedades-de-la-integral
+enunciado:
+  es: $f(x) = 2x$ si $x < 1$ y $f(x) = 3$ si $x \geq 1$. Calcula $\displaystyle\int_0^4 f$.
+  en: $f(x) = 2x$ if $x < 1$ and $f(x) = 3$ if $x \geq 1$. Find $\displaystyle\int_0^4 f$.
+respuesta:
+  valor: '10'
+pistas:
+- es: Parte la integral en $1$.
+  en: Split the integral at $1$.
+explicacion:
+  es: $\displaystyle\int_0^1 2x\,dx + \int_1^4 3\,dx = 1 + 9 = 10$. La discontinuidad en $1$ no molesta
+    ([[propiedades-de-la-integral|partir el intervalo]]).
+  en: $\displaystyle\int_0^1 2x\,dx + \int_1^4 3\,dx = 1 + 9 = 10$. The discontinuity at $1$ does no harm
+    ([[propiedades-de-la-integral|splitting the interval]]).

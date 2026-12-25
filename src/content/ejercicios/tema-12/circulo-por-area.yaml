@@ -1,0 +1,33 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- integral-definida
+enunciado:
+  es: La gráfica de $f$ es media circunferencia de radio $2$ por encima del eje. ¿Cuánto vale $\displaystyle\int_{-2}^2
+    f(x)\,dx$?
+  en: The graph of $f$ is a semicircle of radius $2$ above the axis. What is $\displaystyle\int_{-2}^2
+    f(x)\,dx$?
+figura:
+  grafica:
+    descripcion:
+      es: Media circunferencia de radio 2 centrada en el origen, por encima del eje horizontal.
+      en: Semicircle of radius 2 centred at the origin, above the horizontal axis.
+    x:
+    - -3
+    - 3
+    y:
+    - -1
+    - 3
+    curvas:
+    - f: raiz(4 - x^2)
+      desde: -2
+      hasta: 2
+      etiqueta: $f$
+respuesta:
+  valor: 2pi
+pistas:
+- es: Es el área de medio círculo.
+  en: It is the area of half a disc.
+explicacion:
+  es: $\dfrac{\pi \cdot 2^2}{2} = 2\pi$ ([[integral-definida|integral definida]]).
+  en: $\dfrac{\pi \cdot 2^2}{2} = 2\pi$ ([[integral-definida|definite integral]]).

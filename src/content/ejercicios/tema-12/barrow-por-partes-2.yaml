@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- regla-de-barrow
+enunciado:
+  es: Calcula por partes $\displaystyle\int_{0}^{\pi} x \operatorname{sen} x\,dx$.
+  en: Integrate by parts $\displaystyle\int_{0}^{\pi} x \operatorname{sen} x\,dx$.
+respuesta:
+  valor: pi
+pistas:
+- es: $\displaystyle\int_a^b u\,dv = \Big[uv\Big]_a^b - \int_a^b v\,du$.
+  en: $\displaystyle\int_a^b u\,dv = \Big[uv\Big]_a^b - \int_a^b v\,du$.
+explicacion:
+  es: Una primitiva es $\operatorname{sen} x - x \cos x$. Entre $0$ y $\pi$ da $\pi$ ([[regla-de-barrow|Barrow
+    por partes]]).
+  en: One antiderivative is $\operatorname{sen} x - x \cos x$. Between $0$ and $\pi$ it gives $\pi$ ([[regla-de-barrow|Barrow
+    by parts]]).

@@ -1,0 +1,16 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- valor-medio-de-una-funcion
+enunciado:
+  es: ¿Cuál es el valor medio de $f(x) = x^2$ en $[0, 3]$?
+  en: What is the mean value of $f(x) = x^2$ on $[0, 3]$?
+respuesta:
+  valor: '3'
+pistas:
+- es: Divide la integral entre la longitud del intervalo.
+  en: Divide the integral by the length of the interval.
+explicacion:
+  es: 'La integral es $9$ y el intervalo mide $3$: el [[valor-medio-de-una-funcion|valor medio]] es $3$.'
+  en: 'The integral is $9$ and the interval measures $3$: the [[valor-medio-de-una-funcion|mean value]]
+    is $3$.'

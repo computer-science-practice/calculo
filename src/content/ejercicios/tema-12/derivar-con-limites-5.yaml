@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- teorema-fundamental-del-calculo
+enunciado:
+  es: Halla la derivada de $F(x) = \displaystyle\int_{1}^{x^3} \dfrac{\operatorname{sen} t}{t}\,dt$.
+  en: Find the derivative of $F(x) = \displaystyle\int_{1}^{x^3} \dfrac{\operatorname{sen} t}{t}\,dt$.
+respuesta:
+  valor: 3sen(x^3)/x
+etiqueta:
+  es: $F'(x) =$
+  en: $F'(x) =$
+variables:
+- x
+pistas:
+- es: Usa la regla de la cadena con cada límite que dependa de $x$.
+  en: Use the chain rule for each limit that depends on $x$.
+explicacion:
+  es: '$F''(x) = f(v)\,v'' - f(u)\,u''$, con $u = 1$ y $v = x^3$: sale $\dfrac{3 \operatorname{sen}(x^3)}{x}$
+    ([[teorema-fundamental-del-calculo|teorema fundamental]]).'
+  en: '$F''(x) = f(v)\,v'' - f(u)\,u''$, with $u = 1$ and $v = x^3$: we get $\dfrac{3 \operatorname{sen}(x^3)}{x}$
+    ([[teorema-fundamental-del-calculo|fundamental theorem]]).'

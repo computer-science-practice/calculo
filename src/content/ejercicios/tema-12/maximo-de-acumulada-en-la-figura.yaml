@@ -1,0 +1,38 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- teorema-fundamental-del-calculo
+enunciado:
+  es: La figura es la gráfica de $f$ y $F(x) = \displaystyle\int_0^x f(t)\,dt$. ¿En qué $x$ de $[0, 6]$
+    alcanza $F$ su máximo absoluto?
+  en: The figure is the graph of $f$ and $F(x) = \displaystyle\int_0^x f(t)\,dt$. At which $x$ in $[0,
+    6]$ does $F$ attain its absolute maximum?
+figura:
+  grafica:
+    descripcion:
+      es: Recta y = 3 − x entre 0 y 6, que corta al eje en x = 3.
+      en: Line y = 3 − x between 0 and 6, crossing the axis at x = 3.
+    x:
+    - -1
+    - 7
+    y:
+    - -4
+    - 4
+    curvas:
+    - f: 3 - x
+      desde: 0
+      hasta: 6
+      etiqueta: $f$
+respuesta:
+  valor: '3'
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: $F$ crece mientras $f$ es positiva.
+  en: $F$ increases while $f$ is positive.
+explicacion:
+  es: '$F'' = f$ es positiva hasta $3$ y negativa después: se acumula área hasta $3$ y luego se resta
+    ([[teorema-fundamental-del-calculo|teorema fundamental]]).'
+  en: '$F'' = f$ is positive until $3$ and negative after: area accumulates until $3$ and then is subtracted
+    ([[teorema-fundamental-del-calculo|fundamental theorem]]).'

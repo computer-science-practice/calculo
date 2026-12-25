@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- regla-de-barrow
+enunciado:
+  es: Calcula por partes $\displaystyle\int_{1}^{e} x \ln x\,dx$.
+  en: Integrate by parts $\displaystyle\int_{1}^{e} x \ln x\,dx$.
+respuesta:
+  valor: (e^2 + 1)/4
+pistas:
+- es: $\displaystyle\int_a^b u\,dv = \Big[uv\Big]_a^b - \int_a^b v\,du$.
+  en: $\displaystyle\int_a^b u\,dv = \Big[uv\Big]_a^b - \int_a^b v\,du$.
+explicacion:
+  es: Una primitiva es $\dfrac{x^2 \ln x}{2} - \dfrac{x^2}{4}$. Entre $1$ y $e$ da $\dfrac{e^2 + 1}{4}$
+    ([[regla-de-barrow|Barrow por partes]]).
+  en: One antiderivative is $\dfrac{x^2 \ln x}{2} - \dfrac{x^2}{4}$. Between $1$ and $e$ it gives $\dfrac{e^2
+    + 1}{4}$ ([[regla-de-barrow|Barrow by parts]]).

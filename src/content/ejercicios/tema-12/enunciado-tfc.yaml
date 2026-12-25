@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- teorema-fundamental-del-calculo
+enunciado:
+  es: ¿Qué dice el teorema fundamental del cálculo, si $f$ es continua?
+  en: What does the fundamental theorem of calculus say, if $f$ is continuous?
+opciones:
+- texto:
+    es: La derivada de $\displaystyle\int_a^x f(t)\,dt$ es $f(x)$
+    en: The derivative of $\displaystyle\int_a^x f(t)\,dt$ is $f(x)$
+  correcta: true
+  porque:
+    es: El área acumulada crece al ritmo de $f$.
+    en: The accumulated area grows at the rate of $f$.
+- texto:
+    es: La derivada de $\displaystyle\int_a^b f(t)\,dt$ es $f(b)$
+    en: The derivative of $\displaystyle\int_a^b f(t)\,dt$ is $f(b)$
+  porque:
+    es: Con límites fijos es un número, con derivada $0$.
+    en: With fixed limits it is a number, with derivative $0$.
+- texto:
+    es: La integral de $f$ en $[a, b]$ es $f(b) - f(a)$
+    en: The integral of $f$ on $[a, b]$ is $f(b) - f(a)$
+  porque:
+    es: Hay que restar los valores de una primitiva, no de $f$.
+    en: The values of an antiderivative must be subtracted, not those of $f$.
+- texto:
+    es: La integral de $f'$ es siempre $0$
+    en: The integral of $f'$ is always $0$
+  porque:
+    es: Es $f(b) - f(a)$.
+    en: It is $f(b) - f(a)$.
+pistas:
+- es: Piensa en cuánto aumenta el área si $x$ avanza un poco.
+  en: Think of how much the area grows if $x$ moves a little.
+explicacion:
+  es: El trozo nuevo es casi un rectángulo de base $h$ y altura $f(x)$ ([[teorema-fundamental-del-calculo|teorema
+    fundamental]]).
+  en: The new piece is almost a rectangle with base $h$ and height $f(x)$ ([[teorema-fundamental-del-calculo|fundamental
+    theorem]]).

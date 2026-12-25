@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- teorema-fundamental-del-calculo
+enunciado:
+  es: ¿Dónde es decreciente $F(x) = \displaystyle\int_0^x (t^2 - 4)e^{t^2}dt$? Escribe el intervalo abierto.
+  en: Where is $F(x) = \displaystyle\int_0^x (t^2 - 4)e^{t^2}dt$ decreasing? Write the open interval.
+respuesta:
+  intervalo: (-2; 2)
+pistas:
+- es: $F'(x) = (x^2 - 4)e^{x^2}$.
+  en: $F'(x) = (x^2 - 4)e^{x^2}$.
+explicacion:
+  es: La exponencial es positiva, así que $F'(x) < 0$ si $x^2 < 4$ ([[teorema-fundamental-del-calculo|teorema
+    fundamental]]).
+  en: The exponential is positive, so $F'(x) < 0$ if $x^2 < 4$ ([[teorema-fundamental-del-calculo|fundamental
+    theorem]]).

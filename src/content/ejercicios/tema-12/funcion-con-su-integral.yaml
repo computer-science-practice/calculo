@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- integral-definida
+enunciado:
+  es: $f$ es continua y $f(x) = x + 3\displaystyle\int_0^1 f(t)\,dt$. ¿Cuánto vale $\displaystyle\int_0^1
+    f(t)\,dt$?
+  en: $f$ is continuous and $f(x) = x + 3\displaystyle\int_0^1 f(t)\,dt$. What is $\displaystyle\int_0^1
+    f(t)\,dt$?
+respuesta:
+  valor: -1/4
+pistas:
+- es: 'La integral es un número: llámalo $I$.'
+  en: 'The integral is a number: call it $I$.'
+explicacion:
+  es: '$f(x) = x + 3I$. Al integrar entre $0$ y $1$: $I = \dfrac{1}{2} + 3I$, así que $I = -\dfrac{1}{4}$
+    ([[integral-definida|integral definida]]).'
+  en: '$f(x) = x + 3I$. Integrating between $0$ and $1$: $I = \dfrac{1}{2} + 3I$, so $I = -\dfrac{1}{4}$
+    ([[integral-definida|definite integral]]).'

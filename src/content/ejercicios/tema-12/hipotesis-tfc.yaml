@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- teorema-fundamental-del-calculo
+enunciado:
+  es: $f(x) = 0$ si $x < 1$ y $f(x) = 1$ si $x \geq 1$. ¿Qué pasa con $F(x) = \displaystyle\int_0^x f(t)\,dt$
+    en $x = 1$?
+  en: $f(x) = 0$ if $x < 1$ and $f(x) = 1$ if $x \geq 1$. What happens to $F(x) = \displaystyle\int_0^x
+    f(t)\,dt$ at $x = 1$?
+opciones:
+- texto:
+    es: Tiene un salto, igual que $f$
+    en: It has a jump, like $f$
+  porque:
+    es: El área acumulada no salta.
+    en: The accumulated area does not jump.
+- texto:
+    es: No existe, porque $f$ no es integrable
+    en: It does not exist, because $f$ is not integrable
+  porque:
+    es: Con una sola discontinuidad de salto sí lo es.
+    en: With a single jump discontinuity it is.
+- texto:
+    es: Es derivable, con $F'(1) = 1$
+    en: It is differentiable, with $F'(1) = 1$
+  porque:
+    es: $f$ no es continua en $1$, y la derivada por la izquierda es $0$.
+    en: $f$ is not continuous at $1$, and the left derivative is $0$.
+- texto:
+    es: Es continua, pero no derivable
+    en: It is continuous, but not differentiable
+  correcta: true
+  porque:
+    es: 'Vale $0$ antes y $x - 1$ después: un punto anguloso.'
+    en: 'It is $0$ before and $x - 1$ after: a corner.'
+pistas:
+- es: Escribe la fórmula de $F$ en cada lado.
+  en: Write the formula of $F$ on each side.
+explicacion:
+  es: $F(x) = 0$ si $x < 1$ y $F(x) = x - 1$ si $x \geq 1$. El [[teorema-fundamental-del-calculo|teorema
+    fundamental]] pide que $f$ sea continua.
+  en: $F(x) = 0$ if $x < 1$ and $F(x) = x - 1$ if $x \geq 1$. The [[teorema-fundamental-del-calculo|fundamental
+    theorem]] requires $f$ to be continuous.

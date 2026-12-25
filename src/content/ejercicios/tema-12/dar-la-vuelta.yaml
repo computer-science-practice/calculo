@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- propiedades-de-la-integral
+enunciado:
+  es: $\displaystyle\int_1^4 f = 6$. ¿Cuánto vale $\displaystyle\int_4^1 2f$?
+  en: $\displaystyle\int_1^4 f = 6$. What is $\displaystyle\int_4^1 2f$?
+respuesta:
+  valor: '-12'
+pistas:
+- es: Al dar la vuelta a los límites cambia el signo.
+  en: Reversing the limits changes the sign.
+explicacion:
+  es: $\displaystyle\int_4^1 2f = -2\int_1^4 f = -12$ ([[propiedades-de-la-integral|propiedades]]).
+  en: $\displaystyle\int_4^1 2f = -2\int_1^4 f = -12$ ([[propiedades-de-la-integral|properties]]).

@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- teorema-fundamental-del-calculo
+enunciado:
+  es: $f$ es continua y $\displaystyle\int_a^x f(t)\,dt = x^3 - 8$ para todo $x$. ¿Cuánto vale $a$?
+  en: $f$ is continuous and $\displaystyle\int_a^x f(t)\,dt = x^3 - 8$ for every $x$. What is $a$?
+respuesta:
+  valor: '2'
+etiqueta:
+  es: $a =$
+  en: $a =$
+pistas:
+- es: ¿Cuánto vale la integral si $x = a$?
+  en: What is the integral if $x = a$?
+explicacion:
+  es: 'Con $x = a$ la integral es $0$: $a^3 - 8 = 0$, $a = 2$. Y $f(x) = 3x^2$ ([[teorema-fundamental-del-calculo|función
+    integral]]).'
+  en: 'With $x = a$ the integral is $0$: $a^3 - 8 = 0$, $a = 2$. And $f(x) = 3x^2$ ([[teorema-fundamental-del-calculo|integral
+    function]]).'

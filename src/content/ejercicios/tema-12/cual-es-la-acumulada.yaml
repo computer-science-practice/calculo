@@ -1,0 +1,67 @@
+tipo: test
+dificultad: media
+conceptos:
+- teorema-fundamental-del-calculo
+enunciado:
+  es: En la figura están $f$ y otras curvas. ¿Cuál es $F(x) = \displaystyle\int_0^x f(t)\,dt$?
+  en: The figure shows $f$ and other curves. Which one is $F(x) = \displaystyle\int_0^x f(t)\,dt$?
+figura:
+  grafica:
+    descripcion:
+      es: 'La recta f, y = x, y tres parábolas: A pasa por el origen con el vértice ahí, B es la misma
+        una unidad más arriba y C es la de A hacia abajo.'
+      en: 'The line f, y = x, and three parabolas: A has its vertex at the origin, B is the same one unit
+        higher and C is A turned downwards.'
+    x:
+    - -3
+    - 3
+    y:
+    - -3
+    - 4
+    curvas:
+    - f: x
+      etiqueta: $f$
+      discontinua: true
+    - f: x^2/2
+      etiqueta: $A$
+      color: 1
+    - f: x^2/2 + 1
+      etiqueta: $B$
+      color: 2
+    - f: -x^2/2
+      etiqueta: $C$
+      color: 3
+opciones:
+- texto:
+    es: Ninguna de las tres
+    en: None of the three
+  porque:
+    es: $A$ cumple las dos condiciones.
+    en: $A$ satisfies both conditions.
+- texto:
+    es: La curva $C$
+    en: The curve $C$
+  porque:
+    es: Su derivada es $-x$.
+    en: Its derivative is $-x$.
+- texto:
+    es: La curva $B$
+    en: The curve $B$
+  porque:
+    es: Es una primitiva de $f$, pero vale $1$ en $0$.
+    en: It is an antiderivative of $f$, but it equals $1$ at $0$.
+- texto:
+    es: La curva $A$
+    en: The curve $A$
+  correcta: true
+  porque:
+    es: $F(0) = 0$ y $F' = f$.
+    en: $F(0) = 0$ and $F' = f$.
+pistas:
+- es: $F(0)$ tiene que ser $0$.
+  en: $F(0)$ must be $0$.
+explicacion:
+  es: $F(x) = \displaystyle\int_0^x t\,dt = \frac{x^2}{2}$ ([[teorema-fundamental-del-calculo|función
+    integral]]).
+  en: $F(x) = \displaystyle\int_0^x t\,dt = \frac{x^2}{2}$ ([[teorema-fundamental-del-calculo|integral
+    function]]).

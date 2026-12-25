@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- teorema-fundamental-del-calculo
+enunciado:
+  es: Halla los puntos críticos de $F(x) = \displaystyle\int_{x}^{x+1} (t^2 - 3t)\,dt$.
+  en: Find the critical points of $F(x) = \displaystyle\int_{x}^{x+1} (t^2 - 3t)\,dt$.
+respuesta:
+  soluciones:
+  - '1'
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: $F'(x) = f(x + 1) - f(x)$.
+  en: $F'(x) = f(x + 1) - f(x)$.
+explicacion:
+  es: $F'(x) = (x + 1)^2 - 3(x + 1) - x^2 + 3x = 2x - 2$, que se anula en $1$. Es el intervalo de longitud
+    $1$ con menor integral, centrado en el vértice $\dfrac{3}{2}$ ([[teorema-fundamental-del-calculo|teorema
+    fundamental]]).
+  en: $F'(x) = (x + 1)^2 - 3(x + 1) - x^2 + 3x = 2x - 2$, which vanishes at $1$. It is the interval of
+    length $1$ with the smallest integral, centred at the vertex $\dfrac{3}{2}$ ([[teorema-fundamental-del-calculo|fundamental
+    theorem]]).

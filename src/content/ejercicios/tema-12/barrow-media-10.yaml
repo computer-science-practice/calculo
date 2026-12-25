@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- regla-de-barrow
+enunciado:
+  es: Calcula $\displaystyle\int_{0}^{1} \dfrac{1}{\sqrt{4 - x^2}}\,dx$.
+  en: Find $\displaystyle\int_{0}^{1} \dfrac{1}{\sqrt{4 - x^2}}\,dx$.
+respuesta:
+  valor: pi/6
+pistas:
+- es: Primero la primitiva, con el método que haga falta.
+  en: First the antiderivative, with whatever method is needed.
+explicacion:
+  es: Una primitiva es $\operatorname{arcsen}\left(\dfrac{x}{2}\right)$. En $1$ vale $\dfrac{\pi}{6}$
+    y en $0$, $0$; la resta es $\dfrac{\pi}{6}$ ([[regla-de-barrow|regla de Barrow]]).
+  en: One antiderivative is $\operatorname{arcsen}\left(\dfrac{x}{2}\right)$. At $1$ it equals $\dfrac{\pi}{6}$
+    and at $0$, $0$; the difference is $\dfrac{\pi}{6}$ ([[regla-de-barrow|Barrow's rule]]).

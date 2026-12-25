@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- propiedades-de-la-integral
+enunciado:
+  es: En $[2, 6]$, $1 \leq f(x) \leq 3$. ¿Entre qué valores está $\displaystyle\int_2^6 f$? Escribe el
+    intervalo cerrado.
+  en: On $[2, 6]$, $1 \leq f(x) \leq 3$. Between which values does $\displaystyle\int_2^6 f$ lie? Write
+    the closed interval.
+respuesta:
+  intervalo: '[4; 12]'
+pistas:
+- es: Compara con dos rectángulos.
+  en: Compare with two rectangles.
+explicacion:
+  es: '$m(b - a) \leq \displaystyle\int_a^b f \leq M(b - a)$, con $b - a = 4$: entre $4$ y $12$ ([[propiedades-de-la-integral|propiedades]]).'
+  en: '$m(b - a) \leq \displaystyle\int_a^b f \leq M(b - a)$, with $b - a = 4$: between $4$ and $12$ ([[propiedades-de-la-integral|properties]]).'

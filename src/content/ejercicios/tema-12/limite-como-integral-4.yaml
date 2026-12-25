@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- integral-definida
+enunciado:
+  es: Calcula $\displaystyle\lim_{n \to \infty} \frac{1^4 + 2^4 + \dots + n^4}{n^5}$ viéndolo como una
+    integral.
+  en: Find $\displaystyle\lim_{n \to \infty} \frac{1^4 + 2^4 + \dots + n^4}{n^5}$ by seeing it as an integral.
+respuesta:
+  valor: 1/5
+pistas:
+- es: Busca $\Delta x = \dfrac{b - a}{n}$ y escribe el resto como $f(x_i)$.
+  en: Find $\Delta x = \dfrac{b - a}{n}$ and write the rest as $f(x_i)$.
+explicacion:
+  es: Es la suma de Riemann con extremos derechos de $x^4$ en $[0, 1]$. El límite es $\displaystyle\int_{0}^{1}
+    x^4\,dx = \dfrac{1}{5}$ ([[integral-definida|integral definida]]).
+  en: It is the Riemann sum with right ends of $x^4$ on $[0, 1]$. The limit is $\displaystyle\int_{0}^{1}
+    x^4\,dx = \dfrac{1}{5}$ ([[integral-definida|definite integral]]).

@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- propiedades-de-la-integral
+enunciado:
+  es: Calcula $\displaystyle\int_{-1}^{1} |x|(x + 1)\,dx$.
+  en: Find $\displaystyle\int_{-1}^{1} |x|(x + 1)\,dx$.
+respuesta:
+  valor: '1'
+pistas:
+- es: Parte el intervalo donde cambia de signo lo de dentro del valor absoluto.
+  en: Split the interval where the inside of the absolute value changes sign.
+explicacion:
+  es: Se parte en $0$ y se quita el valor absoluto en cada trozo. Las dos integrales dan $\dfrac{1}{6}
+    + \dfrac{5}{6} = 1$ ([[propiedades-de-la-integral|partir el intervalo]]).
+  en: Split it at $0$ and remove the absolute value on each piece. The two integrals give $\dfrac{1}{6}
+    + \dfrac{5}{6} = 1$ ([[propiedades-de-la-integral|splitting the interval]]).

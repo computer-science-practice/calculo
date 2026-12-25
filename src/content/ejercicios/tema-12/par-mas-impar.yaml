@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- propiedades-de-la-integral
+enunciado:
+  es: Calcula $\displaystyle\int_{-2}^{2} \left(x^3\cos x + 3x^2 + \operatorname{sen}(x^5)\right) dx$.
+  en: Find $\displaystyle\int_{-2}^{2} \left(x^3\cos x + 3x^2 + \operatorname{sen}(x^5)\right) dx$.
+respuesta:
+  valor: '16'
+pistas:
+- es: Separa las funciones impares.
+  en: Separate the odd functions.
+explicacion:
+  es: '$x^3\cos x$ y $\operatorname{sen}(x^5)$ son impares: su integral es $0$. Queda $2\displaystyle\int_0^2
+    3x^2 dx = 16$ ([[propiedades-de-la-integral|simetría]]).'
+  en: '$x^3\cos x$ and $\operatorname{sen}(x^5)$ are odd: their integral is $0$. What is left is $2\displaystyle\int_0^2
+    3x^2 dx = 16$ ([[propiedades-de-la-integral|symmetry]]).'

@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- regla-de-barrow
+enunciado:
+  es: Calcula por partes $\displaystyle\int_{0}^{1} xe^{2x}\,dx$.
+  en: Integrate by parts $\displaystyle\int_{0}^{1} xe^{2x}\,dx$.
+respuesta:
+  valor: (e^2 + 1)/4
+pistas:
+- es: $\displaystyle\int_a^b u\,dv = \Big[uv\Big]_a^b - \int_a^b v\,du$.
+  en: $\displaystyle\int_a^b u\,dv = \Big[uv\Big]_a^b - \int_a^b v\,du$.
+explicacion:
+  es: Una primitiva es $\dfrac{(2x - 1)e^{2x}}{4}$. Entre $0$ y $1$ da $\dfrac{e^2 + 1}{4}$ ([[regla-de-barrow|Barrow
+    por partes]]).
+  en: One antiderivative is $\dfrac{(2x - 1)e^{2x}}{4}$. Between $0$ and $1$ it gives $\dfrac{e^2 + 1}{4}$
+    ([[regla-de-barrow|Barrow by parts]]).

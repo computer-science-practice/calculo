@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- regla-de-barrow
+enunciado:
+  es: Alguien escribe $\displaystyle\int_0^2 2xe^{x^2}dx = \int_0^2 e^t dt = e^2 - 1$, con $t = x^2$.
+    ¿Qué falla?
+  en: Someone writes $\displaystyle\int_0^2 2xe^{x^2}dx = \int_0^2 e^t dt = e^2 - 1$, with $t = x^2$.
+    What is wrong?
+opciones:
+- texto:
+    es: No ha cambiado $dx$, y falta un factor $2x$
+    en: They did not change $dx$, and a factor $2x$ is missing
+  porque:
+    es: '$2x\,dx = dt$: eso está bien.'
+    en: '$2x\,dx = dt$: that is right.'
+- texto:
+    es: Hay que deshacer el cambio antes de sustituir
+    en: The substitution must be undone before evaluating
+  porque:
+    es: No hace falta si se cambian los límites.
+    en: It is not needed if the limits are changed.
+- texto:
+    es: La primitiva de $e^t$ no es $e^t$
+    en: The antiderivative of $e^t$ is not $e^t$
+  porque:
+    es: Sí lo es.
+    en: It is.
+- texto:
+    es: No ha cambiado los límites, que pasan a ser $0$ y $4$
+    en: They did not change the limits, which become $0$ and $4$
+  correcta: true
+  porque:
+    es: El resultado es $e^4 - 1$.
+    en: The result is $e^4 - 1$.
+pistas:
+- es: Cuando $x = 2$, ¿cuánto vale $t$?
+  en: When $x = 2$, what is $t$?
+explicacion:
+  es: $\displaystyle\int_0^4 e^t dt = e^4 - 1$ ([[regla-de-barrow|Barrow con cambio de variable]]).
+  en: $\displaystyle\int_0^4 e^t dt = e^4 - 1$ ([[regla-de-barrow|Barrow with a substitution]]).

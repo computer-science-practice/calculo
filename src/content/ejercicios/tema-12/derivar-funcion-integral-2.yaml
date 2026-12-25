@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- teorema-fundamental-del-calculo
+enunciado:
+  es: ¿Cuál es la derivada de $F(x) = \displaystyle\int_{2}^{x} \sqrt{t^4 + 1}\,dt$?
+  en: What is the derivative of $F(x) = \displaystyle\int_{2}^{x} \sqrt{t^4 + 1}\,dt$?
+respuesta:
+  valor: raiz(1 + x^4)
+etiqueta:
+  es: $F'(x) =$
+  en: $F'(x) =$
+variables:
+- x
+pistas:
+- es: No hace falta calcular la integral.
+  en: There is no need to calculate the integral.
+explicacion:
+  es: 'Por el [[teorema-fundamental-del-calculo|teorema fundamental]], la derivada es la función de dentro,
+    con $x$ en lugar de $t$: $\sqrt{1 + x^4}$.'
+  en: 'By the [[teorema-fundamental-del-calculo|fundamental theorem]], the derivative is the function
+    inside, with $x$ in place of $t$: $\sqrt{1 + x^4}$.'

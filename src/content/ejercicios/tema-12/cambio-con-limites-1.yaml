@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- regla-de-barrow
+enunciado:
+  es: Calcula $\displaystyle\int_{0}^{4} \dfrac{\sqrt{x}}{1 + \sqrt{x}}\,dx$ con el cambio $t = \sqrt{x}$.
+  en: Find $\displaystyle\int_{0}^{4} \dfrac{\sqrt{x}}{1 + \sqrt{x}}\,dx$ with the substitution $t = \sqrt{x}$.
+respuesta:
+  valor: 2ln(3)
+pistas:
+- es: Cambia también los límites.
+  en: Change the limits too.
+explicacion:
+  es: 'Los límites pasan a ser $0$ y $2$: $\displaystyle\int_{0}^{2} \dfrac{2t^2}{1 + t}\,dt = 2 \ln 3$
+    ([[regla-de-barrow|Barrow con cambio de variable]]).'
+  en: 'The limits become $0$ and $2$: $\displaystyle\int_{0}^{2} \dfrac{2t^2}{1 + t}\,dt = 2 \ln 3$ ([[regla-de-barrow|Barrow
+    with a substitution]]).'

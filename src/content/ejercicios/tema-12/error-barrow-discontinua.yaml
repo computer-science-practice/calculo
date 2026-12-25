@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- regla-de-barrow
+enunciado:
+  es: Alguien escribe $\displaystyle\int_{-1}^{2} \frac{dx}{x^2} = \left[-\frac{1}{x}\right]_{-1}^{2}
+    = -\frac{3}{2}$. ¿Cuál es el fallo?
+  en: Someone writes $\displaystyle\int_{-1}^{2} \frac{dx}{x^2} = \left[-\frac{1}{x}\right]_{-1}^{2} =
+    -\frac{3}{2}$. What is the mistake?
+opciones:
+- texto:
+    es: Ha restado al revés los valores en los extremos
+    en: They subtracted the end values in the wrong order
+  porque:
+    es: $-\frac{1}{2} - 1 = -\frac{3}{2}$.
+    en: $-\frac{1}{2} - 1 = -\frac{3}{2}$.
+- texto:
+    es: Falta la constante de integración $C$
+    en: The constant of integration $C$ is missing
+  porque:
+    es: En una integral definida no hace falta.
+    en: It is not needed in a definite integral.
+- texto:
+    es: La primitiva de $\dfrac{1}{x^2}$ no es $-\dfrac{1}{x}$
+    en: The antiderivative of $\dfrac{1}{x^2}$ is not $-\dfrac{1}{x}$
+  porque:
+    es: Sí lo es, en cada lado de $0$.
+    en: It is, on each side of $0$.
+- texto:
+    es: La función no es continua en $0$, que está en el intervalo
+    en: The function is not continuous at $0$, which is in the interval
+  correcta: true
+  porque:
+    es: Barrow pide continuidad en todo $[a, b]$.
+    en: Barrow requires continuity on the whole of $[a, b]$.
+pistas:
+- es: Una función positiva no puede tener integral negativa.
+  en: A positive function cannot have a negative integral.
+explicacion:
+  es: '$\dfrac{1}{x^2}$ no está acotada cerca de $0$: es una integral impropia (tema 14) ([[regla-de-barrow|regla
+    de Barrow]]).'
+  en: '$\dfrac{1}{x^2}$ is not bounded near $0$: it is an improper integral (topic 14) ([[regla-de-barrow|Barrow''s
+    rule]]).'

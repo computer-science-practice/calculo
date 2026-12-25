@@ -1,0 +1,16 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- propiedades-de-la-integral
+enunciado:
+  es: ¿Cuánto vale $\displaystyle\int_{-3}^{3} x^5\cos x\,dx$?
+  en: What is $\displaystyle\int_{-3}^{3} x^5\cos x\,dx$?
+respuesta:
+  valor: '0'
+pistas:
+- es: Mira si la función es par o impar.
+  en: Check whether the function is even or odd.
+explicacion:
+  es: '$x^5$ es impar y $\cos x$, par: el producto es impar, y en $[-3, 3]$ las dos mitades se anulan
+    ([[propiedades-de-la-integral|simetría]]).'
+  en: '$x^5$ is odd and $\cos x$, even: the product is odd, and on $[-3, 3]$ the two halves cancel ([[propiedades-de-la-integral|symmetry]]).'

@@ -1,0 +1,16 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- sumas-de-riemann
+enunciado:
+  es: Calcula la suma de Riemann de $f(x) = 4 - x$ en $[0, 4]$ con $2$ trozos iguales y los puntos medios.
+  en: Find the Riemann sum of $f(x) = 4 - x$ on $[0, 4]$ with $2$ equal pieces and the midpoints.
+respuesta:
+  valor: '8'
+pistas:
+- es: La base de cada rectángulo mide $2$.
+  en: The base of each rectangle measures $2$.
+explicacion:
+  es: Las alturas son $3$, $1$. Se suman y se multiplican por la base, $2$ ([[sumas-de-riemann|sumas de
+    Riemann]]).
+  en: The heights are $3$, $1$. Add them and multiply by the base, $2$ ([[sumas-de-riemann|Riemann sums]]).

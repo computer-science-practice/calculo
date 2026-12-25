@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- regla-de-barrow
+enunciado:
+  es: Calcula $\displaystyle\int_{0}^{\ln 3} \dfrac{1}{1 + e^x}\,dx$ con el cambio $t = e^x$.
+  en: Find $\displaystyle\int_{0}^{\ln 3} \dfrac{1}{1 + e^x}\,dx$ with the substitution $t = e^x$.
+respuesta:
+  valor: ln(3/2)
+pistas:
+- es: Cambia también los límites.
+  en: Change the limits too.
+explicacion:
+  es: 'Los límites pasan a ser $1$ y $3$: $\displaystyle\int_{1}^{3} \dfrac{1}{t(1 + t)}\,dt = \ln\left(\dfrac{3}{2}\right)$
+    ([[regla-de-barrow|Barrow con cambio de variable]]).'
+  en: 'The limits become $1$ and $3$: $\displaystyle\int_{1}^{3} \dfrac{1}{t(1 + t)}\,dt = \ln\left(\dfrac{3}{2}\right)$
+    ([[regla-de-barrow|Barrow with a substitution]]).'

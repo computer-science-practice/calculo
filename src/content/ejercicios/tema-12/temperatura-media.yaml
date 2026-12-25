@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- valor-medio-de-una-funcion
+enunciado:
+  es: La temperatura de un día es $T(t) = 15 + 8\operatorname{sen}\left(\dfrac{\pi t}{12}\right)$ grados,
+    con $t$ en horas. ¿Cuál es la temperatura media entre $t = 0$ y $t = 12$?
+  en: The temperature on one day is $T(t) = 15 + 8\operatorname{sen}\left(\dfrac{\pi t}{12}\right)$ degrees,
+    with $t$ in hours. What is the mean temperature between $t = 0$ and $t = 12$?
+respuesta:
+  valor: 15 + 16/pi
+pistas:
+- es: $\displaystyle\int_0^{12} \operatorname{sen}\left(\frac{\pi t}{12}\right) dt = \frac{24}{\pi}$.
+  en: $\displaystyle\int_0^{12} \operatorname{sen}\left(\frac{\pi t}{12}\right) dt = \frac{24}{\pi}$.
+explicacion:
+  es: $\dfrac{1}{12}\left(180 + 8 \cdot \dfrac{24}{\pi}\right) = 15 + \dfrac{16}{\pi} \approx 20{,}1$
+    ([[valor-medio-de-una-funcion|valor medio]]).
+  en: $\dfrac{1}{12}\left(180 + 8 \cdot \dfrac{24}{\pi}\right) = 15 + \dfrac{16}{\pi} \approx 20{,}1$
+    ([[valor-medio-de-una-funcion|mean value]]).

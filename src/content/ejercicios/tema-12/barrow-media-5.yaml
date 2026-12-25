@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- regla-de-barrow
+enunciado:
+  es: Calcula $\displaystyle\int_{1}^{2} \dfrac{1}{x^2 + x}\,dx$.
+  en: Find $\displaystyle\int_{1}^{2} \dfrac{1}{x^2 + x}\,dx$.
+respuesta:
+  valor: ln(4/3)
+pistas:
+- es: Primero la primitiva, con el método que haga falta.
+  en: First the antiderivative, with whatever method is needed.
+explicacion:
+  es: Una primitiva es $\ln |x| - \ln |x + 1|$. En $2$ vale $\ln\left(\dfrac{2}{3}\right)$ y en $1$, $-\ln
+    2$; la resta es $\ln\left(\dfrac{4}{3}\right)$ ([[regla-de-barrow|regla de Barrow]]).
+  en: One antiderivative is $\ln |x| - \ln |x + 1|$. At $2$ it equals $\ln\left(\dfrac{2}{3}\right)$ and
+    at $1$, $-\ln 2$; the difference is $\ln\left(\dfrac{4}{3}\right)$ ([[regla-de-barrow|Barrow's rule]]).

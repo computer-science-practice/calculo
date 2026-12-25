@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- regla-de-barrow
+enunciado:
+  es: Calcula $\displaystyle\int_{0}^{9} \sqrt{x}\,dx$.
+  en: Find $\displaystyle\int_{0}^{9} \sqrt{x}\,dx$.
+respuesta:
+  valor: '18'
+pistas:
+- es: Halla una primitiva y resta sus valores en los extremos.
+  en: Find an antiderivative and subtract its values at the ends.
+explicacion:
+  es: 'Con la primitiva $\dfrac{2x \sqrt{x}}{3}$: $18$ sale de restar el valor en $9$, $18$, y el valor
+    en $0$, $0$ ([[regla-de-barrow|regla de Barrow]]).'
+  en: 'With the antiderivative $\dfrac{2x \sqrt{x}}{3}$: $18$ comes from subtracting the value at $9$,
+    $18$, and the value at $0$, $0$ ([[regla-de-barrow|Barrow''s rule]]).'

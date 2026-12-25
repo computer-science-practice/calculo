@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- integral-definida
+enunciado:
+  es: Con $\displaystyle\sum_{i=1}^{n} i = \frac{n(n + 1)}{2}$, ¿cuál es la suma de Riemann con extremos
+    derechos de $f(x) = 6x$ en $[0, 1]$ con $n$ trozos? Escríbela con $n$.
+  en: Using $\displaystyle\sum_{i=1}^{n} i = \frac{n(n + 1)}{2}$, what is the Riemann sum with right ends
+    of $f(x) = 6x$ on $[0, 1]$ with $n$ pieces? Write it in terms of $n$.
+respuesta:
+  valor: 3(n + 1)/n
+naturales:
+- n
+variables:
+- n
+pistas:
+- es: $S_n = \displaystyle\sum_{i=1}^{n} 6 \cdot \frac{i}{n} \cdot \frac{1}{n}$.
+  en: $S_n = \displaystyle\sum_{i=1}^{n} 6 \cdot \frac{i}{n} \cdot \frac{1}{n}$.
+explicacion:
+  es: $S_n = \dfrac{6}{n^2} \cdot \dfrac{n(n + 1)}{2} = \dfrac{3(n + 1)}{n}$, que tiende a $3$, el valor
+    de la integral ([[integral-definida|integral definida]]).
+  en: $S_n = \dfrac{6}{n^2} \cdot \dfrac{n(n + 1)}{2} = \dfrac{3(n + 1)}{n}$, which tends to $3$, the
+    value of the integral ([[integral-definida|definite integral]]).

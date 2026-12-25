@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- regla-de-barrow
+enunciado:
+  es: Calcula $\displaystyle\int_{0}^{\pi} x \cos x\,dx$.
+  en: Find $\displaystyle\int_{0}^{\pi} x \cos x\,dx$.
+respuesta:
+  valor: '-2'
+pistas:
+- es: Primero la primitiva, con el método que haga falta.
+  en: First the antiderivative, with whatever method is needed.
+explicacion:
+  es: Una primitiva es $x \operatorname{sen} x + \cos x$. En $\pi$ vale $-1$ y en $0$, $1$; la resta es
+    $-2$ ([[regla-de-barrow|regla de Barrow]]).
+  en: One antiderivative is $x \operatorname{sen} x + \cos x$. At $\pi$ it equals $-1$ and at $0$, $1$;
+    the difference is $-2$ ([[regla-de-barrow|Barrow's rule]]).

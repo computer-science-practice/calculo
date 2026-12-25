@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- propiedades-de-la-integral
+enunciado:
+  es: ¿Cuánto vale $\displaystyle\int_2^2 e^{x^2}dx$?
+  en: What is $\displaystyle\int_2^2 e^{x^2}dx$?
+respuesta:
+  valor: '0'
+pistas:
+- es: Mira los límites.
+  en: Look at the limits.
+explicacion:
+  es: El intervalo tiene longitud $0$ ([[propiedades-de-la-integral|propiedades]]).
+  en: The interval has length $0$ ([[propiedades-de-la-integral|properties]]).

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: alta
+conceptos:
+- valor-medio-de-una-funcion
+enunciado:
+  es: $f$ es continua en $[a, b]$ y $\displaystyle\int_a^b f = 0$. ¿Qué se puede asegurar?
+  en: $f$ is continuous on $[a, b]$ and $\displaystyle\int_a^b f = 0$. What can be guaranteed?
+opciones:
+- texto:
+    es: Que $f(a) = f(b)$
+    en: That $f(a) = f(b)$
+  porque:
+    es: $x$ en $[-1, 1]$ no lo cumple.
+    en: $x$ on $[-1, 1]$ does not satisfy it.
+- texto:
+    es: Que $f(c) = 0$ para algún $c$ de $[a, b]$
+    en: That $f(c) = 0$ for some $c$ in $[a, b]$
+  correcta: true
+  porque:
+    es: Su valor medio es $0$, y se alcanza.
+    en: Its mean value is $0$, and it is attained.
+- texto:
+    es: Que $f$ es una función impar
+    en: That $f$ is an odd function
+  porque:
+    es: El intervalo ni siquiera tiene que estar centrado en $0$.
+    en: The interval need not even be centred at $0$.
+- texto:
+    es: Que $f(x) = 0$ en todo $[a, b]$
+    en: That $f(x) = 0$ on the whole of $[a, b]$
+  porque:
+    es: El seno en $[0, 2\pi]$ no es $0$.
+    en: The sine on $[0, 2\pi]$ is not $0$.
+pistas:
+- es: Usa el teorema del valor medio integral.
+  en: Use the mean value theorem for integrals.
+explicacion:
+  es: $f(c) = \dfrac{1}{b - a} \cdot 0 = 0$ para algún $c$ ([[valor-medio-de-una-funcion|valor medio]]).
+  en: $f(c) = \dfrac{1}{b - a} \cdot 0 = 0$ for some $c$ ([[valor-medio-de-una-funcion|mean value]]).

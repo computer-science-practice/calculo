@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- valor-medio-de-una-funcion
+enunciado:
+  es: Halla el valor medio de $f(x) = e^x$ en $[0, 1]$ y el punto $c$ donde lo alcanza.
+  en: Find the mean value of $f(x) = e^x$ on $[0, 1]$ and the point $c$ where it is attained.
+respuesta:
+  punto:
+  - e - 1
+  - ln(e - 1)
+etiqueta:
+  es: $(\bar{f}, c) =$
+  en: $(\bar{f}, c) =$
+pistas:
+- es: $\bar{f} = \dfrac{1}{b - a}\displaystyle\int_a^b f$; después, resuelve $f(c) = \bar{f}$.
+  en: $\bar{f} = \dfrac{1}{b - a}\displaystyle\int_a^b f$; then solve $f(c) = \bar{f}$.
+explicacion:
+  es: 'La integral es $-1 + e$ y el intervalo mide $1$: $\bar{f} = e - 1$. De $f(c) = e - 1$ sale $c =
+    \ln(e - 1)$ ([[valor-medio-de-una-funcion|valor medio]]).'
+  en: 'The integral is $-1 + e$ and the interval measures $1$: $\bar{f} = e - 1$. From $f(c) = e - 1$
+    we get $c = \ln(e - 1)$ ([[valor-medio-de-una-funcion|mean value]]).'

@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- sumas-de-riemann
+enunciado:
+  es: Aproxima $\displaystyle\int_{0}^{2} x^2\,dx$ con $4$ rectángulos de la misma base y la altura en
+    el punto medio. Escribe el resultado con $3$ decimales.
+  en: Approximate $\displaystyle\int_{0}^{2} x^2\,dx$ with $4$ rectangles of equal base and their height
+    at the midpoint. Write the result to $3$ decimal places.
+respuesta:
+  valor: 2,625
+decimales: 3
+pistas:
+- es: Cada base mide $\dfrac{1}{2}$.
+  en: Each base measures $\dfrac{1}{2}$.
+explicacion:
+  es: La suma de las alturas es $5{,}25$; por la base, $2{,}625$. La integral vale $2{,}666667$ ([[sumas-de-riemann|sumas
+    de Riemann]]).
+  en: The sum of the heights is $5{,}25$; times the base, $2{,}625$. The integral equals $2{,}666667$
+    ([[sumas-de-riemann|Riemann sums]]).

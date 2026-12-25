@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- integral-definida
+enunciado:
+  es: $f$ es creciente y continua, $f(0) = 0$, $f(3) = 5$ y $\displaystyle\int_0^3 f = 6$. ¿Cuánto vale
+    $\displaystyle\int_0^5 f^{-1}(y)\,dy$?
+  en: $f$ is increasing and continuous, $f(0) = 0$, $f(3) = 5$ and $\displaystyle\int_0^3 f = 6$. What
+    is $\displaystyle\int_0^5 f^{-1}(y)\,dy$?
+respuesta:
+  valor: '9'
+pistas:
+- es: Dibuja el rectángulo de vértices $(0, 0)$ y $(3, 5)$.
+  en: Draw the rectangle with vertices $(0, 0)$ and $(3, 5)$.
+explicacion:
+  es: 'La gráfica parte el rectángulo, de área $15$, en dos: lo que queda debajo es $\displaystyle\int_0^3
+    f$ y lo que queda encima, visto desde el eje Y, es la integral de la inversa: $15 - 6 = 9$ ([[integral-definida|integral
+    definida]]).'
+  en: 'The graph splits the rectangle, with area $15$, in two: what lies below is $\displaystyle\int_0^3
+    f$ and what lies above, seen from the Y axis, the integral of the inverse: $15 - 6 = 9$ ([[integral-definida|definite
+    integral]]).'

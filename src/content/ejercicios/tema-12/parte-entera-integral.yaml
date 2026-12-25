@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- propiedades-de-la-integral
+enunciado:
+  es: $\lfloor x \rfloor$ es el mayor entero que no pasa de $x$. Calcula $\displaystyle\int_0^{4} x\lfloor
+    x \rfloor\,dx$.
+  en: $\lfloor x \rfloor$ is the largest integer not exceeding $x$. Find $\displaystyle\int_0^{4} x\lfloor
+    x \rfloor\,dx$.
+respuesta:
+  valor: '17'
+pistas:
+- es: Parte la integral en los enteros.
+  en: Split the integral at the integers.
+explicacion:
+  es: $0 + \displaystyle\int_1^2 x\,dx + \int_2^3 2x\,dx + \int_3^4 3x\,dx = \frac{3}{2} + 5 + \frac{21}{2}
+    = 17$ ([[propiedades-de-la-integral|partir el intervalo]]).
+  en: $0 + \displaystyle\int_1^2 x\,dx + \int_2^3 2x\,dx + \int_3^4 3x\,dx = \frac{3}{2} + 5 + \frac{21}{2}
+    = 17$ ([[propiedades-de-la-integral|splitting the interval]]).

@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- teorema-fundamental-del-calculo
+enunciado:
+  es: ¿En qué $x$ tiene un máximo relativo $F(x) = \displaystyle\int_1^x (5 - t)\sqrt{t}\,dt$, con $x
+    > 0$?
+  en: At which $x$ does $F(x) = \displaystyle\int_1^x (5 - t)\sqrt{t}\,dt$, with $x > 0$, have a relative
+    maximum?
+respuesta:
+  valor: '5'
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: Busca dónde $F'$ pasa de positiva a negativa.
+  en: Look for where $F'$ goes from positive to negative.
+explicacion:
+  es: $F'(x) = (5 - x)\sqrt{x}$, positiva antes de $5$ y negativa después ([[teorema-fundamental-del-calculo|teorema
+    fundamental]]).
+  en: $F'(x) = (5 - x)\sqrt{x}$, positive before $5$ and negative after ([[teorema-fundamental-del-calculo|fundamental
+    theorem]]).

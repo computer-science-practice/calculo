@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- regla-de-barrow
+enunciado:
+  es: Calcula $\displaystyle\int_{0}^{\pi} e^x \operatorname{sen} x\,dx$.
+  en: Find $\displaystyle\int_{0}^{\pi} e^x \operatorname{sen} x\,dx$.
+respuesta:
+  valor: (e^pi + 1)/2
+pistas:
+- es: 'Decide antes el método: partes, cambio o fracciones simples.'
+  en: 'Decide on the method first: parts, substitution or partial fractions.'
+explicacion:
+  es: Con partes dos veces, una primitiva es $\frac{e^x(\operatorname{sen} x - \cos x)}{2}$. El resultado
+    es $\dfrac{e^{\pi} + 1}{2}$ ([[regla-de-barrow|regla de Barrow]]).
+  en: By parts twice, one antiderivative is $\frac{e^x(\operatorname{sen} x - \cos x)}{2}$. The result
+    is $\dfrac{e^{\pi} + 1}{2}$ ([[regla-de-barrow|Barrow's rule]]).

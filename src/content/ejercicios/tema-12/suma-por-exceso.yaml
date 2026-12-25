@@ -1,0 +1,60 @@
+tipo: test
+dificultad: baja
+conceptos:
+- sumas-de-riemann
+enunciado:
+  es: Los rectángulos de la figura toman la altura en el extremo izquierdo de cada trozo. ¿Cómo es la
+    suma comparada con la integral?
+  en: The rectangles in the figure take their height at the left end of each piece. How does the sum compare
+    with the integral?
+figura:
+  grafica:
+    descripcion:
+      es: Curva decreciente y = 4/(x + 1) entre 0 y 3 con tres rectángulos que sobresalen por encima.
+      en: Decreasing curve y = 4/(x + 1) between 0 and 3 with three rectangles sticking out above it.
+    x:
+    - -0.5
+    - 3.5
+    y:
+    - -0.5
+    - 4.5
+    curvas:
+    - f: 4/(x + 1)
+    sumas:
+    - f: 4/(x + 1)
+      desde: 0
+      hasta: 3
+      n: 3
+      punto: izquierda
+opciones:
+- texto:
+    es: Igual, porque los trozos son iguales
+    en: Equal, because the pieces are equal
+  porque:
+    es: Los rectángulos sobresalen.
+    en: The rectangles stick out.
+- texto:
+    es: Menor, porque hay pocos rectángulos
+    en: Smaller, because there are few rectangles
+  porque:
+    es: El número de rectángulos no decide el signo del error.
+    en: The number of rectangles does not decide the sign of the error.
+- texto:
+    es: Mayor, porque la función es decreciente
+    en: Larger, because the function is decreasing
+  correcta: true
+  porque:
+    es: En cada trozo, el valor más alto está a la izquierda.
+    en: On each piece, the highest value is on the left.
+- texto:
+    es: Menor, porque la función es decreciente
+    en: Smaller, because the function is decreasing
+  porque:
+    es: Eso pasa con los extremos derechos.
+    en: That happens with the right ends.
+pistas:
+- es: Mira si los rectángulos sobresalen.
+  en: See whether the rectangles stick out.
+explicacion:
+  es: 'Es la suma superior: cada rectángulo cubre más que la curva ([[sumas-de-riemann|sumas de Riemann]]).'
+  en: 'It is the upper sum: each rectangle covers more than the curve ([[sumas-de-riemann|Riemann sums]]).'
