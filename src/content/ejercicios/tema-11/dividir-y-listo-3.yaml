@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- division-antes-de-integrar
+enunciado:
+  es: Calcula $\displaystyle\int \dfrac{2x + 1}{x}\,dx$.
+  en: Find $\displaystyle\int \dfrac{2x + 1}{x}\,dx$.
+respuesta:
+  valor: 2x + ln(abs(x))
+variables:
+- x
+constante: true
+pistas:
+- es: 'El grado de arriba no es menor que el de abajo: divide.'
+  en: 'The degree at the top is not lower than at the bottom: divide.'
+explicacion:
+  es: 'Al dividir, la función es $2 + \dfrac{1}{x}$. Se integra cada trozo: $2x + \ln |x| + C$ ([[division-antes-de-integrar|dividir
+    antes]]).'
+  en: 'Dividing, the function is $2 + \dfrac{1}{x}$. Integrate each piece: $2x + \ln |x| + C$ ([[division-antes-de-integrar|divide
+    first]]).'

@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- integrar-fracciones-simples
+enunciado:
+  es: ¿Para qué valor de $a$ no aparece $\ln|x|$ en la primitiva de $\dfrac{x^2 + ax + 6}{x^2(x - 2)}$?
+  en: For which value of $a$ does $\ln|x|$ not appear in the antiderivative of $\dfrac{x^2 + ax + 6}{x^2(x
+    - 2)}$?
+respuesta:
+  valor: '-3'
+etiqueta:
+  es: $a =$
+  en: $a =$
+pistas:
+- es: No debe quedar el sumando $\dfrac{A}{x}$.
+  en: The term $\dfrac{A}{x}$ must not remain.
+explicacion:
+  es: $x^2 + ax + 6 = Ax(x - 2) + B(x - 2) + Cx^2$. Con $x = 0$, $B = -3$. Los términos en $x$ dan $a
+    = -2A + B$; con $A = 0$, $a = -3$ ([[integrar-fracciones-simples|fracciones simples]]).
+  en: $x^2 + ax + 6 = Ax(x - 2) + B(x - 2) + Cx^2$. With $x = 0$, $B = -3$. The terms in $x$ give $a =
+    -2A + B$; with $A = 0$, $a = -3$ ([[integrar-fracciones-simples|partial fractions]]).

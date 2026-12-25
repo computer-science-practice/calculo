@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- integrar-fracciones-simples
+enunciado:
+  es: Con $a \neq b$, ¿cuál es la primitiva de $\dfrac{1}{(x - a)(x - b)}$?
+  en: With $a \neq b$, what is the antiderivative of $\dfrac{1}{(x - a)(x - b)}$?
+opciones:
+- texto:
+    es: La función $\dfrac{1}{a - b}\ln\left|\dfrac{x - a}{x - b}\right| + C$
+    en: The function $\dfrac{1}{a - b}\ln\left|\dfrac{x - a}{x - b}\right| + C$
+  correcta: true
+  porque:
+    es: $A = \frac{1}{a - b}$ y $B = -A$.
+    en: $A = \frac{1}{a - b}$ and $B = -A$.
+- texto:
+    es: La función $\ln|(x - a)(x - b)| + C$
+    en: The function $\ln|(x - a)(x - b)| + C$
+  porque:
+    es: Arriba no está la derivada de abajo.
+    en: The derivative of the bottom is not at the top.
+- texto:
+    es: La función $(a - b)\ln\left|\dfrac{x - a}{x - b}\right| + C$
+    en: The function $(a - b)\ln\left|\dfrac{x - a}{x - b}\right| + C$
+  porque:
+    es: Hay que dividir por $a - b$.
+    en: We must divide by $a - b$.
+- texto:
+    es: La función $\dfrac{1}{b - a}\ln\left|\dfrac{x - a}{x - b}\right| + C$
+    en: The function $\dfrac{1}{b - a}\ln\left|\dfrac{x - a}{x - b}\right| + C$
+  porque:
+    es: 'El signo está cambiado: con $x = a$ sale $1 = A(a - b)$.'
+    en: 'The sign is reversed: $x = a$ gives $1 = A(a - b)$.'
+pistas:
+- es: Halla los dos números dando valores a $x$.
+  en: Find the two numbers by giving values to $x$.
+explicacion:
+  es: '$1 = A(x - b) + B(x - a)$: con $x = a$, $A = \dfrac{1}{a - b}$, y con $x = b$, $B = \dfrac{1}{b
+    - a}$ ([[integrar-fracciones-simples|fracciones simples]]).'
+  en: '$1 = A(x - b) + B(x - a)$: with $x = a$, $A = \dfrac{1}{a - b}$, and with $x = b$, $B = \dfrac{1}{b
+    - a}$ ([[integrar-fracciones-simples|partial fractions]]).'

@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- fracciones-simples
+enunciado:
+  es: Calcula $\displaystyle\int \dfrac{x}{x^2 - 9}\,dx$.
+  en: Find $\displaystyle\int \dfrac{x}{x^2 - 9}\,dx$.
+respuesta:
+  valor: ln(abs(x^2 - 9))/2
+variables:
+- x
+constante: true
+pistas:
+- es: Factoriza el denominador y descompón.
+  en: Factorise the denominator and split.
+explicacion:
+  es: El denominador es $(x - 3)(x + 3)$. La función es $\dfrac{1}{2(x - 3)} + \dfrac{1}{2(x + 3)}$, y
+    la primitiva, $\dfrac{\ln |x^2 - 9|}{2} + C$ ([[fracciones-simples|fracciones simples]]).
+  en: The denominator is $(x - 3)(x + 3)$. The function is $\dfrac{1}{2(x - 3)} + \dfrac{1}{2(x + 3)}$,
+    and the antiderivative, $\dfrac{\ln |x^2 - 9|}{2} + C$ ([[fracciones-simples|partial fractions]]).

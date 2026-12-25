@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- integrar-fracciones-simples
+enunciado:
+  es: Calcula $\displaystyle\int \left(\dfrac{1}{x - 2} - \dfrac{4}{(x - 2)^2}\right) dx$.
+  en: Find $\displaystyle\int \left(\dfrac{1}{x - 2} - \dfrac{4}{(x - 2)^2}\right) dx$.
+respuesta:
+  valor: ln(abs(x - 2)) + 4/(x - 2)
+variables:
+- x
+constante: true
+pistas:
+- es: Integra cada fracción por separado.
+  en: Integrate each fraction separately.
+explicacion:
+  es: 'Cada trozo es inmediato: $\ln |x - 2| + \dfrac{4}{x - 2} + C$ ([[integrar-fracciones-simples|fracciones
+    simples]]).'
+  en: 'Each piece is immediate: $\ln |x - 2| + \dfrac{4}{x - 2} + C$ ([[integrar-fracciones-simples|partial
+    fractions]]).'

@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- cambios-que-dan-racionales
+enunciado:
+  es: Calcula $\displaystyle\int \dfrac{1}{\cos x}\,dx$.
+  en: Find $\displaystyle\int \dfrac{1}{\cos x}\,dx$.
+respuesta:
+  valor: ln(abs(1 + sen(x)))/2 - ln(abs(1 - sen(x)))/2
+variables:
+- x
+constante: true
+pistas:
+- es: Prueba con $t = \operatorname{sen} x$.
+  en: Try $t = \operatorname{sen} x$.
+explicacion:
+  es: Con $t = \operatorname{sen} x$ queda $\displaystyle\int \dfrac{1}{1 - t^2}\,dt$, y $\dfrac{1}{1
+    - t^2} = \dfrac{1}{2(t + 1)} - \dfrac{1}{2(t - 1)}$. Al volver a $x$, $\dfrac{\ln |1 + \operatorname{sen}
+    x|}{2} - \dfrac{\ln |1 - \operatorname{sen} x|}{2} + C$ ([[cambios-que-dan-racionales|cambios que
+    dan cocientes de polinomios]]).
+  en: With $t = \operatorname{sen} x$ we get $\displaystyle\int \dfrac{1}{1 - t^2}\,dt$, and $\dfrac{1}{1
+    - t^2} = \dfrac{1}{2(t + 1)} - \dfrac{1}{2(t - 1)}$. Going back to $x$, $\dfrac{\ln |1 + \operatorname{sen}
+    x|}{2} - \dfrac{\ln |1 - \operatorname{sen} x|}{2} + C$ ([[cambios-que-dan-racionales|substitutions
+    that give quotients of polynomials]]).

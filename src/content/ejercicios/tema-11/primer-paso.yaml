@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- division-antes-de-integrar
+enunciado:
+  es: ¿Qué se hace primero en $\displaystyle\int \frac{2x + 3}{x^2 + 3x + 2}\,dx$ para acabar antes?
+  en: What should we do first in $\displaystyle\int \frac{2x + 3}{x^2 + 3x + 2}\,dx$ to finish sooner?
+opciones:
+- texto:
+    es: Completar el cuadrado
+    en: Complete the square
+  porque:
+    es: El denominador tiene raíces reales.
+    en: The denominator has real roots.
+- texto:
+    es: Hacer el cambio $t = e^x$
+    en: Substitute $t = e^x$
+  porque:
+    es: No hay exponenciales.
+    en: There are no exponentials.
+- texto:
+    es: Derivar el denominador
+    en: Differentiate the denominator
+  correcta: true
+  porque:
+    es: 'Es justo el numerador: sale $\ln|x^2 + 3x + 2|$.'
+    en: 'It is exactly the numerator: we get $\ln|x^2 + 3x + 2|$.'
+- texto:
+    es: Dividir los polinomios
+    en: Divide the polynomials
+  porque:
+    es: El grado de arriba ya es menor.
+    en: The degree at the top is already lower.
+pistas:
+- es: Mira si es casi inmediata.
+  en: Check whether it is almost immediate.
+explicacion:
+  es: $(x^2 + 3x + 2)' = 2x + 3$. En fracciones simples sale lo mismo, $\ln|x + 1| + \ln|x + 2| + C$ ([[primitivas-casi-inmediatas|casi
+    inmediata]]).
+  en: $(x^2 + 3x + 2)' = 2x + 3$. Partial fractions give the same, $\ln|x + 1| + \ln|x + 2| + C$ ([[primitivas-casi-inmediatas|almost
+    immediate]]).

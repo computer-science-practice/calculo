@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- completar-cuadrados
+enunciado:
+  es: ¿Qué sale al integrar $\dfrac{1}{x^2 + k}$ si $k < 0$?
+  en: What do we get when integrating $\dfrac{1}{x^2 + k}$ if $k < 0$?
+opciones:
+- texto:
+    es: Una potencia, porque la raíz es doble
+    en: A power, because the root is double
+  porque:
+    es: Eso pasa si $k = 0$.
+    en: That happens if $k = 0$.
+- texto:
+    es: Un solo logaritmo, $\ln|x^2 + k|$
+    en: A single logarithm, $\ln|x^2 + k|$
+  porque:
+    es: Haría falta $2x$ arriba.
+    en: $2x$ would be needed at the top.
+- texto:
+    es: Un arcotangente, porque no hay término en $x$
+    en: An arctangent, because there is no term in $x$
+  porque:
+    es: Eso pasa si $k > 0$.
+    en: That happens if $k > 0$.
+- texto:
+    es: Dos logaritmos, porque $x^2 + k$ tiene dos raíces reales
+    en: Two logarithms, because $x^2 + k$ has two real roots
+  correcta: true
+  porque:
+    es: Son $\pm\sqrt{-k}$.
+    en: They are $\pm\sqrt{-k}$.
+pistas:
+- es: Prueba con $k = -1$.
+  en: Try $k = -1$.
+explicacion:
+  es: 'Con $k < 0$ se factoriza: $(x - \sqrt{-k})(x + \sqrt{-k})$. Con $k = 0$ sale $-\dfrac{1}{x}$ y
+    con $k > 0$, un arcotangente ([[completar-cuadrados|completar cuadrados]]).'
+  en: 'With $k < 0$ it factorises: $(x - \sqrt{-k})(x + \sqrt{-k})$. With $k = 0$ we get $-\dfrac{1}{x}$
+    and with $k > 0$, an arctangent ([[completar-cuadrados|completing the square]]).'

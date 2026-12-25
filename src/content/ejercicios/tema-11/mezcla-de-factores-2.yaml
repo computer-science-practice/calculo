@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- fracciones-simples
+enunciado:
+  es: Calcula $\displaystyle\int \dfrac{x^2 + x + 1}{x(x^2 + 1)}\,dx$.
+  en: Find $\displaystyle\int \dfrac{x^2 + x + 1}{x(x^2 + 1)}\,dx$.
+respuesta:
+  valor: ln(abs(x)) + arctg(x)
+variables:
+- x
+constante: true
+pistas:
+- es: Sobre $x^2 + 1$ va $Mx + N$.
+  en: $Mx + N$ goes over $x^2 + 1$.
+explicacion:
+  es: La función es $\dfrac{1}{x} + \dfrac{1}{x^2 + 1}$. La primitiva es $\ln |x| + \operatorname{arctg}
+    x + C$ ([[fracciones-simples|fracciones simples]]).
+  en: The function is $\dfrac{1}{x} + \dfrac{1}{x^2 + 1}$. The antiderivative is $\ln |x| + \operatorname{arctg}
+    x + C$ ([[fracciones-simples|partial fractions]]).

@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- cambios-que-dan-racionales
+enunciado:
+  es: Calcula $\displaystyle\int \frac{\operatorname{sen} x}{\cos^2 x - \cos x}\,dx$ con $t = \cos x$.
+  en: Find $\displaystyle\int \frac{\operatorname{sen} x}{\cos^2 x - \cos x}\,dx$ with $t = \cos x$.
+respuesta:
+  valor: ln(abs(cos(x))) - ln(abs(cos(x) - 1))
+variables:
+- x
+constante: true
+pistas:
+- es: '$dt = -\operatorname{sen} x\,dx$: cuidado con el signo.'
+  en: '$dt = -\operatorname{sen} x\,dx$: mind the sign.'
+explicacion:
+  es: Queda $-\displaystyle\int \frac{dt}{t(t - 1)} = -\int \left(\frac{1}{t - 1} - \frac{1}{t}\right)
+    dt = \ln|t| - \ln|t - 1| + C$ ([[cambios-que-dan-racionales|cambios que dan cocientes de polinomios]]).
+  en: We get $-\displaystyle\int \frac{dt}{t(t - 1)} = -\int \left(\frac{1}{t - 1} - \frac{1}{t}\right)
+    dt = \ln|t| - \ln|t - 1| + C$ ([[cambios-que-dan-racionales|substitutions that give quotients of polynomials]]).

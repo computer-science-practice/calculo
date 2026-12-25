@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- fracciones-simples
+enunciado:
+  es: Calcula $\displaystyle\int \dfrac{1}{2x^2 - 3x + 1}\,dx$.
+  en: Find $\displaystyle\int \dfrac{1}{2x^2 - 3x + 1}\,dx$.
+respuesta:
+  valor: ln(abs(x - 1)) - ln(abs(2x - 1))
+variables:
+- x
+constante: true
+pistas:
+- es: Factoriza el denominador y descompón.
+  en: Factorise the denominator and split.
+explicacion:
+  es: El denominador es $(x - 1)(2x - 1)$. La función es $\dfrac{1}{x - 1} - \dfrac{2}{2x - 1}$, y la
+    primitiva, $\ln |x - 1| - \ln |2x - 1| + C$ ([[fracciones-simples|fracciones simples]]).
+  en: The denominator is $(x - 1)(2x - 1)$. The function is $\dfrac{1}{x - 1} - \dfrac{2}{2x - 1}$, and
+    the antiderivative, $\ln |x - 1| - \ln |2x - 1| + C$ ([[fracciones-simples|partial fractions]]).

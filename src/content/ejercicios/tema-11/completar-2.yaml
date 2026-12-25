@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- completar-cuadrados
+enunciado:
+  es: Escribe $x^2 - 2x + 5$ como $(x - r)^2 + m$. ¿Cuánto valen $r$ y $m$?
+  en: Write $x^2 - 2x + 5$ as $(x - r)^2 + m$. What are $r$ and $m$?
+respuesta:
+  punto:
+  - '1'
+  - '4'
+etiqueta:
+  es: $(r, m) =$
+  en: $(r, m) =$
+pistas:
+- es: $r$ es la mitad del coeficiente de $x$, con el signo cambiado.
+  en: $r$ is half the coefficient of $x$, with the opposite sign.
+explicacion:
+  es: '$(x - 1)^2 + 4 = x^2 - 2x + 5$: $r = 1$ y $m = 4$ ([[completar-cuadrados|completar cuadrados]]).'
+  en: '$(x - 1)^2 + 4 = x^2 - 2x + 5$: $r = 1$ and $m = 4$ ([[completar-cuadrados|completing the square]]).'

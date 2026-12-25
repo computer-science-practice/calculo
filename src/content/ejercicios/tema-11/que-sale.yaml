@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- completar-cuadrados
+enunciado:
+  es: ¿Qué tipo de función aparece al integrar $\dfrac{1}{x^2 + 2x + 10}$?
+  en: Which type of function appears when integrating $\dfrac{1}{x^2 + 2x + 10}$?
+opciones:
+- texto:
+    es: Un solo logaritmo
+    en: A single logarithm
+  porque:
+    es: Arriba no está la derivada de abajo.
+    en: The derivative of the bottom is not at the top.
+- texto:
+    es: Una potencia
+    en: A power
+  porque:
+    es: Eso pasa con una raíz doble.
+    en: That happens with a double root.
+- texto:
+    es: Un arcotangente
+    en: An arctangent
+  correcta: true
+  porque:
+    es: Es $\frac{1}{(x + 1)^2 + 9}$.
+    en: It is $\frac{1}{(x + 1)^2 + 9}$.
+- texto:
+    es: Dos logaritmos
+    en: Two logarithms
+  porque:
+    es: Eso pasa si hay dos raíces reales.
+    en: That happens with two real roots.
+pistas:
+- es: Calcula el discriminante del denominador.
+  en: Find the discriminant of the denominator.
+explicacion:
+  es: '$4 - 40 < 0$: no tiene raíces reales, así que se completa el cuadrado y sale un arcotangente ([[completar-cuadrados|completar
+    cuadrados]]).'
+  en: '$4 - 40 < 0$: it has no real roots, so we complete the square and get an arctangent ([[completar-cuadrados|completing
+    the square]]).'

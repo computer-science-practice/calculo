@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- completar-cuadrados
+enunciado:
+  es: Alguien escribe $\displaystyle\int \frac{dx}{x^2 + 16} = \operatorname{arctg}\frac{x}{4} + C$. ¿Qué
+    falta?
+  en: Someone writes $\displaystyle\int \frac{dx}{x^2 + 16} = \operatorname{arctg}\frac{x}{4} + C$. What
+    is missing?
+opciones:
+- texto:
+    es: Un $\dfrac{1}{4}$ multiplicando
+    en: A factor of $\dfrac{1}{4}$
+  correcta: true
+  porque:
+    es: La derivada de $\operatorname{arctg}\frac{x}{4}$ es $\frac{4}{x^2 + 16}$.
+    en: The derivative of $\operatorname{arctg}\frac{x}{4}$ is $\frac{4}{x^2 + 16}$.
+- texto:
+    es: 'Nada: es correcto'
+    en: 'Nothing: it is right'
+  porque:
+    es: Compruébalo derivando.
+    en: Check it by differentiating.
+- texto:
+    es: Un $4$ multiplicando
+    en: A factor of $4$
+  porque:
+    es: Hay que dividir, no multiplicar.
+    en: We must divide, not multiply.
+- texto:
+    es: Un $\dfrac{1}{16}$ multiplicando
+    en: A factor of $\dfrac{1}{16}$
+  porque:
+    es: Sería así si no hubiera que ajustar la $x$ de dentro.
+    en: It would be so if the inner $x$ needed no adjustment.
+pistas:
+- es: Deriva $\operatorname{arctg}\dfrac{x}{4}$.
+  en: Differentiate $\operatorname{arctg}\dfrac{x}{4}$.
+explicacion:
+  es: $\left(\operatorname{arctg}\dfrac{x}{4}\right)' = \dfrac{1/4}{1 + x^2/16} = \dfrac{4}{16 + x^2}$,
+    así que hay que dividir por $4$ ([[completar-cuadrados|completar cuadrados]]).
+  en: $\left(\operatorname{arctg}\dfrac{x}{4}\right)' = \dfrac{1/4}{1 + x^2/16} = \dfrac{4}{16 + x^2}$,
+    so we must divide by $4$ ([[completar-cuadrados|completing the square]]).

@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- integrar-fracciones-simples
+enunciado:
+  es: Halla la primitiva $F$ de $f(x) = \dfrac{2}{x^2 - 1}$ en $(1, +\infty)$ que cumple $F(3) = 0$.
+  en: Find the antiderivative $F$ of $f(x) = \dfrac{2}{x^2 - 1}$ on $(1, +\infty)$ with $F(3) = 0$.
+respuesta:
+  valor: ln((x - 1)/(x + 1)) + ln(2)
+etiqueta:
+  es: $F(x) =$
+  en: $F(x) =$
+variables:
+- x
+pistas:
+- es: $\dfrac{2}{x^2 - 1} = \dfrac{1}{x - 1} - \dfrac{1}{x + 1}$.
+  en: $\dfrac{2}{x^2 - 1} = \dfrac{1}{x - 1} - \dfrac{1}{x + 1}$.
+explicacion:
+  es: $F(x) = \ln(x - 1) - \ln(x + 1) + C$. $F(3) = \ln 2 - \ln 4 + C = 0$ da $C = \ln 2$ ([[primitiva|primitiva]]).
+  en: $F(x) = \ln(x - 1) - \ln(x + 1) + C$. $F(3) = \ln 2 - \ln 4 + C = 0$ gives $C = \ln 2$ ([[primitiva|antiderivative]]).

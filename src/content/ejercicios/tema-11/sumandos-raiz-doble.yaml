@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- fracciones-simples
+enunciado:
+  es: ¿Cómo se plantea la descomposición de $\dfrac{x + 1}{x^2(x - 3)}$?
+  en: How do we set up the decomposition of $\dfrac{x + 1}{x^2(x - 3)}$?
+opciones:
+- texto:
+    es: La suma $\dfrac{A}{x} + \dfrac{B}{x^2} + \dfrac{C}{x - 3}$
+    en: The sum $\dfrac{A}{x} + \dfrac{B}{x^2} + \dfrac{C}{x - 3}$
+  correcta: true
+  porque:
+    es: La raíz doble aporta dos sumandos.
+    en: The double root contributes two terms.
+- texto:
+    es: La suma $\dfrac{A}{x^2} + \dfrac{B}{x - 3}$
+    en: The sum $\dfrac{A}{x^2} + \dfrac{B}{x - 3}$
+  porque:
+    es: Falta $\frac{A}{x}$.
+    en: $\frac{A}{x}$ is missing.
+- texto:
+    es: La suma $\dfrac{A}{x} + \dfrac{B}{x - 3}$
+    en: The sum $\dfrac{A}{x} + \dfrac{B}{x - 3}$
+  porque:
+    es: Falta $\frac{B}{x^2}$.
+    en: $\frac{B}{x^2}$ is missing.
+- texto:
+    es: La suma $\dfrac{A}{x} + \dfrac{B}{x} + \dfrac{C}{x - 3}$
+    en: The sum $\dfrac{A}{x} + \dfrac{B}{x} + \dfrac{C}{x - 3}$
+  porque:
+    es: Los dos primeros son iguales.
+    en: The first two are the same.
+pistas:
+- es: $x$ es un factor doble.
+  en: $x$ is a double factor.
+explicacion:
+  es: 'Hay tantos sumandos como el grado del denominador: tres ([[fracciones-simples|fracciones simples]]).'
+  en: 'There are as many terms as the degree of the denominator: three ([[fracciones-simples|partial fractions]]).'

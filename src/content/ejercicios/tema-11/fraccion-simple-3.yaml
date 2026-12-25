@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- integrar-fracciones-simples
+enunciado:
+  es: Calcula $\displaystyle\int \dfrac{5}{(x - 1)^2}\,dx$.
+  en: Find $\displaystyle\int \dfrac{5}{(x - 1)^2}\,dx$.
+respuesta:
+  valor: -5/(x - 1)
+variables:
+- x
+constante: true
+pistas:
+- es: Decide si sale un logaritmo, una potencia o un arcotangente.
+  en: Decide whether you get a logarithm, a power or an arctangent.
+explicacion:
+  es: 'Es $5(x - 1)^{-2}$, una potencia: $-\dfrac{5}{x - 1} + C$ ([[integrar-fracciones-simples|fracciones
+    simples]]).'
+  en: 'It is $5(x - 1)^{-2}$, a power: $-\dfrac{5}{x - 1} + C$ ([[integrar-fracciones-simples|partial
+    fractions]]).'

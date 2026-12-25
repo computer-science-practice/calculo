@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- cambios-que-dan-racionales
+enunciado:
+  es: Calcula $\displaystyle\int \frac{dx}{\sqrt{x}(\sqrt{x} + 1)(\sqrt{x} + 2)}$.
+  en: Find $\displaystyle\int \frac{dx}{\sqrt{x}(\sqrt{x} + 1)(\sqrt{x} + 2)}$.
+respuesta:
+  valor: 2ln((raiz(x) + 1)/(raiz(x) + 2))
+variables:
+- x
+constante: true
+pistas:
+- es: Con $t = \sqrt{x}$, $\dfrac{dx}{\sqrt{x}} = 2\,dt$.
+  en: With $t = \sqrt{x}$, $\dfrac{dx}{\sqrt{x}} = 2\,dt$.
+explicacion:
+  es: Queda $\displaystyle\int \frac{2}{(t + 1)(t + 2)}\,dt = \int \left(\frac{2}{t + 1} - \frac{2}{t
+    + 2}\right) dt = 2\ln\frac{t + 1}{t + 2} + C$ ([[cambios-que-dan-racionales|cambios que dan cocientes
+    de polinomios]]).
+  en: We get $\displaystyle\int \frac{2}{(t + 1)(t + 2)}\,dt = \int \left(\frac{2}{t + 1} - \frac{2}{t
+    + 2}\right) dt = 2\ln\frac{t + 1}{t + 2} + C$ ([[cambios-que-dan-racionales|substitutions that give
+    quotients of polynomials]]).

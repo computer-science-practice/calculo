@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- fracciones-simples
+enunciado:
+  es: Halla $A$ y $B$ para que $\dfrac{4x - 2}{x(x - 2)} = \dfrac{A}{x} + \dfrac{B}{x - 2}$.
+  en: Find $A$ and $B$ so that $\dfrac{4x - 2}{x(x - 2)} = \dfrac{A}{x} + \dfrac{B}{x - 2}$.
+respuesta:
+  punto:
+  - '1'
+  - '3'
+etiqueta:
+  es: $(A, B) =$
+  en: $(A, B) =$
+pistas:
+- es: Quita denominadores y da a $x$ los valores $0$ y $2$.
+  en: Clear the denominators and give $x$ the values $0$ and $2$.
+explicacion:
+  es: Queda $4x - 2 = A(x - 2) + Bx$. Con $x = 0$, $-2 = -2A$; con $x = 2$, $6 = 2B$ ([[fracciones-simples|fracciones
+    simples]]).
+  en: We get $4x - 2 = A(x - 2) + Bx$. With $x = 0$, $-2 = -2A$; with $x = 2$, $6 = 2B$ ([[fracciones-simples|partial
+    fractions]]).

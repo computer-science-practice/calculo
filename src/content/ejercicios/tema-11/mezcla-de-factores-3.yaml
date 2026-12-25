@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- fracciones-simples
+enunciado:
+  es: Calcula $\displaystyle\int \dfrac{4}{x(x^2 + 4)}\,dx$.
+  en: Find $\displaystyle\int \dfrac{4}{x(x^2 + 4)}\,dx$.
+respuesta:
+  valor: ln(abs(x)) - ln(x^2 + 4)/2
+variables:
+- x
+constante: true
+pistas:
+- es: Sobre $x^2 + 4$ va $Mx + N$.
+  en: $Mx + N$ goes over $x^2 + 4$.
+explicacion:
+  es: La función es $\dfrac{1}{x} - \dfrac{x}{x^2 + 4}$. La primitiva es $\ln |x| - \dfrac{\ln(x^2 + 4)}{2}
+    + C$ ([[fracciones-simples|fracciones simples]]).
+  en: The function is $\dfrac{1}{x} - \dfrac{x}{x^2 + 4}$. The antiderivative is $\ln |x| - \dfrac{\ln(x^2
+    + 4)}{2} + C$ ([[fracciones-simples|partial fractions]]).

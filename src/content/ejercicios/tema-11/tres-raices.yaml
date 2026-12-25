@@ -1,0 +1,27 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- fracciones-simples
+enunciado:
+  es: Halla $A$, $B$ y $C$ para que $\dfrac{6x^2 - 6}{x(x - 2)(x + 1)} = \dfrac{A}{x} + \dfrac{B}{x -
+    2} + \dfrac{C}{x + 1}$.
+  en: Find $A$, $B$ and $C$ so that $\dfrac{6x^2 - 6}{x(x - 2)(x + 1)} = \dfrac{A}{x} + \dfrac{B}{x -
+    2} + \dfrac{C}{x + 1}$.
+respuesta:
+  punto:
+  - '3'
+  - '3'
+  - '0'
+etiqueta:
+  es: $(A, B, C) =$
+  en: $(A, B, C) =$
+pistas:
+- es: Da a $x$ los valores $0$, $2$ y $-1$.
+  en: Give $x$ the values $0$, $2$ and $-1$.
+explicacion:
+  es: '$6x^2 - 6 = A(x - 2)(x + 1) + Bx(x + 1) + Cx(x - 2)$. Con $0$: $-6 = -2A$. Con $2$: $18 = 6B$.
+    Con $-1$: $0 = 3C$. Que $C$ sea $0$ avisa de que la fracción se podía simplificar por $x + 1$ ([[fracciones-simples|fracciones
+    simples]]).'
+  en: '$6x^2 - 6 = A(x - 2)(x + 1) + Bx(x + 1) + Cx(x - 2)$. With $0$: $-6 = -2A$. With $2$: $18 = 6B$.
+    With $-1$: $0 = 3C$. $C$ being $0$ warns us that the fraction could be simplified by $x + 1$ ([[fracciones-simples|partial
+    fractions]]).'

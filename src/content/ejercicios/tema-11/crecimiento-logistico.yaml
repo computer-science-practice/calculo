@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- fracciones-simples
+enunciado:
+  es: En un modelo de contagios aparece $\displaystyle\int \frac{100}{P(100 - P)}\,dP$, con $0 < P < 100$.
+    ¿Cuál es el resultado?
+  en: A model of infections contains $\displaystyle\int \frac{100}{P(100 - P)}\,dP$, with $0 < P < 100$.
+    What is the result?
+opciones:
+- texto:
+    es: La función $100\ln\left(P(100 - P)\right) + C$
+    en: The function $100\ln\left(P(100 - P)\right) + C$
+  porque:
+    es: Arriba no está la derivada de abajo.
+    en: The derivative of the bottom is not at the top.
+- texto:
+    es: La función $\ln\dfrac{100 - P}{P} + C$
+    en: The function $\ln\dfrac{100 - P}{P} + C$
+  porque:
+    es: El signo está al revés.
+    en: The sign is reversed.
+- texto:
+    es: La función $\ln\left(P(100 - P)\right) + C$
+    en: The function $\ln\left(P(100 - P)\right) + C$
+  porque:
+    es: La primitiva de $\frac{1}{100 - P}$ es $-\ln(100 - P)$.
+    en: The antiderivative of $\frac{1}{100 - P}$ is $-\ln(100 - P)$.
+- texto:
+    es: La función $\ln\dfrac{P}{100 - P} + C$
+    en: The function $\ln\dfrac{P}{100 - P} + C$
+  correcta: true
+  porque:
+    es: $\frac{100}{P(100 - P)} = \frac{1}{P} + \frac{1}{100 - P}$.
+    en: $\frac{100}{P(100 - P)} = \frac{1}{P} + \frac{1}{100 - P}$.
+pistas:
+- es: Descompón y cuidado con el signo de $100 - P$.
+  en: Split it, and mind the sign of $100 - P$.
+explicacion:
+  es: $\ln P - \ln(100 - P) + C$ ([[fracciones-simples|fracciones simples]]).
+  en: $\ln P - \ln(100 - P) + C$ ([[fracciones-simples|partial fractions]]).

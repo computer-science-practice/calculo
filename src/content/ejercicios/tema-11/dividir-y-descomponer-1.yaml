@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- division-antes-de-integrar
+enunciado:
+  es: Calcula $\displaystyle\int \dfrac{x^2}{x^2 - 1}\,dx$.
+  en: Find $\displaystyle\int \dfrac{x^2}{x^2 - 1}\,dx$.
+respuesta:
+  valor: x + ln(abs(x - 1))/2 - ln(abs(x + 1))/2
+variables:
+- x
+constante: true
+pistas:
+- es: Primero divide los polinomios.
+  en: Divide the polynomials first.
+explicacion:
+  es: Después de dividir y descomponer, la función es $1 + \dfrac{1}{2(x - 1)} - \dfrac{1}{2(x + 1)}$.
+    La primitiva es $x + \dfrac{\ln |x - 1|}{2} - \dfrac{\ln |x + 1|}{2} + C$ ([[division-antes-de-integrar|dividir
+    antes]]).
+  en: After dividing and splitting, the function is $1 + \dfrac{1}{2(x - 1)} - \dfrac{1}{2(x + 1)}$. The
+    antiderivative is $x + \dfrac{\ln |x - 1|}{2} - \dfrac{\ln |x + 1|}{2} + C$ ([[division-antes-de-integrar|divide
+    first]]).

@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- cambios-que-dan-racionales
+enunciado:
+  es: Calcula $\displaystyle\int \dfrac{1}{e^{2x} + e^x}\,dx$.
+  en: Find $\displaystyle\int \dfrac{1}{e^{2x} + e^x}\,dx$.
+respuesta:
+  valor: ln(e^x + 1) - x - e^(-x)
+variables:
+- x
+constante: true
+pistas:
+- es: Prueba con $t = e^x$.
+  en: Try $t = e^x$.
+explicacion:
+  es: Con $t = e^x$ queda $\displaystyle\int \dfrac{1}{t^2(t + 1)}\,dt$, y $\dfrac{1}{t^2(t + 1)} = \dfrac{1}{t
+    + 1} - \dfrac{1}{t} + \dfrac{1}{t^2}$. Al volver a $x$, $\ln(e^x + 1) - x - e^{-x} + C$ ([[cambios-que-dan-racionales|cambios
+    que dan cocientes de polinomios]]).
+  en: With $t = e^x$ we get $\displaystyle\int \dfrac{1}{t^2(t + 1)}\,dt$, and $\dfrac{1}{t^2(t + 1)}
+    = \dfrac{1}{t + 1} - \dfrac{1}{t} + \dfrac{1}{t^2}$. Going back to $x$, $\ln(e^x + 1) - x - e^{-x}
+    + C$ ([[cambios-que-dan-racionales|substitutions that give quotients of polynomials]]).

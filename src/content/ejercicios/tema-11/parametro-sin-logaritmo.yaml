@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- integrar-fracciones-simples
+enunciado:
+  es: ¿Para qué valor de $a$ la primitiva de $\dfrac{x + a}{x^2(x + 1)}$ no tiene ningún logaritmo?
+  en: For which value of $a$ does the antiderivative of $\dfrac{x + a}{x^2(x + 1)}$ have no logarithm?
+respuesta:
+  valor: '1'
+etiqueta:
+  es: $a =$
+  en: $a =$
+pistas:
+- es: Los logaritmos salen de $\dfrac{A}{x}$ y de $\dfrac{C}{x + 1}$.
+  en: Logarithms come from $\dfrac{A}{x}$ and $\dfrac{C}{x + 1}$.
+explicacion:
+  es: '$x + a = Ax(x + 1) + B(x + 1) + Cx^2$. Con $x = -1$, $C = a - 1$, y los términos en $x^2$ dan $A
+    = -C$. Los dos son $0$ si $a = 1$: entonces queda $\dfrac{1}{x^2}$ ([[integrar-fracciones-simples|fracciones
+    simples]]).'
+  en: '$x + a = Ax(x + 1) + B(x + 1) + Cx^2$. With $x = -1$, $C = a - 1$, and the terms in $x^2$ give
+    $A = -C$. Both are $0$ if $a = 1$: then $\dfrac{1}{x^2}$ is left ([[integrar-fracciones-simples|partial
+    fractions]]).'

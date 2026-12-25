@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- fracciones-simples
+enunciado:
+  es: Calcula $\displaystyle\int \dfrac{2x^2 + 5}{x(x^2 + 2x + 5)}\,dx$.
+  en: Find $\displaystyle\int \dfrac{2x^2 + 5}{x(x^2 + 2x + 5)}\,dx$.
+respuesta:
+  valor: ln(abs(x)) + ln(x^2 + 2x + 5)/2 - 3arctg((x + 1)/2)/2
+variables:
+- x
+constante: true
+pistas:
+- es: Comprueba los grados y factoriza del todo el denominador.
+  en: Check the degrees and factorise the denominator completely.
+explicacion:
+  es: La función es $\dfrac{1}{x} + \dfrac{x - 2}{x^2 + 2x + 5}$. La primitiva es $\ln |x| + \dfrac{\ln(x^2
+    + 2x + 5)}{2} - \dfrac{3 \operatorname{arctg}\left(\dfrac{x + 1}{2}\right)}{2} + C$ ([[fracciones-simples|fracciones
+    simples]]).
+  en: The function is $\dfrac{1}{x} + \dfrac{x - 2}{x^2 + 2x + 5}$. The antiderivative is $\ln |x| + \dfrac{\ln(x^2
+    + 2x + 5)}{2} - \dfrac{3 \operatorname{arctg}\left(\dfrac{x + 1}{2}\right)}{2} + C$ ([[fracciones-simples|partial
+    fractions]]).

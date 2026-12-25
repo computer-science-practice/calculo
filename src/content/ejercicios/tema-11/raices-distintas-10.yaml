@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- fracciones-simples
+enunciado:
+  es: Calcula $\displaystyle\int \dfrac{x - 5}{x^2 + x - 2}\,dx$.
+  en: Find $\displaystyle\int \dfrac{x - 5}{x^2 + x - 2}\,dx$.
+respuesta:
+  valor: 7ln(abs(x + 2))/3 - 4ln(abs(x - 1))/3
+variables:
+- x
+constante: true
+pistas:
+- es: Factoriza el denominador y descompón.
+  en: Factorise the denominator and split.
+explicacion:
+  es: El denominador es $(x - 1)(x + 2)$. La función es $-\dfrac{4}{3(x - 1)} + \dfrac{7}{3(x + 2)}$,
+    y la primitiva, $\dfrac{7 \ln |x + 2|}{3} - \dfrac{4 \ln |x - 1|}{3} + C$ ([[fracciones-simples|fracciones
+    simples]]).
+  en: The denominator is $(x - 1)(x + 2)$. The function is $-\dfrac{4}{3(x - 1)} + \dfrac{7}{3(x + 2)}$,
+    and the antiderivative, $\dfrac{7 \ln |x + 2|}{3} - \dfrac{4 \ln |x - 1|}{3} + C$ ([[fracciones-simples|partial
+    fractions]]).

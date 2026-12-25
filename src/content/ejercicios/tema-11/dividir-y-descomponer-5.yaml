@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- division-antes-de-integrar
+enunciado:
+  es: Calcula $\displaystyle\int \dfrac{x^3 + x + 1}{x^2 + 1}\,dx$.
+  en: Find $\displaystyle\int \dfrac{x^3 + x + 1}{x^2 + 1}\,dx$.
+respuesta:
+  valor: x^2/2 + arctg(x)
+variables:
+- x
+constante: true
+pistas:
+- es: Primero divide los polinomios.
+  en: Divide the polynomials first.
+explicacion:
+  es: Después de dividir y descomponer, la función es $x + \dfrac{1}{x^2 + 1}$. La primitiva es $\dfrac{x^2}{2}
+    + \operatorname{arctg} x + C$ ([[division-antes-de-integrar|dividir antes]]).
+  en: After dividing and splitting, the function is $x + \dfrac{1}{x^2 + 1}$. The antiderivative is $\dfrac{x^2}{2}
+    + \operatorname{arctg} x + C$ ([[division-antes-de-integrar|divide first]]).

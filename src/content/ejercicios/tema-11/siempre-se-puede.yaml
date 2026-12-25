@@ -1,0 +1,31 @@
+tipo: test
+dificultad: baja
+conceptos:
+- integrar-fracciones-simples
+enunciado:
+  es: ¿Verdadero o falso? Toda función racional tiene una primitiva que se puede escribir con polinomios,
+    cocientes, logaritmos y arcotangentes.
+  en: True or false? Every rational function has an antiderivative that can be written with polynomials,
+    quotients, logarithms and arctangents.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+pistas:
+- es: Piensa en qué da cada fracción simple.
+  en: Think about what each partial fraction gives.
+explicacion:
+  es: Se divide, se descompone y cada trozo da una de esas funciones ([[integrar-fracciones-simples|fracciones
+    simples]]). La dificultad está en factorizar el denominador.
+  en: We divide, split, and each piece gives one of those functions ([[integrar-fracciones-simples|partial
+    fractions]]). The difficulty lies in factorising the denominator.

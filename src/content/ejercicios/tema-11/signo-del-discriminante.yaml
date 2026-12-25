@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- completar-cuadrados
+enunciado:
+  es: ¿Para qué valores de $k$ aparece un arcotangente al integrar $\dfrac{1}{x^2 + 6x + k}$? Escribe
+    el intervalo.
+  en: For which values of $k$ does an arctangent appear when integrating $\dfrac{1}{x^2 + 6x + k}$? Write
+    the interval.
+respuesta:
+  intervalo: (9; +inf)
+pistas:
+- es: No tiene que haber raíces reales.
+  en: There must be no real roots.
+explicacion:
+  es: $x^2 + 6x + k = (x + 3)^2 + k - 9$. Hay arcotangente si $k - 9 > 0$; con $k = 9$ sale una potencia
+    y con $k < 9$, logaritmos ([[completar-cuadrados|completar cuadrados]]).
+  en: $x^2 + 6x + k = (x + 3)^2 + k - 9$. There is an arctangent if $k - 9 > 0$; with $k = 9$ we get a
+    power and with $k < 9$, logarithms ([[completar-cuadrados|completing the square]]).

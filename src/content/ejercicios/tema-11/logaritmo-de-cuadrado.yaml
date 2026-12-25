@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- completar-cuadrados
+enunciado:
+  es: Calcula $\displaystyle\int \ln(x^2 + 1)\,dx$.
+  en: Find $\displaystyle\int \ln(x^2 + 1)\,dx$.
+respuesta:
+  valor: x ln(x^2 + 1) - 2x + 2arctg(x)
+variables:
+- x
+constante: true
+pistas:
+- es: Por partes, con $u = \ln(x^2 + 1)$ y $dv = dx$.
+  en: By parts, with $u = \ln(x^2 + 1)$ and $dv = dx$.
+explicacion:
+  es: Queda $x\ln(x^2 + 1) - \displaystyle\int \frac{2x^2}{x^2 + 1}\,dx$, y $\dfrac{2x^2}{x^2 + 1} = 2
+    - \dfrac{2}{x^2 + 1}$ ([[division-antes-de-integrar|dividir antes]]).
+  en: We get $x\ln(x^2 + 1) - \displaystyle\int \frac{2x^2}{x^2 + 1}\,dx$, and $\dfrac{2x^2}{x^2 + 1}
+    = 2 - \dfrac{2}{x^2 + 1}$ ([[division-antes-de-integrar|divide first]]).

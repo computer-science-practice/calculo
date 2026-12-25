@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- integrar-fracciones-simples
+enunciado:
+  es: ¿Cuál de estas funciones **no** es una primitiva de $\dfrac{1}{x} - \dfrac{1}{x + 1}$ en $(0, +\infty)$?
+  en: Which of these functions is **not** an antiderivative of $\dfrac{1}{x} - \dfrac{1}{x + 1}$ on $(0,
+    +\infty)$?
+opciones:
+- texto:
+    es: La función $\ln\dfrac{x}{x + 1}$
+    en: The function $\ln\dfrac{x}{x + 1}$
+  porque:
+    es: Es la resta de los logaritmos.
+    en: It is the difference of the logarithms.
+- texto:
+    es: La función $-\ln\left(1 + \dfrac{1}{x}\right)$
+    en: The function $-\ln\left(1 + \dfrac{1}{x}\right)$
+  porque:
+    es: $1 + \frac{1}{x} = \frac{x + 1}{x}$.
+    en: $1 + \frac{1}{x} = \frac{x + 1}{x}$.
+- texto:
+    es: La función $\ln(x^2 + x)$
+    en: The function $\ln(x^2 + x)$
+  correcta: true
+  porque:
+    es: 'Es $\ln x + \ln(x + 1)$: el signo está mal.'
+    en: 'It is $\ln x + \ln(x + 1)$: the sign is wrong.'
+- texto:
+    es: La función $\ln\dfrac{5x}{x + 1}$
+    en: The function $\ln\dfrac{5x}{x + 1}$
+  porque:
+    es: Solo suma $\ln 5$.
+    en: It only adds $\ln 5$.
+pistas:
+- es: Usa las propiedades de los logaritmos.
+  en: Use the properties of logarithms.
+explicacion:
+  es: Las primitivas son $\ln\dfrac{x}{x + 1} + C$; las tres últimas lo son ([[integrar-fracciones-simples|fracciones
+    simples]]).
+  en: The antiderivatives are $\ln\dfrac{x}{x + 1} + C$; the last three are ([[integrar-fracciones-simples|partial
+    fractions]]).

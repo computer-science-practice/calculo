@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- completar-cuadrados
+enunciado:
+  es: Calcula $\displaystyle\int \frac{x}{x^4 + 2x^2 + 5}\,dx$.
+  en: Find $\displaystyle\int \frac{x}{x^4 + 2x^2 + 5}\,dx$.
+respuesta:
+  valor: arctg((x^2 + 1)/2)/4
+variables:
+- x
+constante: true
+pistas:
+- es: Con $t = x^2$ baja el grado.
+  en: With $t = x^2$ the degree goes down.
+explicacion:
+  es: $\dfrac{1}{2}\displaystyle\int \frac{dt}{t^2 + 2t + 5} = \frac{1}{2}\int \frac{dt}{(t + 1)^2 + 4}
+    = \frac{1}{4}\operatorname{arctg}\frac{t + 1}{2} + C$, con $t = x^2$ ([[completar-cuadrados|completar
+    cuadrados]]).
+  en: $\dfrac{1}{2}\displaystyle\int \frac{dt}{t^2 + 2t + 5} = \frac{1}{2}\int \frac{dt}{(t + 1)^2 + 4}
+    = \frac{1}{4}\operatorname{arctg}\frac{t + 1}{2} + C$, with $t = x^2$ ([[completar-cuadrados|completing
+    the square]]).

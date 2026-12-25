@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- fracciones-simples
+enunciado:
+  es: Con fracciones simples, calcula $f^{(5)}(0)$ si $f(x) = \dfrac{1}{(x - 1)(x + 1)}$.
+  en: Use partial fractions to find $f^{(5)}(0)$ if $f(x) = \dfrac{1}{(x - 1)(x + 1)}$.
+respuesta:
+  valor: '0'
+pistas:
+- es: $f(x) = \dfrac{1}{2}\left(\dfrac{1}{x - 1} - \dfrac{1}{x + 1}\right)$.
+  en: $f(x) = \dfrac{1}{2}\left(\dfrac{1}{x - 1} - \dfrac{1}{x + 1}\right)$.
+explicacion:
+  es: 'La derivada quinta de $\dfrac{1}{x - a}$ es $-\dfrac{5!}{(x - a)^6}$. En $0$, las dos valen $-120$
+    y se restan: $0$. También se ve porque $f$ es par ([[fracciones-simples|fracciones simples]]).'
+  en: 'The fifth derivative of $\dfrac{1}{x - a}$ is $-\dfrac{5!}{(x - a)^6}$. At $0$, both equal $-120$
+    and are subtracted: $0$. It also follows from $f$ being even ([[fracciones-simples|partial fractions]]).'

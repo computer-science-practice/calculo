@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- fracciones-simples
+enunciado:
+  es: Calcula $\displaystyle\int \dfrac{2x - 7}{x^2 - 7x + 10}\,dx$.
+  en: Find $\displaystyle\int \dfrac{2x - 7}{x^2 - 7x + 10}\,dx$.
+respuesta:
+  valor: ln(abs(x - 5)) + ln(abs(x - 2))
+variables:
+- x
+constante: true
+pistas:
+- es: Factoriza el denominador y descompón.
+  en: Factorise the denominator and split.
+explicacion:
+  es: El denominador es $(x - 5)(x - 2)$. La función es $\dfrac{1}{x - 5} + \dfrac{1}{x - 2}$, y la primitiva,
+    $\ln |x - 5| + \ln |x - 2| + C$ ([[fracciones-simples|fracciones simples]]).
+  en: The denominator is $(x - 5)(x - 2)$. The function is $\dfrac{1}{x - 5} + \dfrac{1}{x - 2}$, and
+    the antiderivative, $\ln |x - 5| + \ln |x - 2| + C$ ([[fracciones-simples|partial fractions]]).

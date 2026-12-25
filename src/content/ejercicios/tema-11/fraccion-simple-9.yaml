@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- integrar-fracciones-simples
+enunciado:
+  es: Calcula $\displaystyle\int \dfrac{2x}{x^2 + 3}\,dx$.
+  en: Find $\displaystyle\int \dfrac{2x}{x^2 + 3}\,dx$.
+respuesta:
+  valor: ln(x^2 + 3)
+variables:
+- x
+constante: true
+pistas:
+- es: Decide si sale un logaritmo, una potencia o un arcotangente.
+  en: Decide whether you get a logarithm, a power or an arctangent.
+explicacion:
+  es: 'Arriba está la derivada del denominador: $\ln(x^2 + 3) + C$ ([[integrar-fracciones-simples|fracciones
+    simples]]).'
+  en: 'The derivative of the denominator is at the top: $\ln(x^2 + 3) + C$ ([[integrar-fracciones-simples|partial
+    fractions]]).'

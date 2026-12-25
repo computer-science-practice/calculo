@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- fracciones-simples
+enunciado:
+  es: Calcula $\displaystyle\int \dfrac{x^2 - 3}{x^3 - x}\,dx$.
+  en: Find $\displaystyle\int \dfrac{x^2 - 3}{x^3 - x}\,dx$.
+respuesta:
+  valor: 3ln(abs(x)) - ln(abs(x - 1)) - ln(abs(x + 1))
+variables:
+- x
+constante: true
+pistas:
+- es: 'Hay tres raíces simples: tres sumandos.'
+  en: 'There are three simple roots: three terms.'
+explicacion:
+  es: El denominador es $x(x - 1)(x + 1)$ y la función, $-\dfrac{1}{x + 1} - \dfrac{1}{x - 1} + \dfrac{3}{x}$.
+    La primitiva es $3 \ln |x| - \ln |x - 1| - \ln |x + 1| + C$ ([[fracciones-simples|fracciones simples]]).
+  en: The denominator is $x(x - 1)(x + 1)$ and the function, $-\dfrac{1}{x + 1} - \dfrac{1}{x - 1} + \dfrac{3}{x}$.
+    The antiderivative is $3 \ln |x| - \ln |x - 1| - \ln |x + 1| + C$ ([[fracciones-simples|partial fractions]]).

@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- fracciones-simples
+enunciado:
+  es: Descompón $f(x) = \dfrac{3}{(1 - x)(1 + 2x)}$ y úsalo para escribir su polinomio de Taylor de grado
+    $2$ en $0$.
+  en: Split $f(x) = \dfrac{3}{(1 - x)(1 + 2x)}$ and use it to write its Taylor polynomial of degree $2$
+    at $0$.
+respuesta:
+  valor: 3 - 3x + 9x^2
+etiqueta:
+  es: $P_2(x) =$
+  en: $P_2(x) =$
+variables:
+- x
+pistas:
+- es: $f(x) = \dfrac{1}{1 - x} + \dfrac{2}{1 + 2x}$.
+  en: $f(x) = \dfrac{1}{1 - x} + \dfrac{2}{1 + 2x}$.
+explicacion:
+  es: $\dfrac{1}{1 - x} = 1 + x + x^2 + \dots$ y $\dfrac{2}{1 + 2x} = 2 - 4x + 8x^2 - \dots$; se suman
+    ([[fracciones-simples|fracciones simples]] y [[polinomio-de-maclaurin|desarrollos en cero]]).
+  en: $\dfrac{1}{1 - x} = 1 + x + x^2 + \dots$ and $\dfrac{2}{1 + 2x} = 2 - 4x + 8x^2 - \dots$; add them
+    ([[fracciones-simples|partial fractions]] and [[polinomio-de-maclaurin|expansions at zero]]).

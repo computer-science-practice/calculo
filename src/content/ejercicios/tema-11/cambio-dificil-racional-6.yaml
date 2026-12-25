@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- cambios-que-dan-racionales
+enunciado:
+  es: Calcula $\displaystyle\int \dfrac{1}{x \sqrt{1 - x}}\,dx$.
+  en: Find $\displaystyle\int \dfrac{1}{x \sqrt{1 - x}}\,dx$.
+respuesta:
+  valor: ln(abs(1 - raiz(1 - x))) - ln(1 + raiz(1 - x))
+variables:
+- x
+constante: true
+pistas:
+- es: Prueba con $t = \sqrt{1 - x}$.
+  en: Try $t = \sqrt{1 - x}$.
+explicacion:
+  es: Con $t = \sqrt{1 - x}$ queda $\displaystyle\int -\dfrac{2}{1 - t^2}\,dt$, y $-\dfrac{2}{1 - t^2}
+    = \dfrac{1}{t - 1} - \dfrac{1}{t + 1}$. Al volver a $x$, $\ln |1 - \sqrt{1 - x}| - \ln(1 + \sqrt{1
+    - x}) + C$ ([[cambios-que-dan-racionales|cambios que dan cocientes de polinomios]]).
+  en: With $t = \sqrt{1 - x}$ we get $\displaystyle\int -\dfrac{2}{1 - t^2}\,dt$, and $-\dfrac{2}{1 -
+    t^2} = \dfrac{1}{t - 1} - \dfrac{1}{t + 1}$. Going back to $x$, $\ln |1 - \sqrt{1 - x}| - \ln(1 +
+    \sqrt{1 - x}) + C$ ([[cambios-que-dan-racionales|substitutions that give quotients of polynomials]]).

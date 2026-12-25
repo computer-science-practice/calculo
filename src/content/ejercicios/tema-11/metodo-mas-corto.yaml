@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- fracciones-simples
+enunciado:
+  es: ¿Cuál es el camino más corto para $\displaystyle\int \frac{x^2}{x^3 + 8}\,dx$?
+  en: What is the shortest path for $\displaystyle\int \frac{x^2}{x^3 + 8}\,dx$?
+opciones:
+- texto:
+    es: Integrar por partes, con $u = x^2$
+    en: Integrate by parts, with $u = x^2$
+  porque:
+    es: Queda algo más difícil.
+    en: It becomes harder.
+- texto:
+    es: Dividir los polinomios antes de seguir
+    en: Divide the polynomials before going on
+  porque:
+    es: El grado de arriba ya es menor.
+    en: The degree at the top is already lower.
+- texto:
+    es: Factorizar $x^3 + 8$ y descomponer en fracciones simples
+    en: Factorise $x^3 + 8$ and split into partial fractions
+  porque:
+    es: Funciona, pero es mucho más largo.
+    en: It works, but it is much longer.
+- texto:
+    es: Ver que $x^2$ es un tercio de la derivada de $x^3 + 8$
+    en: Notice that $x^2$ is one third of the derivative of $x^3 + 8$
+  correcta: true
+  porque:
+    es: Sale $\frac{1}{3}\ln|x^3 + 8|$.
+    en: We get $\frac{1}{3}\ln|x^3 + 8|$.
+pistas:
+- es: Mira antes si es casi inmediata.
+  en: First check whether it is almost immediate.
+explicacion:
+  es: Antes de descomponer hay que mirar si arriba está la derivada de abajo ([[primitivas-casi-inmediatas|casi
+    inmediata]]).
+  en: Before splitting, check whether the derivative of the bottom is at the top ([[primitivas-casi-inmediatas|almost
+    immediate]]).

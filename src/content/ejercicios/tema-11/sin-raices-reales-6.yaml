@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- completar-cuadrados
+enunciado:
+  es: Calcula $\displaystyle\int \dfrac{x + 5}{x^2 + 4x + 5}\,dx$.
+  en: Find $\displaystyle\int \dfrac{x + 5}{x^2 + 4x + 5}\,dx$.
+respuesta:
+  valor: ln(x^2 + 4x + 5)/2 + 3arctg(x + 2)
+variables:
+- x
+constante: true
+pistas:
+- es: El denominador no tiene raíces reales.
+  en: The denominator has no real roots.
+explicacion:
+  es: Arriba, $x + 5 = \frac{1}{2}(2x + 4) + 3$. El denominador es $(x + 2)^2 + 1$. La primitiva es $\dfrac{\ln(x^2
+    + 4x + 5)}{2} + 3 \operatorname{arctg}(x + 2) + C$ ([[completar-cuadrados|completar cuadrados]]).
+  en: At the top, $x + 5 = \frac{1}{2}(2x + 4) + 3$. The denominator is $(x + 2)^2 + 1$. The antiderivative
+    is $\dfrac{\ln(x^2 + 4x + 5)}{2} + 3 \operatorname{arctg}(x + 2) + C$ ([[completar-cuadrados|completing
+    the square]]).

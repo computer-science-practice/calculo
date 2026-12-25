@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- completar-cuadrados
+enunciado:
+  es: Calcula $\displaystyle\int \dfrac{1}{x^2 + 2x + 5}\,dx$.
+  en: Find $\displaystyle\int \dfrac{1}{x^2 + 2x + 5}\,dx$.
+respuesta:
+  valor: arctg((x + 1)/2)/2
+variables:
+- x
+constante: true
+pistas:
+- es: El denominador no tiene raíces reales.
+  en: The denominator has no real roots.
+explicacion:
+  es: El denominador es $(x + 1)^2 + 4$. La primitiva es $\dfrac{\operatorname{arctg}\left(\dfrac{x +
+    1}{2}\right)}{2} + C$ ([[completar-cuadrados|completar cuadrados]]).
+  en: The denominator is $(x + 1)^2 + 4$. The antiderivative is $\dfrac{\operatorname{arctg}\left(\dfrac{x
+    + 1}{2}\right)}{2} + C$ ([[completar-cuadrados|completing the square]]).

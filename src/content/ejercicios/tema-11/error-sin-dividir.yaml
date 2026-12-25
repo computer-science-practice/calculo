@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- division-antes-de-integrar
+enunciado:
+  es: Alguien escribe $\dfrac{x^2}{x^2 - 1} = \dfrac{A}{x - 1} + \dfrac{B}{x + 1}$ y no encuentra $A$
+    y $B$ que valgan para todo $x$. ¿Por qué?
+  en: Someone writes $\dfrac{x^2}{x^2 - 1} = \dfrac{A}{x - 1} + \dfrac{B}{x + 1}$ and cannot find $A$
+    and $B$ that work for every $x$. Why?
+opciones:
+- texto:
+    es: Porque arriba tiene que ir $Mx + N$ en cada fracción
+    en: Because $Mx + N$ must go at the top of each fraction
+  porque:
+    es: Eso es para factores sin raíces reales.
+    en: That is for factors with no real roots.
+- texto:
+    es: 'Porque había que dividir antes: falta sumar un $1$'
+    en: 'Because they had to divide first: a $1$ is missing'
+  correcta: true
+  porque:
+    es: $\frac{x^2}{x^2 - 1} = 1 + \frac{1}{x^2 - 1}$.
+    en: $\frac{x^2}{x^2 - 1} = 1 + \frac{1}{x^2 - 1}$.
+- texto:
+    es: Porque el denominador no se puede factorizar
+    en: Because the denominator cannot be factorised
+  porque:
+    es: $x^2 - 1 = (x - 1)(x + 1)$.
+    en: $x^2 - 1 = (x - 1)(x + 1)$.
+- texto:
+    es: Porque falta el sumando de una raíz doble
+    en: Because the term of a double root is missing
+  porque:
+    es: Las raíces son simples.
+    en: The roots are simple.
+pistas:
+- es: Mira el límite de cada lado cuando $x \to +\infty$.
+  en: Look at the limit of each side when $x \to +\infty$.
+explicacion:
+  es: 'El lado izquierdo tiende a $1$ y el derecho, a $0$: no pueden ser iguales. Los grados son iguales,
+    así que se divide ([[division-antes-de-integrar|dividir antes]]).'
+  en: 'The left side tends to $1$ and the right one, to $0$: they cannot be equal. The degrees are the
+    same, so we divide ([[division-antes-de-integrar|divide first]]).'

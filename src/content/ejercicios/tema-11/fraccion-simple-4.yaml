@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- integrar-fracciones-simples
+enunciado:
+  es: Calcula $\displaystyle\int \dfrac{2}{(x + 3)^3}\,dx$.
+  en: Find $\displaystyle\int \dfrac{2}{(x + 3)^3}\,dx$.
+respuesta:
+  valor: -1/(x + 3)^2
+variables:
+- x
+constante: true
+pistas:
+- es: Decide si sale un logaritmo, una potencia o un arcotangente.
+  en: Decide whether you get a logarithm, a power or an arctangent.
+explicacion:
+  es: 'Es $2(x + 3)^{-3}$, una potencia: $-\dfrac{1}{(x + 3)^2} + C$ ([[integrar-fracciones-simples|fracciones
+    simples]]).'
+  en: 'It is $2(x + 3)^{-3}$, a power: $-\dfrac{1}{(x + 3)^2} + C$ ([[integrar-fracciones-simples|partial
+    fractions]]).'

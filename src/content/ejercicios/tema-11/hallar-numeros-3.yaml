@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- fracciones-simples
+enunciado:
+  es: Halla $A$ y $B$ para que $\dfrac{5}{(x - 3)(x + 2)} = \dfrac{A}{x - 3} + \dfrac{B}{x + 2}$.
+  en: Find $A$ and $B$ so that $\dfrac{5}{(x - 3)(x + 2)} = \dfrac{A}{x - 3} + \dfrac{B}{x + 2}$.
+respuesta:
+  punto:
+  - '1'
+  - '-1'
+etiqueta:
+  es: $(A, B) =$
+  en: $(A, B) =$
+pistas:
+- es: Quita denominadores y da a $x$ los valores $3$ y $-2$.
+  en: Clear the denominators and give $x$ the values $3$ and $-2$.
+explicacion:
+  es: Queda $5 = A(x + 2) + B(x - 3)$. Con $x = 3$, $5 = 5A$; con $x = -2$, $5 = -5B$ ([[fracciones-simples|fracciones
+    simples]]).
+  en: We get $5 = A(x + 2) + B(x - 3)$. With $x = 3$, $5 = 5A$; with $x = -2$, $5 = -5B$ ([[fracciones-simples|partial
+    fractions]]).

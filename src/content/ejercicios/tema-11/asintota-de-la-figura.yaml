@@ -1,0 +1,61 @@
+tipo: test
+dificultad: media
+conceptos:
+- division-antes-de-integrar
+enunciado:
+  es: La figura es la gráfica de $f(x) = \dfrac{x^2 + 1}{x}$ y de una recta a la que se acerca. ¿Qué parte
+    de la división da esa recta?
+  en: The figure shows the graph of $f(x) = \dfrac{x^2 + 1}{x}$ and a line it approaches. Which part of
+    the division gives that line?
+figura:
+  grafica:
+    descripcion:
+      es: Curva con dos ramas y asíntota vertical en 0, que se acerca a la recta y = x por los dos lados.
+      en: Curve with two branches and a vertical asymptote at 0, approaching the line y = x on both sides.
+    x:
+    - -5
+    - 5
+    y:
+    - -6
+    - 6
+    curvas:
+    - f: (x^2 + 1)/x
+    - f: x
+      color: 1
+      discontinua: true
+    verticales:
+    - 0
+opciones:
+- texto:
+    es: El cociente, $x$
+    en: The quotient, $x$
+  correcta: true
+  porque:
+    es: $f(x) = x + \frac{1}{x}$.
+    en: $f(x) = x + \frac{1}{x}$.
+- texto:
+    es: El dividendo, $x^2 + 1$
+    en: The dividend, $x^2 + 1$
+  porque:
+    es: No es una recta.
+    en: It is not a line.
+- texto:
+    es: El divisor, $x$, que se anula en $0$
+    en: The divisor, $x$, which vanishes at $0$
+  porque:
+    es: Ese da la asíntota vertical.
+    en: That gives the vertical asymptote.
+- texto:
+    es: El resto, $1$
+    en: The remainder, $1$
+  porque:
+    es: $\frac{1}{x}$ tiende a $0$ en el infinito.
+    en: $\frac{1}{x}$ tends to $0$ at infinity.
+pistas:
+- es: Divide $x^2 + 1$ entre $x$.
+  en: Divide $x^2 + 1$ by $x$.
+explicacion:
+  es: '$f(x) = x + \dfrac{1}{x}$: lo que sobra tiende a $0$. Y la primitiva es $\dfrac{x^2}{2} + \ln|x|
+    + C$ ([[division-antes-de-integrar|dividir antes]]).'
+  en: '$f(x) = x + \dfrac{1}{x}$: what is left tends to $0$. And the antiderivative is $\dfrac{x^2}{2}
+    + \ln|x| + C$ ([[division-antes-de-integrar|divide first]]).'

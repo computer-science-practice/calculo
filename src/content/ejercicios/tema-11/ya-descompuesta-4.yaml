@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- integrar-fracciones-simples
+enunciado:
+  es: Calcula $\displaystyle\int \left(\dfrac{1}{x} + \dfrac{2}{x^2 + 1}\right) dx$.
+  en: Find $\displaystyle\int \left(\dfrac{1}{x} + \dfrac{2}{x^2 + 1}\right) dx$.
+respuesta:
+  valor: ln(abs(x)) + 2arctg(x)
+variables:
+- x
+constante: true
+pistas:
+- es: Integra cada fracción por separado.
+  en: Integrate each fraction separately.
+explicacion:
+  es: 'Cada trozo es inmediato: $\ln |x| + 2 \operatorname{arctg} x + C$ ([[integrar-fracciones-simples|fracciones
+    simples]]).'
+  en: 'Each piece is immediate: $\ln |x| + 2 \operatorname{arctg} x + C$ ([[integrar-fracciones-simples|partial
+    fractions]]).'

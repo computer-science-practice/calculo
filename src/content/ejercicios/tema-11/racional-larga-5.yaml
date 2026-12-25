@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- fracciones-simples
+enunciado:
+  es: Calcula $\displaystyle\int \dfrac{x^2 + 4x + 1}{x(x + 1)^2}\,dx$.
+  en: Find $\displaystyle\int \dfrac{x^2 + 4x + 1}{x(x + 1)^2}\,dx$.
+respuesta:
+  valor: ln(abs(x)) - 2/(x + 1)
+variables:
+- x
+constante: true
+pistas:
+- es: Comprueba los grados y factoriza del todo el denominador.
+  en: Check the degrees and factorise the denominator completely.
+explicacion:
+  es: La función es $\dfrac{1}{x} + \dfrac{2}{(x + 1)^2}$. La primitiva es $\ln |x| - \dfrac{2}{x + 1}
+    + C$ ([[fracciones-simples|fracciones simples]]).
+  en: The function is $\dfrac{1}{x} + \dfrac{2}{(x + 1)^2}$. The antiderivative is $\ln |x| - \dfrac{2}{x
+    + 1} + C$ ([[fracciones-simples|partial fractions]]).

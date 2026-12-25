@@ -28,3 +28,4 @@ exact result is given ($\sqrt{2}$, not $1{,}41$).
 ## Integrals
 
 10. [Antiderivatives](tema-10/) · [exam](tema-10/examen/)
+11. [Antiderivatives of rational functions](tema-11/) · [exam](tema-11/examen/)

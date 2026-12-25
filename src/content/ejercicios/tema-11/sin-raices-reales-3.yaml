@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- completar-cuadrados
+enunciado:
+  es: Calcula $\displaystyle\int \dfrac{6}{x^2 + 4x + 40}\,dx$.
+  en: Find $\displaystyle\int \dfrac{6}{x^2 + 4x + 40}\,dx$.
+respuesta:
+  valor: arctg((x + 2)/6)
+variables:
+- x
+constante: true
+pistas:
+- es: El denominador no tiene raíces reales.
+  en: The denominator has no real roots.
+explicacion:
+  es: El denominador es $(x + 2)^2 + 36$. La primitiva es $\operatorname{arctg}\left(\dfrac{x + 2}{6}\right)
+    + C$ ([[completar-cuadrados|completar cuadrados]]).
+  en: The denominator is $(x + 2)^2 + 36$. The antiderivative is $\operatorname{arctg}\left(\dfrac{x +
+    2}{6}\right) + C$ ([[completar-cuadrados|completing the square]]).

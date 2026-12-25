@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- fracciones-simples
+enunciado:
+  es: Alguien calcula $\displaystyle\int \frac{dx}{x^2 - 2x + 1}$ y escribe $\dfrac{1}{x^2 - 2x + 1} =
+    \dfrac{A}{x - 1} + \dfrac{B}{x - 1}$. ¿Qué falla?
+  en: Someone calculates $\displaystyle\int \frac{dx}{x^2 - 2x + 1}$ and writes $\dfrac{1}{x^2 - 2x +
+    1} = \dfrac{A}{x - 1} + \dfrac{B}{x - 1}$. What is wrong?
+opciones:
+- texto:
+    es: Falta dividir los polinomios antes
+    en: The polynomials must be divided first
+  porque:
+    es: El grado de arriba es menor.
+    en: The degree at the top is lower.
+- texto:
+    es: El denominador no tiene raíces reales
+    en: The denominator has no real roots
+  porque:
+    es: Es $(x - 1)^2$.
+    en: It is $(x - 1)^2$.
+- texto:
+    es: 'La raíz $1$ es doble: un sumando lleva $(x - 1)^2$'
+    en: 'The root $1$ is double: one term has $(x - 1)^2$'
+  correcta: true
+  porque:
+    es: Además, ya es $\frac{1}{(x - 1)^2}$.
+    en: Besides, it is already $\frac{1}{(x - 1)^2}$.
+- texto:
+    es: Arriba tiene que ir $Mx + N$
+    en: $Mx + N$ must go at the top
+  porque:
+    es: Eso es si no hay raíces reales.
+    en: That is when there are no real roots.
+pistas:
+- es: Factoriza el denominador.
+  en: Factorise the denominator.
+explicacion:
+  es: 'Es $\dfrac{1}{(x - 1)^2}$, que ya es una fracción simple: la primitiva es $-\dfrac{1}{x - 1} +
+    C$ ([[fracciones-simples|fracciones simples]]).'
+  en: 'It is $\dfrac{1}{(x - 1)^2}$, already a partial fraction: the antiderivative is $-\dfrac{1}{x -
+    1} + C$ ([[fracciones-simples|partial fractions]]).'

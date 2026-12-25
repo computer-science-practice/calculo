@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- cambios-que-dan-racionales
+enunciado:
+  es: Calcula $\displaystyle\int \frac{dx}{\sqrt{x} + \sqrt[3]{x}}$ con $x = t^6$. Escribe la primitiva
+    **con la letra $t$**.
+  en: Find $\displaystyle\int \frac{dx}{\sqrt{x} + \sqrt[3]{x}}$ with $x = t^6$. Write the antiderivative
+    **using the letter $t$**.
+respuesta:
+  valor: 2t^3 - 3t^2 + 6t - 6ln(abs(t + 1))
+variables:
+- t
+constante: true
+pistas:
+- es: 'Queda $\displaystyle\int \frac{6t^3}{t + 1}\,dt$: divide.'
+  en: 'We get $\displaystyle\int \frac{6t^3}{t + 1}\,dt$: divide.'
+explicacion:
+  es: $\dfrac{6t^5}{t^3 + t^2} = \dfrac{6t^3}{t + 1} = 6t^2 - 6t + 6 - \dfrac{6}{t + 1}$. Se integra y,
+    para acabar, se pondría $t = \sqrt[6]{x}$ ([[cambios-que-dan-racionales|cambios que dan cocientes
+    de polinomios]]).
+  en: $\dfrac{6t^5}{t^3 + t^2} = \dfrac{6t^3}{t + 1} = 6t^2 - 6t + 6 - \dfrac{6}{t + 1}$. We integrate
+    and, to finish, we would put $t = \sqrt[6]{x}$ ([[cambios-que-dan-racionales|substitutions that give
+    quotients of polynomials]]).

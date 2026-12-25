@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- fracciones-simples
+enunciado:
+  es: Calcula $\displaystyle\int \dfrac{5x - 1}{x^2 - x - 2}\,dx$.
+  en: Find $\displaystyle\int \dfrac{5x - 1}{x^2 - x - 2}\,dx$.
+respuesta:
+  valor: 3ln(abs(x - 2)) + 2ln(abs(x + 1))
+variables:
+- x
+constante: true
+pistas:
+- es: Factoriza el denominador y descompón.
+  en: Factorise the denominator and split.
+explicacion:
+  es: El denominador es $(x - 2)(x + 1)$. La función es $\dfrac{2}{x + 1} + \dfrac{3}{x - 2}$, y la primitiva,
+    $3 \ln |x - 2| + 2 \ln |x + 1| + C$ ([[fracciones-simples|fracciones simples]]).
+  en: The denominator is $(x - 2)(x + 1)$. The function is $\dfrac{2}{x + 1} + \dfrac{3}{x - 2}$, and
+    the antiderivative, $3 \ln |x - 2| + 2 \ln |x + 1| + C$ ([[fracciones-simples|partial fractions]]).

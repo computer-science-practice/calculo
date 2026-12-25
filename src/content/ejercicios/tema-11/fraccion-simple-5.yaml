@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- integrar-fracciones-simples
+enunciado:
+  es: Calcula $\displaystyle\int \dfrac{1}{x^2 + 4}\,dx$.
+  en: Find $\displaystyle\int \dfrac{1}{x^2 + 4}\,dx$.
+respuesta:
+  valor: arctg(x/2)/2
+variables:
+- x
+constante: true
+pistas:
+- es: Decide si sale un logaritmo, una potencia o un arcotangente.
+  en: Decide whether you get a logarithm, a power or an arctangent.
+explicacion:
+  es: 'El denominador es $x^2 + 2^2$: $\dfrac{\operatorname{arctg}\left(\dfrac{x}{2}\right)}{2} + C$ ([[integrar-fracciones-simples|fracciones
+    simples]]).'
+  en: 'The denominator is $x^2 + 2^2$: $\dfrac{\operatorname{arctg}\left(\dfrac{x}{2}\right)}{2} + C$
+    ([[integrar-fracciones-simples|partial fractions]]).'

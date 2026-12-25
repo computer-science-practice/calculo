@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- fracciones-simples
+enunciado:
+  es: Halla $A$ y $B$ para que $\dfrac{x + 7}{(x - 2)(x + 1)} = \dfrac{A}{x - 2} + \dfrac{B}{x + 1}$.
+  en: Find $A$ and $B$ so that $\dfrac{x + 7}{(x - 2)(x + 1)} = \dfrac{A}{x - 2} + \dfrac{B}{x + 1}$.
+respuesta:
+  punto:
+  - '3'
+  - '-2'
+etiqueta:
+  es: $(A, B) =$
+  en: $(A, B) =$
+pistas:
+- es: Quita denominadores y da a $x$ los valores $2$ y $-1$.
+  en: Clear the denominators and give $x$ the values $2$ and $-1$.
+explicacion:
+  es: Queda $x + 7 = A(x + 1) + B(x - 2)$. Con $x = 2$, $9 = 3A$; con $x = -1$, $6 = -3B$ ([[fracciones-simples|fracciones
+    simples]]).
+  en: We get $x + 7 = A(x + 1) + B(x - 2)$. With $x = 2$, $9 = 3A$; with $x = -1$, $6 = -3B$ ([[fracciones-simples|partial
+    fractions]]).

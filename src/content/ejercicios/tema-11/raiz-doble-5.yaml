@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- integrar-fracciones-simples
+enunciado:
+  es: Calcula $\displaystyle\int \dfrac{3x - 5}{x^2 - 4x + 4}\,dx$.
+  en: Find $\displaystyle\int \dfrac{3x - 5}{x^2 - 4x + 4}\,dx$.
+respuesta:
+  valor: 3ln(abs(x - 2)) - 1/(x - 2)
+variables:
+- x
+constante: true
+pistas:
+- es: La raíz doble aporta dos sumandos.
+  en: The double root contributes two terms.
+explicacion:
+  es: La función es $\dfrac{3}{x - 2} + \dfrac{1}{(x - 2)^2}$ y la primitiva, $3 \ln |x - 2| - \dfrac{1}{x
+    - 2} + C$ ([[integrar-fracciones-simples|fracciones simples]]).
+  en: The function is $\dfrac{3}{x - 2} + \dfrac{1}{(x - 2)^2}$ and the antiderivative, $3 \ln |x - 2|
+    - \dfrac{1}{x - 2} + C$ ([[integrar-fracciones-simples|partial fractions]]).

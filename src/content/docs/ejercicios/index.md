@@ -28,3 +28,4 @@ resultado exacto ($\sqrt{2}$, no $1{,}41$).
 ## Integrales
 
 10. [Primitivas](tema-10/) · [examen](tema-10/examen/)
+11. [Primitivas de funciones racionales](tema-11/) · [examen](tema-11/examen/)

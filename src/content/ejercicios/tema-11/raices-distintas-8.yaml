@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- fracciones-simples
+enunciado:
+  es: Calcula $\displaystyle\int \dfrac{10}{x^2 + 3x - 4}\,dx$.
+  en: Find $\displaystyle\int \dfrac{10}{x^2 + 3x - 4}\,dx$.
+respuesta:
+  valor: 2ln(abs(x - 1)) - 2ln(abs(x + 4))
+variables:
+- x
+constante: true
+pistas:
+- es: Factoriza el denominador y descompón.
+  en: Factorise the denominator and split.
+explicacion:
+  es: El denominador es $(x - 1)(x + 4)$. La función es $-\dfrac{2}{x + 4} + \dfrac{2}{x - 1}$, y la primitiva,
+    $2 \ln |x - 1| - 2 \ln |x + 4| + C$ ([[fracciones-simples|fracciones simples]]).
+  en: The denominator is $(x - 1)(x + 4)$. The function is $-\dfrac{2}{x + 4} + \dfrac{2}{x - 1}$, and
+    the antiderivative, $2 \ln |x - 1| - 2 \ln |x + 4| + C$ ([[fracciones-simples|partial fractions]]).

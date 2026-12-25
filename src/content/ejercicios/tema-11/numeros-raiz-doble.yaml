@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- fracciones-simples
+enunciado:
+  es: Halla $A$ y $B$ para que $\dfrac{2x + 5}{(x + 3)^2} = \dfrac{A}{x + 3} + \dfrac{B}{(x + 3)^2}$.
+  en: Find $A$ and $B$ so that $\dfrac{2x + 5}{(x + 3)^2} = \dfrac{A}{x + 3} + \dfrac{B}{(x + 3)^2}$.
+respuesta:
+  punto:
+  - '2'
+  - '-1'
+etiqueta:
+  es: $(A, B) =$
+  en: $(A, B) =$
+pistas:
+- es: $2x + 5 = A(x + 3) + B$.
+  en: $2x + 5 = A(x + 3) + B$.
+explicacion:
+  es: Con $x = -3$, $B = -1$. Los términos en $x$ dan $A = 2$ ([[fracciones-simples|fracciones simples]]).
+  en: With $x = -3$, $B = -1$. The terms in $x$ give $A = 2$ ([[fracciones-simples|partial fractions]]).

@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- completar-cuadrados
+enunciado:
+  es: Calcula $\displaystyle\int \dfrac{1}{x^2 - 6x + 10}\,dx$.
+  en: Find $\displaystyle\int \dfrac{1}{x^2 - 6x + 10}\,dx$.
+respuesta:
+  valor: arctg(x - 3)
+variables:
+- x
+constante: true
+pistas:
+- es: El denominador no tiene raíces reales.
+  en: The denominator has no real roots.
+explicacion:
+  es: El denominador es $(x - 3)^2 + 1$. La primitiva es $\operatorname{arctg}(x - 3) + C$ ([[completar-cuadrados|completar
+    cuadrados]]).
+  en: The denominator is $(x - 3)^2 + 1$. The antiderivative is $\operatorname{arctg}(x - 3) + C$ ([[completar-cuadrados|completing
+    the square]]).

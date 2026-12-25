@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- division-antes-de-integrar
+enunciado:
+  es: Calcula $\displaystyle\int \dfrac{x}{x + 3}\,dx$.
+  en: Find $\displaystyle\int \dfrac{x}{x + 3}\,dx$.
+respuesta:
+  valor: x - 3ln(abs(x + 3))
+variables:
+- x
+constante: true
+pistas:
+- es: 'El grado de arriba no es menor que el de abajo: divide.'
+  en: 'The degree at the top is not lower than at the bottom: divide.'
+explicacion:
+  es: 'Al dividir, la función es $1 - \dfrac{3}{x + 3}$. Se integra cada trozo: $x - 3 \ln |x + 3| + C$
+    ([[division-antes-de-integrar|dividir antes]]).'
+  en: 'Dividing, the function is $1 - \dfrac{3}{x + 3}$. Integrate each piece: $x - 3 \ln |x + 3| + C$
+    ([[division-antes-de-integrar|divide first]]).'

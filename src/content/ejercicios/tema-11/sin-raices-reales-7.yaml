@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- completar-cuadrados
+enunciado:
+  es: Calcula $\displaystyle\int \dfrac{1}{4x^2 + 9}\,dx$.
+  en: Find $\displaystyle\int \dfrac{1}{4x^2 + 9}\,dx$.
+respuesta:
+  valor: arctg(2x/3)/6
+variables:
+- x
+constante: true
+pistas:
+- es: El denominador no tiene raíces reales.
+  en: The denominator has no real roots.
+explicacion:
+  es: El denominador es $(2x)^2 + 9$. La primitiva es $\dfrac{\operatorname{arctg}\left(\dfrac{2x}{3}\right)}{6}
+    + C$ ([[completar-cuadrados|completar cuadrados]]).
+  en: The denominator is $(2x)^2 + 9$. The antiderivative is $\dfrac{\operatorname{arctg}\left(\dfrac{2x}{3}\right)}{6}
+    + C$ ([[completar-cuadrados|completing the square]]).

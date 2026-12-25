@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- division-antes-de-integrar
+enunciado:
+  es: Calcula $\displaystyle\int \dfrac{x^2 + x}{x - 2}\,dx$.
+  en: Find $\displaystyle\int \dfrac{x^2 + x}{x - 2}\,dx$.
+respuesta:
+  valor: x^2/2 + 3x + 6ln(abs(x - 2))
+variables:
+- x
+constante: true
+pistas:
+- es: Primero divide los polinomios.
+  en: Divide the polynomials first.
+explicacion:
+  es: Después de dividir y descomponer, la función es $x + 3 + \dfrac{6}{x - 2}$. La primitiva es $\dfrac{x^2}{2}
+    + 3x + 6 \ln |x - 2| + C$ ([[division-antes-de-integrar|dividir antes]]).
+  en: After dividing and splitting, the function is $x + 3 + \dfrac{6}{x - 2}$. The antiderivative is
+    $\dfrac{x^2}{2} + 3x + 6 \ln |x - 2| + C$ ([[division-antes-de-integrar|divide first]]).

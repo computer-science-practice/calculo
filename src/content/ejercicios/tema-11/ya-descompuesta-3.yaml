@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- integrar-fracciones-simples
+enunciado:
+  es: Calcula $\displaystyle\int \left(\dfrac{5}{x} - \dfrac{5}{x + 1}\right) dx$.
+  en: Find $\displaystyle\int \left(\dfrac{5}{x} - \dfrac{5}{x + 1}\right) dx$.
+respuesta:
+  valor: 5ln(abs(x)) - 5ln(abs(x + 1))
+variables:
+- x
+constante: true
+pistas:
+- es: Integra cada fracción por separado.
+  en: Integrate each fraction separately.
+explicacion:
+  es: 'Cada trozo es inmediato: $5 \ln |x| - 5 \ln |x + 1| + C$ ([[integrar-fracciones-simples|fracciones
+    simples]]).'
+  en: 'Each piece is immediate: $5 \ln |x| - 5 \ln |x + 1| + C$ ([[integrar-fracciones-simples|partial
+    fractions]]).'

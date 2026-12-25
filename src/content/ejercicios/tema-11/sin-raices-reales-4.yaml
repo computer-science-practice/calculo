@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- completar-cuadrados
+enunciado:
+  es: Calcula $\displaystyle\int \dfrac{x}{x^2 + 2x + 2}\,dx$.
+  en: Find $\displaystyle\int \dfrac{x}{x^2 + 2x + 2}\,dx$.
+respuesta:
+  valor: ln(x^2 + 2x + 2)/2 - arctg(x + 1)
+variables:
+- x
+constante: true
+pistas:
+- es: El denominador no tiene raíces reales.
+  en: The denominator has no real roots.
+explicacion:
+  es: Arriba, $x = \frac{1}{2}(2x + 2) - 1$. El denominador es $(x + 1)^2 + 1$. La primitiva es $\dfrac{\ln(x^2
+    + 2x + 2)}{2} - \operatorname{arctg}(x + 1) + C$ ([[completar-cuadrados|completar cuadrados]]).
+  en: At the top, $x = \frac{1}{2}(2x + 2) - 1$. The denominator is $(x + 1)^2 + 1$. The antiderivative
+    is $\dfrac{\ln(x^2 + 2x + 2)}{2} - \operatorname{arctg}(x + 1) + C$ ([[completar-cuadrados|completing
+    the square]]).

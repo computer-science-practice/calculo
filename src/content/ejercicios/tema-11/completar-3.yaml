@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- completar-cuadrados
+enunciado:
+  es: Escribe $x^2 + 8x + 25$ como $(x - r)^2 + m$. ¿Cuánto valen $r$ y $m$?
+  en: Write $x^2 + 8x + 25$ as $(x - r)^2 + m$. What are $r$ and $m$?
+respuesta:
+  punto:
+  - '-4'
+  - '9'
+etiqueta:
+  es: $(r, m) =$
+  en: $(r, m) =$
+pistas:
+- es: $r$ es la mitad del coeficiente de $x$, con el signo cambiado.
+  en: $r$ is half the coefficient of $x$, with the opposite sign.
+explicacion:
+  es: '$(x + 4)^2 + 9 = x^2 + 8x + 25$: $r = -4$ y $m = 9$ ([[completar-cuadrados|completar cuadrados]]).'
+  en: '$(x + 4)^2 + 9 = x^2 + 8x + 25$: $r = -4$ and $m = 9$ ([[completar-cuadrados|completing the square]]).'

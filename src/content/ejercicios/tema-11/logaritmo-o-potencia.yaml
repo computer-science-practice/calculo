@@ -1,0 +1,29 @@
+tipo: test
+dificultad: baja
+conceptos:
+- integrar-fracciones-simples
+enunciado:
+  es: ¿Verdadero o falso? $\displaystyle\int \frac{dx}{(x - 5)^2} = \ln\left((x - 5)^2\right) + C$.
+  en: True or false? $\displaystyle\int \frac{dx}{(x - 5)^2} = \ln\left((x - 5)^2\right) + C$.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: Deriva el logaritmo.
+  en: Differentiate the logarithm.
+explicacion:
+  es: La derivada de $\ln\left((x - 5)^2\right)$ es $\dfrac{2}{x - 5}$. La primitiva correcta es $-\dfrac{1}{x
+    - 5} + C$ ([[integrar-fracciones-simples|fracciones simples]]).
+  en: The derivative of $\ln\left((x - 5)^2\right)$ is $\dfrac{2}{x - 5}$. The right antiderivative is
+    $-\dfrac{1}{x - 5} + C$ ([[integrar-fracciones-simples|partial fractions]]).

@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- cambios-que-dan-racionales
+enunciado:
+  es: Calcula $\displaystyle\int \dfrac{1}{x \sqrt{x + 1}}\,dx$ con el cambio $t = \sqrt{x + 1}$.
+  en: Find $\displaystyle\int \dfrac{1}{x \sqrt{x + 1}}\,dx$ with the substitution $t = \sqrt{x + 1}$.
+respuesta:
+  valor: ln(abs(raiz(x + 1) - 1)) - ln(raiz(x + 1) + 1)
+variables:
+- x
+constante: true
+pistas:
+- es: Cambia $dx$ y descompón el cociente que queda.
+  en: Change $dx$ and split the resulting quotient.
+explicacion:
+  es: Queda $\displaystyle\int \dfrac{2}{t^2 - 1}\,dt$, y $\dfrac{2}{t^2 - 1} = \dfrac{1}{t - 1} - \dfrac{1}{t
+    + 1}$. Al volver a $x$, $\ln |\sqrt{x + 1} - 1| - \ln(\sqrt{x + 1} + 1) + C$ ([[cambios-que-dan-racionales|cambios
+    que dan cocientes de polinomios]]).
+  en: We get $\displaystyle\int \dfrac{2}{t^2 - 1}\,dt$, and $\dfrac{2}{t^2 - 1} = \dfrac{1}{t - 1} -
+    \dfrac{1}{t + 1}$. Going back to $x$, $\ln |\sqrt{x + 1} - 1| - \ln(\sqrt{x + 1} + 1) + C$ ([[cambios-que-dan-racionales|substitutions
+    that give quotients of polynomials]]).

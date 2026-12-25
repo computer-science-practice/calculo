@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- fracciones-simples
+enunciado:
+  es: Calcula $\displaystyle\int \dfrac{1}{x^2 + 5x + 6}\,dx$.
+  en: Find $\displaystyle\int \dfrac{1}{x^2 + 5x + 6}\,dx$.
+respuesta:
+  valor: ln(abs(x + 2)) - ln(abs(x + 3))
+variables:
+- x
+constante: true
+pistas:
+- es: Factoriza el denominador y descompón.
+  en: Factorise the denominator and split.
+explicacion:
+  es: El denominador es $(x + 2)(x + 3)$. La función es $\dfrac{1}{x + 2} - \dfrac{1}{x + 3}$, y la primitiva,
+    $\ln |x + 2| - \ln |x + 3| + C$ ([[fracciones-simples|fracciones simples]]).
+  en: The denominator is $(x + 2)(x + 3)$. The function is $\dfrac{1}{x + 2} - \dfrac{1}{x + 3}$, and
+    the antiderivative, $\ln |x + 2| - \ln |x + 3| + C$ ([[fracciones-simples|partial fractions]]).

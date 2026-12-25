@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- fracciones-simples
+enunciado:
+  es: Calcula $\displaystyle\int \dfrac{3x - 4}{x^2 - 4x}\,dx$.
+  en: Find $\displaystyle\int \dfrac{3x - 4}{x^2 - 4x}\,dx$.
+respuesta:
+  valor: ln(abs(x)) + 2ln(abs(x - 4))
+variables:
+- x
+constante: true
+pistas:
+- es: Factoriza el denominador y descompón.
+  en: Factorise the denominator and split.
+explicacion:
+  es: El denominador es $x(x - 4)$. La función es $\dfrac{1}{x} + \dfrac{2}{x - 4}$, y la primitiva, $\ln
+    |x| + 2 \ln |x - 4| + C$ ([[fracciones-simples|fracciones simples]]).
+  en: The denominator is $x(x - 4)$. The function is $\dfrac{1}{x} + \dfrac{2}{x - 4}$, and the antiderivative,
+    $\ln |x| + 2 \ln |x - 4| + C$ ([[fracciones-simples|partial fractions]]).

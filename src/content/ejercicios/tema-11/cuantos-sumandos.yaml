@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- fracciones-simples
+enunciado:
+  es: ¿Cuántos sumandos tiene la descomposición de $\dfrac{1}{(x - 1)^3(x + 2)}$?
+  en: How many terms does the decomposition of $\dfrac{1}{(x - 1)^3(x + 2)}$ have?
+respuesta:
+  valor: '4'
+naturales:
+- n
+variables:
+- n
+pistas:
+- es: $(x - 1)^3$ aporta tres.
+  en: $(x - 1)^3$ contributes three.
+explicacion:
+  es: Son $\dfrac{A}{x - 1} + \dfrac{B}{(x - 1)^2} + \dfrac{C}{(x - 1)^3} + \dfrac{D}{x + 2}$ ([[fracciones-simples|fracciones
+    simples]]).
+  en: They are $\dfrac{A}{x - 1} + \dfrac{B}{(x - 1)^2} + \dfrac{C}{(x - 1)^3} + \dfrac{D}{x + 2}$ ([[fracciones-simples|partial
+    fractions]]).

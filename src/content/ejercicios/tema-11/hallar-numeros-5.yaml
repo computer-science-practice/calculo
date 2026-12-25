@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- fracciones-simples
+enunciado:
+  es: Halla $A$ y $B$ para que $\dfrac{x - 8}{x(x - 4)} = \dfrac{A}{x - 4} + \dfrac{B}{x}$.
+  en: Find $A$ and $B$ so that $\dfrac{x - 8}{x(x - 4)} = \dfrac{A}{x - 4} + \dfrac{B}{x}$.
+respuesta:
+  punto:
+  - '-1'
+  - '2'
+etiqueta:
+  es: $(A, B) =$
+  en: $(A, B) =$
+pistas:
+- es: Quita denominadores y da a $x$ los valores $4$ y $0$.
+  en: Clear the denominators and give $x$ the values $4$ and $0$.
+explicacion:
+  es: Queda $x - 8 = Ax + B(x - 4)$. Con $x = 4$, $-4 = 4A$; con $x = 0$, $-8 = -4B$ ([[fracciones-simples|fracciones
+    simples]]).
+  en: We get $x - 8 = Ax + B(x - 4)$. With $x = 4$, $-4 = 4A$; with $x = 0$, $-8 = -4B$ ([[fracciones-simples|partial
+    fractions]]).

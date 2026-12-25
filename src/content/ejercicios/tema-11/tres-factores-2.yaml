@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- fracciones-simples
+enunciado:
+  es: Calcula $\displaystyle\int \dfrac{4x + 2}{x^3 - x}\,dx$.
+  en: Find $\displaystyle\int \dfrac{4x + 2}{x^3 - x}\,dx$.
+respuesta:
+  valor: 3ln(abs(x - 1)) - 2ln(abs(x)) - ln(abs(x + 1))
+variables:
+- x
+constante: true
+pistas:
+- es: 'Hay tres raíces simples: tres sumandos.'
+  en: 'There are three simple roots: three terms.'
+explicacion:
+  es: El denominador es $x(x - 1)(x + 1)$ y la función, $-\dfrac{1}{x + 1} - \dfrac{2}{x} + \dfrac{3}{x
+    - 1}$. La primitiva es $3 \ln |x - 1| - 2 \ln |x| - \ln |x + 1| + C$ ([[fracciones-simples|fracciones
+    simples]]).
+  en: The denominator is $x(x - 1)(x + 1)$ and the function, $-\dfrac{1}{x + 1} - \dfrac{2}{x} + \dfrac{3}{x
+    - 1}$. The antiderivative is $3 \ln |x - 1| - 2 \ln |x| - \ln |x + 1| + C$ ([[fracciones-simples|partial
+    fractions]]).

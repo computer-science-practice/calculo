@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- completar-cuadrados
+enunciado:
+  es: Calcula $\displaystyle\int \dfrac{2x + 3}{x^2 + 4}\,dx$.
+  en: Find $\displaystyle\int \dfrac{2x + 3}{x^2 + 4}\,dx$.
+respuesta:
+  valor: ln(x^2 + 4) + 3arctg(x/2)/2
+variables:
+- x
+constante: true
+pistas:
+- es: El denominador no tiene raíces reales.
+  en: The denominator has no real roots.
+explicacion:
+  es: Se separa en $2x$ y $3$. El denominador es $x^2 + 4$. La primitiva es $\ln(x^2 + 4) + \dfrac{3 \operatorname{arctg}\left(\dfrac{x}{2}\right)}{2}
+    + C$ ([[completar-cuadrados|completar cuadrados]]).
+  en: It is split into $2x$ and $3$. The denominator is $x^2 + 4$. The antiderivative is $\ln(x^2 + 4)
+    + \dfrac{3 \operatorname{arctg}\left(\dfrac{x}{2}\right)}{2} + C$ ([[completar-cuadrados|completing
+    the square]]).

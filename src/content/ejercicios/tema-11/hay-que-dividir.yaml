@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- division-antes-de-integrar
+enunciado:
+  es: ¿En cuál de estas integrales hay que dividir antes de descomponer?
+  en: In which of these integrals must we divide before splitting?
+opciones:
+- texto:
+    es: En $\displaystyle\int \frac{x^2}{x^3 - x}\,dx$
+    en: In $\displaystyle\int \frac{x^2}{x^3 - x}\,dx$
+  porque:
+    es: '$2 < 3$: se descompone ya.'
+    en: '$2 < 3$: split right away.'
+- texto:
+    es: En $\displaystyle\int \frac{x^2 + 3}{x^2 - 4}\,dx$
+    en: In $\displaystyle\int \frac{x^2 + 3}{x^2 - 4}\,dx$
+  correcta: true
+  porque:
+    es: Los dos grados son $2$.
+    en: Both degrees are $2$.
+- texto:
+    es: En $\displaystyle\int \frac{x + 3}{x^2 - 4}\,dx$
+    en: In $\displaystyle\int \frac{x + 3}{x^2 - 4}\,dx$
+  porque:
+    es: '$1 < 2$: se descompone ya.'
+    en: '$1 < 2$: split right away.'
+- texto:
+    es: En $\displaystyle\int \frac{5}{x^2 - 4}\,dx$
+    en: In $\displaystyle\int \frac{5}{x^2 - 4}\,dx$
+  porque:
+    es: '$0 < 2$: se descompone ya.'
+    en: '$0 < 2$: split right away.'
+pistas:
+- es: Compara los grados.
+  en: Compare the degrees.
+explicacion:
+  es: Se divide si el grado de arriba es mayor o igual que el de abajo ([[division-antes-de-integrar|dividir
+    antes]]).
+  en: We divide if the degree at the top is greater than or equal to that at the bottom ([[division-antes-de-integrar|divide
+    first]]).

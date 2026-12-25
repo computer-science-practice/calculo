@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- integrar-fracciones-simples
+enunciado:
+  es: Calcula $\displaystyle\int \left(\dfrac{2}{x - 1} + \dfrac{3}{x + 4}\right) dx$.
+  en: Find $\displaystyle\int \left(\dfrac{2}{x - 1} + \dfrac{3}{x + 4}\right) dx$.
+respuesta:
+  valor: 2ln(abs(x - 1)) + 3ln(abs(x + 4))
+variables:
+- x
+constante: true
+pistas:
+- es: Integra cada fracción por separado.
+  en: Integrate each fraction separately.
+explicacion:
+  es: 'Cada trozo es inmediato: $2 \ln |x - 1| + 3 \ln |x + 4| + C$ ([[integrar-fracciones-simples|fracciones
+    simples]]).'
+  en: 'Each piece is immediate: $2 \ln |x - 1| + 3 \ln |x + 4| + C$ ([[integrar-fracciones-simples|partial
+    fractions]]).'

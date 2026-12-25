@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- integrar-fracciones-simples
+enunciado:
+  es: Calcula $\displaystyle\int \dfrac{1}{x + 7}\,dx$.
+  en: Find $\displaystyle\int \dfrac{1}{x + 7}\,dx$.
+respuesta:
+  valor: ln(abs(x + 7))
+variables:
+- x
+constante: true
+pistas:
+- es: Decide si sale un logaritmo, una potencia o un arcotangente.
+  en: Decide whether you get a logarithm, a power or an arctangent.
+explicacion:
+  es: 'Es del tipo $\frac{A}{x - a}$: $\ln |x + 7| + C$ ([[integrar-fracciones-simples|fracciones simples]]).'
+  en: 'It is of the type $\frac{A}{x - a}$: $\ln |x + 7| + C$ ([[integrar-fracciones-simples|partial fractions]]).'

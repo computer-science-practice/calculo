@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- division-antes-de-integrar
+enunciado:
+  es: Al dividir $x^3 + 1$ entre $x^2 + 1$, ¿cuál es el resto?
+  en: When dividing $x^3 + 1$ by $x^2 + 1$, what is the remainder?
+respuesta:
+  valor: 1 - x
+variables:
+- x
+pistas:
+- es: El cociente es $x$.
+  en: The quotient is $x$.
+explicacion:
+  es: $x^3 + 1 - x(x^2 + 1) = 1 - x$. Por eso $\dfrac{x^3 + 1}{x^2 + 1} = x + \dfrac{1 - x}{x^2 + 1}$
+    ([[division-antes-de-integrar|dividir antes]]).
+  en: $x^3 + 1 - x(x^2 + 1) = 1 - x$. So $\dfrac{x^3 + 1}{x^2 + 1} = x + \dfrac{1 - x}{x^2 + 1}$ ([[division-antes-de-integrar|divide
+    first]]).

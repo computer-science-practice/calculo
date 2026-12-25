@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- completar-cuadrados
+enunciado:
+  es: Calcula $\displaystyle\int \frac{dx}{2x^2 + 4x + 10}$.
+  en: Find $\displaystyle\int \frac{dx}{2x^2 + 4x + 10}$.
+respuesta:
+  valor: arctg((x + 1)/2)/4
+variables:
+- x
+constante: true
+pistas:
+- es: Saca primero el $2$ de factor común.
+  en: First take out the factor $2$.
+explicacion:
+  es: $2x^2 + 4x + 10 = 2\left((x + 1)^2 + 4\right)$, así que es $\dfrac{1}{2} \cdot \dfrac{1}{2}\operatorname{arctg}\dfrac{x
+    + 1}{2} + C$ ([[completar-cuadrados|completar cuadrados]]).
+  en: $2x^2 + 4x + 10 = 2\left((x + 1)^2 + 4\right)$, so it is $\dfrac{1}{2} \cdot \dfrac{1}{2}\operatorname{arctg}\dfrac{x
+    + 1}{2} + C$ ([[completar-cuadrados|completing the square]]).

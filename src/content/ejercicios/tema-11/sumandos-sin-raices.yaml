@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- fracciones-simples
+enunciado:
+  es: ¿Cómo se plantea la descomposición de $\dfrac{1}{x(x^2 + 4)}$?
+  en: How do we set up the decomposition of $\dfrac{1}{x(x^2 + 4)}$?
+opciones:
+- texto:
+    es: La suma $\dfrac{A}{x} + \dfrac{Mx + N}{x^2 + 4}$
+    en: The sum $\dfrac{A}{x} + \dfrac{Mx + N}{x^2 + 4}$
+  correcta: true
+  porque:
+    es: Sin raíces reales, arriba va $Mx + N$.
+    en: With no real roots, $Mx + N$ goes at the top.
+- texto:
+    es: La suma $\dfrac{A}{x} + \dfrac{B}{x^2 + 4}$
+    en: The sum $\dfrac{A}{x} + \dfrac{B}{x^2 + 4}$
+  porque:
+    es: Falta el término en $x$ de arriba.
+    en: The term in $x$ at the top is missing.
+- texto:
+    es: La suma $\dfrac{A}{x} + \dfrac{B}{x + 2} + \dfrac{C}{(x + 2)^2}$
+    en: The sum $\dfrac{A}{x} + \dfrac{B}{x + 2} + \dfrac{C}{(x + 2)^2}$
+  porque:
+    es: $x^2 + 4$ no es $(x + 2)^2$.
+    en: $x^2 + 4$ is not $(x + 2)^2$.
+- texto:
+    es: La suma $\dfrac{A}{x} + \dfrac{B}{x + 2} + \dfrac{C}{x - 2}$
+    en: The sum $\dfrac{A}{x} + \dfrac{B}{x + 2} + \dfrac{C}{x - 2}$
+  porque:
+    es: $x^2 + 4$ no es $(x + 2)(x - 2)$.
+    en: $x^2 + 4$ is not $(x + 2)(x - 2)$.
+pistas:
+- es: ¿Tiene raíces reales $x^2 + 4$?
+  en: Does $x^2 + 4$ have real roots?
+explicacion:
+  es: '$x^2 + 4 > 0$ siempre: no se puede factorizar con números reales ([[fracciones-simples|fracciones
+    simples]]).'
+  en: '$x^2 + 4 > 0$ always: it cannot be factorised with real numbers ([[fracciones-simples|partial fractions]]).'

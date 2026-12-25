@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- division-antes-de-integrar
+enunciado:
+  es: Calcula $\displaystyle\int \dfrac{x^3}{x^2 - 4}\,dx$.
+  en: Find $\displaystyle\int \dfrac{x^3}{x^2 - 4}\,dx$.
+respuesta:
+  valor: x^2/2 + 2ln(abs(x^2 - 4))
+variables:
+- x
+constante: true
+pistas:
+- es: Primero divide los polinomios.
+  en: Divide the polynomials first.
+explicacion:
+  es: Después de dividir y descomponer, la función es $x + \dfrac{2}{x - 2} + \dfrac{2}{x + 2}$. La primitiva
+    es $\dfrac{x^2}{2} + 2 \ln |x^2 - 4| + C$ ([[division-antes-de-integrar|dividir antes]]).
+  en: After dividing and splitting, the function is $x + \dfrac{2}{x - 2} + \dfrac{2}{x + 2}$. The antiderivative
+    is $\dfrac{x^2}{2} + 2 \ln |x^2 - 4| + C$ ([[division-antes-de-integrar|divide first]]).

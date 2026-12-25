@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- cambios-que-dan-racionales
+enunciado:
+  es: Con $t = e^x$, ¿en qué se convierte $\displaystyle\int \frac{dx}{e^x - 2}$?
+  en: With $t = e^x$, what does $\displaystyle\int \frac{dx}{e^x - 2}$ become?
+opciones:
+- texto:
+    es: En la integral $\displaystyle\int \frac{t}{t - 2}\,dt$
+    en: The integral $\displaystyle\int \frac{t}{t - 2}\,dt$
+  porque:
+    es: $dx$ es $\frac{dt}{t}$, no $t\,dt$.
+    en: $dx$ is $\frac{dt}{t}$, not $t\,dt$.
+- texto:
+    es: En la integral $\displaystyle\int \frac{dt}{t(t - 2)}$
+    en: The integral $\displaystyle\int \frac{dt}{t(t - 2)}$
+  correcta: true
+  porque:
+    es: $dx = \frac{dt}{t}$.
+    en: $dx = \frac{dt}{t}$.
+- texto:
+    es: En la integral $\displaystyle\int \frac{\ln t}{t - 2}\,dt$
+    en: The integral $\displaystyle\int \frac{\ln t}{t - 2}\,dt$
+  porque:
+    es: $x = \ln t$, pero lo que se cambia es $dx$.
+    en: $x = \ln t$, but it is $dx$ that must be changed.
+- texto:
+    es: En la integral $\displaystyle\int \frac{dt}{t - 2}$
+    en: The integral $\displaystyle\int \frac{dt}{t - 2}$
+  porque:
+    es: Falta cambiar $dx$.
+    en: $dx$ has not been changed.
+pistas:
+- es: '$x = \ln t$: deriva.'
+  en: '$x = \ln t$: differentiate.'
+explicacion:
+  es: De $x = \ln t$ sale $dx = \dfrac{dt}{t}$ ([[cambios-que-dan-racionales|cambios que dan cocientes
+    de polinomios]]).
+  en: From $x = \ln t$ we get $dx = \dfrac{dt}{t}$ ([[cambios-que-dan-racionales|substitutions that give
+    quotients of polynomials]]).
