@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- limite-de-una-recurrencia
+enunciado:
+  es: ¿Cuánto vale $\sqrt{20 + \sqrt{20 + \sqrt{20 + \dots}}}$, es decir, el límite de $a_1 = \sqrt{20}$,
+    $a_{n+1} = \sqrt{20 + a_n}$?
+  en: What is $\sqrt{20 + \sqrt{20 + \sqrt{20 + \dots}}}$, that is, the limit of $a_1 = \sqrt{20}$, $a_{n+1}
+    = \sqrt{20 + a_n}$?
+respuesta:
+  valor: '5'
+etiqueta:
+  es: $L =$
+  en: $L =$
+pistas:
+- es: $L = \sqrt{20 + L}$.
+  en: $L = \sqrt{20 + L}$.
+explicacion:
+  es: 'Es creciente y está acotada por $5$: si $a_n < 5$, $a_{n+1} < \sqrt{25}$. $L^2 - L - 20 = 0$ da
+    $L = 5$ ([[limite-de-una-recurrencia|límite de una recurrencia]]).'
+  en: 'It is increasing and bounded by $5$: if $a_n < 5$, $a_{n+1} < \sqrt{25}$. $L^2 - L - 20 = 0$ gives
+    $L = 5$ ([[limite-de-una-recurrencia|limit of a recurrence]]).'

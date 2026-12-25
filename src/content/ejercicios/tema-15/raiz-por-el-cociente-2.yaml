@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- cociente-de-terminos
+enunciado:
+  es: Calcula $\displaystyle\lim_{n \to \infty} \sqrt[n]{\dfrac{(3n)!}{(n!)^3}}$.
+  en: Find $\displaystyle\lim_{n \to \infty} \sqrt[n]{\dfrac{(3n)!}{(n!)^3}}$.
+respuesta:
+  valor: '27'
+pistas:
+- es: Con términos positivos, la raíz tiene el mismo límite que $\dfrac{a_{n+1}}{a_n}$, si este existe.
+  en: With positive terms, the root has the same limit as $\dfrac{a_{n+1}}{a_n}$, if this exists.
+explicacion:
+  es: $\dfrac{a_{n+1}}{a_n} = \dfrac{(3n + 3)(3n + 2)(3n + 1)}{(n + 1)^3} \to 27$, y la raíz $n$-ésima
+    tiende a lo mismo ([[cociente-de-terminos|cociente y raíz]]).
+  en: $\dfrac{a_{n+1}}{a_n} = \dfrac{(3n + 3)(3n + 2)(3n + 1)}{(n + 1)^3} \to 27$, and the $n$-th root
+    tends to the same ([[cociente-de-terminos|ratio and root]]).

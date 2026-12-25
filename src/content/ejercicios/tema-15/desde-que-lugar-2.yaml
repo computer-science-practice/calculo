@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- limite-de-una-sucesion
+enunciado:
+  es: $a_n = \dfrac{n + 4}{n}$ tiende a $1$. ¿Cuál es el menor $N$ tal que $|a_n - 1| < \dfrac{1}{100}$
+    para todo $n \geq N$?
+  en: $a_n = \dfrac{n + 4}{n}$ tends to $1$. What is the smallest $N$ such that $|a_n - 1| < \dfrac{1}{100}$
+    for every $n \geq N$?
+respuesta:
+  valor: '401'
+etiqueta:
+  es: $N =$
+  en: $N =$
+pistas:
+- es: Simplifica $|a_n - 1|$.
+  en: Simplify $|a_n - 1|$.
+explicacion:
+  es: $|a_n - 1| = \dfrac{4}{n}$, que es decreciente. Es menor que $\dfrac{1}{100}$ desde $n = 401$ ([[limite-de-una-sucesion|definición
+    de límite]]).
+  en: $|a_n - 1| = \dfrac{4}{n}$, which is decreasing. It is less than $\dfrac{1}{100}$ from $n = 401$
+    on ([[limite-de-una-sucesion|definition of limit]]).

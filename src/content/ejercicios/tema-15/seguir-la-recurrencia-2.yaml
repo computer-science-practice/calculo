@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- sucesion
+enunciado:
+  es: $a_1 = 2$ y $a_{n+1} = \dfrac{a_n}{2} + 3$. ¿Cuánto vale $a_{4}$?
+  en: $a_1 = 2$ and $a_{n+1} = \dfrac{a_n}{2} + 3$. What is $a_{4}$?
+respuesta:
+  valor: 11/2
+etiqueta:
+  es: $a_{4} =$
+  en: $a_{4} =$
+pistas:
+- es: Calcula los términos uno a uno.
+  en: Calculate the terms one by one.
+explicacion:
+  es: Los términos son $2$, $4$, $5$, $\dfrac{11}{2}$ ([[sucesion|recurrencia]]).
+  en: The terms are $2$, $4$, $5$, $\dfrac{11}{2}$ ([[sucesion|recurrence]]).

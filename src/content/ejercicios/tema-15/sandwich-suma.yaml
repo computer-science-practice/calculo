@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- limites-de-sucesiones
+enunciado:
+  es: ¿Entre qué dos sucesiones con el mismo límite está $a_n = \dfrac{n + \operatorname{sen} n}{n}$?
+  en: Between which two sequences with the same limit does $a_n = \dfrac{n + \operatorname{sen} n}{n}$
+    lie?
+opciones:
+- texto:
+    es: Entre $n - 1$ y $n + 1$
+    en: Between $n - 1$ and $n + 1$
+  porque:
+    es: Eso acota el numerador.
+    en: That bounds the numerator.
+- texto:
+    es: Entre $1 - \dfrac{1}{n}$ y $1 + \dfrac{1}{n}$
+    en: Between $1 - \dfrac{1}{n}$ and $1 + \dfrac{1}{n}$
+  correcta: true
+  porque:
+    es: Porque $-1 \leq \operatorname{sen} n \leq 1$.
+    en: Because $-1 \leq \operatorname{sen} n \leq 1$.
+- texto:
+    es: Entre $-\dfrac{1}{n}$ y $\dfrac{1}{n}$
+    en: Between $-\dfrac{1}{n}$ and $\dfrac{1}{n}$
+  porque:
+    es: Falta el $1$ que da $\frac{n}{n}$.
+    en: The $1$ from $\frac{n}{n}$ is missing.
+- texto:
+    es: Entre $0$ y $2$
+    en: Between $0$ and $2$
+  porque:
+    es: Es cierto, pero no tienen el mismo límite.
+    en: True, but they do not have the same limit.
+pistas:
+- es: Acota el seno y divide.
+  en: Bound the sine and divide.
+explicacion:
+  es: $\dfrac{n - 1}{n} \leq a_n \leq \dfrac{n + 1}{n}$, y las dos tienden a $1$ ([[limites-de-sucesiones|sándwich]]).
+  en: $\dfrac{n - 1}{n} \leq a_n \leq \dfrac{n + 1}{n}$, and both tend to $1$ ([[limites-de-sucesiones|squeezing]]).

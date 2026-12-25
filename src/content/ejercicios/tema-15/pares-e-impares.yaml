@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- limite-de-una-sucesion
+enunciado:
+  es: Los términos de lugar par de $(a_n)$ tienden a $2$ y los de lugar impar, a $3$. ¿Qué pasa con $(a_n)$?
+  en: The even-place terms of $(a_n)$ tend to $2$ and the odd-place ones to $3$. What happens to $(a_n)$?
+opciones:
+- texto:
+    es: Converge a $2{,}5$
+    en: It converges to $2{,}5$
+  porque:
+    es: No hay término cerca de $2{,}5$.
+    en: No term is near $2{,}5$.
+- texto:
+    es: Converge a $3$
+    en: It converges to $3$
+  porque:
+    es: Los pares no se acercan a $3$.
+    en: The even ones do not approach $3$.
+- texto:
+    es: Tiende a $+\infty$
+    en: It tends to $+\infty$
+  porque:
+    es: Está acotada.
+    en: It is bounded.
+- texto:
+    es: Diverge
+    en: It diverges
+  correcta: true
+  porque:
+    es: Dos subsucesiones con límites distintos.
+    en: Two subsequences with different limits.
+pistas:
+- es: El límite, si existe, es único.
+  en: The limit, if it exists, is unique.
+explicacion:
+  es: Si convergiera, todas sus [[limite-de-una-sucesion|subsucesiones]] tendrían el mismo límite.
+  en: If it converged, all its [[limite-de-una-sucesion|subsequences]] would have the same limit.

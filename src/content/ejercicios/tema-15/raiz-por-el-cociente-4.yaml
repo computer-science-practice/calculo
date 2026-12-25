@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- cociente-de-terminos
+enunciado:
+  es: Calcula $\displaystyle\lim_{n \to \infty} \sqrt[n]{\dfrac{n^2 + 1}{4n + 3}}$.
+  en: Find $\displaystyle\lim_{n \to \infty} \sqrt[n]{\dfrac{n^2 + 1}{4n + 3}}$.
+respuesta:
+  valor: '1'
+pistas:
+- es: Con términos positivos, la raíz tiene el mismo límite que $\dfrac{a_{n+1}}{a_n}$, si este existe.
+  en: With positive terms, the root has the same limit as $\dfrac{a_{n+1}}{a_n}$, if this exists.
+explicacion:
+  es: $\dfrac{a_{n+1}}{a_n} = \dfrac{((n + 1)^2 + 1)(4n + 3)}{(4n + 7)(n^2 + 1)} \to 1$, y la raíz $n$-ésima
+    tiende a lo mismo ([[cociente-de-terminos|cociente y raíz]]).
+  en: $\dfrac{a_{n+1}}{a_n} = \dfrac{((n + 1)^2 + 1)(4n + 3)}{(4n + 7)(n^2 + 1)} \to 1$, and the $n$-th
+    root tends to the same ([[cociente-de-terminos|ratio and root]]).

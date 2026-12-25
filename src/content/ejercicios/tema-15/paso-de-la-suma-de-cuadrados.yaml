@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- induccion
+enunciado:
+  es: Para probar $1^2 + 2^2 + \dots + n^2 = \dfrac{n(n + 1)(2n + 1)}{6}$, en el paso de inducción se
+    parte de la fórmula para $n$. ¿Qué se le suma? Escríbelo con $n$.
+  en: To prove $1^2 + 2^2 + \dots + n^2 = \dfrac{n(n + 1)(2n + 1)}{6}$, the induction step starts from
+    the formula for $n$. What is added to it? Write it in terms of $n$.
+respuesta:
+  valor: (n + 1)^2
+naturales:
+- n
+variables:
+- n
+pistas:
+- es: ¿Cuál es el sumando siguiente?
+  en: What is the next term?
+explicacion:
+  es: Se suma $(n + 1)^2$, y $\dfrac{n(n + 1)(2n + 1)}{6} + (n + 1)^2 = \dfrac{(n + 1)(n + 2)(2n + 3)}{6}$
+    ([[induccion|paso de inducción]]).
+  en: We add $(n + 1)^2$, and $\dfrac{n(n + 1)(2n + 1)}{6} + (n + 1)^2 = \dfrac{(n + 1)(n + 2)(2n + 3)}{6}$
+    ([[induccion|induction step]]).

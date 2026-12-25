@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- limites-de-sucesiones
+enunciado:
+  es: Calcula $\displaystyle\lim_{n \to \infty} \dfrac{\operatorname{sen} n}{n}$.
+  en: Find $\displaystyle\lim_{n \to \infty} \dfrac{\operatorname{sen} n}{n}$.
+respuesta:
+  limite: '0'
+pistas:
+- es: Piensa en qué parte manda cuando $n$ es muy grande.
+  en: Think about which part dominates when $n$ is very large.
+explicacion:
+  es: 'El seno está acotado y $\frac{1}{n} \to 0$: el límite es $0$ ([[limites-de-sucesiones|límites de
+    sucesiones]]).'
+  en: 'The sine is bounded and $\frac{1}{n} \to 0$: the limit is $0$ ([[limites-de-sucesiones|limits of
+    sequences]]).'

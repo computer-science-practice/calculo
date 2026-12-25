@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- sucesion
+enunciado:
+  es: Una sucesión empieza por $2, 4, 8, 16, 32$ y sigue con la misma regla. Escribe su término general,
+    desde $n = 1$.
+  en: A sequence starts with $2, 4, 8, 16, 32$ and continues with the same rule. Write its general term,
+    from $n = 1$.
+respuesta:
+  valor: 2^n
+etiqueta:
+  es: $a_n =$
+  en: $a_n =$
+naturales:
+- n
+variables:
+- n
+pistas:
+- es: Compara cada término con su lugar.
+  en: Compare each term with its place.
+explicacion:
+  es: 'Aquí cada término es el doble del anterior: $a_n = 2^n$ ([[sucesion|término general]]).'
+  en: 'Here each term is twice the previous one: $a_n = 2^n$ ([[sucesion|general term]]).'

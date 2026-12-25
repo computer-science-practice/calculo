@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- limites-de-sucesiones
+enunciado:
+  es: Calcula $\displaystyle\lim_{n \to \infty} \left(\dfrac{n + 5}{n + 1}\right)^n$.
+  en: Find $\displaystyle\lim_{n \to \infty} \left(\dfrac{n + 5}{n + 1}\right)^n$.
+respuesta:
+  valor: e^4
+pistas:
+- es: Busca qué indeterminación es y quítala.
+  en: Find which indeterminate form it is and remove it.
+explicacion:
+  es: La base es $1 + \dfrac{4}{n + 1}$ y $\dfrac{4n}{n + 1} \to 4$. El límite es $e^4$ ([[limites-de-sucesiones|límites
+    de sucesiones]]).
+  en: The base is $1 + \dfrac{4}{n + 1}$ and $\dfrac{4n}{n + 1} \to 4$. The limit is $e^4$ ([[limites-de-sucesiones|limits
+    of sequences]]).

@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- limites-de-sucesiones
+enunciado:
+  es: ¿Cuál de estas sucesiones crece más deprisa?
+  en: Which of these sequences grows fastest?
+opciones:
+- texto:
+    es: La sucesión $n^{100}$
+    en: The sequence $n^{100}$
+  porque:
+    es: Cualquier exponencial de base mayor que $1$ le gana.
+    en: Any exponential with base greater than $1$ beats it.
+- texto:
+    es: La sucesión $n!$
+    en: The sequence $n!$
+  porque:
+    es: Gana a las exponenciales, pero no a $n^n$.
+    en: It beats exponentials, but not $n^n$.
+- texto:
+    es: La sucesión $100^n$
+    en: The sequence $100^n$
+  porque:
+    es: El factorial acaba ganándole.
+    en: The factorial ends up beating it.
+- texto:
+    es: La sucesión $n^n$
+    en: The sequence $n^n$
+  correcta: true
+  porque:
+    es: $\frac{n!}{n^n} \to 0$.
+    en: $\frac{n!}{n^n} \to 0$.
+pistas:
+- es: 'Recuerda: potencia, exponencial, factorial.'
+  en: 'Remember: power, exponential, factorial.'
+explicacion:
+  es: $n^p \ll b^n \ll n! \ll n^n$ ([[limites-de-sucesiones|orden de crecimiento]]).
+  en: $n^p \ll b^n \ll n! \ll n^n$ ([[limites-de-sucesiones|order of growth]]).

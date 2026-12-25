@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- limites-de-sucesiones
+enunciado:
+  es: Calcula $\displaystyle\lim_{n \to \infty} \left(\sqrt{n^2 + 4n} - n\right)$.
+  en: Find $\displaystyle\lim_{n \to \infty} \left(\sqrt{n^2 + 4n} - n\right)$.
+respuesta:
+  valor: '2'
+pistas:
+- es: Busca qué indeterminación es y quítala.
+  en: Find which indeterminate form it is and remove it.
+explicacion:
+  es: Con el conjugado queda $\dfrac{4n}{\sqrt{n^2 + 4n} + n}$. El límite es $2$ ([[limites-de-sucesiones|límites
+    de sucesiones]]).
+  en: With the conjugate we get $\dfrac{4n}{\sqrt{n^2 + 4n} + n}$. The limit is $2$ ([[limites-de-sucesiones|limits
+    of sequences]]).

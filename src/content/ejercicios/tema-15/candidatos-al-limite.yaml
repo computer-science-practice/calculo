@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- limite-de-una-recurrencia
+enunciado:
+  es: $a_{n+1} = \dfrac{a_n + 6}{4}$ y se sabe que $(a_n)$ converge. ¿A qué número?
+  en: $a_{n+1} = \dfrac{a_n + 6}{4}$ and we know that $(a_n)$ converges. To which number?
+respuesta:
+  valor: '2'
+etiqueta:
+  es: $L =$
+  en: $L =$
+pistas:
+- es: Resuelve $L = \dfrac{L + 6}{4}$.
+  en: Solve $L = \dfrac{L + 6}{4}$.
+explicacion:
+  es: $4L = L + 6$ da $L = 2$ ([[limite-de-una-recurrencia|límite de una recurrencia]]).
+  en: $4L = L + 6$ gives $L = 2$ ([[limite-de-una-recurrencia|limit of a recurrence]]).

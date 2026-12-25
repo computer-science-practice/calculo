@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- limite-de-una-sucesion
+enunciado:
+  es: $a_n = \dfrac{5n - 1}{n + 1}$ tiende a $5$. ¿Cuál es el menor $N$ tal que $|a_n - 5| < \dfrac{1}{50}$
+    para todo $n \geq N$?
+  en: $a_n = \dfrac{5n - 1}{n + 1}$ tends to $5$. What is the smallest $N$ such that $|a_n - 5| < \dfrac{1}{50}$
+    for every $n \geq N$?
+respuesta:
+  valor: '300'
+etiqueta:
+  es: $N =$
+  en: $N =$
+pistas:
+- es: Simplifica $|a_n - 5|$.
+  en: Simplify $|a_n - 5|$.
+explicacion:
+  es: $|a_n - 5| = \dfrac{6}{n + 1}$, que es decreciente. Es menor que $\dfrac{1}{50}$ desde $n = 300$
+    ([[limite-de-una-sucesion|definición de límite]]).
+  en: $|a_n - 5| = \dfrac{6}{n + 1}$, which is decreasing. It is less than $\dfrac{1}{50}$ from $n = 300$
+    on ([[limite-de-una-sucesion|definition of limit]]).

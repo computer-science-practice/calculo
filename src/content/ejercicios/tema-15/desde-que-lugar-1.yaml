@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- limite-de-una-sucesion
+enunciado:
+  es: $a_n = \dfrac{3n}{n + 2}$ tiende a $3$. ¿Cuál es el menor $N$ tal que $|a_n - 3| < \dfrac{1}{1000}$
+    para todo $n \geq N$?
+  en: $a_n = \dfrac{3n}{n + 2}$ tends to $3$. What is the smallest $N$ such that $|a_n - 3| < \dfrac{1}{1000}$
+    for every $n \geq N$?
+respuesta:
+  valor: '5999'
+etiqueta:
+  es: $N =$
+  en: $N =$
+pistas:
+- es: Simplifica $|a_n - 3|$.
+  en: Simplify $|a_n - 3|$.
+explicacion:
+  es: $|a_n - 3| = \dfrac{6}{n + 2}$, que es decreciente. Es menor que $\dfrac{1}{1000}$ desde $n = 5999$
+    ([[limite-de-una-sucesion|definición de límite]]).
+  en: $|a_n - 3| = \dfrac{6}{n + 2}$, which is decreasing. It is less than $\dfrac{1}{1000}$ from $n =
+    5999$ on ([[limite-de-una-sucesion|definition of limit]]).

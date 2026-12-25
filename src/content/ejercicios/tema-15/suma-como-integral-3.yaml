@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- limites-de-sucesiones
+enunciado:
+  es: Calcula $\displaystyle\lim_{n \to \infty} \left(\frac{e^{1/n} + e^{2/n} + \dots + e^{n/n}}{n}\right)$.
+  en: Find $\displaystyle\lim_{n \to \infty} \left(\frac{e^{1/n} + e^{2/n} + \dots + e^{n/n}}{n}\right)$.
+respuesta:
+  valor: e - 1
+pistas:
+- es: 'Es una suma de Riemann: saca un $\dfrac{1}{n}$ y deja lo demás en función de $\dfrac{i}{n}$.'
+  en: 'It is a Riemann sum: take out a $\dfrac{1}{n}$ and leave the rest in terms of $\dfrac{i}{n}$.'
+explicacion:
+  es: Es la suma de Riemann, con extremos derechos y $n$ trozos, de $\displaystyle\int_0^1 e^x dx = e
+    - 1$ ([[sumas-de-riemann|sumas de Riemann]]).
+  en: It is the Riemann sum, with right ends and $n$ pieces, of $\displaystyle\int_0^1 e^x dx = e - 1$
+    ([[sumas-de-riemann|Riemann sums]]).

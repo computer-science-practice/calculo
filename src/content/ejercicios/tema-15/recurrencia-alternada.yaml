@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- limite-de-una-recurrencia
+enunciado:
+  es: $a_1 = 1$ y $a_{n+1} = 1 + \dfrac{1}{1 + a_n}$. No es monótona, pero los términos pares decrecen
+    y los impares crecen, y las dos subsucesiones tienen el mismo límite. ¿Cuál?
+  en: $a_1 = 1$ and $a_{n+1} = 1 + \dfrac{1}{1 + a_n}$. It is not monotonic, but the even terms decrease
+    and the odd ones increase, and both subsequences have the same limit. Which one?
+respuesta:
+  valor: raiz(2)
+etiqueta:
+  es: $L =$
+  en: $L =$
+pistas:
+- es: Resuelve $L = 1 + \dfrac{1}{1 + L}$ con $L > 0$.
+  en: Solve $L = 1 + \dfrac{1}{1 + L}$ with $L > 0$.
+explicacion:
+  es: $L(1 + L) = 2 + L$ da $L^2 = 2$ y, como los términos son positivos, $L = \sqrt{2}$. Los términos
+    son $1, \dfrac{3}{2}, \dfrac{7}{5}, \dfrac{17}{12}, \dots$ ([[limite-de-una-recurrencia|límite de
+    una recurrencia]]).
+  en: $L(1 + L) = 2 + L$ gives $L^2 = 2$ and, as the terms are positive, $L = \sqrt{2}$. The terms are
+    $1, \dfrac{3}{2}, \dfrac{7}{5}, \dfrac{17}{12}, \dots$ ([[limite-de-una-recurrencia|limit of a recurrence]]).

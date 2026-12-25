@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- sucesion
+enunciado:
+  es: $a_n = (-1)^nn^2$. ¿Cuánto vale $a_{5}$?
+  en: $a_n = (-1)^nn^2$. What is $a_{5}$?
+respuesta:
+  valor: '-25'
+etiqueta:
+  es: $a_{5} =$
+  en: $a_{5} =$
+pistas:
+- es: Sustituye $n = 5$.
+  en: Substitute $n = 5$.
+explicacion:
+  es: Al sustituir $n = 5$ en el [[sucesion|término general]] sale $-25$.
+  en: Substituting $n = 5$ in the [[sucesion|general term]] gives $-25$.

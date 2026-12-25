@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- cociente-de-terminos
+enunciado:
+  es: $a_n > 0$ y $\dfrac{a_{n+1}}{a_n} \to \dfrac{3}{4}$. ¿Cuál es el límite de $a_n$?
+  en: $a_n > 0$ and $\dfrac{a_{n+1}}{a_n} \to \dfrac{3}{4}$. What is the limit of $a_n$?
+respuesta:
+  valor: '0'
+pistas:
+- es: Cada término es, más o menos, tres cuartos del anterior.
+  en: Each term is roughly three quarters of the previous one.
+explicacion:
+  es: Como $\dfrac{3}{4} < 1$, $a_n \to 0$. Lo que tiende a $\dfrac{3}{4}$ es $\sqrt[n]{a_n}$ ([[cociente-de-terminos|cociente
+    de términos]]).
+  en: As $\dfrac{3}{4} < 1$, $a_n \to 0$. What tends to $\dfrac{3}{4}$ is $\sqrt[n]{a_n}$ ([[cociente-de-terminos|ratio
+    of terms]]).

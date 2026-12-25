@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- limites-de-sucesiones
+enunciado:
+  es: Calcula $\displaystyle\lim_{n \to \infty} \left(\dfrac{1}{3}\right)^n$.
+  en: Find $\displaystyle\lim_{n \to \infty} \left(\dfrac{1}{3}\right)^n$.
+respuesta:
+  limite: '0'
+pistas:
+- es: Piensa en qué parte manda cuando $n$ es muy grande.
+  en: Think about which part dominates when $n$ is very large.
+explicacion:
+  es: 'Es $r^n$ con $|r| < 1$: el límite es $0$ ([[limites-de-sucesiones|límites de sucesiones]]).'
+  en: 'It is $r^n$ with $|r| < 1$: the limit is $0$ ([[limites-de-sucesiones|limits of sequences]]).'

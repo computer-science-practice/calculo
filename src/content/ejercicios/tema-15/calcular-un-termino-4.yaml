@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- sucesion
+enunciado:
+  es: $a_n = (n + 1)^2 - n^2$. ¿Cuánto vale $a_{10}$?
+  en: $a_n = (n + 1)^2 - n^2$. What is $a_{10}$?
+respuesta:
+  valor: '21'
+etiqueta:
+  es: $a_{10} =$
+  en: $a_{10} =$
+pistas:
+- es: Sustituye $n = 10$.
+  en: Substitute $n = 10$.
+explicacion:
+  es: Al sustituir $n = 10$ en el [[sucesion|término general]] sale $21$.
+  en: Substituting $n = 10$ in the [[sucesion|general term]] gives $21$.

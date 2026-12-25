@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- sucesion-monotona-y-acotada
+enunciado:
+  es: ¿Cuál es el supremo de los términos de $a_n = \dfrac{10n}{n^2 + 4}$, con $n \geq 1$?
+  en: What is the supremum of the terms of $a_n = \dfrac{10n}{n^2 + 4}$, with $n \geq 1$?
+respuesta:
+  valor: 5/2
+pistas:
+- es: Escribe unos cuantos términos y mira si crece.
+  en: Write a few terms and see whether it increases.
+explicacion:
+  es: 'Crece hasta $n = 2$ y después baja: el mayor es $a_2$ ([[sucesion-monotona-y-acotada|sucesiones
+    monótonas y acotadas]]).'
+  en: 'It increases up to $n = 2$ and then goes down: the largest is $a_2$ ([[sucesion-monotona-y-acotada|monotonic
+    and bounded sequences]]).'

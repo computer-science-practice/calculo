@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- limites-de-sucesiones
+enunciado:
+  es: Calcula $\displaystyle\lim_{n \to \infty} n \ln\left(1 + \dfrac{3}{n}\right)$.
+  en: Find $\displaystyle\lim_{n \to \infty} n \ln\left(1 + \dfrac{3}{n}\right)$.
+respuesta:
+  valor: '3'
+pistas:
+- es: Busca qué indeterminación es y quítala.
+  en: Find which indeterminate form it is and remove it.
+explicacion:
+  es: Es $\ln\left(1 + \frac{3}{n}\right)^n$, y lo de dentro tiende a $e^3$. El límite es $3$ ([[limites-de-sucesiones|límites
+    de sucesiones]]).
+  en: It is $\ln\left(1 + \frac{3}{n}\right)^n$, and the inside tends to $e^3$. The limit is $3$ ([[limites-de-sucesiones|limits
+    of sequences]]).

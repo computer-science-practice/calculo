@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- limites-de-sucesiones
+enunciado:
+  es: Calcula $\displaystyle\lim_{n \to \infty} \dfrac{2n + 5}{n^2 + 1}$.
+  en: Find $\displaystyle\lim_{n \to \infty} \dfrac{2n + 5}{n^2 + 1}$.
+respuesta:
+  limite: '0'
+pistas:
+- es: Piensa en qué parte manda cuando $n$ es muy grande.
+  en: Think about which part dominates when $n$ is very large.
+explicacion:
+  es: 'El denominador tiene mayor grado: el límite es $0$ ([[limites-de-sucesiones|límites de sucesiones]]).'
+  en: 'The denominator has a larger degree: the limit is $0$ ([[limites-de-sucesiones|limits of sequences]]).'

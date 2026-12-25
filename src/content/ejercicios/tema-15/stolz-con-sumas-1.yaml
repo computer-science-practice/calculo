@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- criterio-de-stolz
+enunciado:
+  es: Calcula $\displaystyle\lim_{n \to \infty} \frac{\sqrt{1} + \sqrt{2} + \dots + \sqrt{n}}{n\sqrt{n}}$.
+  en: Find $\displaystyle\lim_{n \to \infty} \frac{\sqrt{1} + \sqrt{2} + \dots + \sqrt{n}}{n\sqrt{n}}$.
+respuesta:
+  valor: 2/3
+pistas:
+- es: 'El denominador crece hacia $+\infty$: usa Stolz. Al restar, arriba queda un solo sumando.'
+  en: 'The denominator increases to $+\infty$: use Stolz. Subtracting leaves a single term on top.'
+explicacion:
+  es: Arriba queda el sumando nuevo, $\sqrt{n + 1}$, y abajo, $b_{n+1} - b_n$ con $b_n = n\sqrt{n}$. Ese
+    cociente tiende a $\dfrac{2}{3}$ ([[criterio-de-stolz|Stolz]]).
+  en: On top we keep the new term, $\sqrt{n + 1}$, and below, $b_{n+1} - b_n$ with $b_n = n\sqrt{n}$.
+    That quotient tends to $\dfrac{2}{3}$ ([[criterio-de-stolz|Stolz]]).

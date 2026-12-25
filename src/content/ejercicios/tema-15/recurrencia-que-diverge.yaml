@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- limite-de-una-recurrencia
+enunciado:
+  es: $a_1 = 2$ y $a_{n+1} = 3a_n - 2$. ¿Cuál es $\displaystyle\lim_{n \to \infty} a_n$?
+  en: $a_1 = 2$ and $a_{n+1} = 3a_n - 2$. What is $\displaystyle\lim_{n \to \infty} a_n$?
+respuesta:
+  limite: +inf
+pistas:
+- es: Calcula unos cuantos términos antes de resolver $L = 3L - 2$.
+  en: Calculate a few terms before solving $L = 3L - 2$.
+explicacion:
+  es: $2, 4, 10, 28, \dots$ crece sin parar. $L = 3L - 2$ da $L = 1$, pero no hay límite finito ([[limite-de-una-recurrencia|el
+    candidato no basta]]).
+  en: $2, 4, 10, 28, \dots$ keeps increasing. $L = 3L - 2$ gives $L = 1$, but there is no finite limit
+    ([[limite-de-una-recurrencia|the candidate is not enough]]).

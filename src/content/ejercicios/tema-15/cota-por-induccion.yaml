@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- sucesion-monotona-y-acotada
+enunciado:
+  es: $a_1 = 1$ y $a_{n+1} = \sqrt{12 + a_n}$. ¿Cuál es la menor cota superior de la sucesión?
+  en: $a_1 = 1$ and $a_{n+1} = \sqrt{12 + a_n}$. What is the least upper bound of the sequence?
+respuesta:
+  valor: '4'
+pistas:
+- es: 'Es creciente: su supremo es su límite.'
+  en: 'It is increasing: its supremum is its limit.'
+explicacion:
+  es: $L^2 = 12 + L$ da $L = 4$ (o $-3$). Si $a_n < 4$, $a_{n+1} < \sqrt{16} = 4$, así que está acotada
+    por $4$ y converge a su supremo ([[sucesion-monotona-y-acotada|convergencia monótona]]).
+  en: $L^2 = 12 + L$ gives $L = 4$ (or $-3$). If $a_n < 4$, $a_{n+1} < \sqrt{16} = 4$, so it is bounded
+    by $4$ and converges to its supremum ([[sucesion-monotona-y-acotada|monotone convergence]]).

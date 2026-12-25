@@ -1,0 +1,29 @@
+tipo: test
+dificultad: baja
+conceptos:
+- limite-de-una-sucesion
+enunciado:
+  es: ¿Verdadero o falso? Toda sucesión acotada es convergente.
+  en: True or false? Every bounded sequence is convergent.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: Prueba con $a_n = (-1)^n$.
+  en: Try $a_n = (-1)^n$.
+explicacion:
+  es: '$(-1)^n$ está entre $-1$ y $1$, pero salta sin acercarse a nada. Lo cierto es lo contrario: toda
+    convergente está acotada ([[limite-de-una-sucesion|límite de una sucesión]]).'
+  en: '$(-1)^n$ lies between $-1$ and $1$, but keeps jumping without approaching anything. What is true
+    is the converse: every convergent sequence is bounded ([[limite-de-una-sucesion|limit of a sequence]]).'

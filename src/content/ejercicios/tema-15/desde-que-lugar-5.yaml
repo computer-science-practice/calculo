@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- limite-de-una-sucesion
+enunciado:
+  es: $a_n = \dfrac{1}{2^n}$ tiende a $0$. ¿Cuál es el menor $N$ tal que $|a_n - 0| < \dfrac{1}{1000}$
+    para todo $n \geq N$?
+  en: $a_n = \dfrac{1}{2^n}$ tends to $0$. What is the smallest $N$ such that $|a_n - 0| < \dfrac{1}{1000}$
+    for every $n \geq N$?
+respuesta:
+  valor: '10'
+etiqueta:
+  es: $N =$
+  en: $N =$
+pistas:
+- es: Simplifica $|a_n - 0|$.
+  en: Simplify $|a_n - 0|$.
+explicacion:
+  es: $|a_n - 0| = \dfrac{1}{2^n}$, que es decreciente. Es menor que $\dfrac{1}{1000}$ desde $n = 10$
+    ([[limite-de-una-sucesion|definición de límite]]).
+  en: $|a_n - 0| = \dfrac{1}{2^n}$, which is decreasing. It is less than $\dfrac{1}{1000}$ from $n = 10$
+    on ([[limite-de-una-sucesion|definition of limit]]).

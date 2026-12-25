@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- induccion
+enunciado:
+  es: ¿Cuánto vale $\dfrac{1}{1 \cdot 2} + \dfrac{1}{2 \cdot 3} + \dots + \dfrac{1}{n(n + 1)}$? Calcula
+    los primeros casos, adivina la fórmula y compruébala por inducción.
+  en: What is $\dfrac{1}{1 \cdot 2} + \dfrac{1}{2 \cdot 3} + \dots + \dfrac{1}{n(n + 1)}$? Calculate the
+    first cases, guess the formula and check it by induction.
+respuesta:
+  valor: n/(n + 1)
+naturales:
+- n
+variables:
+- n
+pistas:
+- es: Los primeros valores son $\dfrac{1}{2}, \dfrac{2}{3}, \dfrac{3}{4}$.
+  en: The first values are $\dfrac{1}{2}, \dfrac{2}{3}, \dfrac{3}{4}$.
+explicacion:
+  es: 'Paso: $\dfrac{n}{n + 1} + \dfrac{1}{(n + 1)(n + 2)} = \dfrac{n^2 + 2n + 1}{(n + 1)(n + 2)} = \dfrac{n
+    + 1}{n + 2}$ ([[induccion|inducción]]).'
+  en: 'Step: $\dfrac{n}{n + 1} + \dfrac{1}{(n + 1)(n + 2)} = \dfrac{n^2 + 2n + 1}{(n + 1)(n + 2)} = \dfrac{n
+    + 1}{n + 2}$ ([[induccion|induction]]).'

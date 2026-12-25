@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- limites-de-sucesiones
+enunciado:
+  es: Calcula $\displaystyle\lim_{n \to \infty} n^2\left(e^{\frac{1}{n}} - e^{\frac{1}{n + 1}}\right)$.
+  en: Find $\displaystyle\lim_{n \to \infty} n^2\left(e^{\frac{1}{n}} - e^{\frac{1}{n + 1}}\right)$.
+respuesta:
+  valor: '1'
+pistas:
+- es: Si la base tiende a $1$, busca $\lim (\text{base} - 1) \cdot \text{exponente}$.
+  en: If the base tends to $1$, look for $\lim (\text{base} - 1) \cdot \text{exponent}$.
+explicacion:
+  es: Por el valor medio es $\dfrac{n^2 e^c}{n(n + 1)}$, con $c$ entre $\frac{1}{n + 1}$ y $\frac{1}{n}$.
+    El límite es $1$ ([[limites-de-sucesiones|límites de sucesiones]]).
+  en: By the mean value theorem it is $\dfrac{n^2 e^c}{n(n + 1)}$, with $c$ between $\frac{1}{n + 1}$
+    and $\frac{1}{n}$. The limit is $1$ ([[limites-de-sucesiones|limits of sequences]]).

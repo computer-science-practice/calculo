@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- sucesion
+enunciado:
+  es: $a_1 = 1$, $a_2 = 1$ y $a_{n+2} = a_{n+1} + a_n$. ¿Cuánto vale $a_9$?
+  en: $a_1 = 1$, $a_2 = 1$ and $a_{n+2} = a_{n+1} + a_n$. What is $a_9$?
+respuesta:
+  valor: '34'
+etiqueta:
+  es: $a_9 =$
+  en: $a_9 =$
+pistas:
+- es: Cada término es la suma de los dos anteriores.
+  en: Each term is the sum of the two previous ones.
+explicacion:
+  es: '$1, 1, 2, 3, 5, 8, 13, 21, 34$: es la sucesión de Fibonacci ([[sucesion|recurrencia]]).'
+  en: '$1, 1, 2, 3, 5, 8, 13, 21, 34$: it is the Fibonacci sequence ([[sucesion|recurrence]]).'

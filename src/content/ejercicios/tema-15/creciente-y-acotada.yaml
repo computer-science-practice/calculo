@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- sucesion-monotona-y-acotada
+enunciado:
+  es: $(a_n)$ es creciente y $a_n < 5$ para todo $n$. ¿Qué se puede asegurar?
+  en: $(a_n)$ is increasing and $a_n < 5$ for every $n$. What can be guaranteed?
+opciones:
+- texto:
+    es: Que converge a un número menor que $5$
+    en: That it converges to a number less than $5$
+  porque:
+    es: $5 - \frac{1}{n}$ converge a $5$.
+    en: $5 - \frac{1}{n}$ converges to $5$.
+- texto:
+    es: Que converge a un número menor o igual que $5$
+    en: That it converges to a number less than or equal to $5$
+  correcta: true
+  porque:
+    es: Converge a su supremo, que no pasa de $5$.
+    en: It converges to its supremum, which does not exceed $5$.
+- texto:
+    es: Que tiene un último término
+    en: That it has a last term
+  porque:
+    es: Una sucesión no se acaba.
+    en: A sequence never ends.
+- texto:
+    es: Que converge a $5$
+    en: That it converges to $5$
+  porque:
+    es: $5$ es una cota, no tiene por qué ser el supremo.
+    en: $5$ is a bound, not necessarily the supremum.
+pistas:
+- es: Prueba con $5 - \dfrac{1}{n}$ y con $3 - \dfrac{1}{n}$.
+  en: Try $5 - \dfrac{1}{n}$ and $3 - \dfrac{1}{n}$.
+explicacion:
+  es: Por el [[sucesion-monotona-y-acotada|teorema de la convergencia monótona]] converge a su supremo,
+    que puede ser $5$ o menos.
+  en: By the [[sucesion-monotona-y-acotada|monotone convergence theorem]] it converges to its supremum,
+    which may be $5$ or less.

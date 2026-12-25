@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- limites-de-sucesiones
+enunciado:
+  es: ¿Cuál es el límite de $\sqrt[n]{n}$?
+  en: What is the limit of $\sqrt[n]{n}$?
+respuesta:
+  valor: '1'
+pistas:
+- es: $\sqrt[n]{n} = e^{\frac{\ln n}{n}}$.
+  en: $\sqrt[n]{n} = e^{\frac{\ln n}{n}}$.
+explicacion:
+  es: $\dfrac{\ln n}{n} \to 0$, así que $e^{\frac{\ln n}{n}} \to e^0 = 1$ ([[limites-de-sucesiones|límites
+    que se repiten]]).
+  en: $\dfrac{\ln n}{n} \to 0$, so $e^{\frac{\ln n}{n}} \to e^0 = 1$ ([[limites-de-sucesiones|recurring
+    limits]]).

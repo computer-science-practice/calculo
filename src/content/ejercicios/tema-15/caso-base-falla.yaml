@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- induccion
+enunciado:
+  es: Se quiere probar $2^n > n^2$ por inducción para todo $n \geq n_0$. ¿Cuál es el menor $n_0$ desde
+    el que siempre es cierta?
+  en: We want to prove $2^n > n^2$ by induction for every $n \geq n_0$. What is the smallest $n_0$ from
+    which it is always true?
+respuesta:
+  valor: '5'
+etiqueta:
+  es: $n_0 =$
+  en: $n_0 =$
+pistas:
+- es: Con $n = 4$, $2^4 = 4^2$.
+  en: With $n = 4$, $2^4 = 4^2$.
+explicacion:
+  es: Es cierta con $n = 1$, pero falla en $2$, $3$ y $4$. Desde $n = 5$, $32 > 25$, ya no falla ([[induccion|caso
+    base]]).
+  en: It is true for $n = 1$, but fails at $2$, $3$ and $4$. From $n = 5$, $32 > 25$, it no longer fails
+    ([[induccion|base case]]).

@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- sucesion-monotona-y-acotada
+enunciado:
+  es: ¿Cuál es el supremo de los términos de $a_n = 3 - \dfrac{1}{n}$, con $n \geq 1$?
+  en: What is the supremum of the terms of $a_n = 3 - \dfrac{1}{n}$, with $n \geq 1$?
+respuesta:
+  valor: '3'
+pistas:
+- es: Escribe unos cuantos términos y mira si crece.
+  en: Write a few terms and see whether it increases.
+explicacion:
+  es: Es creciente y tiende a $3$, que no se alcanza ([[sucesion-monotona-y-acotada|sucesiones monótonas
+    y acotadas]]).
+  en: It is increasing and tends to $3$, which is not attained ([[sucesion-monotona-y-acotada|monotonic
+    and bounded sequences]]).

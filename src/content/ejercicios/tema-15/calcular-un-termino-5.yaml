@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- sucesion
+enunciado:
+  es: $a_n = \dfrac{1}{n(n + 1)}$. ¿Cuánto vale $a_{9}$?
+  en: $a_n = \dfrac{1}{n(n + 1)}$. What is $a_{9}$?
+respuesta:
+  valor: 1/90
+etiqueta:
+  es: $a_{9} =$
+  en: $a_{9} =$
+pistas:
+- es: Sustituye $n = 9$.
+  en: Substitute $n = 9$.
+explicacion:
+  es: Al sustituir $n = 9$ en el [[sucesion|término general]] sale $\dfrac{1}{90}$.
+  en: Substituting $n = 9$ in the [[sucesion|general term]] gives $\dfrac{1}{90}$.

@@ -32,3 +32,7 @@ exact result is given ($\sqrt{2}$, not $1{,}41$).
 12. [The Riemann integral and the fundamental theorem of calculus](tema-12/) · [exam](tema-12/examen/)
 13. [Areas, volumes and numerical integration](tema-13/) · [exam](tema-13/examen/)
 14. [Improper integrals](tema-14/) · [exam](tema-14/examen/)
+
+## Sequences and series
+
+15. [Sequences and their limits](tema-15/) · [exam](tema-15/examen/)

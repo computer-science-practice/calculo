@@ -1,0 +1,16 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- criterio-de-stolz
+enunciado:
+  es: $a_n = \sqrt[n]{n}$. ¿A qué tiende $\dfrac{a_1 + a_2 + \dots + a_n}{n}$?
+  en: $a_n = \sqrt[n]{n}$. What does $\dfrac{a_1 + a_2 + \dots + a_n}{n}$ tend to?
+respuesta:
+  valor: '1'
+pistas:
+- es: Por Stolz, es el límite de $a_{n+1}$.
+  en: By Stolz, it is the limit of $a_{n+1}$.
+explicacion:
+  es: Con $b_n = n$, $\dfrac{a_{n+1}}{(n + 1) - n} = a_{n+1} \to 1$ ([[criterio-de-stolz|caso de las medias]]).
+  en: With $b_n = n$, $\dfrac{a_{n+1}}{(n + 1) - n} = a_{n+1} \to 1$ ([[criterio-de-stolz|the case of
+    averages]]).

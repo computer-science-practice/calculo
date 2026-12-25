@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- sucesion
+enunciado:
+  es: $a_n = \dfrac{2n - 1}{n + 1}$. ¿Cuánto vale $a_{4}$?
+  en: $a_n = \dfrac{2n - 1}{n + 1}$. What is $a_{4}$?
+respuesta:
+  valor: 7/5
+etiqueta:
+  es: $a_{4} =$
+  en: $a_{4} =$
+pistas:
+- es: Sustituye $n = 4$.
+  en: Substitute $n = 4$.
+explicacion:
+  es: Al sustituir $n = 4$ en el [[sucesion|término general]] sale $\dfrac{7}{5}$.
+  en: Substituting $n = 4$ in the [[sucesion|general term]] gives $\dfrac{7}{5}$.

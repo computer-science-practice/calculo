@@ -1,0 +1,30 @@
+tipo: test
+dificultad: alta
+conceptos:
+- cociente-de-terminos
+enunciado:
+  es: ¿Verdadero o falso? Si $a_n > 0$ y $\dfrac{a_{n+1}}{a_n} < 1$ para todo $n$, entonces $a_n \to 0$.
+  en: True or false? If $a_n > 0$ and $\dfrac{a_{n+1}}{a_n} < 1$ for every $n$, then $a_n \to 0$.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: El cociente puede ser menor que $1$ y tender a $1$.
+  en: The ratio may be less than $1$ and tend to $1$.
+explicacion:
+  es: $a_n = 1 + \dfrac{1}{n}$ es decreciente y positiva, así que cada cociente es menor que $1$, pero
+    tiende a $1$. Hace falta que el **límite** del cociente sea menor que $1$ ([[cociente-de-terminos|cociente
+    de términos]]).
+  en: $a_n = 1 + \dfrac{1}{n}$ is decreasing and positive, so each ratio is less than $1$, but it tends
+    to $1$. The **limit** of the ratio must be less than $1$ ([[cociente-de-terminos|ratio of terms]]).

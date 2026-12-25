@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- criterio-de-stolz
+enunciado:
+  es: Calcula $\displaystyle\lim_{n \to \infty} \frac{\ln(n!)}{n\ln n}$.
+  en: Find $\displaystyle\lim_{n \to \infty} \frac{\ln(n!)}{n\ln n}$.
+respuesta:
+  valor: '1'
+pistas:
+- es: $\ln(n!) = \ln 1 + \ln 2 + \dots + \ln n$.
+  en: $\ln(n!) = \ln 1 + \ln 2 + \dots + \ln n$.
+explicacion:
+  es: 'Con [[criterio-de-stolz|Stolz]] queda $\dfrac{\ln(n + 1)}{(n + 1)\ln(n + 1) - n\ln n}$. El denominador
+    es $\ln(n + 1) + n\ln\left(1 + \dfrac{1}{n}\right)$, y ese último sumando tiende a $1$: el cociente
+    tiende a $1$.'
+  en: 'With [[criterio-de-stolz|Stolz]] we get $\dfrac{\ln(n + 1)}{(n + 1)\ln(n + 1) - n\ln n}$. The denominator
+    is $\ln(n + 1) + n\ln\left(1 + \dfrac{1}{n}\right)$, and that last term tends to $1$: the quotient
+    tends to $1$.'

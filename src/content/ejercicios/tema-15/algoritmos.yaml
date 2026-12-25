@@ -1,0 +1,43 @@
+tipo: test
+dificultad: media
+conceptos:
+- limites-de-sucesiones
+enunciado:
+  es: Un algoritmo tarda $n\log_2 n$ pasos y otro, $n^{1{,}1}$. Con datos bastante grandes, ¿cuál tarda
+    menos?
+  en: One algorithm takes $n\log_2 n$ steps and another, $n^{1{,}1}$. With large enough data, which one
+    takes less?
+opciones:
+- texto:
+    es: El de $n\log_2 n$, porque $\dfrac{\log_2 n}{n^{0{,}1}} \to 0$
+    en: The $n\log_2 n$ one, because $\dfrac{\log_2 n}{n^{0{,}1}} \to 0$
+  correcta: true
+  porque:
+    es: El logaritmo pierde con cualquier potencia.
+    en: The logarithm loses to any power.
+- texto:
+    es: El de $n^{1{,}1}$, porque es menor con $n = 1000$
+    en: The $n^{1{,}1}$ one, because it is smaller for $n = 1000$
+  porque:
+    es: Es menor ahí, pero no con $n$ muy grande.
+    en: It is smaller there, but not for very large $n$.
+- texto:
+    es: Tardan lo mismo, porque los dos son casi $n$
+    en: They take the same, because both are almost $n$
+  porque:
+    es: Su cociente no tiende a un número positivo.
+    en: Their quotient does not tend to a positive number.
+- texto:
+    es: El de $n^{1{,}1}$, porque $1{,}1$ es casi $1$
+    en: The $n^{1{,}1}$ one, because $1{,}1$ is almost $1$
+  porque:
+    es: Aun así, $n^{0{,}1}$ gana al logaritmo.
+    en: Even so, $n^{0{,}1}$ beats the logarithm.
+pistas:
+- es: Divide los dos y mira el límite.
+  en: Divide them and look at the limit.
+explicacion:
+  es: $\dfrac{n\log_2 n}{n^{1{,}1}} = \dfrac{\log_2 n}{n^{0{,}1}} \to 0$, aunque hacen falta datos enormes
+    para notarlo ([[limites-de-sucesiones|orden de crecimiento]]).
+  en: $\dfrac{n\log_2 n}{n^{1{,}1}} = \dfrac{\log_2 n}{n^{0{,}1}} \to 0$, although huge data are needed
+    to notice it ([[limites-de-sucesiones|order of growth]]).

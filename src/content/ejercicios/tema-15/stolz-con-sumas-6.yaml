@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- criterio-de-stolz
+enunciado:
+  es: Calcula $\displaystyle\lim_{n \to \infty} \frac{2 + 2^2 + \dots + 2^n}{2^n}$.
+  en: Find $\displaystyle\lim_{n \to \infty} \frac{2 + 2^2 + \dots + 2^n}{2^n}$.
+respuesta:
+  valor: '2'
+pistas:
+- es: 'El denominador crece hacia $+\infty$: usa Stolz. Al restar, arriba queda un solo sumando.'
+  en: 'The denominator increases to $+\infty$: use Stolz. Subtracting leaves a single term on top.'
+explicacion:
+  es: Arriba queda el sumando nuevo, $2^{n + 1}$, y abajo, $b_{n+1} - b_n$ con $b_n = 2^n$. Ese cociente
+    tiende a $2$ ([[criterio-de-stolz|Stolz]]).
+  en: On top we keep the new term, $2^{n + 1}$, and below, $b_{n+1} - b_n$ with $b_n = 2^n$. That quotient
+    tends to $2$ ([[criterio-de-stolz|Stolz]]).

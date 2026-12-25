@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- limite-de-una-sucesion
+enunciado:
+  es: $a_n = \dfrac{4n + 3}{2n + 1}$ tiende a $2$. ¿Cuál es el menor $N$ tal que $|a_n - 2| < \dfrac{1}{200}$
+    para todo $n \geq N$?
+  en: $a_n = \dfrac{4n + 3}{2n + 1}$ tends to $2$. What is the smallest $N$ such that $|a_n - 2| < \dfrac{1}{200}$
+    for every $n \geq N$?
+respuesta:
+  valor: '100'
+etiqueta:
+  es: $N =$
+  en: $N =$
+pistas:
+- es: Simplifica $|a_n - 2|$.
+  en: Simplify $|a_n - 2|$.
+explicacion:
+  es: $|a_n - 2| = \dfrac{1}{2n + 1}$, que es decreciente. Es menor que $\dfrac{1}{200}$ desde $n = 100$
+    ([[limite-de-una-sucesion|definición de límite]]).
+  en: $|a_n - 2| = \dfrac{1}{2n + 1}$, which is decreasing. It is less than $\dfrac{1}{200}$ from $n =
+    100$ on ([[limite-de-una-sucesion|definition of limit]]).

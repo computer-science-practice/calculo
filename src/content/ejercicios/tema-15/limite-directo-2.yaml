@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- limites-de-sucesiones
+enunciado:
+  es: Calcula $\displaystyle\lim_{n \to \infty} \dfrac{n^2 + 1}{2n^2 - n}$.
+  en: Find $\displaystyle\lim_{n \to \infty} \dfrac{n^2 + 1}{2n^2 - n}$.
+respuesta:
+  limite: 1/2
+pistas:
+- es: Piensa en qué parte manda cuando $n$ es muy grande.
+  en: Think about which part dominates when $n$ is very large.
+explicacion:
+  es: 'Mandan $n^2$ y $2n^2$: el límite es $\dfrac{1}{2}$ ([[limites-de-sucesiones|límites de sucesiones]]).'
+  en: '$n^2$ and $2n^2$ dominate: the limit is $\dfrac{1}{2}$ ([[limites-de-sucesiones|limits of sequences]]).'

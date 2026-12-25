@@ -1,0 +1,27 @@
+tipo: test
+dificultad: media
+conceptos:
+- sucesion-monotona-y-acotada
+enunciado:
+  es: ¿Verdadero o falso? La sucesión $a_n = \dfrac{2^n}{n}$, con $n \geq 1$, es creciente.
+  en: True or false? The sequence $a_n = \dfrac{2^n}{n}$, with $n \geq 1$, is increasing.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+pistas:
+- es: Estudia el signo de $a_{n+1} - a_n$ o compara el cociente con $1$.
+  en: Study the sign of $a_{n+1} - a_n$ or compare the ratio with $1$.
+explicacion:
+  es: $\dfrac{a_{n+1}}{a_n} = \dfrac{2n}{n + 1} \geq 1$ ([[sucesion-monotona-y-acotada|sucesiones monótonas]]).
+  en: $\dfrac{a_{n+1}}{a_n} = \dfrac{2n}{n + 1} \geq 1$ ([[sucesion-monotona-y-acotada|monotonic sequences]]).

@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- sucesion-monotona-y-acotada
+enunciado:
+  es: ¿Para qué $n$ es máximo $a_n = n^3 \cdot 0{,}8^n$?
+  en: For which $n$ is $a_n = n^3 \cdot 0{,}8^n$ largest?
+respuesta:
+  valor: '13'
+etiqueta:
+  es: $n =$
+  en: $n =$
+pistas:
+- es: Crece mientras $\dfrac{a_{n+1}}{a_n} = 0{,}8\left(\dfrac{n + 1}{n}\right)^3 > 1$.
+  en: It increases while $\dfrac{a_{n+1}}{a_n} = 0{,}8\left(\dfrac{n + 1}{n}\right)^3 > 1$.
+explicacion:
+  es: Hace falta $\dfrac{n + 1}{n} > \sqrt[3]{1{,}25} \approx 1{,}0772$, es decir, $n < 12{,}95$. Crece
+    hasta pasar de $12$ a $13$ y después baja ([[sucesion-monotona-y-acotada|sucesiones monótonas]]).
+  en: We need $\dfrac{n + 1}{n} > \sqrt[3]{1{,}25} \approx 1{,}0772$, that is, $n < 12{,}95$. It increases
+    up to the step from $12$ to $13$ and then goes down ([[sucesion-monotona-y-acotada|monotonic sequences]]).

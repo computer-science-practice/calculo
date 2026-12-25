@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- limite-de-una-recurrencia
+enunciado:
+  es: La sucesión $a_1 = 1$, $a_{n+1} = \sqrt{6 + a_n}$ es creciente y está acotada. ¿A qué número converge?
+  en: The sequence $a_1 = 1$, $a_{n+1} = \sqrt{6 + a_n}$ is increasing and bounded. To which number does
+    it converge?
+respuesta:
+  valor: '3'
+etiqueta:
+  es: $L =$
+  en: $L =$
+pistas:
+- es: Haz el límite en los dos lados de la recurrencia.
+  en: Take limits on both sides of the recurrence.
+explicacion:
+  es: $L = \sqrt{6 + L}$ lleva a $L^2 - L - 6 = 0$. La solución que cuadra con $a_1 = 1$ y con que la
+    sucesión sea creciente es $L = 3$ ([[limite-de-una-recurrencia|límite de una recurrencia]]).
+  en: $L = \sqrt{6 + L}$ leads to $L^2 - L - 6 = 0$. The solution that fits $a_1 = 1$ and the sequence
+    being increasing is $L = 3$ ([[limite-de-una-recurrencia|limit of a recurrence]]).

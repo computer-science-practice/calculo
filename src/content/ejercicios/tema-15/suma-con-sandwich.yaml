@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- limites-de-sucesiones
+enunciado:
+  es: Calcula $\displaystyle\lim_{n \to \infty} \left(\frac{1}{\sqrt{n^2 + 1}} + \frac{1}{\sqrt{n^2 +
+    2}} + \dots + \frac{1}{\sqrt{n^2 + n}}\right)$.
+  en: Find $\displaystyle\lim_{n \to \infty} \left(\frac{1}{\sqrt{n^2 + 1}} + \frac{1}{\sqrt{n^2 + 2}}
+    + \dots + \frac{1}{\sqrt{n^2 + n}}\right)$.
+respuesta:
+  valor: '1'
+pistas:
+- es: 'Hay $n$ sumandos: compáralos con el mayor y con el menor.'
+  en: 'There are $n$ terms: compare them with the largest and the smallest.'
+explicacion:
+  es: $\dfrac{n}{\sqrt{n^2 + n}} \leq a_n \leq \dfrac{n}{\sqrt{n^2 + 1}}$, y las dos tienden a $1$ ([[limites-de-sucesiones|sándwich]]).
+    Que cada sumando tienda a $0$ no basta, porque cada vez hay más.
+  en: $\dfrac{n}{\sqrt{n^2 + n}} \leq a_n \leq \dfrac{n}{\sqrt{n^2 + 1}}$, and both tend to $1$ ([[limites-de-sucesiones|squeezing]]).
+    Each term tending to $0$ is not enough, because there are more and more of them.

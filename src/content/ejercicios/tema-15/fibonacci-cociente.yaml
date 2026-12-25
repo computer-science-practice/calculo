@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- limite-de-una-recurrencia
+enunciado:
+  es: En la sucesión de Fibonacci, $F_{n+2} = F_{n+1} + F_n$, el cociente $\dfrac{F_{n+1}}{F_n}$ converge.
+    ¿A qué número?
+  en: In the Fibonacci sequence, $F_{n+2} = F_{n+1} + F_n$, the quotient $\dfrac{F_{n+1}}{F_n}$ converges.
+    To which number?
+respuesta:
+  valor: (1 + raiz(5))/2
+etiqueta:
+  es: $L =$
+  en: $L =$
+pistas:
+- es: Divide la recurrencia entre $F_{n+1}$.
+  en: Divide the recurrence by $F_{n+1}$.
+explicacion:
+  es: 'Con $q_n = \dfrac{F_{n+1}}{F_n}$, $q_{n+1} = 1 + \dfrac{1}{q_n}$. En el límite, $L^2 = L + 1$ con
+    $L > 0$: el número áureo, $\dfrac{1 + \sqrt{5}}{2}$ ([[limite-de-una-recurrencia|límite de una recurrencia]]).'
+  en: 'With $q_n = \dfrac{F_{n+1}}{F_n}$, $q_{n+1} = 1 + \dfrac{1}{q_n}$. In the limit, $L^2 = L + 1$
+    with $L > 0$: the golden ratio, $\dfrac{1 + \sqrt{5}}{2}$ ([[limite-de-una-recurrencia|limit of a
+    recurrence]]).'

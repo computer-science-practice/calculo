@@ -1,0 +1,16 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- limites-de-sucesiones
+enunciado:
+  es: Calcula $\displaystyle\lim_{n \to \infty} \dfrac{n^3 + 2^n}{2^n + n}$.
+  en: Find $\displaystyle\lim_{n \to \infty} \dfrac{n^3 + 2^n}{2^n + n}$.
+respuesta:
+  valor: '1'
+pistas:
+- es: Busca qué indeterminación es y quítala.
+  en: Find which indeterminate form it is and remove it.
+explicacion:
+  es: Al dividir entre $2^n$, las potencias se van a $0$. El límite es $1$ ([[limites-de-sucesiones|límites
+    de sucesiones]]).
+  en: Dividing by $2^n$, the powers go to $0$. The limit is $1$ ([[limites-de-sucesiones|limits of sequences]]).

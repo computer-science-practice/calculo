@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- limites-de-sucesiones
+enunciado:
+  es: Halla $k > 0$ para que $\displaystyle\lim_{n \to \infty} n \ln\left(\dfrac{n + k}{n + 2}\right)
+    = 5$.
+  en: Find $k > 0$ so that $\displaystyle\lim_{n \to \infty} n \ln\left(\dfrac{n + k}{n + 2}\right) =
+    5$.
+respuesta:
+  valor: '7'
+etiqueta:
+  es: $k =$
+  en: $k =$
+pistas:
+- es: Calcula el límite dejando $k$.
+  en: Find the limit keeping $k$.
+explicacion:
+  es: El límite es $k - 2$. Igualado a $5$, $k = 7$ ([[limites-de-sucesiones|límites de sucesiones]]).
+  en: The limit is $k - 2$. Setting it equal to $5$, $k = 7$ ([[limites-de-sucesiones|limits of sequences]]).

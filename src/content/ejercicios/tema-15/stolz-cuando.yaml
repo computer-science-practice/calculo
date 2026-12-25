@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- criterio-de-stolz
+enunciado:
+  es: ¿Qué tiene que cumplir $(b_n)$ para aplicar el criterio de Stolz a $\dfrac{a_n}{b_n}$?
+  en: What must $(b_n)$ satisfy to apply the Stolz criterion to $\dfrac{a_n}{b_n}$?
+opciones:
+- texto:
+    es: Ser estrictamente creciente y tender a $+\infty$
+    en: Be strictly increasing and tend to $+\infty$
+  correcta: true
+  porque:
+    es: Son las dos condiciones del criterio.
+    en: They are the two conditions of the criterion.
+- texto:
+    es: Ser creciente y estar acotada superiormente
+    en: Be increasing and bounded above
+  porque:
+    es: Tiene que hacerse infinita.
+    en: It must become infinite.
+- texto:
+    es: Tener el mismo límite que $(a_n)$
+    en: Have the same limit as $(a_n)$
+  porque:
+    es: No hace falta saber nada de $a_n$.
+    en: Nothing about $a_n$ is needed.
+- texto:
+    es: Tener todos los términos distintos de $1$
+    en: Have all its terms different from $1$
+  porque:
+    es: Eso no influye.
+    en: That has no effect.
+pistas:
+- es: Piensa en $n$, $n^2$ o $\ln n$.
+  en: Think of $n$, $n^2$ or $\ln n$.
+explicacion:
+  es: El denominador tiene que crecer sin parar hacia $+\infty$ ([[criterio-de-stolz|Stolz]]).
+  en: The denominator must keep increasing towards $+\infty$ ([[criterio-de-stolz|Stolz]]).

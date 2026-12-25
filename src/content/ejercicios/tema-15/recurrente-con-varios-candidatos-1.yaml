@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- limite-de-una-recurrencia
+enunciado:
+  es: Estudia la sucesión $a_1 = 2$, $a_{n+1} = \dfrac{a_n^2 + 3}{4}$ y calcula su límite.
+  en: Study the sequence $a_1 = 2$, $a_{n+1} = \dfrac{a_n^2 + 3}{4}$ and find its limit.
+respuesta:
+  valor: '1'
+etiqueta:
+  es: $L =$
+  en: $L =$
+pistas:
+- es: 'Hay varios candidatos: mira si crece o decrece y entre qué valores se queda.'
+  en: 'There are several candidates: see whether it increases or decreases and between which values it
+    stays.'
+explicacion:
+  es: 'Los candidatos cumplen $L^2 - 4L + 3 = 0$. La sucesión es decreciente desde $2$ y, por inducción,
+    no pasa del candidato más cercano en ese sentido: $L = 1$ ([[limite-de-una-recurrencia|límite de una
+    recurrencia]]).'
+  en: 'The candidates satisfy $L^2 - 4L + 3 = 0$. The sequence is decreasing from $2$ and, by induction,
+    it does not go beyond the nearest candidate in that direction: $L = 1$ ([[limite-de-una-recurrencia|limit
+    of a recurrence]]).'

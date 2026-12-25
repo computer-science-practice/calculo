@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- limite-de-una-recurrencia
+enunciado:
+  es: La sucesión $a_1 = 4$, $a_{n+1} = \dfrac{a_n}{2} + 1$ es decreciente y está acotada. ¿A qué número
+    converge?
+  en: The sequence $a_1 = 4$, $a_{n+1} = \dfrac{a_n}{2} + 1$ is decreasing and bounded. To which number
+    does it converge?
+respuesta:
+  valor: '2'
+etiqueta:
+  es: $L =$
+  en: $L =$
+pistas:
+- es: Haz el límite en los dos lados de la recurrencia.
+  en: Take limits on both sides of the recurrence.
+explicacion:
+  es: $L = \dfrac{L}{2} + 1$ lleva a $2L = L + 2$. La solución que cuadra con $a_1 = 4$ y con que la sucesión
+    sea decreciente es $L = 2$ ([[limite-de-una-recurrencia|límite de una recurrencia]]).
+  en: $L = \dfrac{L}{2} + 1$ leads to $2L = L + 2$. The solution that fits $a_1 = 4$ and the sequence
+    being decreasing is $L = 2$ ([[limite-de-una-recurrencia|limit of a recurrence]]).

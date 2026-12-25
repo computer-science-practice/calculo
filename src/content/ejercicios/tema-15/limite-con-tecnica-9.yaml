@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- limites-de-sucesiones
+enunciado:
+  es: Calcula $\displaystyle\lim_{n \to \infty} (2^n + 5^n)^{\frac{1}{n}}$.
+  en: Find $\displaystyle\lim_{n \to \infty} (2^n + 5^n)^{\frac{1}{n}}$.
+respuesta:
+  valor: '5'
+pistas:
+- es: Busca qué indeterminación es y quítala.
+  en: Find which indeterminate form it is and remove it.
+explicacion:
+  es: Al sacar $5^n$ queda $5\sqrt[n]{\left(\frac{2}{5}\right)^n + 1}$. El límite es $5$ ([[limites-de-sucesiones|límites
+    de sucesiones]]).
+  en: Taking out $5^n$ leaves $5\sqrt[n]{\left(\frac{2}{5}\right)^n + 1}$. The limit is $5$ ([[limites-de-sucesiones|limits
+    of sequences]]).

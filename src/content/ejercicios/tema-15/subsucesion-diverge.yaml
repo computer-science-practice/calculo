@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- limite-de-una-sucesion
+enunciado:
+  es: $a_n = \cos\left(\dfrac{n\pi}{2}\right)$. ¿Cuántos límites distintos tienen sus subsucesiones convergentes?
+  en: $a_n = \cos\left(\dfrac{n\pi}{2}\right)$. How many different limits do its convergent subsequences
+    have?
+respuesta:
+  valor: '3'
+pistas:
+- es: Escribe los cuatro primeros términos.
+  en: Write the first four terms.
+explicacion:
+  es: 'Los términos repiten $0, -1, 0, 1$: hay subsucesiones que tienden a $0$, a $-1$ y a $1$, así que
+    $(a_n)$ diverge ([[limite-de-una-sucesion|subsucesiones]]).'
+  en: 'The terms repeat $0, -1, 0, 1$: there are subsequences tending to $0$, $-1$ and $1$, so $(a_n)$
+    diverges ([[limite-de-una-sucesion|subsequences]]).'

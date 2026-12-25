@@ -1,0 +1,25 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- sucesion-monotona-y-acotada
+enunciado:
+  es: $a_n = \dfrac{1}{n + 1} + \dfrac{1}{n + 2} + \dots + \dfrac{1}{2n}$. ¿Cuánto vale $a_{n+1} - a_n$?
+    Escríbelo con $n$.
+  en: $a_n = \dfrac{1}{n + 1} + \dfrac{1}{n + 2} + \dots + \dfrac{1}{2n}$. What is $a_{n+1} - a_n$? Write
+    it in terms of $n$.
+respuesta:
+  valor: 1/((2n + 1)(2n + 2))
+naturales:
+- n
+variables:
+- n
+pistas:
+- es: Entran $\dfrac{1}{2n + 1}$ y $\dfrac{1}{2n + 2}$ y sale $\dfrac{1}{n + 1}$.
+  en: $\dfrac{1}{2n + 1}$ and $\dfrac{1}{2n + 2}$ come in and $\dfrac{1}{n + 1}$ goes out.
+explicacion:
+  es: '$\dfrac{1}{2n + 1} + \dfrac{1}{2n + 2} - \dfrac{2}{2n + 2} = \dfrac{1}{(2n + 1)(2n + 2)} > 0$:
+    es creciente. Como $a_n \leq n \cdot \dfrac{1}{n + 1} < 1$, converge ([[sucesion-monotona-y-acotada|convergencia
+    monótona]]).'
+  en: '$\dfrac{1}{2n + 1} + \dfrac{1}{2n + 2} - \dfrac{2}{2n + 2} = \dfrac{1}{(2n + 1)(2n + 2)} > 0$:
+    it is increasing. As $a_n \leq n \cdot \dfrac{1}{n + 1} < 1$, it converges ([[sucesion-monotona-y-acotada|monotone
+    convergence]]).'

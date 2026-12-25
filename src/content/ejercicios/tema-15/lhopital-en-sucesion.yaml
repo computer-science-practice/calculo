@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- limites-de-sucesiones
+enunciado:
+  es: ¿Por qué no se puede aplicar la regla de L'Hôpital directamente a $\dfrac{2^n}{n!}$?
+  en: Why can L'Hôpital's rule not be applied directly to $\dfrac{2^n}{n!}$?
+opciones:
+- texto:
+    es: Porque $2^n$ no es una función derivable
+    en: Because $2^n$ is not a differentiable function
+  porque:
+    es: $2^x$ sí es derivable.
+    en: $2^x$ is differentiable.
+- texto:
+    es: Porque $n!$ no es una función derivable
+    en: Because $n!$ is not a differentiable function
+  correcta: true
+  porque:
+    es: Solo está definido en los naturales.
+    en: It is only defined on the naturals.
+- texto:
+    es: Porque el límite no es una indeterminación
+    en: Because the limit is not an indeterminate form
+  porque:
+    es: 'Sí lo es: $\frac{\infty}{\infty}$.'
+    en: 'It is: $\frac{\infty}{\infty}$.'
+- texto:
+    es: Porque el límite es infinito
+    en: Because the limit is infinite
+  porque:
+    es: El límite es $0$.
+    en: The limit is $0$.
+pistas:
+- es: ¿Cuál es la derivada de $x!$?
+  en: What is the derivative of $x!$?
+explicacion:
+  es: Con el cociente, $\dfrac{a_{n+1}}{a_n} = \dfrac{2}{n + 1} \to 0$, así que tiende a $0$ ([[cociente-de-terminos|cociente
+    de términos]]).
+  en: With the ratio, $\dfrac{a_{n+1}}{a_n} = \dfrac{2}{n + 1} \to 0$, so it tends to $0$ ([[cociente-de-terminos|ratio
+    of terms]]).

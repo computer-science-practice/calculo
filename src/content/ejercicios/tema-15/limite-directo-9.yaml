@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- limites-de-sucesiones
+enunciado:
+  es: Calcula $\displaystyle\lim_{n \to \infty} \dfrac{n!}{5^n}$.
+  en: Find $\displaystyle\lim_{n \to \infty} \dfrac{n!}{5^n}$.
+respuesta:
+  limite: +inf
+pistas:
+- es: Piensa en qué parte manda cuando $n$ es muy grande.
+  en: Think about which part dominates when $n$ is very large.
+explicacion:
+  es: 'El factorial crece más que cualquier exponencial: el límite es $+\infty$ ([[limites-de-sucesiones|límites
+    de sucesiones]]).'
+  en: 'The factorial grows faster than any exponential: the limit is $+\infty$ ([[limites-de-sucesiones|limits
+    of sequences]]).'

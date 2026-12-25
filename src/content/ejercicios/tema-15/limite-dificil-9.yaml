@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- limites-de-sucesiones
+enunciado:
+  es: Calcula $\displaystyle\lim_{n \to \infty} \left(1 + \operatorname{sen}\left(\dfrac{1}{n}\right)\right)^{2n}$.
+  en: Find $\displaystyle\lim_{n \to \infty} \left(1 + \operatorname{sen}\left(\dfrac{1}{n}\right)\right)^{2n}$.
+respuesta:
+  valor: e^2
+pistas:
+- es: Si la base tiende a $1$, busca $\lim (\text{base} - 1) \cdot \text{exponente}$.
+  en: If the base tends to $1$, look for $\lim (\text{base} - 1) \cdot \text{exponent}$.
+explicacion:
+  es: El exponente de $e$ es $2n\operatorname{sen}\frac{1}{n} \to 2$. El límite es $e^2$ ([[limites-de-sucesiones|límites
+    de sucesiones]]).
+  en: The exponent of $e$ is $2n\operatorname{sen}\frac{1}{n} \to 2$. The limit is $e^2$ ([[limites-de-sucesiones|limits
+    of sequences]]).

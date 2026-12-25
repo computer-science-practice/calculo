@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- sucesion
+enunciado:
+  es: $a_1 = 1$ y $a_{n+1} = \dfrac{1}{1 + a_n}$. ¿Cuánto vale $a_{4}$?
+  en: $a_1 = 1$ and $a_{n+1} = \dfrac{1}{1 + a_n}$. What is $a_{4}$?
+respuesta:
+  valor: 3/5
+etiqueta:
+  es: $a_{4} =$
+  en: $a_{4} =$
+pistas:
+- es: Calcula los términos uno a uno.
+  en: Calculate the terms one by one.
+explicacion:
+  es: Los términos son $1$, $\dfrac{1}{2}$, $\dfrac{2}{3}$, $\dfrac{3}{5}$ ([[sucesion|recurrencia]]).
+  en: The terms are $1$, $\dfrac{1}{2}$, $\dfrac{2}{3}$, $\dfrac{3}{5}$ ([[sucesion|recurrence]]).

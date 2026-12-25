@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- limites-de-sucesiones
+enunciado:
+  es: Halla $k > 0$ para que $\displaystyle\lim_{n \to \infty} (k^n + 3^n)^{\frac{1}{n}} = 7$.
+  en: Find $k > 0$ so that $\displaystyle\lim_{n \to \infty} (k^n + 3^n)^{\frac{1}{n}} = 7$.
+respuesta:
+  valor: '7'
+etiqueta:
+  es: $k =$
+  en: $k =$
+pistas:
+- es: Calcula el límite dejando $k$.
+  en: Find the limit keeping $k$.
+explicacion:
+  es: El límite es el mayor de $k$ y $3$. Igualado a $7$, $k = 7$ ([[limites-de-sucesiones|límites de
+    sucesiones]]).
+  en: The limit is the larger of $k$ and $3$. Setting it equal to $7$, $k = 7$ ([[limites-de-sucesiones|limits
+    of sequences]]).

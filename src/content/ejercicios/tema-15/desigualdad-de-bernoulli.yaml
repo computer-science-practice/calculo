@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- induccion
+enunciado:
+  es: Se prueba por inducción que $(1 + x)^n \geq 1 + nx$ para todo $n \geq 1$, multiplicando la hipótesis
+    por $1 + x$. ¿Qué condición sobre $x$ hace falta en ese paso? Escribe el intervalo más grande que
+    sirve.
+  en: We prove by induction that $(1 + x)^n \geq 1 + nx$ for every $n \geq 1$, multiplying the hypothesis
+    by $1 + x$. Which condition on $x$ does that step need? Write the largest interval that works.
+respuesta:
+  intervalo: '[-1; +inf)'
+pistas:
+- es: Al multiplicar una desigualdad por un número negativo, cambia de sentido.
+  en: Multiplying an inequality by a negative number reverses it.
+explicacion:
+  es: Si $1 + x \geq 0$, $(1 + x)^{n+1} \geq (1 + nx)(1 + x) = 1 + (n + 1)x + nx^2 \geq 1 + (n + 1)x$
+    ([[induccion|inducción]]).
+  en: If $1 + x \geq 0$, $(1 + x)^{n+1} \geq (1 + nx)(1 + x) = 1 + (n + 1)x + nx^2 \geq 1 + (n + 1)x$
+    ([[induccion|induction]]).

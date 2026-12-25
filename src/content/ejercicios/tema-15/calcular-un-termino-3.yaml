@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- sucesion
+enunciado:
+  es: $a_n = \dfrac{n!}{2^n}$. ¿Cuánto vale $a_{5}$?
+  en: $a_n = \dfrac{n!}{2^n}$. What is $a_{5}$?
+respuesta:
+  valor: 15/4
+etiqueta:
+  es: $a_{5} =$
+  en: $a_{5} =$
+pistas:
+- es: Sustituye $n = 5$.
+  en: Substitute $n = 5$.
+explicacion:
+  es: Al sustituir $n = 5$ en el [[sucesion|término general]] sale $\dfrac{15}{4}$.
+  en: Substituting $n = 5$ in the [[sucesion|general term]] gives $\dfrac{15}{4}$.

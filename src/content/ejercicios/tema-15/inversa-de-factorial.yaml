@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- limites-de-sucesiones
+enunciado:
+  es: ¿Cuál es el límite de $\dfrac{10^n}{n!}$?
+  en: What is the limit of $\dfrac{10^n}{n!}$?
+respuesta:
+  valor: '0'
+pistas:
+- es: El factorial gana a cualquier exponencial.
+  en: The factorial beats any exponential.
+explicacion:
+  es: 'Al principio crece, pero desde $n = 10$ cada término se multiplica por $\dfrac{10}{n + 1} < 1$,
+    cada vez más pequeño: tiende a $0$ ([[limites-de-sucesiones|orden de crecimiento]]).'
+  en: 'It grows at first, but from $n = 10$ each term is multiplied by $\dfrac{10}{n + 1} < 1$, smaller
+    and smaller: it tends to $0$ ([[limites-de-sucesiones|order of growth]]).'

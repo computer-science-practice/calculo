@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- limite-de-una-sucesion
+enunciado:
+  es: Para probar con la definición que $\dfrac{n^2}{n^2 + 5} \to 1$, ¿qué $N$ sirve para cualquier $\varepsilon
+    > 0$?
+  en: To prove from the definition that $\dfrac{n^2}{n^2 + 5} \to 1$, which $N$ works for any $\varepsilon
+    > 0$?
+opciones:
+- texto:
+    es: Un $N$ mayor que $\sqrt{5\varepsilon}$
+    en: An $N$ greater than $\sqrt{5\varepsilon}$
+  porque:
+    es: Con $\varepsilon$ pequeño, $N$ tiene que ser grande.
+    en: With small $\varepsilon$, $N$ must be large.
+- texto:
+    es: Un $N$ mayor que $\sqrt{\dfrac{\varepsilon}{5}}$
+    en: An $N$ greater than $\sqrt{\dfrac{\varepsilon}{5}}$
+  porque:
+    es: Está al revés.
+    en: It is upside down.
+- texto:
+    es: El número $N = 5$, para todos los $\varepsilon$
+    en: The number $N = 5$, for every $\varepsilon$
+  porque:
+    es: $N$ depende de $\varepsilon$.
+    en: $N$ depends on $\varepsilon$.
+- texto:
+    es: Un $N$ mayor que $\sqrt{\dfrac{5}{\varepsilon}}$
+    en: An $N$ greater than $\sqrt{\dfrac{5}{\varepsilon}}$
+  correcta: true
+  porque:
+    es: $\frac{5}{n^2 + 5} < \frac{5}{n^2} < \varepsilon$.
+    en: $\frac{5}{n^2 + 5} < \frac{5}{n^2} < \varepsilon$.
+pistas:
+- es: $\left|\dfrac{n^2}{n^2 + 5} - 1\right| = \dfrac{5}{n^2 + 5} < \dfrac{5}{n^2}$.
+  en: $\left|\dfrac{n^2}{n^2 + 5} - 1\right| = \dfrac{5}{n^2 + 5} < \dfrac{5}{n^2}$.
+explicacion:
+  es: Si $n \geq N > \sqrt{\dfrac{5}{\varepsilon}}$, $\dfrac{5}{n^2} < \varepsilon$. No hace falta el
+    menor $N$, solo uno que sirva ([[limite-de-una-sucesion|definición de límite]]).
+  en: If $n \geq N > \sqrt{\dfrac{5}{\varepsilon}}$, $\dfrac{5}{n^2} < \varepsilon$. We do not need the
+    smallest $N$, just one that works ([[limite-de-una-sucesion|definition of limit]]).

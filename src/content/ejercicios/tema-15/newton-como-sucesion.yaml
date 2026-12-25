@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- limite-de-una-recurrencia
+enunciado:
+  es: $a_1 = 2$ y $a_{n+1} = \dfrac{1}{2}\left(a_n + \dfrac{7}{a_n}\right)$. ¿Por qué $a_n \geq \sqrt{7}$
+    desde $n = 2$?
+  en: $a_1 = 2$ and $a_{n+1} = \dfrac{1}{2}\left(a_n + \dfrac{7}{a_n}\right)$. Why is $a_n \geq \sqrt{7}$
+    from $n = 2$ on?
+opciones:
+- texto:
+    es: Porque $a_{n+1} - \sqrt{7} = \dfrac{(a_n - \sqrt{7})^2}{2a_n} \geq 0$
+    en: Because $a_{n+1} - \sqrt{7} = \dfrac{(a_n - \sqrt{7})^2}{2a_n} \geq 0$
+  correcta: true
+  porque:
+    es: Un cuadrado entre un número positivo.
+    en: A square over a positive number.
+- texto:
+    es: Porque $\dfrac{7}{a_n}$ es siempre mayor que $a_n$
+    en: Because $\dfrac{7}{a_n}$ is always greater than $a_n$
+  porque:
+    es: Desde $n = 2$ es al revés.
+    en: From $n = 2$ on it is the other way round.
+- texto:
+    es: Porque $\sqrt{7}$ es el límite, y nunca se pasa de él
+    en: Because $\sqrt{7}$ is the limit, and it is never crossed
+  porque:
+    es: Ser el límite no dice de qué lado están los términos.
+    en: Being the limit does not tell on which side the terms lie.
+- texto:
+    es: Porque $a_1 = 2$ y la sucesión es siempre creciente
+    en: Because $a_1 = 2$ and the sequence is always increasing
+  porque:
+    es: Desde $a_2$ es decreciente.
+    en: From $a_2$ on it is decreasing.
+pistas:
+- es: Resta $\sqrt{7}$ y busca un cuadrado.
+  en: Subtract $\sqrt{7}$ and look for a square.
+explicacion:
+  es: $a_n + \dfrac{7}{a_n} - 2\sqrt{7} = \dfrac{(a_n - \sqrt{7})^2}{a_n}$. Acotada inferiormente y decreciente
+    desde $a_2$, converge a $\sqrt{7}$ ([[limite-de-una-recurrencia|límite de una recurrencia]]).
+  en: $a_n + \dfrac{7}{a_n} - 2\sqrt{7} = \dfrac{(a_n - \sqrt{7})^2}{a_n}$. Bounded below and decreasing
+    from $a_2$ on, it converges to $\sqrt{7}$ ([[limite-de-una-recurrencia|limit of a recurrence]]).

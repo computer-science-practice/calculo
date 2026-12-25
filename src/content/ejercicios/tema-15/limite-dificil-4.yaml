@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- limites-de-sucesiones
+enunciado:
+  es: Calcula $\displaystyle\lim_{n \to \infty} \left(\dfrac{n^2 + 3n}{n^2 + 1}\right)^n$.
+  en: Find $\displaystyle\lim_{n \to \infty} \left(\dfrac{n^2 + 3n}{n^2 + 1}\right)^n$.
+respuesta:
+  valor: e^3
+pistas:
+- es: Si la base tiende a $1$, busca $\lim (\text{base} - 1) \cdot \text{exponente}$.
+  en: If the base tends to $1$, look for $\lim (\text{base} - 1) \cdot \text{exponent}$.
+explicacion:
+  es: La base es $1 + \dfrac{3n - 1}{n^2 + 1}$, y ese sumando por $n$ tiende a $3$. El límite es $e^3$
+    ([[limites-de-sucesiones|límites de sucesiones]]).
+  en: The base is $1 + \dfrac{3n - 1}{n^2 + 1}$, and that term times $n$ tends to $3$. The limit is $e^3$
+    ([[limites-de-sucesiones|limits of sequences]]).

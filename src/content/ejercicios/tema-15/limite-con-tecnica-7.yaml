@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- limites-de-sucesiones
+enunciado:
+  es: Calcula $\displaystyle\lim_{n \to \infty} \left(1 - \dfrac{2}{n}\right)^{3n}$.
+  en: Find $\displaystyle\lim_{n \to \infty} \left(1 - \dfrac{2}{n}\right)^{3n}$.
+respuesta:
+  valor: e^(-6)
+pistas:
+- es: Busca qué indeterminación es y quítala.
+  en: Find which indeterminate form it is and remove it.
+explicacion:
+  es: La base elevada a $n$ tiende a $e^{-2}$, y falta elevar a $3$. El límite es $e^{-6}$ ([[limites-de-sucesiones|límites
+    de sucesiones]]).
+  en: The base to the power $n$ tends to $e^{-2}$, which must be cubed. The limit is $e^{-6}$ ([[limites-de-sucesiones|limits
+    of sequences]]).

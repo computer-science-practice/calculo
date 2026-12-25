@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- sucesion
+enunciado:
+  es: $a_1 = 1$ y $a_{n+1} = 3a_n - 1$. ¿Cuánto vale $a_{5}$?
+  en: $a_1 = 1$ and $a_{n+1} = 3a_n - 1$. What is $a_{5}$?
+respuesta:
+  valor: '41'
+etiqueta:
+  es: $a_{5} =$
+  en: $a_{5} =$
+pistas:
+- es: Calcula los términos uno a uno.
+  en: Calculate the terms one by one.
+explicacion:
+  es: Los términos son $1$, $2$, $5$, $14$, $41$ ([[sucesion|recurrencia]]).
+  en: The terms are $1$, $2$, $5$, $14$, $41$ ([[sucesion|recurrence]]).

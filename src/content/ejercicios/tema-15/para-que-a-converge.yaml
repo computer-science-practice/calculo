@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- limite-de-una-recurrencia
+enunciado:
+  es: $a_{n+1} = a_n^2$, con $a_1 = c$. ¿Para qué valores de $c$ converge $(a_n)$? Escribe el intervalo.
+  en: $a_{n+1} = a_n^2$, with $a_1 = c$. For which values of $c$ does $(a_n)$ converge? Write the interval.
+respuesta:
+  intervalo: '[-1; 1]'
+pistas:
+- es: $a_n = c^{2^{n-1}}$. Mira aparte $c = 1$ y $c = -1$.
+  en: $a_n = c^{2^{n-1}}$. Check $c = 1$ and $c = -1$ separately.
+explicacion:
+  es: Si $|c| < 1$ tiende a $0$; si $|c| > 1$, a $+\infty$. Con $c = 1$ todos son $1$, y con $c = -1$,
+    desde $a_2$ todos son $1$ ([[limite-de-una-recurrencia|sucesiones recurrentes]]).
+  en: If $|c| < 1$ it tends to $0$; if $|c| > 1$, to $+\infty$. With $c = 1$ all are $1$, and with $c
+    = -1$, all are $1$ from $a_2$ on ([[limite-de-una-recurrencia|recursive sequences]]).

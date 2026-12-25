@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- cociente-de-terminos
+enunciado:
+  es: $a_n = \dfrac{3^n}{n^4}$. Calcula $\displaystyle\lim_{n \to \infty} \frac{a_{n+1}}{a_n}$.
+  en: $a_n = \dfrac{3^n}{n^4}$. Find $\displaystyle\lim_{n \to \infty} \frac{a_{n+1}}{a_n}$.
+respuesta:
+  valor: '3'
+pistas:
+- es: Escribe $a_{n+1}$ y simplifica los factoriales y las potencias.
+  en: Write $a_{n+1}$ and simplify factorials and powers.
+explicacion:
+  es: $\dfrac{a_{n+1}}{a_n} = \dfrac{3n^4}{(n + 1)^4} \to 3$. Como el límite es mayor que $1$, $a_n \to
+    +\infty$ ([[cociente-de-terminos|cociente de términos]]).
+  en: $\dfrac{a_{n+1}}{a_n} = \dfrac{3n^4}{(n + 1)^4} \to 3$. As the limit is greater than $1$, $a_n \to
+    +\infty$ ([[cociente-de-terminos|ratio of terms]]).

@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- sucesion
+enunciado:
+  es: $a_1 = 3$ y $a_{n+1} = a_n^2 - 2$. ¿Cuánto vale $a_{4}$?
+  en: $a_1 = 3$ and $a_{n+1} = a_n^2 - 2$. What is $a_{4}$?
+respuesta:
+  valor: '2207'
+etiqueta:
+  es: $a_{4} =$
+  en: $a_{4} =$
+pistas:
+- es: Calcula los términos uno a uno.
+  en: Calculate the terms one by one.
+explicacion:
+  es: Los términos son $3$, $7$, $47$, $2207$ ([[sucesion|recurrencia]]).
+  en: The terms are $3$, $7$, $47$, $2207$ ([[sucesion|recurrence]]).

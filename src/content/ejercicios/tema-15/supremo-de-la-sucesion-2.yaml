@@ -1,0 +1,16 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- sucesion-monotona-y-acotada
+enunciado:
+  es: ¿Cuál es el supremo de los términos de $a_n = \dfrac{n + 5}{n}$, con $n \geq 1$?
+  en: What is the supremum of the terms of $a_n = \dfrac{n + 5}{n}$, with $n \geq 1$?
+respuesta:
+  valor: '6'
+pistas:
+- es: Escribe unos cuantos términos y mira si crece.
+  en: Write a few terms and see whether it increases.
+explicacion:
+  es: 'Es decreciente: el mayor es $a_1 = 6$ ([[sucesion-monotona-y-acotada|sucesiones monótonas y acotadas]]).'
+  en: 'It is decreasing: the largest is $a_1 = 6$ ([[sucesion-monotona-y-acotada|monotonic and bounded
+    sequences]]).'

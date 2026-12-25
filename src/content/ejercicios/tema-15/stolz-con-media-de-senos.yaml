@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- criterio-de-stolz
+enunciado:
+  es: $a_n \to 3$. ¿A qué tiende $\dfrac{1 \cdot a_1 + 2a_2 + \dots + n a_n}{n^2}$?
+  en: $a_n \to 3$. What does $\dfrac{1 \cdot a_1 + 2a_2 + \dots + n a_n}{n^2}$ tend to?
+respuesta:
+  valor: 3/2
+pistas:
+- es: Aplica Stolz con $b_n = n^2$.
+  en: Apply Stolz with $b_n = n^2$.
+explicacion:
+  es: $\dfrac{(n + 1)a_{n+1}}{(n + 1)^2 - n^2} = \dfrac{n + 1}{2n + 1}\,a_{n+1} \to \dfrac{1}{2} \cdot
+    3$ ([[criterio-de-stolz|Stolz]]).
+  en: $\dfrac{(n + 1)a_{n+1}}{(n + 1)^2 - n^2} = \dfrac{n + 1}{2n + 1}\,a_{n+1} \to \dfrac{1}{2} \cdot
+    3$ ([[criterio-de-stolz|Stolz]]).

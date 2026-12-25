@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- induccion
+enunciado:
+  es: ¿Cuánto vale $1 + 3 + 5 + \dots + 99$? Usa que la suma de los $n$ primeros impares es $n^2$.
+  en: What is $1 + 3 + 5 + \dots + 99$? Use that the sum of the first $n$ odd numbers is $n^2$.
+respuesta:
+  valor: '2500'
+pistas:
+- es: $99 = 2n - 1$.
+  en: $99 = 2n - 1$.
+explicacion:
+  es: 'Hay $50$ impares, así que la suma es $50^2 = 2500$. La fórmula se demuestra por [[induccion|inducción]]:
+    $n^2 + (2n + 1) = (n + 1)^2$.'
+  en: 'There are $50$ odd numbers, so the sum is $50^2 = 2500$. The formula is proved by [[induccion|induction]]:
+    $n^2 + (2n + 1) = (n + 1)^2$.'

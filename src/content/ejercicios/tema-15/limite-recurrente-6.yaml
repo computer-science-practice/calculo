@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- limite-de-una-recurrencia
+enunciado:
+  es: La sucesión $a_1 = 10$, $a_{n+1} = \sqrt{2a_n + 8}$ es decreciente y está acotada. ¿A qué número
+    converge?
+  en: The sequence $a_1 = 10$, $a_{n+1} = \sqrt{2a_n + 8}$ is decreasing and bounded. To which number
+    does it converge?
+respuesta:
+  valor: '4'
+etiqueta:
+  es: $L =$
+  en: $L =$
+pistas:
+- es: Haz el límite en los dos lados de la recurrencia.
+  en: Take limits on both sides of the recurrence.
+explicacion:
+  es: $L = \sqrt{2L + 8}$ lleva a $L^2 - 2L - 8 = 0$. La solución que cuadra con $a_1 = 10$ y con que
+    la sucesión sea decreciente es $L = 4$ ([[limite-de-una-recurrencia|límite de una recurrencia]]).
+  en: $L = \sqrt{2L + 8}$ leads to $L^2 - 2L - 8 = 0$. The solution that fits $a_1 = 10$ and the sequence
+    being decreasing is $L = 4$ ([[limite-de-una-recurrencia|limit of a recurrence]]).

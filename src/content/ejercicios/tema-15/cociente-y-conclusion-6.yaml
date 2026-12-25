@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- cociente-de-terminos
+enunciado:
+  es: $a_n = \dfrac{(n!)^2 \cdot 5^n}{(2n)!}$. Calcula $\displaystyle\lim_{n \to \infty} \frac{a_{n+1}}{a_n}$.
+  en: $a_n = \dfrac{(n!)^2 \cdot 5^n}{(2n)!}$. Find $\displaystyle\lim_{n \to \infty} \frac{a_{n+1}}{a_n}$.
+respuesta:
+  valor: 5/4
+pistas:
+- es: Escribe $a_{n+1}$ y simplifica los factoriales y las potencias.
+  en: Write $a_{n+1}$ and simplify factorials and powers.
+explicacion:
+  es: $\dfrac{a_{n+1}}{a_n} = \dfrac{5(n + 1)^2}{(2n + 2)(2n + 1)} \to \dfrac{5}{4}$. Como el límite es
+    mayor que $1$, $a_n \to +\infty$ ([[cociente-de-terminos|cociente de términos]]).
+  en: $\dfrac{a_{n+1}}{a_n} = \dfrac{5(n + 1)^2}{(2n + 2)(2n + 1)} \to \dfrac{5}{4}$. As the limit is
+    greater than $1$, $a_n \to +\infty$ ([[cociente-de-terminos|ratio of terms]]).

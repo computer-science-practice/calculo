@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- induccion
+enunciado:
+  es: '"Todos los caballos son del mismo color": con un caballo es cierto. Si vale para $n$, en un grupo
+    de $n + 1$ los $n$ primeros son iguales y los $n$ últimos también, así que todos lo son. ¿Dónde falla?'
+  en: '"All horses are the same colour": it is true for one horse. If it holds for $n$, in a group of
+    $n + 1$ the first $n$ are alike and so are the last $n$, so they all are. Where does it fail?'
+opciones:
+- texto:
+    es: 'En la hipótesis: no se puede suponer lo que se quiere demostrar'
+    en: 'In the hypothesis: we cannot assume what we want to prove'
+  porque:
+    es: Suponer $P(n)$ es correcto en una inducción.
+    en: Assuming $P(n)$ is correct in an induction.
+- texto:
+    es: 'En el caso base: con un caballo no se puede decir nada de su color'
+    en: 'In the base case: with one horse nothing can be said about its colour'
+  porque:
+    es: Un caballo tiene el mismo color que él mismo.
+    en: A horse has the same colour as itself.
+- texto:
+    es: En que la inducción solo sirve para fórmulas con números
+    en: In that induction only works for formulas with numbers
+  porque:
+    es: Sirve para cualquier propiedad que dependa de $n$.
+    en: It works for any property depending on $n$.
+- texto:
+    es: 'En el paso de $n = 1$ a $2$: los dos grupos no tienen ninguno en común'
+    en: 'In the step from $n = 1$ to $2$: the two groups have none in common'
+  correcta: true
+  porque:
+    es: Con dos caballos, el primero y el último no se comparan con nadie.
+    en: With two horses, the first and the last are not compared with anyone.
+pistas:
+- es: Haz el paso con $n = 1$.
+  en: Do the step with $n = 1$.
+explicacion:
+  es: 'El paso tiene que valer para **todo** $n \geq n_0$, y con $n = 1$ no vale: la fila de fichas se
+    corta en la segunda ([[induccion|inducción]]).'
+  en: 'The step must hold for **every** $n \geq n_0$, and it fails for $n = 1$: the row of dominoes breaks
+    at the second one ([[induccion|induction]]).'

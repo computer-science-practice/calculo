@@ -1,0 +1,30 @@
+tipo: test
+dificultad: baja
+conceptos:
+- limites-de-sucesiones
+enunciado:
+  es: ¿Verdadero o falso? Si $a_n = f(n)$ y $a_n \to 0$, entonces $\displaystyle\lim_{x \to +\infty} f(x)
+    = 0$.
+  en: True or false? If $a_n = f(n)$ and $a_n \to 0$, then $\displaystyle\lim_{x \to +\infty} f(x) = 0$.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: Prueba con $f(x) = \operatorname{sen}(\pi x)$.
+  en: Try $f(x) = \operatorname{sen}(\pi x)$.
+explicacion:
+  es: $\operatorname{sen}(\pi n) = 0$ en todos los naturales, pero $\operatorname{sen}(\pi x)$ oscila
+    entre $-1$ y $1$. Solo vale en el otro sentido ([[limites-de-sucesiones|límites con funciones]]).
+  en: $\operatorname{sen}(\pi n) = 0$ at every natural number, but $\operatorname{sen}(\pi x)$ oscillates
+    between $-1$ and $1$. It only works the other way ([[limites-de-sucesiones|limits with functions]]).

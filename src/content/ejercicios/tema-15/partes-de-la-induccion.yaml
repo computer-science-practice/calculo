@@ -1,0 +1,40 @@
+tipo: test
+dificultad: baja
+conceptos:
+- induccion
+enunciado:
+  es: En una demostración por inducción, ¿qué se hace en el paso de inducción?
+  en: In a proof by induction, what is done in the induction step?
+opciones:
+- texto:
+    es: Suponer $P(n + 1)$ y demostrar $P(n)$
+    en: Assume $P(n + 1)$ and prove $P(n)$
+  porque:
+    es: Está al revés.
+    en: It is the wrong way round.
+- texto:
+    es: Suponer $P(n)$ y demostrar $P(n + 1)$
+    en: Assume $P(n)$ and prove $P(n + 1)$
+  correcta: true
+  porque:
+    es: Cada caso empuja al siguiente.
+    en: Each case pushes the next one.
+- texto:
+    es: Demostrar que $P(1)$ es cierta
+    en: Prove that $P(1)$ is true
+  porque:
+    es: Eso es el caso base.
+    en: That is the base case.
+- texto:
+    es: Comprobar $P(1)$, $P(2)$ y $P(3)$
+    en: Check $P(1)$, $P(2)$ and $P(3)$
+  porque:
+    es: Unos cuantos casos no demuestran todos.
+    en: A few cases do not prove them all.
+pistas:
+- es: Piensa en la fila de fichas de dominó.
+  en: Think of the row of dominoes.
+explicacion:
+  es: El caso base tira la primera ficha y el paso asegura que cada una tira la siguiente ([[induccion|inducción]]).
+  en: The base case knocks over the first tile and the step ensures that each one knocks over the next
+    ([[induccion|induction]]).

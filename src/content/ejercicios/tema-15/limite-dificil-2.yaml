@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- limites-de-sucesiones
+enunciado:
+  es: Calcula $\displaystyle\lim_{n \to \infty} n\left(5^{\frac{1}{n}} - 1\right)$.
+  en: Find $\displaystyle\lim_{n \to \infty} n\left(5^{\frac{1}{n}} - 1\right)$.
+respuesta:
+  valor: ln(5)
+pistas:
+- es: Si la base tiende a $1$, busca $\lim (\text{base} - 1) \cdot \text{exponente}$.
+  en: If the base tends to $1$, look for $\lim (\text{base} - 1) \cdot \text{exponent}$.
+explicacion:
+  es: Con $t = \frac{1}{n}$ es $\dfrac{5^t - 1}{t}$, la derivada de $5^t$ en $0$. El límite es $\ln 5$
+    ([[limites-de-sucesiones|límites de sucesiones]]).
+  en: With $t = \frac{1}{n}$ it is $\dfrac{5^t - 1}{t}$, the derivative of $5^t$ at $0$. The limit is
+    $\ln 5$ ([[limites-de-sucesiones|limits of sequences]]).

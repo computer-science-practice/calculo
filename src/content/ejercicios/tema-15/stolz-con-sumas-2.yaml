@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- criterio-de-stolz
+enunciado:
+  es: Calcula $\displaystyle\lim_{n \to \infty} \frac{1 + \frac{1}{2} + \dots + \frac{1}{n}}{\ln n}$.
+  en: Find $\displaystyle\lim_{n \to \infty} \frac{1 + \frac{1}{2} + \dots + \frac{1}{n}}{\ln n}$.
+respuesta:
+  valor: '1'
+pistas:
+- es: 'El denominador crece hacia $+\infty$: usa Stolz. Al restar, arriba queda un solo sumando.'
+  en: 'The denominator increases to $+\infty$: use Stolz. Subtracting leaves a single term on top.'
+explicacion:
+  es: Arriba queda el sumando nuevo, $\dfrac{1}{n + 1}$, y abajo, $b_{n+1} - b_n$ con $b_n = \ln n$. Ese
+    cociente tiende a $1$ ([[criterio-de-stolz|Stolz]]).
+  en: On top we keep the new term, $\dfrac{1}{n + 1}$, and below, $b_{n+1} - b_n$ with $b_n = \ln n$.
+    That quotient tends to $1$ ([[criterio-de-stolz|Stolz]]).
