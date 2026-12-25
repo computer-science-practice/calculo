@@ -1,0 +1,14 @@
+nombre: { es: "Límite del seno", en: "Limit of the sine" }
+tipo: teorema
+definicion:
+  es: "Cuando el ángulo, en radianes, tiende a cero, el seno dividido entre el ángulo tiende a $1$."
+  en: "When the angle, in radians, tends to zero, the sine divided by the angle tends to $1$."
+formula: "$\\displaystyle\\lim_{x \\to 0} \\frac{\\operatorname{sen} x}{x} = 1$"
+ejemplo:
+  es: "$\\displaystyle\\lim_{x \\to 0} \\frac{\\operatorname{sen}(5x)}{2x} = \\frac{5}{2}$"
+  en: "$\\displaystyle\\lim_{x \\to 0} \\frac{\\operatorname{sen}(5x)}{2x} = \\frac{5}{2}$"
+alias: { es: ["límite trigonométrico", "seno de x partido por x"], en: ["trigonometric limit", "sine of x over x"] }
+relacionados: [teorema-del-sandwich, funciones-trigonometricas]
+errores:
+  - es: "Usarlo cuando el ángulo no tiende a cero: $\\displaystyle\\lim_{x \\to \\pi} \\frac{\\operatorname{sen} x}{x} = 0$."
+    en: "Using it when the angle does not tend to zero: $\\displaystyle\\lim_{x \\to \\pi} \\frac{\\operatorname{sen} x}{x} = 0$."

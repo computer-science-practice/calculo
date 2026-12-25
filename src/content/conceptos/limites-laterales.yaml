@@ -1,0 +1,11 @@
+nombre: { es: "Límites laterales", en: "One-sided limits" }
+tipo: definicion
+definicion:
+  es: "Los que se acercan al punto por un solo lado: por la izquierda, con $x < a$, o por la derecha, con $x > a$. El límite existe si y solo si los dos existen y son iguales."
+  en: "Those that approach the point from one side only: from the left, with $x < a$, or from the right, with $x > a$. The limit exists if and only if both exist and are equal."
+formula: "$\\displaystyle\\lim_{x \\to a^-} f(x), \\ \\lim_{x \\to a^+} f(x)$"
+ejemplo:
+  es: "En $0$, $\\dfrac{|x|}{x}$ tiende a $-1$ por la izquierda y a $1$ por la derecha: no tiene límite."
+  en: "At $0$, $\\dfrac{|x|}{x}$ tends to $-1$ from the left and to $1$ from the right: it has no limit."
+alias: { es: ["límite por la izquierda", "límite por la derecha"], en: ["left-hand limit", "right-hand limit"] }
+relacionados: [limite, funcion-a-trozos]

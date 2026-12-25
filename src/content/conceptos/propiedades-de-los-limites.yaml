@@ -1,0 +1,11 @@
+nombre: { es: "Propiedades de los límites", en: "Limit laws" }
+tipo: regla
+definicion:
+  es: "El límite de una suma, un producto o un cociente es la suma, el producto o el cociente de los límites, si son números y no se divide entre cero."
+  en: "The limit of a sum, a product or a quotient is the sum, the product or the quotient of the limits, if they are numbers and there is no division by zero."
+formula: "$\\displaystyle\\lim_{x \\to a} \\frac{f(x)}{g(x)} = \\frac{L}{M} \\quad (M \\neq 0)$"
+ejemplo:
+  es: "$\\displaystyle\\lim_{x \\to 2} \\frac{x^2 + 1}{x + 3} = \\frac{5}{5} = 1$"
+  en: "$\\displaystyle\\lim_{x \\to 2} \\frac{x^2 + 1}{x + 3} = \\frac{5}{5} = 1$"
+alias: { es: ["álgebra de límites", "límite por sustitución"], en: ["algebra of limits", "direct substitution"] }
+relacionados: [limite, indeterminacion-cero-cero]

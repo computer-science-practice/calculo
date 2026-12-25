@@ -1,0 +1,14 @@
+nombre: { es: "Definición formal de límite", en: "Formal definition of a limit" }
+tipo: definicion
+definicion:
+  es: "Para cualquier margen $\\varepsilon > 0$ hay un $\\delta > 0$ tal que, si $x$ está a menos de $\\delta$ de $a$ y es distinto de $a$, $f(x)$ está a menos de $\\varepsilon$ de $L$."
+  en: "For any margin $\\varepsilon > 0$ there is a $\\delta > 0$ such that, if $x$ is less than $\\delta$ away from $a$ and different from $a$, $f(x)$ is less than $\\varepsilon$ away from $L$."
+formula: "$0 < |x - a| < \\delta \\implies |f(x) - L| < \\varepsilon$"
+ejemplo:
+  es: "En $\\displaystyle\\lim_{x \\to 2} (3x + 1) = 7$ sirve $\\delta = \\dfrac{\\varepsilon}{3}$."
+  en: "In $\\displaystyle\\lim_{x \\to 2} (3x + 1) = 7$, $\\delta = \\dfrac{\\varepsilon}{3}$ works."
+alias: { es: ["épsilon y delta", "épsilon-delta"], en: ["epsilon and delta", "epsilon-delta"] }
+relacionados: [limite, entorno, valor-absoluto]
+errores:
+  - es: "Elegir primero $\\delta$: el que se da es $\\varepsilon$, y $\\delta$ depende de él."
+    en: "Choosing $\\delta$ first: what is given is $\\varepsilon$, and $\\delta$ depends on it."

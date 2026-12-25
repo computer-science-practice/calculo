@@ -1,0 +1,11 @@
+nombre: { es: "Teorema del sándwich", en: "Squeeze theorem" }
+tipo: teorema
+definicion:
+  es: "Si una función está entre otras dos que tienen el mismo límite, ella también lo tiene. En particular, algo que tiende a cero por algo acotado tiende a cero."
+  en: "If a function lies between two others that have the same limit, it has that limit too. In particular, something that tends to zero times something bounded tends to zero."
+formula: "$g(x) \\leq f(x) \\leq h(x)$"
+ejemplo:
+  es: "$x^2 \\operatorname{sen}\\dfrac{1}{x}$ está entre $-x^2$ y $x^2$: su límite en $0$ es $0$."
+  en: "$x^2 \\operatorname{sen}\\dfrac{1}{x}$ is between $-x^2$ and $x^2$: its limit at $0$ is $0$."
+alias: { es: ["teorema de la función intermedia", "regla del sándwich", "teorema del emparedado"], en: ["sandwich theorem", "pinching theorem"] }
+relacionados: [limite, funcion-acotada, limite-del-seno]

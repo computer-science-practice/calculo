@@ -1,0 +1,13 @@
+nombre: { es: "Límite de una función", en: "Limit of a function" }
+tipo: definicion
+definicion:
+  es: "El valor al que se acerca $f(x)$ tanto como se quiera cuando $x$ se acerca a un punto, sin contar lo que pase en el propio punto."
+  en: "The value $f(x)$ gets as close to as we like when $x$ gets close to a point, regardless of what happens at the point itself."
+formula: "$\\displaystyle\\lim_{x \\to a} f(x) = L$"
+ejemplo:
+  es: "$\\displaystyle\\lim_{x \\to 1} \\frac{x^2 - 1}{x - 1} = 2$, aunque la función no exista en $1$."
+  en: "$\\displaystyle\\lim_{x \\to 1} \\frac{x^2 - 1}{x - 1} = 2$, even though the function does not exist at $1$."
+relacionados: [definicion-formal-de-limite, limites-laterales, propiedades-de-los-limites]
+errores:
+  - es: "Creer que el límite es siempre $f(a)$: el valor en el punto no cuenta."
+    en: "Believing that the limit is always $f(a)$: the value at the point does not count."

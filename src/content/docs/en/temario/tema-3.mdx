@@ -1,0 +1,224 @@
+---
+title: 'Topic 3. The limit of a function'
+description: 'Idea and formal definition of a limit, one-sided limits, limit laws, the zero over zero indeterminate form, squeeze theorem and trigonometric limits.'
+sidebar:
+  label: '3. The limit of a function'
+  order: 3
+---
+
+import Explica from '@computer-science-practice/toolkit/components/Explica.astro';
+import Grafica from '@computer-science-practice/toolkit/components/Grafica.astro';
+
+The limit is the central idea of the subject: the derivative, the integral and the sum of a series are limits. It says **which value a function gets close to
+when $x$ gets close to a point**, no matter what happens exactly at that point.
+
+## The idea
+
+<Explica concepto="limite">
+
+Look at the function $f(x) = \dfrac{x^2 - 1}{x - 1}$. At $x = 1$ it does not exist: we get $\frac{0}{0}$. But near $1$ it does, and we can see which values it takes:
+
+| $x$ | $0{,}9$ | $0{,}99$ | $0{,}999$ | $1{,}001$ | $1{,}01$ | $1{,}1$ |
+|---|---|---|---|---|---|---|
+| $f(x)$ | $1{,}9$ | $1{,}99$ | $1{,}999$ | $2{,}001$ | $2{,}01$ | $2{,}1$ |
+
+The closer $x$ gets to $1$, the closer $f(x)$ gets to $2$. We write
+
+$$
+\lim_{x \to 1} \frac{x^2 - 1}{x - 1} = 2.
+$$
+
+In general, $\displaystyle\lim_{x \to a} f(x) = L$ means that $f(x)$ gets **as close as we like** to $L$ provided we take $x$ close enough to
+$a$, but **different from $a$**. The limit does not look at the value at $a$: $f(a)$ may not exist, or may exist and be another number.
+
+<Grafica
+	descripcion="The line y = x + 1 with an open circle at (1, 2): the function does not exist at 1, but its limit is 2."
+	x={[-2, 4]} y={[-1, 5]}
+	curvas={[{ f: 'x + 1', etiqueta: '$f(x) = \\dfrac{x^2 - 1}{x - 1}$' }]}
+	puntos={[{ x: 1, y: 2, abierto: true }]}
+/>
+
+</Explica>
+
+## The formal definition
+
+<Explica concepto="definicion-formal-de-limite">
+
+"As close as we like" and "close enough" are written with two distances, $\varepsilon$ (epsilon) and $\delta$ (delta):
+
+$$
+\lim_{x \to a} f(x) = L
+$$
+
+means that **for every $\varepsilon > 0$ there is a $\delta > 0$** such that, if $0 < |x - a| < \delta$, then $|f(x) - L| < \varepsilon$.
+
+It can be read as a challenge. Someone chooses an error margin $\varepsilon$ around $L$, however small. We have to answer with a neighbourhood of $a$, of radius
+$\delta$, on which the function stays within that margin. If we can always answer, the limit is $L$.
+
+- $|f(x) - L| < \varepsilon$ says that $f(x)$ is in the neighbourhood of $L$ with radius $\varepsilon$.
+- $0 < |x - a|$ leaves out $x = a$: the value at the point does not count.
+
+**Example.** To prove that $\displaystyle\lim_{x \to 2} (3x + 1) = 7$ we start from what we want:
+
+$$
+|(3x + 1) - 7| = |3x - 6| = 3|x - 2|.
+$$
+
+For it to be less than $\varepsilon$ it is enough that $|x - 2| < \dfrac{\varepsilon}{3}$, so $\delta = \dfrac{\varepsilon}{3}$ works. If an error below $0{,}06$ is required, we have to
+take $x$ less than $0{,}02$ away from $2$.
+
+<Grafica
+	descripcion="The line y = 3x + 1 near x = 2. A horizontal band around 7 marks the margin ε and two vertical lines, equally far from 2, mark δ: between them the line stays inside the band."
+	x={[0, 4]} y={[0, 13]} paso={[1, 1]} marcas={[1, 2]}
+	curvas={[{ f: '3x + 1', etiqueta: '$f(x) = 3x + 1$' }]}
+	areas={[{ f: '9', g: '5', desde: 0, hasta: 4, color: 1 }]}
+	verticales={[1.333, 2.667]}
+	puntos={[{ x: 2, y: 7, abierto: true }]}
+	pie="The margin is $\\varepsilon = 2$ and the neighbourhood, $\\delta = \\frac{2}{3}$."
+/>
+
+</Explica>
+
+The limit, if it exists, is **unique**: a function cannot get close to two different numbers at once. If $L$ and $M$ were both the limit, choosing $\varepsilon$ smaller than
+half the distance between them would force $f(x)$ to be in two neighbourhoods that do not touch.
+
+## One-sided limits
+
+<Explica concepto="limites-laterales">
+
+We can reach $a$ from two sides. The **left-hand limit** uses only $x < a$ and the **right-hand limit**, only $x > a$:
+
+$$
+\lim_{x \to a^-} f(x), \qquad \lim_{x \to a^+} f(x).
+$$
+
+The limit exists **if and only if both one-sided limits exist and are equal**.
+
+**Example.** Let $f(x) = \begin{cases} x^2 & \text{if } x < 1 \\ 3 - x & \text{if } x \geq 1 \end{cases}$
+
+- From the left we use $x^2$, which gets close to $1$.
+- From the right we use $3 - x$, which gets close to $2$.
+
+They are different, so $\displaystyle\lim_{x \to 1} f(x)$ **does not exist**, even though $f(1)$ does and equals $2$.
+
+One-sided limits must be checked where the function changes formula: piecewise functions and absolute values. With $\dfrac{|x|}{x}$ at $0$, the left gives $-1$ and the
+right $1$.
+
+</Explica>
+
+## How to calculate them
+
+<Explica concepto="propiedades-de-los-limites">
+
+If $\displaystyle\lim_{x \to a} f(x) = L$ and $\displaystyle\lim_{x \to a} g(x) = M$ are numbers, the limit respects the operations:
+
+| Function | Limit |
+|---|---|
+| $f(x) + g(x)$ | $L + M$ |
+| $f(x) \cdot g(x)$ | $L \cdot M$ |
+| $\dfrac{f(x)}{g(x)}$ | $\dfrac{L}{M}$, if $M \neq 0$ |
+| $f(x)^r$ | $L^r$, if it can be calculated |
+
+For elementary functions, the limit at a point of the domain is the value at that point (at the endpoints of the domain, from the side on which it exists). So **the first step is always to substitute**:
+
+$$
+\lim_{x \to 2} \frac{x^2 + 1}{x + 3} = \frac{5}{5} = 1.
+$$
+
+Something else is only needed when substituting does not give a number.
+
+</Explica>
+
+<Explica concepto="indeterminacion-cero-cero">
+
+If substituting gives $\dfrac{0}{0}$, we do not know what the limit is: it is an **indeterminate form**. It can be any number, or fail to exist. The reason is that the top and the bottom share
+a factor that becomes zero, and it has to be removed.
+
+**Factorising.** If it is a quotient of polynomials, both vanish at $a$, so they have the factor $(x - a)$:
+
+$$
+\lim_{x \to 3} \frac{x^2 - 9}{x^2 - 2x - 3} = \lim_{x \to 3} \frac{(x - 3)(x + 3)}{(x - 3)(x + 1)} = \lim_{x \to 3} \frac{x + 3}{x + 1} = \frac{3}{2}.
+$$
+
+We can cancel because in the limit $x \neq 3$.
+
+**Multiplying by the conjugate.** If there is a difference with roots, multiply top and bottom by the sum:
+
+$$
+\frac{\sqrt{x + 4} - 2}{x} = \frac{(\sqrt{x + 4} - 2)(\sqrt{x + 4} + 2)}{x(\sqrt{x + 4} + 2)} = \frac{x}{x(\sqrt{x + 4} + 2)} = \frac{1}{\sqrt{x + 4} + 2}.
+$$
+
+As $x$ gets close to $0$, the limit is $\dfrac{1}{4}$.
+
+If we get a non-zero number divided by zero, it is not an indeterminate form: the function becomes infinite, as we will see in topic 4.
+
+</Explica>
+
+## Two limits that factorising does not give
+
+<Explica concepto="teorema-del-sandwich">
+
+If near $a$ a function is always between two others, $g(x) \leq f(x) \leq h(x)$, and both have the same limit $L$, the one in the middle has no choice:
+
+$$
+\lim_{x \to a} g(x) = \lim_{x \to a} h(x) = L \implies \lim_{x \to a} f(x) = L.
+$$
+
+**Example.** $\operatorname{sen}\dfrac{1}{x}$ has no limit at $0$: it oscillates faster and faster between $-1$ and $1$. But $x^2 \operatorname{sen}\dfrac{1}{x}$ is between $-x^2$ and $x^2$, which
+go to $0$, so its limit is $0$.
+
+This gives a useful rule: **something that tends to zero times something bounded tends to zero**.
+
+<Grafica
+	descripcion="The function x² sen(1/x), which oscillates, trapped between the parabolas x² and −x²: all three reach 0 at the origin."
+	x={[-0.5, 0.5]} y={[-0.25, 0.25]} paso={[0.1, 0.1]}
+	curvas={[
+		{ f: 'x^2 * sen(1/x)', etiqueta: '$x^2 \\operatorname{sen}\\dfrac{1}{x}$' },
+		{ f: 'x^2', etiqueta: '$x^2$', discontinua: true, color: 1 },
+		{ f: '-x^2', etiqueta: '$-x^2$', discontinua: true, color: 2 },
+	]}
+/>
+
+</Explica>
+
+<Explica concepto="limite-del-seno">
+
+The basic trigonometric limit, with $x$ in radians, is
+
+$$
+\lim_{x \to 0} \frac{\operatorname{sen} x}{x} = 1.
+$$
+
+It says that for small angles the sine and the angle are almost equal: $\operatorname{sen} 0{,}1 \approx 0{,}0998$.
+
+**Where it comes from.** On the circle of radius $1$, for $0 < x < \frac{\pi}{2}$, we compare three areas: a triangle, the sector of angle $x$ and another, larger triangle. They give
+$\dfrac{\operatorname{sen} x}{2} \leq \dfrac{x}{2} \leq \dfrac{\operatorname{tg} x}{2}$. Dividing by $\dfrac{\operatorname{sen} x}{2}$ and taking inverses,
+
+$$
+\cos x \leq \frac{\operatorname{sen} x}{x} \leq 1.
+$$
+
+As $\cos x$ gets close to $1$, the squeeze theorem gives the limit. For $x < 0$ the result is the same, because the quotient is an even function.
+
+Others follow from it:
+
+$$
+\lim_{x \to 0} \frac{\operatorname{tg} x}{x} = 1, \qquad \lim_{x \to 0} \frac{1 - \cos x}{x^2} = \frac{1}{2}.
+$$
+
+To use it, **the inside of the sine must be the same as what is underneath**. If it is not, multiply and divide by what is missing:
+
+$$
+\frac{\operatorname{sen}(5x)}{2x} = \frac{5}{2} \cdot \frac{\operatorname{sen}(5x)}{5x}.
+$$
+
+The limit at $0$ is $\dfrac{5}{2} \cdot 1 = \dfrac{5}{2}$.
+
+</Explica>
+
+## Practice
+
+- Find $\displaystyle\lim_{x \to -2} \frac{x^2 + 5x + 6}{x^2 - 4}$ and $\displaystyle\lim_{x \to 5} \frac{x - 5}{\sqrt{x + 4} - 3}$.
+- Prove from the definition that $\displaystyle\lim_{x \to 1} (4x - 3) = 1$. Which $\delta$ is needed for $\varepsilon = 0{,}01$?
+- For which value of $k$ does the function equal to $x + k$ if $x < 2$ and $x^2$ if $x > 2$ have a limit at $2$?
+- Find $\displaystyle\lim_{x \to 0} \frac{\operatorname{sen}(3x)}{\operatorname{tg}(2x)}$ and $\displaystyle\lim_{x \to 0} x \cos \frac{1}{x}$.

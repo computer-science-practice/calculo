@@ -1,0 +1,13 @@
+nombre: { es: "Indeterminación 0/0", en: "Indeterminate form 0/0" }
+tipo: metodo
+definicion:
+  es: "Lo que sale al sustituir cuando numerador y denominador se anulan. No dice cuál es el límite: hay que factorizar y simplificar, o multiplicar por el conjugado."
+  en: "What we get on substituting when the numerator and the denominator vanish. It does not tell us the limit: we must factorise and cancel, or multiply by the conjugate."
+ejemplo:
+  es: "$\\displaystyle\\lim_{x \\to 3} \\frac{x^2 - 9}{x - 3} = \\lim_{x \\to 3} (x + 3) = 6$"
+  en: "$\\displaystyle\\lim_{x \\to 3} \\frac{x^2 - 9}{x - 3} = \\lim_{x \\to 3} (x + 3) = 6$"
+alias: { es: ["cero partido por cero", "conjugado"], en: ["zero over zero", "conjugate"] }
+relacionados: [propiedades-de-los-limites, limite-del-seno]
+errores:
+  - es: "Decir que $\\frac{0}{0}$ vale $0$, o $1$: puede ser cualquier número."
+    en: "Saying that $\\frac{0}{0}$ is $0$, or $1$: it can be any number."

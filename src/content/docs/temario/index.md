@@ -12,7 +12,7 @@ Explicación completa de cada tema de la asignatura.
 
 1. [Los números reales](tema-1/)
 2. [Funciones](tema-2/)
-3. El límite de una función
+3. [El límite de una función](tema-3/)
 4. Límites infinitos, indeterminaciones y asíntotas
 5. Continuidad
 

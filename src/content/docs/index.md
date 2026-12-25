@@ -32,7 +32,7 @@ Cada tema se apoya en los anteriores, así que lo mejor es seguir el orden.
 
 1. [Los números reales](temario/tema-1/) · [resumen](resumen/tema-1/) · [ejercicios](ejercicios/tema-1/) · [examen](ejercicios/tema-1/examen/)
 2. [Funciones](temario/tema-2/) · [resumen](resumen/tema-2/) · [ejercicios](ejercicios/tema-2/) · [examen](ejercicios/tema-2/examen/)
-3. El límite de una función
+3. [El límite de una función](temario/tema-3/) · [resumen](resumen/tema-3/) · [ejercicios](ejercicios/tema-3/) · [examen](ejercicios/tema-3/examen/)
 4. Límites infinitos, indeterminaciones y asíntotas
 5. Continuidad
 
