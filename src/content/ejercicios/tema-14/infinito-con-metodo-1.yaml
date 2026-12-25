@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- integral-impropia
+enunciado:
+  es: Calcula $\displaystyle\int_{0}^{+\infty} xe^{-x}\,dx$.
+  en: Find $\displaystyle\int_{0}^{+\infty} xe^{-x}\,dx$.
+respuesta:
+  valor: '1'
+pistas:
+- es: Halla primero una primitiva y después el límite en $+\infty$.
+  en: First find an antiderivative and then the limit at $+\infty$.
+explicacion:
+  es: 'Una primitiva es $-(x + 1)e^{-x}$. En $+\infty$ tiende a $0$ y en $0$ vale $-1$: la integral [[integral-impropia|converge]]
+    y vale $1$.'
+  en: 'One antiderivative is $-(x + 1)e^{-x}$. At $+\infty$ it tends to $0$ and at $0$ it equals $-1$:
+    the integral [[integral-impropia|converges]] and equals $1$.'

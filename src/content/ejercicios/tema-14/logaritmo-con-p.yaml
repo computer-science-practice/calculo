@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- integral-impropia
+enunciado:
+  es: ¿Para qué valores de $p$ converge $\displaystyle\int_2^{+\infty} \frac{dx}{x(\ln x)^p}$? Escribe
+    el intervalo.
+  en: For which values of $p$ does $\displaystyle\int_2^{+\infty} \frac{dx}{x(\ln x)^p}$ converge? Write
+    the interval.
+respuesta:
+  intervalo: (1; +inf)
+pistas:
+- es: Haz el cambio $u = \ln x$.
+  en: Substitute $u = \ln x$.
+explicacion:
+  es: Con $u = \ln x$ queda $\displaystyle\int_{\ln 2}^{+\infty} \frac{du}{u^p}$, que converge si y solo
+    si $p > 1$ ([[integrales-de-referencia|integral de referencia]]).
+  en: With $u = \ln x$ we get $\displaystyle\int_{\ln 2}^{+\infty} \frac{du}{u^p}$, which converges if
+    and only if $p > 1$ ([[integrales-de-referencia|reference integral]]).

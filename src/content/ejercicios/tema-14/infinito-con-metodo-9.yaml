@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- integral-impropia
+enunciado:
+  es: Calcula $\displaystyle\int_{-1}^{+\infty} \dfrac{1}{x^2 + 2x + 2}\,dx$.
+  en: Find $\displaystyle\int_{-1}^{+\infty} \dfrac{1}{x^2 + 2x + 2}\,dx$.
+respuesta:
+  valor: pi/2
+pistas:
+- es: Halla primero una primitiva y después el límite en $+\infty$.
+  en: First find an antiderivative and then the limit at $+\infty$.
+explicacion:
+  es: 'Una primitiva es $\operatorname{arctg}(x + 1)$. En $+\infty$ tiende a $\dfrac{\pi}{2}$ y en $-1$
+    vale $0$: la integral [[integral-impropia|converge]] y vale $\dfrac{\pi}{2}$.'
+  en: 'One antiderivative is $\operatorname{arctg}(x + 1)$. At $+\infty$ it tends to $\dfrac{\pi}{2}$
+    and at $-1$ it equals $0$: the integral [[integral-impropia|converges]] and equals $\dfrac{\pi}{2}$.'

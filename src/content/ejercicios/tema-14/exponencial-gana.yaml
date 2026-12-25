@@ -1,0 +1,29 @@
+tipo: test
+dificultad: media
+conceptos:
+- comparacion-de-integrales
+enunciado:
+  es: ¿Verdadero o falso? La integral $\displaystyle\int_1^{+\infty} x^{100}e^{-x}dx$ converge.
+  en: True or false? The integral $\displaystyle\int_1^{+\infty} x^{100}e^{-x}dx$ converges.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+pistas:
+- es: Compara con $\dfrac{1}{x^2}$ por cociente.
+  en: Compare with $\dfrac{1}{x^2}$ through the quotient.
+explicacion:
+  es: El cociente con $\dfrac{1}{x^2}$ es $x^{102}e^{-x} \to 0$, y la de $\dfrac{1}{x^2}$ converge ([[comparacion-de-integrales|por
+    cociente, con límite 0]]).
+  en: The quotient with $\dfrac{1}{x^2}$ is $x^{102}e^{-x} \to 0$, and that of $\dfrac{1}{x^2}$ converges
+    ([[comparacion-de-integrales|limit comparison, with limit 0]]).

@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- integral-impropia
+enunciado:
+  es: Calcula $\displaystyle\int_{2}^{+\infty} \dfrac{1}{x^4}\,dx$.
+  en: Find $\displaystyle\int_{2}^{+\infty} \dfrac{1}{x^4}\,dx$.
+respuesta:
+  valor: 1/24
+pistas:
+- es: Integra hasta $t$ y haz $t \to +\infty$.
+  en: Integrate up to $t$ and let $t \to +\infty$.
+explicacion:
+  es: Una primitiva es $-\dfrac{1}{3x^3}$, que tiende a $0$ en $+\infty$ y vale $-\dfrac{1}{24}$ en $2$.
+    La integral [[integral-impropia|converge]] y vale $\dfrac{1}{24}$.
+  en: One antiderivative is $-\dfrac{1}{3x^3}$, which tends to $0$ at $+\infty$ and equals $-\dfrac{1}{24}$
+    at $2$. The integral [[integral-impropia|converges]] and equals $\dfrac{1}{24}$.

@@ -1,0 +1,31 @@
+tipo: test
+dificultad: baja
+conceptos:
+- integral-impropia
+enunciado:
+  es: ¿Verdadero o falso? Si $f(x) \to 0$ cuando $x \to +\infty$, la integral $\displaystyle\int_1^{+\infty}
+    f(x)\,dx$ converge.
+  en: True or false? If $f(x) \to 0$ as $x \to +\infty$, the integral $\displaystyle\int_1^{+\infty} f(x)\,dx$
+    converges.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: Prueba con $f(x) = \dfrac{1}{x}$.
+  en: Try $f(x) = \dfrac{1}{x}$.
+explicacion:
+  es: $\dfrac{1}{x} \to 0$, pero $\displaystyle\int_1^t \frac{dx}{x} = \ln t \to +\infty$. Hay que tender
+    a $0$ bastante deprisa ([[integral-impropia|integral impropia]]).
+  en: $\dfrac{1}{x} \to 0$, but $\displaystyle\int_1^t \frac{dx}{x} = \ln t \to +\infty$. The function
+    must tend to $0$ fast enough ([[integral-impropia|improper integral]]).

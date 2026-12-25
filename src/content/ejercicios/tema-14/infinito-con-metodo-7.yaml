@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- integral-impropia
+enunciado:
+  es: Calcula $\displaystyle\int_{e}^{+\infty} \dfrac{1}{x \ln^2 x}\,dx$.
+  en: Find $\displaystyle\int_{e}^{+\infty} \dfrac{1}{x \ln^2 x}\,dx$.
+respuesta:
+  valor: '1'
+pistas:
+- es: Halla primero una primitiva y después el límite en $+\infty$.
+  en: First find an antiderivative and then the limit at $+\infty$.
+explicacion:
+  es: 'Una primitiva es $-\dfrac{1}{\ln x}$. En $+\infty$ tiende a $0$ y en $e$ vale $-1$: la integral
+    [[integral-impropia|converge]] y vale $1$.'
+  en: 'One antiderivative is $-\dfrac{1}{\ln x}$. At $+\infty$ it tends to $0$ and at $e$ it equals $-1$:
+    the integral [[integral-impropia|converges]] and equals $1$.'

@@ -1,0 +1,29 @@
+tipo: test
+dificultad: baja
+conceptos:
+- integrales-de-referencia
+enunciado:
+  es: ¿Verdadero o falso? La integral $\displaystyle\int_{0}^{1} \dfrac{1}{x}\,dx$ converge.
+  en: True or false? The integral $\displaystyle\int_{0}^{1} \dfrac{1}{x}\,dx$ converges.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: Escríbela como $\dfrac{1}{x^p}$ y mira si $p$ es mayor o menor que $1$.
+  en: Write it as $\dfrac{1}{x^p}$ and see whether $p$ is greater or less than $1$.
+explicacion:
+  es: 'Es $\dfrac{1}{x^p}$ con $p = 1$. En $0$ converge solo si $p < 1$: diverge ([[integrales-de-referencia|integrales
+    de referencia]]).'
+  en: 'It is $\dfrac{1}{x^p}$ with $p = 1$. At $0$ it converges only if $p < 1$: it diverges ([[integrales-de-referencia|reference
+    integrals]]).'

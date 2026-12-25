@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- integral-impropia
+enunciado:
+  es: Un fármaco se elimina a un ritmo de $12e^{-0{,}3t}$ mg por hora. ¿Cuántos mg se eliminan en total,
+    a partir de $t = 0$?
+  en: A drug is eliminated at a rate of $12e^{-0{,}3t}$ mg per hour. How many mg are eliminated in total,
+    from $t = 0$?
+respuesta:
+  valor: '40'
+pistas:
+- es: $\displaystyle\int_0^{+\infty} e^{-kt}dt = \frac{1}{k}$.
+  en: $\displaystyle\int_0^{+\infty} e^{-kt}dt = \frac{1}{k}$.
+explicacion:
+  es: $12 \cdot \dfrac{1}{0{,}3} = 40$ ([[integrales-de-referencia|integral de referencia]]).
+  en: $12 \cdot \dfrac{1}{0{,}3} = 40$ ([[integrales-de-referencia|reference integral]]).

@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- integral-impropia
+enunciado:
+  es: Halla $k > 0$ para que $\displaystyle \int_0^{+\infty} \frac{dx}{x^2 + k^2} = \dfrac{\pi}{8}$.
+  en: Find $k > 0$ so that $\displaystyle \int_0^{+\infty} \frac{dx}{x^2 + k^2} = \dfrac{\pi}{8}$.
+respuesta:
+  valor: '4'
+etiqueta:
+  es: $k =$
+  en: $k =$
+pistas:
+- es: Calcula la integral dejando $k$ y después despeja.
+  en: Calculate the integral keeping $k$ and then solve.
+explicacion:
+  es: Con $k$, la integral vale $\dfrac{\pi}{2k}$. Igualada a $\dfrac{\pi}{8}$, $k = 4$ ([[integral-impropia|integral
+    impropia]]).
+  en: In terms of $k$, the integral is $\dfrac{\pi}{2k}$. Setting it equal to $\dfrac{\pi}{8}$, $k = 4$
+    ([[integral-impropia|improper integral]]).

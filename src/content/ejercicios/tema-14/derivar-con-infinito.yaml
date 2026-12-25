@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- integral-impropia
+enunciado:
+  es: $F(x) = \displaystyle\int_x^{+\infty} e^{-t^2}dt$. ¿Cuál es $F'(x)$?
+  en: $F(x) = \displaystyle\int_x^{+\infty} e^{-t^2}dt$. What is $F'(x)$?
+respuesta:
+  valor: -e^(-x^2)
+etiqueta:
+  es: $F'(x) =$
+  en: $F'(x) =$
+variables:
+- x
+pistas:
+- es: $F(x) = \displaystyle\int_0^{+\infty} e^{-t^2}dt - \int_0^x e^{-t^2}dt$.
+  en: $F(x) = \displaystyle\int_0^{+\infty} e^{-t^2}dt - \int_0^x e^{-t^2}dt$.
+explicacion:
+  es: La primera integral es un número fijo; la derivada de la segunda es $e^{-x^2}$, con el signo cambiado
+    ([[teorema-fundamental-del-calculo|teorema fundamental]]).
+  en: The first integral is a fixed number; the derivative of the second is $e^{-x^2}$, with the sign
+    changed ([[teorema-fundamental-del-calculo|fundamental theorem]]).

@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- integral-impropia
+enunciado:
+  es: $I_n = \displaystyle\int_0^{+\infty} x^n e^{-x}dx$. Por partes se llega a $I_n = n I_{n-1}$. ¿Cuánto
+    vale $I_5$?
+  en: $I_n = \displaystyle\int_0^{+\infty} x^n e^{-x}dx$. By parts we get $I_n = n I_{n-1}$. What is $I_5$?
+respuesta:
+  valor: '120'
+etiqueta:
+  es: $I_5 =$
+  en: $I_5 =$
+pistas:
+- es: $I_0 = 1$.
+  en: $I_0 = 1$.
+explicacion:
+  es: $I_5 = 5 \cdot 4 \cdot 3 \cdot 2 \cdot 1 \cdot I_0 = 120$. En general, $I_n = n!$ ([[integral-impropia|integral
+    impropia]]).
+  en: $I_5 = 5 \cdot 4 \cdot 3 \cdot 2 \cdot 1 \cdot I_0 = 120$. In general, $I_n = n!$ ([[integral-impropia|improper
+    integral]]).

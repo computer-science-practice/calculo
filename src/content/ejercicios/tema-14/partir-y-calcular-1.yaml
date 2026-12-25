@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- partir-integral-impropia
+enunciado:
+  es: Calcula $\displaystyle\int_{-\infty}^{+\infty} \dfrac{1}{x^2 + 9}\,dx$.
+  en: Find $\displaystyle\int_{-\infty}^{+\infty} \dfrac{1}{x^2 + 9}\,dx$.
+respuesta:
+  valor: pi/3
+pistas:
+- es: Parte la integral en $0$.
+  en: Split the integral at $0$.
+explicacion:
+  es: Hasta $0$ la integral vale $\dfrac{\pi}{6}$ y desde ahí, $\dfrac{\pi}{6}$. Las dos convergen, y
+    suman $\dfrac{\pi}{3}$ ([[partir-integral-impropia|un límite por problema]]).
+  en: Up to $0$ the integral is $\dfrac{\pi}{6}$ and from there, $\dfrac{\pi}{6}$. Both converge, and
+    add up to $\dfrac{\pi}{3}$ ([[partir-integral-impropia|one limit per problem]]).

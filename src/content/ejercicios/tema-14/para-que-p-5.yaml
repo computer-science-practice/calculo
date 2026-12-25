@@ -1,0 +1,16 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- integrales-de-referencia
+enunciado:
+  es: ¿Para qué valores de $p$ converge $\displaystyle\int_{0}^{1} \frac{dx}{x^{p + 2}}$? Escribe el intervalo.
+  en: For which values of $p$ does $\displaystyle\int_{0}^{1} \frac{dx}{x^{p + 2}}$ converge? Write the
+    interval.
+respuesta:
+  intervalo: (-inf; -1)
+pistas:
+- es: El exponente tiene que ser menor que $1$.
+  en: The exponent must be less than $1$.
+explicacion:
+  es: La condición es $p + 2 < 1$, es decir, $p < -1$ ([[integrales-de-referencia|integrales de referencia]]).
+  en: The condition is $p + 2 < 1$, that is, $p < -1$ ([[integrales-de-referencia|reference integrals]]).

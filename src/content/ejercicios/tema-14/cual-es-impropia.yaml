@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- partir-integral-impropia
+enunciado:
+  es: ¿Cuál de estas integrales es impropia?
+  en: Which of these integrals is improper?
+opciones:
+- texto:
+    es: La integral $\displaystyle\int_0^3 \frac{dx}{x^2 + 2}$
+    en: The integral $\displaystyle\int_0^3 \frac{dx}{x^2 + 2}$
+  porque:
+    es: El denominador no se anula.
+    en: The denominator is never zero.
+- texto:
+    es: La integral $\displaystyle\int_3^5 \frac{dx}{x - 2}$
+    en: The integral $\displaystyle\int_3^5 \frac{dx}{x - 2}$
+  porque:
+    es: $2$ queda fuera del intervalo.
+    en: $2$ is outside the interval.
+- texto:
+    es: La integral $\displaystyle\int_1^{100} \frac{dx}{x}$
+    en: The integral $\displaystyle\int_1^{100} \frac{dx}{x}$
+  porque:
+    es: El intervalo es finito y no contiene el $0$.
+    en: The interval is finite and does not contain $0$.
+- texto:
+    es: La integral $\displaystyle\int_0^3 \frac{dx}{x - 2}$
+    en: The integral $\displaystyle\int_0^3 \frac{dx}{x - 2}$
+  correcta: true
+  porque:
+    es: No está acotada cerca de $2$.
+    en: It is not bounded near $2$.
+pistas:
+- es: Busca dónde se anulan los denominadores.
+  en: Look for where the denominators vanish.
+explicacion:
+  es: $\dfrac{1}{x - 2}$ no está acotada cerca de $2$, que está en $[0, 3]$ ([[partir-integral-impropia|buscar
+    los problemas]]).
+  en: $\dfrac{1}{x - 2}$ is not bounded near $2$, which is in $[0, 3]$ ([[partir-integral-impropia|looking
+    for the problems]]).

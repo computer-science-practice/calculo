@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- integral-impropia
+enunciado:
+  es: Calcula $\displaystyle\int_{0}^{1} x \ln x\,dx$.
+  en: Find $\displaystyle\int_{0}^{1} x \ln x\,dx$.
+respuesta:
+  valor: -1/4
+pistas:
+- es: Es impropia en $x = 0$.
+  en: It is improper at $x = 0$.
+explicacion:
+  es: Una primitiva es $\dfrac{x^2 \ln x}{2} - \dfrac{x^2}{4}$, que tiende a $0$ cuando $x \to 0$. La
+    integral [[integral-impropia|converge]] y vale $-\dfrac{1}{4}$.
+  en: One antiderivative is $\dfrac{x^2 \ln x}{2} - \dfrac{x^2}{4}$, which tends to $0$ as $x \to 0$.
+    The integral [[integral-impropia|converges]] and equals $-\dfrac{1}{4}$.

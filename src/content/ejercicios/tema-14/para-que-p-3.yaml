@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- integrales-de-referencia
+enunciado:
+  es: ¿Para qué valores de $p$ converge $\displaystyle\int_{0}^{1} \frac{dx}{x^{\dfrac{p}{3}}}$? Escribe
+    el intervalo.
+  en: For which values of $p$ does $\displaystyle\int_{0}^{1} \frac{dx}{x^{\dfrac{p}{3}}}$ converge? Write
+    the interval.
+respuesta:
+  intervalo: (-inf; 3)
+pistas:
+- es: El exponente tiene que ser menor que $1$.
+  en: The exponent must be less than $1$.
+explicacion:
+  es: La condición es $\dfrac{p}{3} < 1$, es decir, $p < 3$ ([[integrales-de-referencia|integrales de
+    referencia]]).
+  en: The condition is $\dfrac{p}{3} < 1$, that is, $p < 3$ ([[integrales-de-referencia|reference integrals]]).

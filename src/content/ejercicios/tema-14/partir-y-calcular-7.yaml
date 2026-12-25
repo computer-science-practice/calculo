@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- partir-integral-impropia
+enunciado:
+  es: Calcula $\displaystyle\int_{-4}^{1} \dfrac{1}{|x|^{\frac{1}{2}}}\,dx$.
+  en: Find $\displaystyle\int_{-4}^{1} \dfrac{1}{|x|^{\frac{1}{2}}}\,dx$.
+respuesta:
+  valor: '6'
+pistas:
+- es: Parte la integral en $0$.
+  en: Split the integral at $0$.
+explicacion:
+  es: Hasta $0$ la integral vale $4$ y desde ahí, $2$. Las dos convergen, y suman $6$ ([[partir-integral-impropia|un
+    límite por problema]]).
+  en: Up to $0$ the integral is $4$ and from there, $2$. Both converge, and add up to $6$ ([[partir-integral-impropia|one
+    limit per problem]]).

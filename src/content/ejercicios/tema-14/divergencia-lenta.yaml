@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- comparacion-de-integrales
+enunciado:
+  es: ¿Cuál de estas integrales converge?
+  en: Which of these integrals converges?
+opciones:
+- texto:
+    es: La integral $\displaystyle\int_2^{+\infty} \frac{dx}{\ln x}$
+    en: The integral $\displaystyle\int_2^{+\infty} \frac{dx}{\ln x}$
+  porque:
+    es: $\frac{1}{\ln x} \geq \frac{1}{x}$.
+    en: $\frac{1}{\ln x} \geq \frac{1}{x}$.
+- texto:
+    es: La integral $\displaystyle\int_2^{+\infty} \frac{\ln x}{x}\,dx$
+    en: The integral $\displaystyle\int_2^{+\infty} \frac{\ln x}{x}\,dx$
+  porque:
+    es: La primitiva es $\frac{(\ln x)^2}{2} \to +\infty$.
+    en: The antiderivative is $\frac{(\ln x)^2}{2} \to +\infty$.
+- texto:
+    es: La integral $\displaystyle\int_2^{+\infty} \frac{\ln x}{x^{3/2}}\,dx$
+    en: The integral $\displaystyle\int_2^{+\infty} \frac{\ln x}{x^{3/2}}\,dx$
+  correcta: true
+  porque:
+    es: El cociente con $\frac{1}{x^{5/4}}$ es $\frac{\ln x}{x^{1/4}} \to 0$.
+    en: The quotient with $\frac{1}{x^{5/4}}$ is $\frac{\ln x}{x^{1/4}} \to 0$.
+- texto:
+    es: La integral $\displaystyle\int_2^{+\infty} \frac{dx}{x\ln x}$
+    en: The integral $\displaystyle\int_2^{+\infty} \frac{dx}{x\ln x}$
+  porque:
+    es: La primitiva es $\ln(\ln x) \to +\infty$.
+    en: The antiderivative is $\ln(\ln x) \to +\infty$.
+pistas:
+- es: El logaritmo crece menos que cualquier potencia de exponente positivo.
+  en: The logarithm grows more slowly than any positive power.
+explicacion:
+  es: '$\ln x$ solo gasta un poco de exponente: de $\dfrac{3}{2}$ se puede bajar a $\dfrac{5}{4}$, que
+    sigue siendo mayor que $1$ ([[comparacion-de-integrales|por cociente, con límite 0]]).'
+  en: '$\ln x$ only uses up a little exponent: from $\dfrac{3}{2}$ we can go down to $\dfrac{5}{4}$, still
+    greater than $1$ ([[comparacion-de-integrales|limit comparison, with limit 0]]).'

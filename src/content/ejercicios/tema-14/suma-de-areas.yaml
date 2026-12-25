@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- comparacion-de-integrales
+enunciado:
+  es: $f$ es continua, positiva y decreciente en $[1, +\infty)$, con $\displaystyle\int_1^{+\infty} f
+    = 3$ y $f(1) = 2$. ¿Entre qué valores está $f(1) + f(2) + f(3) + \dots$? Escribe el intervalo cerrado.
+  en: $f$ is continuous, positive and decreasing on $[1, +\infty)$, with $\displaystyle\int_1^{+\infty}
+    f = 3$ and $f(1) = 2$. Between which values does $f(1) + f(2) + f(3) + \dots$ lie? Write the closed
+    interval.
+respuesta:
+  intervalo: '[3; 5]'
+pistas:
+- es: Compara con rectángulos de base $1$, por encima y por debajo de la curva.
+  en: Compare with rectangles of base $1$, above and below the curve.
+explicacion:
+  es: 'Los rectángulos con la altura a la izquierda cubren la curva: la suma es al menos $3$. Con la altura
+    a la derecha quedan debajo: $f(2) + f(3) + \dots \leq 3$, y la suma es como mucho $2 + 3 = 5$ ([[comparacion-de-integrales|comparación]]).'
+  en: 'Rectangles with the left height cover the curve: the sum is at least $3$. With the right height
+    they lie below: $f(2) + f(3) + \dots \leq 3$, and the sum is at most $2 + 3 = 5$ ([[comparacion-de-integrales|comparison]]).'

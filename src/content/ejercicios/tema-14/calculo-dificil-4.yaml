@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- integral-impropia
+enunciado:
+  es: Calcula $\displaystyle\int_{0}^{+\infty} \dfrac{1}{e^x + e^{-x}}\,dx$.
+  en: Find $\displaystyle\int_{0}^{+\infty} \dfrac{1}{e^x + e^{-x}}\,dx$.
+respuesta:
+  valor: pi/4
+pistas:
+- es: Mira dónde es impropia y elige el método para la primitiva.
+  en: See where it is improper and choose the method for the antiderivative.
+explicacion:
+  es: 'Con $t = e^x$ queda $\displaystyle\int_1^{+\infty} \frac{dt}{t^2 + 1}$. El límite es finito: la
+    integral [[integral-impropia|converge]] y vale $\dfrac{\pi}{4}$.'
+  en: 'With $t = e^x$ we get $\displaystyle\int_1^{+\infty} \frac{dt}{t^2 + 1}$. The limit is finite:
+    the integral [[integral-impropia|converges]] and equals $\dfrac{\pi}{4}$.'

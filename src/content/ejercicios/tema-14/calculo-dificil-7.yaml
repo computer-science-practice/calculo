@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- integral-impropia
+enunciado:
+  es: Calcula $\displaystyle\int_{0}^{1} \ln^2 x\,dx$.
+  en: Find $\displaystyle\int_{0}^{1} \ln^2 x\,dx$.
+respuesta:
+  valor: '2'
+pistas:
+- es: Mira dónde es impropia y elige el método para la primitiva.
+  en: See where it is improper and choose the method for the antiderivative.
+explicacion:
+  es: 'Por partes, la primitiva es $x\left((\ln x)^2 - 2\ln x + 2\right)$. El límite es finito: la integral
+    [[integral-impropia|converge]] y vale $2$.'
+  en: 'By parts, the antiderivative is $x\left((\ln x)^2 - 2\ln x + 2\right)$. The limit is finite: the
+    integral [[integral-impropia|converges]] and equals $2$.'

@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- integral-impropia
+enunciado:
+  es: Con el cambio $x = \dfrac{1}{t}$, ¿cuánto vale $\displaystyle\int_0^{+\infty} \frac{\ln x}{1 + x^2}\,dx$?
+  en: With the substitution $x = \dfrac{1}{t}$, what is $\displaystyle\int_0^{+\infty} \frac{\ln x}{1
+    + x^2}\,dx$?
+respuesta:
+  valor: '0'
+pistas:
+- es: Aplica el cambio solo a $\displaystyle\int_1^{+\infty}$.
+  en: Apply the substitution only to $\displaystyle\int_1^{+\infty}$.
+explicacion:
+  es: El cambio convierte $\displaystyle\int_1^{+\infty} \frac{\ln x}{1 + x^2}\,dx$ en $-\displaystyle\int_0^1
+    \frac{\ln t}{1 + t^2}\,dt$. Las dos partes convergen y se anulan ([[partir-integral-impropia|un límite
+    por problema]]).
+  en: The substitution turns $\displaystyle\int_1^{+\infty} \frac{\ln x}{1 + x^2}\,dx$ into $-\displaystyle\int_0^1
+    \frac{\ln t}{1 + t^2}\,dt$. Both parts converge and cancel ([[partir-integral-impropia|one limit per
+    problem]]).

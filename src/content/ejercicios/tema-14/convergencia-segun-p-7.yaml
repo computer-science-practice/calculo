@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- comparacion-de-integrales
+enunciado:
+  es: ¿Para qué valores de $p$ converge $\displaystyle \int_0^1 \frac{dx}{(\operatorname{sen} x)^p}$?
+    Escribe el intervalo.
+  en: For which values of $p$ does $\displaystyle \int_0^1 \frac{dx}{(\operatorname{sen} x)^p}$ converge?
+    Write the interval.
+respuesta:
+  intervalo: (-inf; 1)
+pistas:
+- es: Busca a qué potencia de $x$ se parece la función cerca de $0$.
+  en: Find which power of $x$ the function looks like near $0$.
+explicacion:
+  es: Se comporta como $\dfrac{1}{x^{q}}$ con $q = p$, y hace falta $q < 1$ ([[comparacion-de-integrales|comparación]]
+    con las [[integrales-de-referencia|de referencia]]).
+  en: It behaves like $\dfrac{1}{x^{q}}$ with $q = p$, and we need $q < 1$ ([[comparacion-de-integrales|comparison]]
+    with the [[integrales-de-referencia|reference ones]]).

@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- integral-impropia
+enunciado:
+  es: Calcula $\displaystyle\int_{0}^{1} \dfrac{e^{-\sqrt{x}}}{\sqrt{x}}\,dx$.
+  en: Find $\displaystyle\int_{0}^{1} \dfrac{e^{-\sqrt{x}}}{\sqrt{x}}\,dx$.
+respuesta:
+  valor: 2 - 2/e
+pistas:
+- es: Es impropia en $x = 0$.
+  en: It is improper at $x = 0$.
+explicacion:
+  es: Una primitiva es $-2e^{-\sqrt{x}}$, que tiende a $-2$ cuando $x \to 0$. La integral [[integral-impropia|converge]]
+    y vale $2 - \dfrac{2}{e}$.
+  en: One antiderivative is $-2e^{-\sqrt{x}}$, which tends to $-2$ as $x \to 0$. The integral [[integral-impropia|converges]]
+    and equals $2 - \dfrac{2}{e}$.

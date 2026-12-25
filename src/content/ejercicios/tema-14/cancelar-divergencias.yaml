@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- integral-impropia
+enunciado:
+  es: ¿Para qué $k$ converge $\displaystyle\int_1^{+\infty} \left(\frac{2x}{x^2 + 1} - \frac{k}{x}\right)dx$?
+  en: For which $k$ does $\displaystyle\int_1^{+\infty} \left(\frac{2x}{x^2 + 1} - \frac{k}{x}\right)dx$
+    converge?
+respuesta:
+  valor: '2'
+etiqueta:
+  es: $k =$
+  en: $k =$
+pistas:
+- es: Una primitiva es $\ln(x^2 + 1) - k\ln x$.
+  en: One antiderivative is $\ln(x^2 + 1) - k\ln x$.
+explicacion:
+  es: $\ln(x^2 + 1) - k\ln x = \ln\dfrac{x^2 + 1}{x^k}$ solo tiene límite finito si $k = 2$; entonces
+    la integral vale $-\ln 2$ ([[integral-impropia|integral impropia]]).
+  en: $\ln(x^2 + 1) - k\ln x = \ln\dfrac{x^2 + 1}{x^k}$ only has a finite limit if $k = 2$; then the integral
+    is $-\ln 2$ ([[integral-impropia|improper integral]]).

@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- integral-impropia
+enunciado:
+  es: Calcula $\displaystyle\int_{0}^{1} \sqrt{\dfrac{x}{1 - x}}\,dx$.
+  en: Find $\displaystyle\int_{0}^{1} \sqrt{\dfrac{x}{1 - x}}\,dx$.
+respuesta:
+  valor: pi/2
+pistas:
+- es: Mira dónde es impropia y elige el método para la primitiva.
+  en: See where it is improper and choose the method for the antiderivative.
+explicacion:
+  es: 'Con $x = \operatorname{sen}^2 t$ queda $\displaystyle\int_0^{\pi/2} 2\operatorname{sen}^2 t\,dt$.
+    El límite es finito: la integral [[integral-impropia|converge]] y vale $\dfrac{\pi}{2}$.'
+  en: 'With $x = \operatorname{sen}^2 t$ we get $\displaystyle\int_0^{\pi/2} 2\operatorname{sen}^2 t\,dt$.
+    The limit is finite: the integral [[integral-impropia|converges]] and equals $\dfrac{\pi}{2}$.'

@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- integral-impropia
+enunciado:
+  es: Calcula $\displaystyle\int_{0}^{+\infty} \dfrac{1}{x^2 + 4}\,dx$.
+  en: Find $\displaystyle\int_{0}^{+\infty} \dfrac{1}{x^2 + 4}\,dx$.
+respuesta:
+  valor: pi/4
+pistas:
+- es: Halla primero una primitiva y después el límite en $+\infty$.
+  en: First find an antiderivative and then the limit at $+\infty$.
+explicacion:
+  es: 'Una primitiva es $\dfrac{\operatorname{arctg}\left(\dfrac{x}{2}\right)}{2}$. En $+\infty$ tiende
+    a $\dfrac{\pi}{4}$ y en $0$ vale $0$: la integral [[integral-impropia|converge]] y vale $\dfrac{\pi}{4}$.'
+  en: 'One antiderivative is $\dfrac{\operatorname{arctg}\left(\dfrac{x}{2}\right)}{2}$. At $+\infty$
+    it tends to $\dfrac{\pi}{4}$ and at $0$ it equals $0$: the integral [[integral-impropia|converges]]
+    and equals $\dfrac{\pi}{4}$.'

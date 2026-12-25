@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- integral-impropia
+enunciado:
+  es: Calcula $\displaystyle\int_0^{+\infty} \left(\frac{1}{x + 1} - \frac{x}{x^2 + 4}\right)dx$.
+  en: Find $\displaystyle\int_0^{+\infty} \left(\frac{1}{x + 1} - \frac{x}{x^2 + 4}\right)dx$.
+respuesta:
+  valor: ln(2)
+pistas:
+- es: Une los dos logaritmos antes de hacer el límite.
+  en: Join the two logarithms before taking the limit.
+explicacion:
+  es: La primitiva es $\ln\dfrac{x + 1}{\sqrt{x^2 + 4}}$, que tiende a $0$ y en $x = 0$ vale $-\ln 2$.
+    Por separado, las dos divergen ([[integral-impropia|integral impropia]]).
+  en: The antiderivative is $\ln\dfrac{x + 1}{\sqrt{x^2 + 4}}$, which tends to $0$ and at $x = 0$ equals
+    $-\ln 2$. Separately, both diverge ([[integral-impropia|improper integral]]).

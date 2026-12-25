@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- partir-integral-impropia
+enunciado:
+  es: Calcula $\displaystyle\int_0^1 \frac{dx}{\sqrt{x(1 - x)}}$.
+  en: Find $\displaystyle\int_0^1 \frac{dx}{\sqrt{x(1 - x)}}$.
+respuesta:
+  valor: pi
+pistas:
+- es: Es impropia en los dos extremos. Prueba $x = \operatorname{sen}^2 t$.
+  en: It is improper at both ends. Try $x = \operatorname{sen}^2 t$.
+explicacion:
+  es: 'Con $x = \operatorname{sen}^2 t$, $dx = 2\operatorname{sen} t\cos t\,dt$ y la raíz es $\operatorname{sen}
+    t\cos t$: queda $\displaystyle\int_0^{\pi/2} 2\,dt = \pi$ ([[partir-integral-impropia|dos problemas]]).'
+  en: 'With $x = \operatorname{sen}^2 t$, $dx = 2\operatorname{sen} t\cos t\,dt$ and the root is $\operatorname{sen}
+    t\cos t$: we get $\displaystyle\int_0^{\pi/2} 2\,dt = \pi$ ([[partir-integral-impropia|two problems]]).'

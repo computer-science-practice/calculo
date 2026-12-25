@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- integral-impropia
+enunciado:
+  es: Calcula $\displaystyle\int_{4}^{+\infty} \dfrac{1}{x^{\frac{3}{2}}}\,dx$.
+  en: Find $\displaystyle\int_{4}^{+\infty} \dfrac{1}{x^{\frac{3}{2}}}\,dx$.
+respuesta:
+  valor: '1'
+pistas:
+- es: Integra hasta $t$ y haz $t \to +\infty$.
+  en: Integrate up to $t$ and let $t \to +\infty$.
+explicacion:
+  es: Una primitiva es $-\dfrac{2}{\sqrt{x}}$, que tiende a $0$ en $+\infty$ y vale $-1$ en $4$. La integral
+    [[integral-impropia|converge]] y vale $1$.
+  en: One antiderivative is $-\dfrac{2}{\sqrt{x}}$, which tends to $0$ at $+\infty$ and equals $-1$ at
+    $4$. The integral [[integral-impropia|converges]] and equals $1$.

@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- integral-impropia
+enunciado:
+  es: Halla $k > 0$ para que $\displaystyle \int_1^{+\infty} \frac{dx}{x^k} = \dfrac{1}{4}$.
+  en: Find $k > 0$ so that $\displaystyle \int_1^{+\infty} \frac{dx}{x^k} = \dfrac{1}{4}$.
+respuesta:
+  valor: '5'
+etiqueta:
+  es: $k =$
+  en: $k =$
+pistas:
+- es: Calcula la integral dejando $k$ y después despeja.
+  en: Calculate the integral keeping $k$ and then solve.
+explicacion:
+  es: Con $k$, la integral vale $\dfrac{1}{k - 1}$. Igualada a $\dfrac{1}{4}$, $k = 5$ ([[integral-impropia|integral
+    impropia]]).
+  en: In terms of $k$, the integral is $\dfrac{1}{k - 1}$. Setting it equal to $\dfrac{1}{4}$, $k = 5$
+    ([[integral-impropia|improper integral]]).

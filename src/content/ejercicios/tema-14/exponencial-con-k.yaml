@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- integrales-de-referencia
+enunciado:
+  es: ¿Cuánto vale $\displaystyle\int_0^{+\infty} e^{-5x}dx$?
+  en: What is $\displaystyle\int_0^{+\infty} e^{-5x}dx$?
+respuesta:
+  valor: 1/5
+pistas:
+- es: Usa $\displaystyle\int_0^{+\infty} e^{-kx}dx = \frac{1}{k}$.
+  en: Use $\displaystyle\int_0^{+\infty} e^{-kx}dx = \frac{1}{k}$.
+explicacion:
+  es: Con $k = 5$, $\dfrac{1}{5}$ ([[integrales-de-referencia|integral de referencia]]).
+  en: With $k = 5$, $\dfrac{1}{5}$ ([[integrales-de-referencia|reference integral]]).

@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- integral-impropia
+enunciado:
+  es: Calcula $\displaystyle\int_{0}^{+\infty} e^{-2x}\,dx$.
+  en: Find $\displaystyle\int_{0}^{+\infty} e^{-2x}\,dx$.
+respuesta:
+  valor: 1/2
+pistas:
+- es: Integra hasta $t$ y haz $t \to +\infty$.
+  en: Integrate up to $t$ and let $t \to +\infty$.
+explicacion:
+  es: Una primitiva es $-\dfrac{e^{-2x}}{2}$, que tiende a $0$ en $+\infty$ y vale $-\dfrac{1}{2}$ en
+    $0$. La integral [[integral-impropia|converge]] y vale $\dfrac{1}{2}$.
+  en: One antiderivative is $-\dfrac{e^{-2x}}{2}$, which tends to $0$ at $+\infty$ and equals $-\dfrac{1}{2}$
+    at $0$. The integral [[integral-impropia|converges]] and equals $\dfrac{1}{2}$.

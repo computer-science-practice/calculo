@@ -1,0 +1,30 @@
+tipo: test
+dificultad: baja
+conceptos:
+- comparacion-de-integrales
+enunciado:
+  es: ¿Verdadero o falso? Si $0 \leq f(x) \leq \dfrac{1}{x}$ para $x \geq 1$, la integral $\displaystyle\int_1^{+\infty}
+    f$ diverge.
+  en: True or false? If $0 \leq f(x) \leq \dfrac{1}{x}$ for $x \geq 1$, the integral $\displaystyle\int_1^{+\infty}
+    f$ diverges.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+pistas:
+- es: Prueba con $f(x) = \dfrac{1}{x^2}$.
+  en: Try $f(x) = \dfrac{1}{x^2}$.
+explicacion:
+  es: 'Ser menor que una divergente no dice nada: $\dfrac{1}{x^2} \leq \dfrac{1}{x}$ y converge ([[comparacion-de-integrales|comparación]]).'
+  en: 'Being smaller than a divergent one says nothing: $\dfrac{1}{x^2} \leq \dfrac{1}{x}$ and it converges
+    ([[comparacion-de-integrales|comparison]]).'

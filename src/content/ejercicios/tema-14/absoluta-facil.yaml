@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- convergencia-absoluta-de-integrales
+enunciado:
+  es: Se sabe que $\displaystyle\int_1^{+\infty} |f(x)|\,dx = 4$, con $f$ continua. ¿Qué se puede asegurar?
+  en: We know that $\displaystyle\int_1^{+\infty} |f(x)|\,dx = 4$, with $f$ continuous. What can be guaranteed?
+opciones:
+- texto:
+    es: Que $f$ no cambia de signo en el intervalo
+    en: That $f$ does not change sign on the interval
+  porque:
+    es: Puede cambiar.
+    en: It may change.
+- texto:
+    es: Nada, porque falta conocer el signo de $f$
+    en: Nothing, because the sign of $f$ is needed
+  porque:
+    es: El teorema vale con cualquier signo.
+    en: The theorem holds for any sign.
+- texto:
+    es: Que $\displaystyle\int_1^{+\infty} f$ converge y está entre $-4$ y $4$
+    en: That $\displaystyle\int_1^{+\infty} f$ converges and lies between $-4$ and $4$
+  correcta: true
+  porque:
+    es: $-|f| \leq f \leq |f|$.
+    en: $-|f| \leq f \leq |f|$.
+- texto:
+    es: Que $\displaystyle\int_1^{+\infty} f$ converge y vale $4$
+    en: That $\displaystyle\int_1^{+\infty} f$ converges and equals $4$
+  porque:
+    es: Solo si $f$ no es negativa.
+    en: Only if $f$ is not negative.
+pistas:
+- es: La convergencia absoluta implica la convergencia.
+  en: Absolute convergence implies convergence.
+explicacion:
+  es: Converge [[convergencia-absoluta-de-integrales|absolutamente]], y por la propiedad del orden queda
+    entre $-4$ y $4$.
+  en: It converges [[convergencia-absoluta-de-integrales|absolutely]], and by the order property it lies
+    between $-4$ and $4$.

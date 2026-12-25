@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- comparacion-de-integrales
+enunciado:
+  es: ¿Para qué $k$ converge $\displaystyle\int_0^1 \frac{e^x - 1 - kx}{x^2}\,dx$?
+  en: For which $k$ does $\displaystyle\int_0^1 \frac{e^x - 1 - kx}{x^2}\,dx$ converge?
+respuesta:
+  valor: '1'
+etiqueta:
+  es: $k =$
+  en: $k =$
+pistas:
+- es: Usa $e^x = 1 + x + \dfrac{x^2}{2} + \dots$
+  en: Use $e^x = 1 + x + \dfrac{x^2}{2} + \dots$
+explicacion:
+  es: El numerador empieza por $(1 - k)x$, que dejaría $\dfrac{1 - k}{x}$, divergente. Con $k = 1$ el
+    cociente tiende a $\dfrac{1}{2}$ y está acotado ([[comparacion-de-integrales|comparación con Taylor]]).
+  en: The numerator starts with $(1 - k)x$, which would leave $\dfrac{1 - k}{x}$, divergent. With $k =
+    1$ the quotient tends to $\dfrac{1}{2}$ and is bounded ([[comparacion-de-integrales|comparison with
+    Taylor]]).

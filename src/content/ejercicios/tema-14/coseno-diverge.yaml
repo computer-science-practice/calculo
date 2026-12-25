@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- integral-impropia
+enunciado:
+  es: ¿Qué ocurre con $\displaystyle\int_0^{+\infty} \cos x\,dx$?
+  en: What happens with $\displaystyle\int_0^{+\infty} \cos x\,dx$?
+opciones:
+- texto:
+    es: Diverge, porque vale $+\infty$
+    en: It diverges, because it equals $+\infty$
+  porque:
+    es: $\operatorname{sen} t$ está acotada.
+    en: $\operatorname{sen} t$ is bounded.
+- texto:
+    es: Converge y vale $1$
+    en: It converges and equals $1$
+  porque:
+    es: $\operatorname{sen} t$ no se acerca a $1$.
+    en: $\operatorname{sen} t$ does not approach $1$.
+- texto:
+    es: Converge, porque las áreas se anulan
+    en: It converges, because the areas cancel
+  porque:
+    es: Las áreas no se anulan en el límite.
+    en: The areas do not cancel in the limit.
+- texto:
+    es: Diverge, porque $\operatorname{sen} t$ no tiene límite
+    en: It diverges, because $\operatorname{sen} t$ has no limit
+  correcta: true
+  porque:
+    es: Oscila entre $-1$ y $1$.
+    en: It oscillates between $-1$ and $1$.
+pistas:
+- es: Calcula $\displaystyle\int_0^t \cos x\,dx$.
+  en: Find $\displaystyle\int_0^t \cos x\,dx$.
+explicacion:
+  es: $\displaystyle\int_0^t \cos x\,dx = \operatorname{sen} t$, que no tiene límite en $+\infty$ ([[integral-impropia|divergente]]).
+  en: $\displaystyle\int_0^t \cos x\,dx = \operatorname{sen} t$, which has no limit at $+\infty$ ([[integral-impropia|divergent]]).

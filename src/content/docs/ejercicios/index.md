@@ -31,3 +31,4 @@ resultado exacto ($\sqrt{2}$, no $1{,}41$).
 11. [Primitivas de funciones racionales](tema-11/) · [examen](tema-11/examen/)
 12. [La integral de Riemann y el teorema fundamental del cálculo](tema-12/) · [examen](tema-12/examen/)
 13. [Áreas, volúmenes e integración numérica](tema-13/) · [examen](tema-13/examen/)
+14. [Integrales impropias](tema-14/) · [examen](tema-14/examen/)

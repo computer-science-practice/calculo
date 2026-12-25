@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- comparacion-de-integrales
+enunciado:
+  es: ¿Con qué $p$ se puede comparar por cociente $f(x) = \ln\left(1 + \dfrac{1}{x^2}\right)$ con $\dfrac{1}{x^p}$
+    en $+\infty$? Con ese $p$, el cociente tiende a un número distinto de $0$.
+  en: With which $p$ can $f(x) = \ln\left(1 + \dfrac{1}{x^2}\right)$ be compared through the quotient
+    with $\dfrac{1}{x^p}$ at $+\infty$? With that $p$, the quotient tends to a non-zero number.
+respuesta:
+  valor: '2'
+etiqueta:
+  es: $p =$
+  en: $p =$
+pistas:
+- es: Quédate con lo que manda cuando $x$ es muy grande.
+  en: Keep the dominant terms when $x$ is very large.
+explicacion:
+  es: 'Con $p = 2$, $x^p f(x) \to 1$. Por eso $\displaystyle\int_1^{+\infty} f$ se comporta como la de
+    $\dfrac{1}{x^p}$: converge ([[comparacion-de-integrales|comparación por cociente]]).'
+  en: 'With $p = 2$, $x^p f(x) \to 1$. So $\displaystyle\int_1^{+\infty} f$ behaves like that of $\dfrac{1}{x^p}$:
+    it converges ([[comparacion-de-integrales|limit comparison]]).'

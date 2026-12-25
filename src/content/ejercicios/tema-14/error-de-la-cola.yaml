@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- comparacion-de-integrales
+enunciado:
+  es: Para aproximar $\displaystyle\int_1^{+\infty} \frac{dx}{x^3 + 1}$ se corta en $x = 10$. ¿Qué cota
+    da $\dfrac{1}{x^3 + 1} \leq \dfrac{1}{x^3}$ para lo que falta?
+  en: To approximate $\displaystyle\int_1^{+\infty} \frac{dx}{x^3 + 1}$ we stop at $x = 10$. What bound
+    does $\dfrac{1}{x^3 + 1} \leq \dfrac{1}{x^3}$ give for the missing part?
+respuesta:
+  valor: 1/200
+pistas:
+- es: Calcula $\displaystyle\int_{10}^{+\infty} \frac{dx}{x^3}$.
+  en: Find $\displaystyle\int_{10}^{+\infty} \frac{dx}{x^3}$.
+explicacion:
+  es: $\displaystyle\int_{10}^{+\infty} \frac{dx}{x^3} = \frac{1}{2 \cdot 10^2} = \frac{1}{200}$ ([[comparacion-de-integrales|comparación
+    directa]]).
+  en: $\displaystyle\int_{10}^{+\infty} \frac{dx}{x^3} = \frac{1}{2 \cdot 10^2} = \frac{1}{200}$ ([[comparacion-de-integrales|direct
+    comparison]]).

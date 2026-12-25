@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- integral-impropia
+enunciado:
+  es: $\displaystyle\int_0^{+\infty} \frac{dx}{(x + 1)^2} = 1$. ¿Para qué $t$ se ha acumulado ya el $90\,\%$,
+    es decir, $\displaystyle\int_0^t \frac{dx}{(x + 1)^2} = 0{,}9$?
+  en: $\displaystyle\int_0^{+\infty} \frac{dx}{(x + 1)^2} = 1$. For which $t$ has $90\,\%$ already accumulated,
+    that is, $\displaystyle\int_0^t \frac{dx}{(x + 1)^2} = 0{,}9$?
+respuesta:
+  valor: '9'
+etiqueta:
+  es: $t =$
+  en: $t =$
+pistas:
+- es: $\displaystyle\int_0^t \frac{dx}{(x + 1)^2} = 1 - \frac{1}{t + 1}$.
+  en: $\displaystyle\int_0^t \frac{dx}{(x + 1)^2} = 1 - \frac{1}{t + 1}$.
+explicacion:
+  es: $1 - \dfrac{1}{t + 1} = 0{,}9$ da $t + 1 = 10$ ([[integral-impropia|integral impropia]]).
+  en: $1 - \dfrac{1}{t + 1} = 0{,}9$ gives $t + 1 = 10$ ([[integral-impropia|improper integral]]).

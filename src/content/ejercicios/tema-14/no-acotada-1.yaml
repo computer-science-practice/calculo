@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- integral-impropia
+enunciado:
+  es: Calcula $\displaystyle\int_{0}^{4} \dfrac{1}{\sqrt{x}}\,dx$, que es impropia en $x = 0$.
+  en: Find $\displaystyle\int_{0}^{4} \dfrac{1}{\sqrt{x}}\,dx$, which is improper at $x = 0$.
+respuesta:
+  valor: '4'
+pistas:
+- es: Integra hasta un punto $t$ cercano a $0$ y haz el límite.
+  en: Integrate up to a point $t$ near $0$ and take the limit.
+explicacion:
+  es: La primitiva $2 \sqrt{x}$ tiene límite finito en $0$, así que la integral [[integral-impropia|converge]].
+    Vale $4 - 0 = 4$.
+  en: The antiderivative $2 \sqrt{x}$ has a finite limit at $0$, so the integral [[integral-impropia|converges]].
+    It equals $4 - 0 = 4$.

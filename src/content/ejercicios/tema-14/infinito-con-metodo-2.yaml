@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- integral-impropia
+enunciado:
+  es: Calcula $\displaystyle\int_{0}^{+\infty} x^2e^{-x}\,dx$.
+  en: Find $\displaystyle\int_{0}^{+\infty} x^2e^{-x}\,dx$.
+respuesta:
+  valor: '2'
+pistas:
+- es: Halla primero una primitiva y después el límite en $+\infty$.
+  en: First find an antiderivative and then the limit at $+\infty$.
+explicacion:
+  es: 'Una primitiva es $-(x^2 + 2x + 2)e^{-x}$. En $+\infty$ tiende a $0$ y en $0$ vale $-2$: la integral
+    [[integral-impropia|converge]] y vale $2$.'
+  en: 'One antiderivative is $-(x^2 + 2x + 2)e^{-x}$. At $+\infty$ it tends to $0$ and at $0$ it equals
+    $-2$: the integral [[integral-impropia|converges]] and equals $2$.'

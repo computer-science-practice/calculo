@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- integral-impropia
+enunciado:
+  es: Calcula $\displaystyle\int_{1}^{+\infty} e^{-x}\,dx$.
+  en: Find $\displaystyle\int_{1}^{+\infty} e^{-x}\,dx$.
+respuesta:
+  valor: 1/e
+pistas:
+- es: Integra hasta $t$ y haz $t \to +\infty$.
+  en: Integrate up to $t$ and let $t \to +\infty$.
+explicacion:
+  es: Una primitiva es $-e^{-x}$, que tiende a $0$ en $+\infty$ y vale $-e^{-1}$ en $1$. La integral [[integral-impropia|converge]]
+    y vale $\dfrac{1}{e}$.
+  en: One antiderivative is $-e^{-x}$, which tends to $0$ at $+\infty$ and equals $-e^{-1}$ at $1$. The
+    integral [[integral-impropia|converges]] and equals $\dfrac{1}{e}$.

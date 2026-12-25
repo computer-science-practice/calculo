@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- partir-integral-impropia
+enunciado:
+  es: Alguien calcula $\displaystyle\int_{-\infty}^{+\infty} x^3dx = \lim_{t \to +\infty} \int_{-t}^{t}
+    x^3dx = 0$. ¿Qué falla?
+  en: Someone calculates $\displaystyle\int_{-\infty}^{+\infty} x^3dx = \lim_{t \to +\infty} \int_{-t}^{t}
+    x^3dx = 0$. What is wrong?
+opciones:
+- texto:
+    es: Los dos extremos necesitan límites separados
+    en: The two ends need separate limits
+  correcta: true
+  porque:
+    es: $\int_0^{+\infty} x^3dx = +\infty$, así que diverge.
+    en: $\int_0^{+\infty} x^3dx = +\infty$, so it diverges.
+- texto:
+    es: El límite de una constante no existe
+    en: The limit of a constant does not exist
+  porque:
+    es: El límite de $0$ es $0$.
+    en: The limit of $0$ is $0$.
+- texto:
+    es: La integral entre $-t$ y $t$ no vale $0$
+    en: The integral between $-t$ and $t$ is not $0$
+  porque:
+    es: Sí vale $0$, por ser impar.
+    en: It is $0$, because the function is odd.
+- texto:
+    es: La primitiva de $x^3$ está mal calculada
+    en: The antiderivative of $x^3$ is wrong
+  porque:
+    es: No se ha usado ninguna.
+    en: None was used.
+pistas:
+- es: Parte la integral en $0$.
+  en: Split the integral at $0$.
+explicacion:
+  es: Hay que partirla, y los dos trozos divergen ([[partir-integral-impropia|toda la recta]]).
+  en: It must be split, and both pieces diverge ([[partir-integral-impropia|the whole line]]).

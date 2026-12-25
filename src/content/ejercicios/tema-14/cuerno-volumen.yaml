@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- integral-impropia
+enunciado:
+  es: La región bajo $y = \dfrac{1}{x}$ con $x \geq 1$ gira alrededor del eje X. ¿Cuál es el volumen?
+  en: The region under $y = \dfrac{1}{x}$ with $x \geq 1$ rotates about the X axis. What is the volume?
+respuesta:
+  valor: pi
+pistas:
+- es: El volumen es $\pi\displaystyle\int_1^{+\infty} \frac{dx}{x^2}$.
+  en: The volume is $\pi\displaystyle\int_1^{+\infty} \frac{dx}{x^2}$.
+explicacion:
+  es: $\pi \cdot 1 = \pi$. El área de la región, en cambio, es infinita ([[integral-impropia|integral
+    impropia]]).
+  en: $\pi \cdot 1 = \pi$. The area of the region, however, is infinite ([[integral-impropia|improper
+    integral]]).

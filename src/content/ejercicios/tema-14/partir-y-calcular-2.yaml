@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- partir-integral-impropia
+enunciado:
+  es: Calcula $\displaystyle\int_{-\infty}^{+\infty} e^{-|x|}\,dx$.
+  en: Find $\displaystyle\int_{-\infty}^{+\infty} e^{-|x|}\,dx$.
+respuesta:
+  valor: '2'
+pistas:
+- es: Parte la integral en $0$.
+  en: Split the integral at $0$.
+explicacion:
+  es: Hasta $0$ la integral vale $1$ y desde ahí, $1$. Las dos convergen, y suman $2$ ([[partir-integral-impropia|un
+    límite por problema]]).
+  en: Up to $0$ the integral is $1$ and from there, $1$. Both converge, and add up to $2$ ([[partir-integral-impropia|one
+    limit per problem]]).

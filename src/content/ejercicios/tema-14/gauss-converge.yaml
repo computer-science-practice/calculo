@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- comparacion-de-integrales
+enunciado:
+  es: ¿Qué comparación prueba que $\displaystyle\int_1^{+\infty} e^{-x^2}dx$ converge?
+  en: Which comparison proves that $\displaystyle\int_1^{+\infty} e^{-x^2}dx$ converges?
+opciones:
+- texto:
+    es: Que $e^{-x^2} \leq 1$ si $x \geq 1$
+    en: That $e^{-x^2} \leq 1$ if $x \geq 1$
+  porque:
+    es: La integral de $1$ diverge.
+    en: The integral of $1$ diverges.
+- texto:
+    es: Que $e^{-x^2} \leq \dfrac{1}{x}$ si $x \geq 1$
+    en: That $e^{-x^2} \leq \dfrac{1}{x}$ if $x \geq 1$
+  porque:
+    es: Es cierto, pero la de $\frac{1}{x}$ diverge.
+    en: True, but that of $\frac{1}{x}$ diverges.
+- texto:
+    es: Que $e^{-x^2} \geq e^{-x}$ si $x \geq 1$
+    en: That $e^{-x^2} \geq e^{-x}$ if $x \geq 1$
+  porque:
+    es: Es al revés, y además no serviría.
+    en: It is the other way round, and it would not help.
+- texto:
+    es: Que $e^{-x^2} \leq e^{-x}$ si $x \geq 1$
+    en: That $e^{-x^2} \leq e^{-x}$ if $x \geq 1$
+  correcta: true
+  porque:
+    es: La integral de $e^{-x}$ converge.
+    en: The integral of $e^{-x}$ converges.
+pistas:
+- es: Hay que ser menor que una que converge.
+  en: It must be smaller than a convergent one.
+explicacion:
+  es: Si $x \geq 1$, $x^2 \geq x$ y $e^{-x^2} \leq e^{-x}$, cuya integral vale $\dfrac{1}{e}$ ([[comparacion-de-integrales|comparación
+    directa]]).
+  en: If $x \geq 1$, $x^2 \geq x$ and $e^{-x^2} \leq e^{-x}$, whose integral is $\dfrac{1}{e}$ ([[comparacion-de-integrales|direct
+    comparison]]).

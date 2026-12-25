@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- integral-impropia
+enunciado:
+  es: La región bajo $y = \dfrac{1}{x^p}$ con $x \geq 1$ tiene área infinita, pero al girar alrededor
+    del eje X da un volumen finito. ¿Para qué valores de $p$ pasa? Escribe el intervalo.
+  en: The region under $y = \dfrac{1}{x^p}$ with $x \geq 1$ has infinite area, but rotated about the X
+    axis it gives a finite volume. For which values of $p$ does this happen? Write the interval.
+respuesta:
+  intervalo: (1/2; 1]
+pistas:
+- es: El área diverge si $p \leq 1$. En el volumen, el exponente es $2p$.
+  en: The area diverges if $p \leq 1$. In the volume, the exponent is $2p$.
+explicacion:
+  es: El volumen es $\pi\displaystyle\int_1^{+\infty} \frac{dx}{x^{2p}}$, finito si $2p > 1$. Con $p \leq
+    1$, queda $\dfrac{1}{2} < p \leq 1$ ([[integrales-de-referencia|integrales de referencia]]).
+  en: The volume is $\pi\displaystyle\int_1^{+\infty} \frac{dx}{x^{2p}}$, finite if $2p > 1$. With $p
+    \leq 1$, we get $\dfrac{1}{2} < p \leq 1$ ([[integrales-de-referencia|reference integrals]]).

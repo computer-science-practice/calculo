@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- integral-impropia
+enunciado:
+  es: Calcula $\displaystyle\int_{0}^{1} \dfrac{x}{\sqrt{1 - x^2}}\,dx$.
+  en: Find $\displaystyle\int_{0}^{1} \dfrac{x}{\sqrt{1 - x^2}}\,dx$.
+respuesta:
+  valor: '1'
+pistas:
+- es: Es impropia en $x = 1$.
+  en: It is improper at $x = 1$.
+explicacion:
+  es: Una primitiva es $-\sqrt{1 - x^2}$, que tiende a $0$ cuando $x \to 1$. La integral [[integral-impropia|converge]]
+    y vale $1$.
+  en: One antiderivative is $-\sqrt{1 - x^2}$, which tends to $0$ as $x \to 1$. The integral [[integral-impropia|converges]]
+    and equals $1$.

@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- convergencia-absoluta-de-integrales
+enunciado:
+  es: Integrando por partes, $\displaystyle\int_1^t \frac{\operatorname{sen} x}{x}\,dx = \cos 1 - \frac{\cos
+    t}{t} - \int_1^t \frac{\cos x}{x^2}\,dx$. ¿Qué prueba esto?
+  en: Integrating by parts, $\displaystyle\int_1^t \frac{\operatorname{sen} x}{x}\,dx = \cos 1 - \frac{\cos
+    t}{t} - \int_1^t \frac{\cos x}{x^2}\,dx$. What does this prove?
+opciones:
+- texto:
+    es: Que $\displaystyle\int_1^{+\infty} \frac{\operatorname{sen} x}{x}\,dx$ converge
+    en: That $\displaystyle\int_1^{+\infty} \frac{\operatorname{sen} x}{x}\,dx$ converges
+  correcta: true
+  porque:
+    es: La última integral converge absolutamente.
+    en: The last integral converges absolutely.
+- texto:
+    es: Que $\displaystyle\int_1^{+\infty} \frac{|\operatorname{sen} x|}{x}\,dx$ converge
+    en: That $\displaystyle\int_1^{+\infty} \frac{|\operatorname{sen} x|}{x}\,dx$ converges
+  porque:
+    es: Esa diverge, y la igualdad no lleva valores absolutos.
+    en: That one diverges, and the equality has no absolute values.
+- texto:
+    es: Que $\displaystyle\int_1^{+\infty} \frac{\operatorname{sen} x}{x}\,dx$ diverge
+    en: That $\displaystyle\int_1^{+\infty} \frac{\operatorname{sen} x}{x}\,dx$ diverges
+  porque:
+    es: Todos los términos tienen límite finito.
+    en: Every term has a finite limit.
+- texto:
+    es: Que $\displaystyle\int_1^{+\infty} \frac{\operatorname{sen} x}{x}\,dx$ vale $\cos 1$
+    en: That $\displaystyle\int_1^{+\infty} \frac{\operatorname{sen} x}{x}\,dx$ equals $\cos 1$
+  porque:
+    es: Falta restar la última integral.
+    en: The last integral must still be subtracted.
+pistas:
+- es: Mira el límite de cada término cuando $t \to +\infty$.
+  en: See the limit of each term as $t \to +\infty$.
+explicacion:
+  es: $\dfrac{\cos t}{t} \to 0$ y $\displaystyle\int_1^{+\infty} \frac{\cos x}{x^2}\,dx$ converge porque
+    $\dfrac{|\cos x|}{x^2} \leq \dfrac{1}{x^2}$ ([[convergencia-absoluta-de-integrales|convergencia absoluta]]).
+  en: $\dfrac{\cos t}{t} \to 0$ and $\displaystyle\int_1^{+\infty} \frac{\cos x}{x^2}\,dx$ converges because
+    $\dfrac{|\cos x|}{x^2} \leq \dfrac{1}{x^2}$ ([[convergencia-absoluta-de-integrales|absolute convergence]]).

@@ -1,0 +1,29 @@
+tipo: test
+dificultad: baja
+conceptos:
+- integrales-de-referencia
+enunciado:
+  es: ¿Verdadero o falso? La integral $\displaystyle\int_{1}^{+\infty} \dfrac{1}{x \sqrt{x}}\,dx$ converge.
+  en: True or false? The integral $\displaystyle\int_{1}^{+\infty} \dfrac{1}{x \sqrt{x}}\,dx$ converges.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+pistas:
+- es: Escríbela como $\dfrac{1}{x^p}$ y mira si $p$ es mayor o menor que $1$.
+  en: Write it as $\dfrac{1}{x^p}$ and see whether $p$ is greater or less than $1$.
+explicacion:
+  es: 'Es $\dfrac{1}{x^p}$ con $p = \dfrac{3}{2}$. En $+\infty$ converge solo si $p > 1$: converge ([[integrales-de-referencia|integrales
+    de referencia]]).'
+  en: 'It is $\dfrac{1}{x^p}$ with $p = \dfrac{3}{2}$. At $+\infty$ it converges only if $p > 1$: it converges
+    ([[integrales-de-referencia|reference integrals]]).'

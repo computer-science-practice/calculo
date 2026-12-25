@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- integral-impropia
+enunciado:
+  es: Se sabe que $\displaystyle\int_{-\infty}^{+\infty} e^{-x^2}dx = \sqrt{\pi}$. ¿Cuánto vale $\displaystyle\int_{-\infty}^{+\infty}
+    e^{-x^2/2}dx$?
+  en: It is known that $\displaystyle\int_{-\infty}^{+\infty} e^{-x^2}dx = \sqrt{\pi}$. What is $\displaystyle\int_{-\infty}^{+\infty}
+    e^{-x^2/2}dx$?
+respuesta:
+  valor: raiz(2pi)
+pistas:
+- es: Haz el cambio $x = \sqrt{2}\,t$.
+  en: Substitute $x = \sqrt{2}\,t$.
+explicacion:
+  es: Con $x = \sqrt{2}\,t$, $dx = \sqrt{2}\,dt$ y queda $\sqrt{2}\displaystyle\int_{-\infty}^{+\infty}
+    e^{-t^2}dt = \sqrt{2\pi}$ ([[integral-impropia|integral impropia]]).
+  en: With $x = \sqrt{2}\,t$, $dx = \sqrt{2}\,dt$ and we get $\sqrt{2}\displaystyle\int_{-\infty}^{+\infty}
+    e^{-t^2}dt = \sqrt{2\pi}$ ([[integral-impropia|improper integral]]).

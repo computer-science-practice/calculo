@@ -1,0 +1,31 @@
+tipo: test
+dificultad: baja
+conceptos:
+- convergencia-absoluta-de-integrales
+enunciado:
+  es: ¿Verdadero o falso? La integral $\displaystyle\int_1^{+\infty} \frac{\operatorname{sen} x}{x^3}\,dx$
+    converge.
+  en: True or false? The integral $\displaystyle\int_1^{+\infty} \frac{\operatorname{sen} x}{x^3}\,dx$
+    converges.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+pistas:
+- es: Acota $|\operatorname{sen} x|$.
+  en: Bound $|\operatorname{sen} x|$.
+explicacion:
+  es: '$\dfrac{|\operatorname{sen} x|}{x^3} \leq \dfrac{1}{x^3}$, cuya integral converge: hay [[convergencia-absoluta-de-integrales|convergencia
+    absoluta]].'
+  en: '$\dfrac{|\operatorname{sen} x|}{x^3} \leq \dfrac{1}{x^3}$, whose integral converges: there is [[convergencia-absoluta-de-integrales|absolute
+    convergence]].'

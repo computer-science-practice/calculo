@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- integral-impropia
+enunciado:
+  es: En la demostración de $\displaystyle\int_0^{+\infty} x^n e^{-x}dx = n\int_0^{+\infty} x^{n-1}e^{-x}dx$,
+    con $n \geq 1$, ¿por qué desaparece el término $\left[-x^n e^{-x}\right]_0^{+\infty}$?
+  en: In the proof of $\displaystyle\int_0^{+\infty} x^n e^{-x}dx = n\int_0^{+\infty} x^{n-1}e^{-x}dx$,
+    with $n \geq 1$, why does the term $\left[-x^n e^{-x}\right]_0^{+\infty}$ vanish?
+opciones:
+- texto:
+    es: Porque $x^n e^{-x}$ vale $0$ en $0$ y tiende a $0$ en $+\infty$
+    en: Because $x^n e^{-x}$ equals $0$ at $0$ and tends to $0$ at $+\infty$
+  correcta: true
+  porque:
+    es: La exponencial gana a cualquier potencia.
+    en: The exponential beats any power.
+- texto:
+    es: Porque $x^n e^{-x}$ es una función impar y se anula
+    en: Because $x^n e^{-x}$ is an odd function and cancels
+  porque:
+    es: No es impar.
+    en: It is not odd.
+- texto:
+    es: Porque el término es una constante de integración
+    en: Because the term is a constant of integration
+  porque:
+    es: En una integral definida no hay constante.
+    en: There is no constant in a definite integral.
+- texto:
+    es: Porque $x^n e^{-x}$ tiene el mismo valor, $1$, en los extremos
+    en: Because $x^n e^{-x}$ has the same value, $1$, at both ends
+  porque:
+    es: En los dos extremos es $0$.
+    en: At both ends it is $0$.
+pistas:
+- es: Calcula el valor en $0$ y el límite en $+\infty$.
+  en: Find the value at $0$ and the limit at $+\infty$.
+explicacion:
+  es: $0^n = 0$ y $\displaystyle\lim_{x \to +\infty} x^n e^{-x} = 0$ ([[integral-impropia|integral impropia]]
+    por partes).
+  en: $0^n = 0$ and $\displaystyle\lim_{x \to +\infty} x^n e^{-x} = 0$ ([[integral-impropia|improper integral]]
+    by parts).

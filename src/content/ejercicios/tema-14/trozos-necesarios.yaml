@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- partir-integral-impropia
+enunciado:
+  es: ¿En cuántos trozos, como mínimo, hay que partir $\displaystyle\int_0^{+\infty} \frac{dx}{\sqrt{x}\,|x
+    - 2|^{1/3}}$ para que cada uno tenga un solo problema?
+  en: Into how many pieces, at least, must $\displaystyle\int_0^{+\infty} \frac{dx}{\sqrt{x}\,|x - 2|^{1/3}}$
+    be split so that each one has a single problem?
+respuesta:
+  valor: '4'
+pistas:
+- es: Los problemas están en $0$, en $2$ (por los dos lados) y en $+\infty$.
+  en: The problems are at $0$, at $2$ (on both sides) and at $+\infty$.
+explicacion:
+  es: 'Hay cuatro problemas: $0^+$, $2^-$, $2^+$ y $+\infty$. Por ejemplo, $[0, 1]$, $[1, 2]$, $[2, 3]$
+    y $[3, +\infty)$ ([[partir-integral-impropia|un límite por problema]]).'
+  en: 'There are four problems: $0^+$, $2^-$, $2^+$ and $+\infty$. For example, $[0, 1]$, $[1, 2]$, $[2,
+    3]$ and $[3, +\infty)$ ([[partir-integral-impropia|one limit per problem]]).'

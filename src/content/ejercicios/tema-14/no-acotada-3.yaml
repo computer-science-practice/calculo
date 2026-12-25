@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- integral-impropia
+enunciado:
+  es: Calcula $\displaystyle\int_{0}^{1} \dfrac{1}{\sqrt{1 - x}}\,dx$, que es impropia en $x = 1$.
+  en: Find $\displaystyle\int_{0}^{1} \dfrac{1}{\sqrt{1 - x}}\,dx$, which is improper at $x = 1$.
+respuesta:
+  valor: '2'
+pistas:
+- es: Integra hasta un punto $t$ cercano a $1$ y haz el límite.
+  en: Integrate up to a point $t$ near $1$ and take the limit.
+explicacion:
+  es: La primitiva $-2 \sqrt{1 - x}$ tiene límite finito en $1$, así que la integral [[integral-impropia|converge]].
+    Vale $0 - (-2) = 2$.
+  en: The antiderivative $-2 \sqrt{1 - x}$ has a finite limit at $1$, so the integral [[integral-impropia|converges]].
+    It equals $0 - (-2) = 2$.

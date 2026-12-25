@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- partir-integral-impropia
+enunciado:
+  es: Calcula $\displaystyle\int_{0}^{5} \dfrac{1}{\sqrt{|x - 1|}}\,dx$.
+  en: Find $\displaystyle\int_{0}^{5} \dfrac{1}{\sqrt{|x - 1|}}\,dx$.
+respuesta:
+  valor: '6'
+pistas:
+- es: Parte la integral en $1$.
+  en: Split the integral at $1$.
+explicacion:
+  es: Hasta $1$ la integral vale $2$ y desde ahí, $4$. Las dos convergen, y suman $6$ ([[partir-integral-impropia|un
+    límite por problema]]).
+  en: Up to $1$ the integral is $2$ and from there, $4$. Both converge, and add up to $6$ ([[partir-integral-impropia|one
+    limit per problem]]).

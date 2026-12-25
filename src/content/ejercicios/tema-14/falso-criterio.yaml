@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- comparacion-de-integrales
+enunciado:
+  es: $f$ es continua y positiva en $[1, +\infty)$ y $\displaystyle\int_1^{+\infty} f$ converge. ¿Qué
+    se puede asegurar?
+  en: $f$ is continuous and positive on $[1, +\infty)$ and $\displaystyle\int_1^{+\infty} f$ converges.
+    What can be guaranteed?
+opciones:
+- texto:
+    es: Que $\displaystyle\int_1^{+\infty} \sqrt{f(x)}\,dx$ converge
+    en: That $\displaystyle\int_1^{+\infty} \sqrt{f(x)}\,dx$ converges
+  porque:
+    es: Falla con $f(x) = \frac{1}{x^2}$.
+    en: It fails with $f(x) = \frac{1}{x^2}$.
+- texto:
+    es: Que $\displaystyle\int_1^{+\infty} x f(x)\,dx$ converge
+    en: That $\displaystyle\int_1^{+\infty} x f(x)\,dx$ converges
+  porque:
+    es: Falla con $f(x) = \frac{1}{x^2}$.
+    en: It fails with $f(x) = \frac{1}{x^2}$.
+- texto:
+    es: Que $\displaystyle\int_1^{+\infty} \frac{f(x)}{x}\,dx$ converge
+    en: That $\displaystyle\int_1^{+\infty} \frac{f(x)}{x}\,dx$ converges
+  correcta: true
+  porque:
+    es: Si $x \geq 1$, $\frac{f(x)}{x} \leq f(x)$.
+    en: If $x \geq 1$, $\frac{f(x)}{x} \leq f(x)$.
+- texto:
+    es: Que $f(x) \to 0$ cuando $x \to +\infty$
+    en: That $f(x) \to 0$ as $x \to +\infty$
+  porque:
+    es: Puede tener picos cada vez más estrechos.
+    en: It may have narrower and narrower spikes.
+pistas:
+- es: Prueba con $f(x) = \dfrac{1}{x^2}$ y piensa en funciones con picos.
+  en: Try $f(x) = \dfrac{1}{x^2}$ and think of functions with spikes.
+explicacion:
+  es: Como $0 \leq \dfrac{f(x)}{x} \leq f(x)$ si $x \geq 1$, converge por [[comparacion-de-integrales|comparación
+    directa]].
+  en: As $0 \leq \dfrac{f(x)}{x} \leq f(x)$ if $x \geq 1$, it converges by [[comparacion-de-integrales|direct
+    comparison]].

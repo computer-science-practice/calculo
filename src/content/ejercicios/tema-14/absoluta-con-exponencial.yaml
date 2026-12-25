@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- convergencia-absoluta-de-integrales
+enunciado:
+  es: ¿Cómo se prueba que $\displaystyle\int_0^{+\infty} e^{-x}\operatorname{sen}(x^2)\,dx$ converge?
+  en: How do we prove that $\displaystyle\int_0^{+\infty} e^{-x}\operatorname{sen}(x^2)\,dx$ converges?
+opciones:
+- texto:
+    es: Con $|e^{-x}\operatorname{sen}(x^2)| \leq e^{-x}$ y la convergencia absoluta
+    en: With $|e^{-x}\operatorname{sen}(x^2)| \leq e^{-x}$ and absolute convergence
+  correcta: true
+  porque:
+    es: La integral de $e^{-x}$ vale $1$.
+    en: The integral of $e^{-x}$ is $1$.
+- texto:
+    es: Con que la función tiende a $0$ en $+\infty$
+    en: With the function tending to $0$ at $+\infty$
+  porque:
+    es: Eso no basta.
+    en: That is not enough.
+- texto:
+    es: Con $\operatorname{sen}(x^2) \leq 1$, cuya integral converge
+    en: With $\operatorname{sen}(x^2) \leq 1$, whose integral converges
+  porque:
+    es: La integral de $1$ diverge.
+    en: The integral of $1$ diverges.
+- texto:
+    es: Con $e^{-x}\operatorname{sen}(x^2) \leq e^{-x}$ y la comparación directa
+    en: With $e^{-x}\operatorname{sen}(x^2) \leq e^{-x}$ and direct comparison
+  porque:
+    es: 'La función cambia de signo: hay que usar el valor absoluto.'
+    en: 'The function changes sign: the absolute value is needed.'
+pistas:
+- es: La función cambia de signo.
+  en: The function changes sign.
+explicacion:
+  es: Se acota el valor absoluto, y la [[convergencia-absoluta-de-integrales|convergencia absoluta]] da
+    la de la integral.
+  en: Bound the absolute value, and [[convergencia-absoluta-de-integrales|absolute convergence]] gives
+    that of the integral.

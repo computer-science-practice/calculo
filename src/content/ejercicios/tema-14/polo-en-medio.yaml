@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- partir-integral-impropia
+enunciado:
+  es: ¿Qué ocurre con $\displaystyle\int_0^3 \frac{dx}{(x - 1)^2}$?
+  en: What happens with $\displaystyle\int_0^3 \frac{dx}{(x - 1)^2}$?
+opciones:
+- texto:
+    es: Converge, porque el intervalo es finito
+    en: It converges, because the interval is finite
+  porque:
+    es: La función no está acotada.
+    en: The function is not bounded.
+- texto:
+    es: Vale $\dfrac{3}{2}$, tomando el valor absoluto
+    en: It equals $\dfrac{3}{2}$, taking the absolute value
+  porque:
+    es: El problema en $1$ no se arregla así.
+    en: The problem at $1$ is not fixed that way.
+- texto:
+    es: Vale $-\dfrac{3}{2}$, por la regla de Barrow
+    en: It equals $-\dfrac{3}{2}$, by Barrow's rule
+  porque:
+    es: 'La función es positiva: no puede dar negativo.'
+    en: 'The function is positive: it cannot be negative.'
+- texto:
+    es: Diverge, porque es impropia en $x = 1$ con exponente $2$
+    en: It diverges, because it is improper at $x = 1$ with exponent $2$
+  correcta: true
+  porque:
+    es: $\int_0^1 \frac{dx}{(x - 1)^2} = +\infty$.
+    en: $\int_0^1 \frac{dx}{(x - 1)^2} = +\infty$.
+pistas:
+- es: Mira dónde se anula el denominador.
+  en: See where the denominator vanishes.
+explicacion:
+  es: Hay que partir en $1$, y $\displaystyle\int_1^3 \frac{dx}{(x - 1)^2}$ diverge por ser $2 \geq 1$
+    ([[partir-integral-impropia|problema en medio]]).
+  en: It must be split at $1$, and $\displaystyle\int_1^3 \frac{dx}{(x - 1)^2}$ diverges as $2 \geq 1$
+    ([[partir-integral-impropia|problem in the middle]]).

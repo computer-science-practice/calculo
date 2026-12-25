@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- integrales-de-referencia
+enunciado:
+  es: ¿Para qué valores de $p$ converge $\displaystyle\int_{1}^{+\infty} \frac{dx}{x^{p - 1}}$? Escribe
+    el intervalo.
+  en: For which values of $p$ does $\displaystyle\int_{1}^{+\infty} \frac{dx}{x^{p - 1}}$ converge? Write
+    the interval.
+respuesta:
+  intervalo: (2; +inf)
+pistas:
+- es: El exponente tiene que ser mayor que $1$.
+  en: The exponent must be greater than $1$.
+explicacion:
+  es: La condición es $p - 1 > 1$, es decir, $p > 2$ ([[integrales-de-referencia|integrales de referencia]]).
+  en: The condition is $p - 1 > 1$, that is, $p > 2$ ([[integrales-de-referencia|reference integrals]]).

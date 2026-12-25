@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- integrales-de-referencia
+enunciado:
+  es: ¿Para qué valores de $p$ converge $\displaystyle\int_{1}^{+\infty} \frac{dx}{x^{2p}}$? Escribe el
+    intervalo.
+  en: For which values of $p$ does $\displaystyle\int_{1}^{+\infty} \frac{dx}{x^{2p}}$ converge? Write
+    the interval.
+respuesta:
+  intervalo: (1/2; +inf)
+pistas:
+- es: El exponente tiene que ser mayor que $1$.
+  en: The exponent must be greater than $1$.
+explicacion:
+  es: La condición es $2p > 1$, es decir, $p > \frac{1}{2}$ ([[integrales-de-referencia|integrales de
+    referencia]]).
+  en: The condition is $2p > 1$, that is, $p > \frac{1}{2}$ ([[integrales-de-referencia|reference integrals]]).

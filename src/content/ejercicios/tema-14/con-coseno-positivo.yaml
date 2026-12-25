@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- comparacion-de-integrales
+enunciado:
+  es: ¿Qué ocurre con $\displaystyle\int_1^{+\infty} \frac{2 + \cos x}{x}\,dx$?
+  en: What happens with $\displaystyle\int_1^{+\infty} \frac{2 + \cos x}{x}\,dx$?
+opciones:
+- texto:
+    es: Diverge, porque el coseno no tiene límite
+    en: It diverges, because the cosine has no limit
+  porque:
+    es: 'Eso solo no basta: con $x^2$ abajo convergería.'
+    en: 'That alone is not enough: with $x^2$ below it would converge.'
+- texto:
+    es: Diverge, porque la función es mayor o igual que $\dfrac{1}{x}$
+    en: It diverges, because the function is at least $\dfrac{1}{x}$
+  correcta: true
+  porque:
+    es: $2 + \cos x \geq 1$.
+    en: $2 + \cos x \geq 1$.
+- texto:
+    es: Converge, porque la función es menor que $\dfrac{3}{x}$
+    en: It converges, because the function is at most $\dfrac{3}{x}$
+  porque:
+    es: Ser menor que una divergente no dice nada.
+    en: Being smaller than a divergent one says nothing.
+- texto:
+    es: Converge, porque la función tiende a $0$
+    en: It converges, because the function tends to $0$
+  porque:
+    es: Tender a $0$ no basta.
+    en: Tending to $0$ is not enough.
+pistas:
+- es: ¿Entre qué valores está $2 + \cos x$?
+  en: Between which values does $2 + \cos x$ lie?
+explicacion:
+  es: $\dfrac{2 + \cos x}{x} \geq \dfrac{1}{x}$, cuya integral diverge ([[comparacion-de-integrales|comparación
+    directa]]).
+  en: $\dfrac{2 + \cos x}{x} \geq \dfrac{1}{x}$, whose integral diverges ([[comparacion-de-integrales|direct
+    comparison]]).

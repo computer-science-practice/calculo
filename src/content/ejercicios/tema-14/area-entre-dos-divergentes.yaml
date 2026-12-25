@@ -1,0 +1,44 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- integral-impropia
+enunciado:
+  es: Calcula el área entre $y = \dfrac{1}{x}$ e $y = \dfrac{1}{x + 1}$ para $x \geq 1$.
+  en: Find the area between $y = \dfrac{1}{x}$ and $y = \dfrac{1}{x + 1}$ for $x \geq 1$.
+figura:
+  grafica:
+    descripcion:
+      es: Las curvas y = 1/x e y = 1/(x + 1) desde x = 1 hacia la derecha, con la franja entre las dos
+        sombreada.
+      en: The curves y = 1/x and y = 1/(x + 1) from x = 1 to the right, with the strip between them shaded.
+    x:
+    - -0.5
+    - 7
+    y:
+    - -0.2
+    - 1.4
+    curvas:
+    - f: 1/x
+      desde: 0.75
+      hasta: 7
+      etiqueta: $y = \frac{1}{x}$
+    - f: 1/(x + 1)
+      desde: 0
+      hasta: 7
+      etiqueta: $y = \frac{1}{x + 1}$
+      color: 2
+    areas:
+    - f: 1/x
+      g: 1/(x + 1)
+      desde: 1
+      hasta: 7
+respuesta:
+  valor: ln(2)
+pistas:
+- es: Integra la resta, sin separar.
+  en: Integrate the difference, without splitting.
+explicacion:
+  es: $\displaystyle\int_1^t \left(\frac{1}{x} - \frac{1}{x + 1}\right)dx = \ln\frac{t}{t + 1} + \ln 2
+    \to \ln 2$ ([[integral-impropia|integral impropia]]).
+  en: $\displaystyle\int_1^t \left(\frac{1}{x} - \frac{1}{x + 1}\right)dx = \ln\frac{t}{t + 1} + \ln 2
+    \to \ln 2$ ([[integral-impropia|improper integral]]).

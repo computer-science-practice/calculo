@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- partir-integral-impropia
+enunciado:
+  es: Calcula $\displaystyle\int_{-\infty}^{+\infty} \dfrac{e^x}{1 + e^{2x}}\,dx$.
+  en: Find $\displaystyle\int_{-\infty}^{+\infty} \dfrac{e^x}{1 + e^{2x}}\,dx$.
+respuesta:
+  valor: pi/2
+pistas:
+- es: Parte la integral en $0$.
+  en: Split the integral at $0$.
+explicacion:
+  es: Hasta $0$ la integral vale $\dfrac{\pi}{4}$ y desde ahí, $\dfrac{\pi}{4}$. Las dos convergen, y
+    suman $\dfrac{\pi}{2}$ ([[partir-integral-impropia|un límite por problema]]).
+  en: Up to $0$ the integral is $\dfrac{\pi}{4}$ and from there, $\dfrac{\pi}{4}$. Both converge, and
+    add up to $\dfrac{\pi}{2}$ ([[partir-integral-impropia|one limit per problem]]).

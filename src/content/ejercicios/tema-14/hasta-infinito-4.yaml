@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- integral-impropia
+enunciado:
+  es: Calcula $\displaystyle\int_{0}^{+\infty} \dfrac{1}{1 + x^2}\,dx$.
+  en: Find $\displaystyle\int_{0}^{+\infty} \dfrac{1}{1 + x^2}\,dx$.
+respuesta:
+  valor: pi/2
+pistas:
+- es: Integra hasta $t$ y haz $t \to +\infty$.
+  en: Integrate up to $t$ and let $t \to +\infty$.
+explicacion:
+  es: Una primitiva es $\operatorname{arctg} x$, que tiende a $\dfrac{\pi}{2}$ en $+\infty$ y vale $0$
+    en $0$. La integral [[integral-impropia|converge]] y vale $\dfrac{\pi}{2}$.
+  en: One antiderivative is $\operatorname{arctg} x$, which tends to $\dfrac{\pi}{2}$ at $+\infty$ and
+    equals $0$ at $0$. The integral [[integral-impropia|converges]] and equals $\dfrac{\pi}{2}$.

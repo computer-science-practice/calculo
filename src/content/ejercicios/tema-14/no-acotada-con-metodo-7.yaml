@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- integral-impropia
+enunciado:
+  es: Calcula $\displaystyle\int_{0}^{1} \dfrac{1}{\sqrt{x}(1 + x)}\,dx$.
+  en: Find $\displaystyle\int_{0}^{1} \dfrac{1}{\sqrt{x}(1 + x)}\,dx$.
+respuesta:
+  valor: pi/2
+pistas:
+- es: Es impropia en $x = 0$.
+  en: It is improper at $x = 0$.
+explicacion:
+  es: Una primitiva es $2 \operatorname{arctg}(\sqrt{x})$, que tiende a $0$ cuando $x \to 0$. La integral
+    [[integral-impropia|converge]] y vale $\dfrac{\pi}{2}$.
+  en: One antiderivative is $2 \operatorname{arctg}(\sqrt{x})$, which tends to $0$ as $x \to 0$. The integral
+    [[integral-impropia|converges]] and equals $\dfrac{\pi}{2}$.

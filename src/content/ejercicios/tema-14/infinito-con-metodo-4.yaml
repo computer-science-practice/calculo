@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- integral-impropia
+enunciado:
+  es: Calcula $\displaystyle\int_{1}^{+\infty} \dfrac{1}{x^2 + x}\,dx$.
+  en: Find $\displaystyle\int_{1}^{+\infty} \dfrac{1}{x^2 + x}\,dx$.
+respuesta:
+  valor: ln(2)
+pistas:
+- es: Halla primero una primitiva y después el límite en $+\infty$.
+  en: First find an antiderivative and then the limit at $+\infty$.
+explicacion:
+  es: 'Una primitiva es $\ln\left(\dfrac{x}{x + 1}\right)$. En $+\infty$ tiende a $0$ y en $1$ vale $-\ln
+    2$: la integral [[integral-impropia|converge]] y vale $\ln 2$.'
+  en: 'One antiderivative is $\ln\left(\dfrac{x}{x + 1}\right)$. At $+\infty$ it tends to $0$ and at $1$
+    it equals $-\ln 2$: the integral [[integral-impropia|converges]] and equals $\ln 2$.'

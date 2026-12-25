@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- comparacion-de-integrales
+enunciado:
+  es: Si $P$ y $Q$ son polinomios de grados $3$ y $m$ y $Q$ no se anula en $[1, +\infty)$, ¿cuál es el
+    menor $m$ para el que $\displaystyle\int_1^{+\infty} \frac{P(x)}{Q(x)}\,dx$ converge?
+  en: If $P$ and $Q$ are polynomials of degrees $3$ and $m$ and $Q$ has no zeros on $[1, +\infty)$, what
+    is the smallest $m$ for which $\displaystyle\int_1^{+\infty} \frac{P(x)}{Q(x)}\,dx$ converges?
+respuesta:
+  valor: '5'
+etiqueta:
+  es: $m =$
+  en: $m =$
+pistas:
+- es: El cociente se comporta como $\dfrac{1}{x^{m-3}}$.
+  en: The quotient behaves like $\dfrac{1}{x^{m-3}}$.
+explicacion:
+  es: Hace falta $m - 3 > 1$, y el menor entero que lo cumple es $5$ ([[comparacion-de-integrales|comparación
+    por cociente]]).
+  en: We need $m - 3 > 1$, and the smallest integer satisfying it is $5$ ([[comparacion-de-integrales|limit
+    comparison]]).

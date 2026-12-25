@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- partir-integral-impropia
+enunciado:
+  es: ¿En qué punto de $[0, 5]$ no está acotada la función de $\displaystyle\int_0^5 \frac{dx}{(x - 3)^2}$?
+  en: At which point of $[0, 5]$ is the function in $\displaystyle\int_0^5 \frac{dx}{(x - 3)^2}$ unbounded?
+respuesta:
+  valor: '3'
+etiqueta:
+  es: $x =$
+  en: $x =$
+pistas:
+- es: ¿Dónde se anula el denominador?
+  en: Where does the denominator vanish?
+explicacion:
+  es: En $x = 3$. Hay que partir la integral por ahí, y diverge, porque el exponente es $2 \geq 1$ ([[partir-integral-impropia|problema
+    en medio]]).
+  en: At $x = 3$. The integral must be split there, and it diverges, because the exponent is $2 \geq 1$
+    ([[partir-integral-impropia|problem in the middle]]).

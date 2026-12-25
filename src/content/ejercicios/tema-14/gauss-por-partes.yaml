@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- integral-impropia
+enunciado:
+  es: Con $\displaystyle\int_0^{+\infty} e^{-x^2}dx = \frac{\sqrt{\pi}}{2}$, calcula $\displaystyle\int_0^{+\infty}
+    x^2e^{-x^2}dx$.
+  en: Using $\displaystyle\int_0^{+\infty} e^{-x^2}dx = \frac{\sqrt{\pi}}{2}$, find $\displaystyle\int_0^{+\infty}
+    x^2e^{-x^2}dx$.
+respuesta:
+  valor: raiz(pi)/4
+pistas:
+- es: Por partes, con $u = x$ y $dv = x e^{-x^2}dx$.
+  en: By parts, with $u = x$ and $dv = x e^{-x^2}dx$.
+explicacion:
+  es: $\left[-\dfrac{x}{2}e^{-x^2}\right]_0^{+\infty} + \dfrac{1}{2}\displaystyle\int_0^{+\infty} e^{-x^2}dx
+    = 0 + \frac{\sqrt{\pi}}{4}$ ([[integral-impropia|integral impropia]] por partes).
+  en: $\left[-\dfrac{x}{2}e^{-x^2}\right]_0^{+\infty} + \dfrac{1}{2}\displaystyle\int_0^{+\infty} e^{-x^2}dx
+    = 0 + \frac{\sqrt{\pi}}{4}$ ([[integral-impropia|improper integral]] by parts).

@@ -1,0 +1,38 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- integral-impropia
+enunciado:
+  es: La región sombreada bajo $y = \dfrac{1}{x^2}$ sigue sin fin hacia la derecha desde $x = 1$. ¿Cuál
+    es su área?
+  en: The shaded region under $y = \dfrac{1}{x^2}$ goes on forever to the right from $x = 1$. What is
+    its area?
+figura:
+  grafica:
+    descripcion:
+      es: Curva decreciente y = 1/x² con el área sombreada desde x = 1 hacia la derecha.
+      en: Decreasing curve y = 1/x² with the area shaded from x = 1 to the right.
+    x:
+    - -0.5
+    - 6
+    y:
+    - -0.3
+    - 1.8
+    curvas:
+    - f: 1/x^2
+      desde: 0.7
+      hasta: 6
+      etiqueta: $y = \frac{1}{x^2}$
+    areas:
+    - f: 1/x^2
+      g: '0'
+      desde: 1
+      hasta: 6
+respuesta:
+  valor: '1'
+pistas:
+- es: $\displaystyle\int_1^t \frac{dx}{x^2} = 1 - \frac{1}{t}$.
+  en: $\displaystyle\int_1^t \frac{dx}{x^2} = 1 - \frac{1}{t}$.
+explicacion:
+  es: Cuando $t \to +\infty$, $1 - \dfrac{1}{t} \to 1$ ([[integral-impropia|integral impropia]]).
+  en: As $t \to +\infty$, $1 - \dfrac{1}{t} \to 1$ ([[integral-impropia|improper integral]]).

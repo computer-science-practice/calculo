@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- integrales-de-referencia
+enunciado:
+  es: ¿Para qué valores de $p$ converge $\displaystyle\int_{1}^{+\infty} \frac{dx}{x^{3 - p}}$? Escribe
+    el intervalo.
+  en: For which values of $p$ does $\displaystyle\int_{1}^{+\infty} \frac{dx}{x^{3 - p}}$ converge? Write
+    the interval.
+respuesta:
+  intervalo: (-inf; 2)
+pistas:
+- es: El exponente tiene que ser mayor que $1$.
+  en: The exponent must be greater than $1$.
+explicacion:
+  es: La condición es $3 - p > 1$, es decir, $p < 2$ ([[integrales-de-referencia|integrales de referencia]]).
+  en: The condition is $3 - p > 1$, that is, $p < 2$ ([[integrales-de-referencia|reference integrals]]).

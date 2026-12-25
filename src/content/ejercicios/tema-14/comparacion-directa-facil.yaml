@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- comparacion-de-integrales
+enunciado:
+  es: $0 \leq f(x) \leq \dfrac{1}{x^2}$ para $x \geq 1$, con $f$ continua. ¿Qué pasa con $\displaystyle\int_1^{+\infty}
+    f$?
+  en: $0 \leq f(x) \leq \dfrac{1}{x^2}$ for $x \geq 1$, with $f$ continuous. What about $\displaystyle\int_1^{+\infty}
+    f$?
+opciones:
+- texto:
+    es: Converge y vale como mucho $1$
+    en: It converges and is at most $1$
+  correcta: true
+  porque:
+    es: $\int_1^{+\infty} \frac{dx}{x^2} = 1$.
+    en: $\int_1^{+\infty} \frac{dx}{x^2} = 1$.
+- texto:
+    es: No se puede saber sin conocer $f$
+    en: It cannot be known without knowing $f$
+  porque:
+    es: La comparación basta.
+    en: The comparison is enough.
+- texto:
+    es: Diverge, porque el intervalo es infinito
+    en: It diverges, because the interval is infinite
+  porque:
+    es: Un intervalo infinito puede dar un área finita.
+    en: An infinite interval may give a finite area.
+- texto:
+    es: Converge y vale $1$ exactamente
+    en: It converges and equals exactly $1$
+  porque:
+    es: Solo se sabe que no pasa de $1$.
+    en: We only know it does not exceed $1$.
+pistas:
+- es: Es menor que una que converge.
+  en: It is smaller than a convergent one.
+explicacion:
+  es: Por [[comparacion-de-integrales|comparación]], converge, y su valor no pasa de $1$.
+  en: By [[comparacion-de-integrales|comparison]], it converges, and its value does not exceed $1$.

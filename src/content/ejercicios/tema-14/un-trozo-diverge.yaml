@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- partir-integral-impropia
+enunciado:
+  es: Al partir una integral impropia, un trozo vale $+\infty$ y el otro, $-\infty$. ¿Qué se concluye?
+  en: When splitting an improper integral, one piece is $+\infty$ and the other, $-\infty$. What follows?
+opciones:
+- texto:
+    es: Que la integral es divergente
+    en: That the integral is divergent
+  correcta: true
+  porque:
+    es: Tienen que converger todos los trozos.
+    en: All the pieces must converge.
+- texto:
+    es: Que la integral vale $0$
+    en: That the integral equals $0$
+  porque:
+    es: $+\infty - \infty$ es una indeterminación, no $0$.
+    en: $+\infty - \infty$ is an indeterminate form, not $0$.
+- texto:
+    es: Que hay que partirla por otro punto
+    en: That it must be split at another point
+  porque:
+    es: El punto elegido no cambia el resultado.
+    en: The chosen point does not change the result.
+- texto:
+    es: Que la función es impar
+    en: That the function is odd
+  porque:
+    es: Puede pasar con otras funciones.
+    en: It may happen with other functions.
+pistas:
+- es: ¿Cuándo converge una integral partida?
+  en: When does a split integral converge?
+explicacion:
+  es: Basta con que un trozo diverja ([[partir-integral-impropia|partir la integral]]).
+  en: One divergent piece is enough ([[partir-integral-impropia|splitting the integral]]).
