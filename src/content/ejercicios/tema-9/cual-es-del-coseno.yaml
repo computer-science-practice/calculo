@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- polinomio-de-maclaurin
+enunciado:
+  es: ¿Cuál es el desarrollo de $\cos x$ en $0$?
+  en: Which is the expansion of $\cos x$ at $0$?
+opciones:
+- texto:
+    es: El desarrollo $x - \dfrac{x^3}{3!} + \dfrac{x^5}{5!} - \dots$
+    en: The expansion $x - \dfrac{x^3}{3!} + \dfrac{x^5}{5!} - \dots$
+  porque:
+    es: Es el del seno.
+    en: That is the sine's.
+- texto:
+    es: El desarrollo $1 - \dfrac{x^2}{2} + \dfrac{x^4}{4} - \dots$
+    en: The expansion $1 - \dfrac{x^2}{2} + \dfrac{x^4}{4} - \dots$
+  porque:
+    es: Faltan los factoriales.
+    en: The factorials are missing.
+- texto:
+    es: El desarrollo $1 + \dfrac{x^2}{2!} + \dfrac{x^4}{4!} + \dots$
+    en: The expansion $1 + \dfrac{x^2}{2!} + \dfrac{x^4}{4!} + \dots$
+  porque:
+    es: Los signos se alternan.
+    en: The signs alternate.
+- texto:
+    es: El desarrollo $1 - \dfrac{x^2}{2!} + \dfrac{x^4}{4!} - \dots$
+    en: The expansion $1 - \dfrac{x^2}{2!} + \dfrac{x^4}{4!} - \dots$
+  correcta: true
+  porque:
+    es: Potencias pares y signos alternados.
+    en: Even powers and alternating signs.
+pistas:
+- es: $\cos 0 = 1$, y el coseno es una función par.
+  en: $\cos 0 = 1$, and the cosine is an even function.
+explicacion:
+  es: Las derivadas en $0$ son $1, 0, -1, 0, 1, \dots$ ([[polinomio-de-maclaurin|desarrollos en cero]]).
+  en: The derivatives at $0$ are $1, 0, -1, 0, 1, \dots$ ([[polinomio-de-maclaurin|expansions at zero]]).

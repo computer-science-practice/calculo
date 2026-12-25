@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- resto-de-taylor
+enunciado:
+  es: Con $e = 1 + 1 + \dfrac{1}{2!} + \dots + \dfrac{1}{n!} + R_n$ y $0 < R_n < \dfrac{3}{(n + 1)!}$,
+    ¿entre qué valores está $n!\,R_n$ si $n \geq 3$?
+  en: With $e = 1 + 1 + \dfrac{1}{2!} + \dots + \dfrac{1}{n!} + R_n$ and $0 < R_n < \dfrac{3}{(n + 1)!}$,
+    between which values is $n!\,R_n$ if $n \geq 3$?
+opciones:
+- texto:
+    es: 'Entre $0$ y $1$, sin llegar: no puede ser un entero'
+    en: 'Between $0$ and $1$, not reaching them: it cannot be an integer'
+  correcta: true
+  porque:
+    es: Es menor que $\frac{3}{n + 1} \leq \frac{3}{4}$.
+    en: It is less than $\frac{3}{n + 1} \leq \frac{3}{4}$.
+- texto:
+    es: 'Entre $1$ y $3$: puede ser un entero'
+    en: 'Between $1$ and $3$: it can be an integer'
+  porque:
+    es: Falta dividir por $n + 1$.
+    en: Dividing by $n + 1$ is missing.
+- texto:
+    es: 'Entre $0$ y $n$: puede ser un entero'
+    en: 'Between $0$ and $n$: it can be an integer'
+  porque:
+    es: Es mucho menor.
+    en: It is much smaller.
+- texto:
+    es: 'Es siempre $0$: el desarrollo es exacto'
+    en: 'It is always $0$: the expansion is exact'
+  porque:
+    es: $R_n > 0$.
+    en: $R_n > 0$.
+pistas:
+- es: $\dfrac{n!}{(n + 1)!} = \dfrac{1}{n + 1}$.
+  en: $\dfrac{n!}{(n + 1)!} = \dfrac{1}{n + 1}$.
+explicacion:
+  es: '$0 < n!\,R_n < \dfrac{3}{n + 1} < 1$. Si $e$ fuera $\dfrac{p}{q}$, con $n \geq q$ ese número tendría
+    que ser entero: por eso $e$ es irracional ([[resto-de-taylor|resto de Taylor]]).'
+  en: '$0 < n!\,R_n < \dfrac{3}{n + 1} < 1$. If $e$ were $\dfrac{p}{q}$, with $n \geq q$ that number would
+    have to be an integer: that is why $e$ is irrational ([[resto-de-taylor|Taylor remainder]]).'

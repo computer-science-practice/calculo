@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- resto-de-taylor
+enunciado:
+  es: Al aproximar $\sqrt{4{,}4}$ con la tangente a $\sqrt{x}$ en $4$, ¿qué cota del error da el resto,
+    con la menor $M$ posible en $[4; 4{,}4]$? Escríbela exacta.
+  en: When approximating $\sqrt{4{,}4}$ with the tangent to $\sqrt{x}$ at $4$, which error bound does
+    the remainder give, with the smallest possible $M$ on $[4; 4{,}4]$? Write it exactly.
+respuesta:
+  valor: 1/400
+pistas:
+- es: $|f''(x)| = \dfrac{1}{4x\sqrt{x}}$ es decreciente.
+  en: $|f''(x)| = \dfrac{1}{4x\sqrt{x}}$ is decreasing.
+explicacion:
+  es: 'Su máximo está en $4$: $M = \dfrac{1}{32}$. El error no pasa de $\dfrac{1}{32} \cdot \dfrac{0{,}4^2}{2}
+    = \dfrac{1}{400}$ ([[resto-de-taylor|resto de Taylor]]).'
+  en: 'Its maximum is at $4$: $M = \dfrac{1}{32}$. The error does not exceed $\dfrac{1}{32} \cdot \dfrac{0{,}4^2}{2}
+    = \dfrac{1}{400}$ ([[resto-de-taylor|Taylor remainder]]).'

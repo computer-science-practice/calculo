@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- polinomio-de-maclaurin
+enunciado:
+  es: ¿Qué fracción se obtiene al aproximar $e$ con el polinomio de Taylor de $e^x$ de grado $4$ en $0$?
+  en: Which fraction do we get when approximating $e$ with the Taylor polynomial of $e^x$ of degree $4$
+    at $0$?
+respuesta:
+  valor: 65/24
+pistas:
+- es: Sustituye $x = 1$.
+  en: Substitute $x = 1$.
+explicacion:
+  es: $1 + 1 + \dfrac{1}{2} + \dfrac{1}{6} + \dfrac{1}{24} = \dfrac{65}{24} \approx 2{,}7083$ ([[polinomio-de-maclaurin|desarrollos
+    en cero]]).
+  en: $1 + 1 + \dfrac{1}{2} + \dfrac{1}{6} + \dfrac{1}{24} = \dfrac{65}{24} \approx 2{,}7083$ ([[polinomio-de-maclaurin|expansions
+    at zero]]).

@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- resto-de-taylor
+enunciado:
+  es: ¿Cuál es el menor grado $n$ con el que la cota $\dfrac{1}{(n + 1)!}$ asegura un error menor que
+    $0{,}001$ al calcular $\operatorname{sen} 1$?
+  en: What is the smallest degree $n$ for which the bound $\dfrac{1}{(n + 1)!}$ guarantees an error below
+    $0{,}001$ when calculating $\operatorname{sen} 1$?
+respuesta:
+  valor: '6'
+etiqueta:
+  es: $n =$
+  en: $n =$
+naturales:
+- n
+variables:
+- n
+pistas:
+- es: Hace falta que $(n + 1)! > 1000$.
+  en: We need $(n + 1)! > 1000$.
+explicacion:
+  es: '$6! = 720$ no llega y $7! = 5040$ sí: $n + 1 = 7$ ([[resto-de-taylor|resto de Taylor]]).'
+  en: '$6! = 720$ is not enough and $7! = 5040$ is: $n + 1 = 7$ ([[resto-de-taylor|Taylor remainder]]).'

@@ -1,0 +1,42 @@
+tipo: test
+dificultad: media
+conceptos:
+- metodo-de-newton
+enunciado:
+  es: Al aplicar Newton a $x^2 - A = 0$, el paso se puede escribir de otra forma. ¿Cuál?
+  en: When Newton's method is applied to $x^2 - A = 0$, the step can be written in another way. Which
+    one?
+opciones:
+- texto:
+    es: El paso $x_{n+1} = \dfrac{1}{2}\left(x_n - \dfrac{A}{x_n}\right)$
+    en: The step $x_{n+1} = \dfrac{1}{2}\left(x_n - \dfrac{A}{x_n}\right)$
+  porque:
+    es: 'Hay un signo equivocado: en $\sqrt{A}$ daría $0$.'
+    en: 'One sign is wrong: at $\sqrt{A}$ it would give $0$.'
+- texto:
+    es: El paso $x_{n+1} = x_n + \dfrac{A}{x_n}$
+    en: The step $x_{n+1} = x_n + \dfrac{A}{x_n}$
+  porque:
+    es: 'Falta dividir por $2$: en $\sqrt{A}$ daría $2\sqrt{A}$.'
+    en: 'Dividing by $2$ is missing: at $\sqrt{A}$ it would give $2\sqrt{A}$.'
+- texto:
+    es: El paso $x_{n+1} = \dfrac{1}{2}\left(x_n + A x_n\right)$
+    en: The step $x_{n+1} = \dfrac{1}{2}\left(x_n + A x_n\right)$
+  porque:
+    es: $A$ va dividido por $x_n$.
+    en: $A$ is divided by $x_n$.
+- texto:
+    es: El paso $x_{n+1} = \dfrac{1}{2}\left(x_n + \dfrac{A}{x_n}\right)$
+    en: The step $x_{n+1} = \dfrac{1}{2}\left(x_n + \dfrac{A}{x_n}\right)$
+  correcta: true
+  porque:
+    es: Es la media entre $x_n$ y $\frac{A}{x_n}$.
+    en: It is the mean of $x_n$ and $\frac{A}{x_n}$.
+pistas:
+- es: Haz la resta $x_n - \dfrac{x_n^2 - A}{2x_n}$.
+  en: Work out the subtraction $x_n - \dfrac{x_n^2 - A}{2x_n}$.
+explicacion:
+  es: $x_n - \dfrac{x_n^2 - A}{2x_n} = \dfrac{x_n^2 + A}{2x_n} = \dfrac{1}{2}\left(x_n + \dfrac{A}{x_n}\right)$
+    ([[metodo-de-newton|método de Newton]]).
+  en: $x_n - \dfrac{x_n^2 - A}{2x_n} = \dfrac{x_n^2 + A}{2x_n} = \dfrac{1}{2}\left(x_n + \dfrac{A}{x_n}\right)$
+    ([[metodo-de-newton|Newton's method]]).

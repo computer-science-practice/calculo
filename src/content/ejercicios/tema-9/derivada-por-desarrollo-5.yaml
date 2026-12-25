@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- polinomio-de-maclaurin
+enunciado:
+  es: ¿Cuánto vale $f^{(8)}(0)$ si $f(x) = \dfrac{1}{1 - x^2}$?
+  en: What is $f^{(8)}(0)$ if $f(x) = \dfrac{1}{1 - x^2}$?
+respuesta:
+  valor: '40320'
+pistas:
+- es: Halla el coeficiente de $x^8$ en el desarrollo.
+  en: Find the coefficient of $x^8$ in the expansion.
+explicacion:
+  es: El coeficiente de $x^8$ es $1$, y es igual a $\dfrac{f^{(8)}(0)}{8!}$. Por tanto, $f^{(8)}(0) =
+    40320$ ([[polinomio-de-maclaurin|desarrollos en cero]]).
+  en: The coefficient of $x^8$ is $1$, and it equals $\dfrac{f^{(8)}(0)}{8!}$. So $f^{(8)}(0) = 40320$
+    ([[polinomio-de-maclaurin|expansions at zero]]).

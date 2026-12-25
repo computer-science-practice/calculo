@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- polinomio-de-maclaurin
+enunciado:
+  es: ¿Qué coeficiente tiene $x^5$ en el desarrollo de $\operatorname{sen} x$ en $0$?
+  en: What is the coefficient of $x^5$ in the expansion of $\operatorname{sen} x$ at $0$?
+respuesta:
+  valor: 1/120
+pistas:
+- es: Repasa la tabla de desarrollos en $0$.
+  en: Go over the table of expansions at $0$.
+explicacion:
+  es: 'El seno solo tiene potencias impares, con los signos alternados y factoriales: aquí es $\dfrac{1}{120}$
+    ([[polinomio-de-maclaurin|desarrollos en cero]]).'
+  en: 'The sine only has odd powers, with alternating signs and factorials: here it is $\dfrac{1}{120}$
+    ([[polinomio-de-maclaurin|expansions at zero]]).'

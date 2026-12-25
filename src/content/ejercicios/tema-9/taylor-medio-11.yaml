@@ -1,0 +1,23 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- polinomio-de-taylor
+enunciado:
+  es: Escribe el polinomio de Taylor de grado $2$ de $f(x) = \sqrt{3 + x}$ en $a = 1$.
+  en: Write the Taylor polynomial of degree $2$ of $f(x) = \sqrt{3 + x}$ at $a = 1$.
+respuesta:
+  valor: 2 + (1/4) (x - 1) - (1/64) (x - 1)^2
+etiqueta:
+  es: $P_{2}(x) =$
+  en: $P_{2}(x) =$
+variables:
+- x
+pistas:
+- es: Deriva y sustituye en $1$; no olvides los factoriales.
+  en: Differentiate and substitute at $1$; do not forget the factorials.
+explicacion:
+  es: Los valores de $f, f', \dots$ en $1$ son $2$, $\dfrac{1}{4}$, $-\dfrac{1}{32}$. Se dividen por los
+    factoriales y queda $2 + \dfrac{1}{4}(x - 1) - \dfrac{1}{64}(x - 1)^2$ ([[polinomio-de-taylor|polinomio
+    de Taylor]]).
+  en: The values of $f, f', \dots$ at $1$ are $2$, $\dfrac{1}{4}$, $-\dfrac{1}{32}$. Dividing by the factorials
+    gives $2 + \dfrac{1}{4}(x - 1) - \dfrac{1}{64}(x - 1)^2$ ([[polinomio-de-taylor|Taylor polynomial]]).

@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- polinomio-de-taylor
+enunciado:
+  es: El polinomio de Taylor de grado $2$ de $f(x) = e^{ax}$ en $0$ tiene $8x^2$ como término de grado
+    $2$, y $a > 0$. ¿Cuánto vale $a$?
+  en: The Taylor polynomial of degree $2$ of $f(x) = e^{ax}$ at $0$ has $8x^2$ as its degree $2$ term,
+    and $a > 0$. What is $a$?
+respuesta:
+  valor: '4'
+etiqueta:
+  es: $a =$
+  en: $a =$
+pistas:
+- es: El coeficiente es $\dfrac{a^2}{2}$.
+  en: The coefficient is $\dfrac{a^2}{2}$.
+explicacion:
+  es: $f''(0) = a^2$, y $\dfrac{a^2}{2} = 8$ da $a = 4$ ([[polinomio-de-taylor|polinomio de Taylor]]).
+  en: $f''(0) = a^2$, and $\dfrac{a^2}{2} = 8$ gives $a = 4$ ([[polinomio-de-taylor|Taylor polynomial]]).

@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- resto-de-taylor
+enunciado:
+  es: Se aproxima $\ln(1{,}1)$ con $P_1$ y con $P_2$ en $0$ de $\ln(1 + x)$. ¿Cuánto es $P_1(0{,}1) -
+    P_2(0{,}1)$?
+  en: We approximate $\ln(1{,}1)$ with $P_1$ and with $P_2$ of $\ln(1 + x)$ at $0$. What is $P_1(0{,}1)
+    - P_2(0{,}1)$?
+respuesta:
+  valor: 0,005
+pistas:
+- es: Solo se diferencian en el término en $x^2$.
+  en: They only differ in the term in $x^2$.
+explicacion:
+  es: $P_1 - P_2 = \dfrac{x^2}{2}$, y con $x = 0{,}1$ sale $0{,}005$. El valor real es $0{,}09531$; $P_1$
+    da $0{,}1$ y $P_2$, $0{,}095$ ([[resto-de-taylor|error]]).
+  en: $P_1 - P_2 = \dfrac{x^2}{2}$, and with $x = 0{,}1$ it gives $0{,}005$. The real value is $0{,}09531$;
+    $P_1$ gives $0{,}1$ and $P_2$, $0{,}095$ ([[resto-de-taylor|error]]).

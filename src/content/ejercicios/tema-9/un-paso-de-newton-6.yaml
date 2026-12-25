@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- metodo-de-newton
+enunciado:
+  es: Da un paso del método de Newton para $f(x) = x^2 - 10$ con $x_0 = 3$. Escribe $x_1$ exacto.
+  en: Take one step of Newton's method for $f(x) = x^2 - 10$ with $x_0 = 3$. Write $x_1$ exactly.
+respuesta:
+  valor: 19/6
+etiqueta:
+  es: $x_1 =$
+  en: $x_1 =$
+pistas:
+- es: $x_1 = x_0 - \dfrac{f(x_0)}{f'(x_0)}$.
+  en: $x_1 = x_0 - \dfrac{f(x_0)}{f'(x_0)}$.
+explicacion:
+  es: $f(3) = -1$ y $f'(3) = 6$. Entonces $x_1 = 3 - \dfrac{-1}{6} = \dfrac{19}{6}$ ([[metodo-de-newton|método
+    de Newton]]).
+  en: $f(3) = -1$ and $f'(3) = 6$. So $x_1 = 3 - \dfrac{-1}{6} = \dfrac{19}{6}$ ([[metodo-de-newton|Newton's
+    method]]).

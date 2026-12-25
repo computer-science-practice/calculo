@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- polinomio-de-taylor
+enunciado:
+  es: $f$ cumple $f(0) = 1$ y $f'(x) = x + f(x)$ para todo $x$. Escribe su polinomio de Taylor de grado
+    $3$ en $0$.
+  en: $f$ satisfies $f(0) = 1$ and $f'(x) = x + f(x)$ for every $x$. Write its Taylor polynomial of degree
+    $3$ at $0$.
+respuesta:
+  valor: 1 + x + x^2 + x^3/3
+etiqueta:
+  es: $P_3(x) =$
+  en: $P_3(x) =$
+variables:
+- x
+pistas:
+- es: 'Deriva la igualdad: $f''''(x) = 1 + f''(x)$.'
+  en: 'Differentiate the equality: $f''''(x) = 1 + f''(x)$.'
+explicacion:
+  es: '$f''(0) = 0 + 1 = 1$, $f''''(0) = 1 + 1 = 2$ y $f^{(3)}(0) = f''''(0) = 2$. Al dividir por los
+    factoriales: $1 + x + x^2 + \dfrac{x^3}{3}$ ([[polinomio-de-taylor|polinomio de Taylor]]).'
+  en: '$f''(0) = 0 + 1 = 1$, $f''''(0) = 1 + 1 = 2$ and $f^{(3)}(0) = f''''(0) = 2$. Dividing by the factorials:
+    $1 + x + x^2 + \dfrac{x^3}{3}$ ([[polinomio-de-taylor|Taylor polynomial]]).'

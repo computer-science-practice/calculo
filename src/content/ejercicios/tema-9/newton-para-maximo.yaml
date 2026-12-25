@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- metodo-de-newton
+enunciado:
+  es: Para hallar el mínimo de $g(x) = x^4 + x^2 - 3x$ se aplica Newton a $g'(x) = 0$ con $x_0 = 1$. Da
+    un paso y escribe $x_1$ exacto.
+  en: To find the minimum of $g(x) = x^4 + x^2 - 3x$ we apply Newton's method to $g'(x) = 0$ with $x_0
+    = 1$. Take one step and write $x_1$ exactly.
+respuesta:
+  valor: 11/14
+etiqueta:
+  es: $x_1 =$
+  en: $x_1 =$
+pistas:
+- es: La función del método es $g'$, y hace falta $g''$.
+  en: The function in the method is $g'$, and we need $g''$.
+explicacion:
+  es: $g'(x) = 4x^3 + 2x - 3$ y $g''(x) = 12x^2 + 2$. $x_1 = 1 - \dfrac{3}{14} = \dfrac{11}{14}$ ([[metodo-de-newton|método
+    de Newton]]).
+  en: $g'(x) = 4x^3 + 2x - 3$ and $g''(x) = 12x^2 + 2$. $x_1 = 1 - \dfrac{3}{14} = \dfrac{11}{14}$ ([[metodo-de-newton|Newton's
+    method]]).

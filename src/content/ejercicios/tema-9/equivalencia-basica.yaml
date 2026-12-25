@@ -1,0 +1,41 @@
+tipo: test
+dificultad: baja
+conceptos:
+- limites-con-taylor
+enunciado:
+  es: Cerca de $0$, ¿a qué se parece más $1 - \cos x$?
+  en: Near $0$, what is $1 - \cos x$ most similar to?
+opciones:
+- texto:
+    es: A la función $1 - x$
+    en: To the function $1 - x$
+  porque:
+    es: En $0$ vale $1$, y $1 - \cos 0 = 0$.
+    en: At $0$ it equals $1$, and $1 - \cos 0 = 0$.
+- texto:
+    es: A la función $\dfrac{x^2}{2}$
+    en: To the function $\dfrac{x^2}{2}$
+  correcta: true
+  porque:
+    es: Es el primer término que no se anula.
+    en: It is the first term that does not cancel.
+- texto:
+    es: A la función $-\dfrac{x^2}{2}$
+    en: To the function $-\dfrac{x^2}{2}$
+  porque:
+    es: $1 - \cos x$ no es nunca negativo.
+    en: $1 - \cos x$ is never negative.
+- texto:
+    es: A la función $x$
+    en: To the function $x$
+  porque:
+    es: El coseno no tiene término en $x$.
+    en: The cosine has no term in $x$.
+pistas:
+- es: Resta a $1$ el desarrollo del coseno.
+  en: Subtract the expansion of the cosine from $1$.
+explicacion:
+  es: $1 - \left(1 - \dfrac{x^2}{2} + \dfrac{x^4}{24} - \dots\right) = \dfrac{x^2}{2} - \dfrac{x^4}{24}
+    + \dots$ ([[limites-con-taylor|desarrollos]]).
+  en: $1 - \left(1 - \dfrac{x^2}{2} + \dfrac{x^4}{24} - \dots\right) = \dfrac{x^2}{2} - \dfrac{x^4}{24}
+    + \dots$ ([[limites-con-taylor|expansions]]).

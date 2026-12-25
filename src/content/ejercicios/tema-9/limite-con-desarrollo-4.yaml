@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- limites-con-taylor
+enunciado:
+  es: Calcula con desarrollos $\displaystyle\lim_{x \to 0} \frac{\ln(1 + x) - x}{x^2}$.
+  en: Use expansions to find $\displaystyle\lim_{x \to 0} \frac{\ln(1 + x) - x}{x^2}$.
+respuesta:
+  valor: -1/2
+pistas:
+- es: Desarrolla hasta que quede un término en $x^2$.
+  en: Expand until a term in $x^2$ is left.
+explicacion:
+  es: 'El primer término que queda arriba es $-\dfrac{x^2}{2}$ y abajo, $x^2$: el límite es el cociente
+    de los coeficientes ([[limites-con-taylor|límites con desarrollos]]).'
+  en: 'The first term left at the top is $-\dfrac{x^2}{2}$ and at the bottom, $x^2$: the limit is the
+    quotient of the coefficients ([[limites-con-taylor|limits using expansions]]).'

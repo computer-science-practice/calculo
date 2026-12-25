@@ -1,0 +1,43 @@
+tipo: test
+dificultad: alta
+conceptos:
+- metodo-de-newton
+enunciado:
+  es: Un procesador sin división calcula $\dfrac{1}{A}$ con Newton aplicado a $f(x) = \dfrac{1}{x} - A$.
+    ¿Qué paso queda?
+  en: A processor without division calculates $\dfrac{1}{A}$ with Newton's method applied to $f(x) = \dfrac{1}{x}
+    - A$. Which step do we get?
+opciones:
+- texto:
+    es: El paso $x_{n+1} = \dfrac{x_n + A}{2}$
+    en: The step $x_{n+1} = \dfrac{x_n + A}{2}$
+  porque:
+    es: No sale de esa función.
+    en: It does not come from that function.
+- texto:
+    es: El paso $x_{n+1} = x_n(1 - Ax_n)$
+    en: The step $x_{n+1} = x_n(1 - Ax_n)$
+  porque:
+    es: En $\frac{1}{A}$ daría $0$.
+    en: At $\frac{1}{A}$ it would give $0$.
+- texto:
+    es: El paso $x_{n+1} = x_n(2 - Ax_n)$
+    en: The step $x_{n+1} = x_n(2 - Ax_n)$
+  correcta: true
+  porque:
+    es: Solo hay productos y restas.
+    en: There are only products and subtractions.
+- texto:
+    es: El paso $x_{n+1} = Ax_n^2$
+    en: The step $x_{n+1} = Ax_n^2$
+  porque:
+    es: 'Es otro signo: $x_n - (x_n - Ax_n^2)$.'
+    en: 'The sign is different: $x_n - (x_n - Ax_n^2)$.'
+pistas:
+- es: $f'(x) = -\dfrac{1}{x^2}$.
+  en: $f'(x) = -\dfrac{1}{x^2}$.
+explicacion:
+  es: $x_n - \dfrac{\frac{1}{x_n} - A}{-\frac{1}{x_n^2}} = x_n + x_n - Ax_n^2 = x_n(2 - Ax_n)$ ([[metodo-de-newton|método
+    de Newton]]).
+  en: $x_n - \dfrac{\frac{1}{x_n} - A}{-\frac{1}{x_n^2}} = x_n + x_n - Ax_n^2 = x_n(2 - Ax_n)$ ([[metodo-de-newton|Newton's
+    method]]).

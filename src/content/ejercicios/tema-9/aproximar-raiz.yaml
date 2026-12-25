@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- polinomio-de-taylor
+enunciado:
+  es: Aproxima $\sqrt{4{,}1}$ con el polinomio de Taylor de grado $2$ de $\sqrt{x}$ en $4$. Escribe el
+    resultado con $5$ decimales.
+  en: Approximate $\sqrt{4{,}1}$ with the Taylor polynomial of degree $2$ of $\sqrt{x}$ at $4$. Write
+    the result to $5$ decimal places.
+respuesta:
+  valor: 2,02484
+decimales: 5
+pistas:
+- es: $P_2(x) = 2 + \dfrac{x - 4}{4} - \dfrac{(x - 4)^2}{64}$.
+  en: $P_2(x) = 2 + \dfrac{x - 4}{4} - \dfrac{(x - 4)^2}{64}$.
+explicacion:
+  es: 'Con $x - 4 = 0{,}1$: $2 + 0{,}025 - 0{,}00015625 = 2{,}02484375$. El valor real es $2{,}02485$
+    ([[polinomio-de-taylor|polinomio de Taylor]]).'
+  en: 'With $x - 4 = 0{,}1$: $2 + 0{,}025 - 0{,}00015625 = 2{,}02484375$. The real value is $2{,}02485$
+    ([[polinomio-de-taylor|Taylor polynomial]]).'

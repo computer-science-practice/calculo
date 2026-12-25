@@ -1,0 +1,24 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- limites-con-taylor
+enunciado:
+  es: ¿Para qué $a$ existe y es un número $\displaystyle\lim_{x \to 0} \frac{\operatorname{sen}(3x) -
+    ax}{x^3}$? Escribe $a$ y el límite.
+  en: For which $a$ does $\displaystyle\lim_{x \to 0} \frac{\operatorname{sen}(3x) - ax}{x^3}$ exist as
+    a number? Write $a$ and the limit.
+respuesta:
+  punto:
+  - '3'
+  - -9/2
+etiqueta:
+  es: $(a, L) =$
+  en: $(a, L) =$
+pistas:
+- es: $\operatorname{sen}(3x) = 3x - \dfrac{(3x)^3}{6} + \dots$
+  en: $\operatorname{sen}(3x) = 3x - \dfrac{(3x)^3}{6} + \dots$
+explicacion:
+  es: Arriba queda $(3 - a)x - \dfrac{27}{6}x^3 + \dots$ Con $a = 3$ desaparece el término en $x$ y el
+    límite es $-\dfrac{27}{6} = -\dfrac{9}{2}$ ([[limites-con-taylor|límites con desarrollos]]).
+  en: The top becomes $(3 - a)x - \dfrac{27}{6}x^3 + \dots$ With $a = 3$ the term in $x$ disappears and
+    the limit is $-\dfrac{27}{6} = -\dfrac{9}{2}$ ([[limites-con-taylor|limits using expansions]]).

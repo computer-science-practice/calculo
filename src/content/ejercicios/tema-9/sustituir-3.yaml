@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- polinomio-de-maclaurin
+enunciado:
+  es: Escribe el desarrollo de $\ln(1 - x)$ en $0$ hasta el término en $x^3$.
+  en: Write the expansion of $\ln(1 - x)$ at $0$ up to the term in $x^3$.
+respuesta:
+  valor: -x - (1/2) x^2 - (1/3) x^3
+variables:
+- x
+pistas:
+- es: Parte del desarrollo de $\ln(1 + x)$ y sustituye.
+  en: Start from the expansion of $\ln(1 + x)$ and substitute.
+explicacion:
+  es: 'En el de $\ln(1 + x)$ se pone $-x$ donde había $x$: queda $-x - \dfrac{1}{2}x^2 - \dfrac{1}{3}x^3$
+    ([[polinomio-de-maclaurin|desarrollos en cero]]).'
+  en: 'In that of $\ln(1 + x)$ we put $-x$ where $x$ was: we get $-x - \dfrac{1}{2}x^2 - \dfrac{1}{3}x^3$
+    ([[polinomio-de-maclaurin|expansions at zero]]).'

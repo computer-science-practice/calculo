@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- metodo-de-newton
+enunciado:
+  es: Se quiere calcular $\sqrt[5]{7}$ con el método de Newton. ¿Qué función sirve?
+  en: We want to calculate $\sqrt[5]{7}$ with Newton's method. Which function works?
+opciones:
+- texto:
+    es: La función $x - 7^5$
+    en: The function $x - 7^5$
+  porque:
+    es: Se anula en $7^5$.
+    en: It vanishes at $7^5$.
+- texto:
+    es: La función $\sqrt[5]{x} - 7$
+    en: The function $\sqrt[5]{x} - 7$
+  porque:
+    es: Se anula en $7^5$.
+    en: It vanishes at $7^5$.
+- texto:
+    es: La función $x^5 - 7$
+    en: The function $x^5 - 7$
+  correcta: true
+  porque:
+    es: Se anula justo en $\sqrt[5]{7}$, y solo usa productos.
+    en: It vanishes exactly at $\sqrt[5]{7}$, and only uses products.
+- texto:
+    es: La función $x^5 + 7$
+    en: The function $x^5 + 7$
+  porque:
+    es: Se anula en $-\sqrt[5]{7}$.
+    en: It vanishes at $-\sqrt[5]{7}$.
+pistas:
+- es: Busca una función que valga $0$ en ese número.
+  en: Look for a function that equals $0$ at that number.
+explicacion:
+  es: $x = \sqrt[5]{7}$ cumple $x^5 = 7$. El paso queda $x_{n+1} = x_n - \dfrac{x_n^5 - 7}{5x_n^4}$ ([[metodo-de-newton|método
+    de Newton]]).
+  en: $x = \sqrt[5]{7}$ satisfies $x^5 = 7$. The step becomes $x_{n+1} = x_n - \dfrac{x_n^5 - 7}{5x_n^4}$
+    ([[metodo-de-newton|Newton's method]]).

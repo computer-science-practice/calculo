@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- polinomio-de-taylor
+enunciado:
+  es: Escribe el polinomio de Taylor de grado $2$ de $f(x) = \ln x$ en $a = 1$.
+  en: Write the Taylor polynomial of degree $2$ of $f(x) = \ln x$ at $a = 1$.
+respuesta:
+  valor: (x - 1) - (1/2) (x - 1)^2
+etiqueta:
+  es: $P_{2}(x) =$
+  en: $P_{2}(x) =$
+variables:
+- x
+pistas:
+- es: Calcula las derivadas en $1$ y divide cada una por su factorial.
+  en: Find the derivatives at $1$ and divide each one by its factorial.
+explicacion:
+  es: Los valores $f(1), f'(1), \dots$ son $0$, $1$, $-1$. Al dividir por $0!, 1!, \dots$ queda $P_{2}(x)
+    = (x - 1) - \dfrac{1}{2}(x - 1)^2$ ([[polinomio-de-taylor|polinomio de Taylor]]).
+  en: The values $f(1), f'(1), \dots$ are $0$, $1$, $-1$. Dividing by $0!, 1!, \dots$ gives $P_{2}(x)
+    = (x - 1) - \dfrac{1}{2}(x - 1)^2$ ([[polinomio-de-taylor|Taylor polynomial]]).

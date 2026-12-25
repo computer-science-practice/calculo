@@ -1,0 +1,39 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- polinomio-de-taylor
+enunciado:
+  es: La figura tiene la curva $f$ y su polinomio de Taylor de grado $1$ en $x = 1$. ¿Cuánto vale $f'(1)$?
+  en: The figure shows the curve $f$ and its Taylor polynomial of degree $1$ at $x = 1$. What is $f'(1)$?
+figura:
+  grafica:
+    descripcion:
+      es: Una curva y la recta tangente en el punto (1, 2), que pasa también por (0, −1) y (2, 5).
+      en: A curve and its tangent line at the point (1, 2), which also passes through (0, −1) and (2,
+        5).
+    x:
+    - -2
+    - 4
+    y:
+    - -3
+    - 7
+    curvas:
+    - f: x^3 + 1
+      etiqueta: $f$
+    - f: 3x - 1
+      etiqueta: $P_1$
+      color: 1
+      discontinua: true
+    puntos:
+    - x: 1
+      y: 2
+respuesta:
+  valor: '3'
+pistas:
+- es: Lee la pendiente de la recta.
+  en: Read the slope of the line.
+explicacion:
+  es: '$P_1(x) = f(1) + f''(1)(x - 1)$ es la tangente. Pasa por $(0, -1)$ y $(1, 2)$: su pendiente es
+    $3$ ([[polinomio-de-taylor|polinomio de Taylor]]).'
+  en: '$P_1(x) = f(1) + f''(1)(x - 1)$ is the tangent. It passes through $(0, -1)$ and $(1, 2)$: its slope
+    is $3$ ([[polinomio-de-taylor|Taylor polynomial]]).'

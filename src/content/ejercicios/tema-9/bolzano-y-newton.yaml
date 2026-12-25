@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- metodo-de-newton
+enunciado:
+  es: Hay que resolver $x^3 - 4x - 1 = 0$ con una solución entre $2$ y $3$. ¿Qué $x_0$ es peor?
+  en: We must solve $x^3 - 4x - 1 = 0$, with a solution between $2$ and $3$. Which $x_0$ is worst?
+opciones:
+- texto:
+    es: El valor $x_0 = 1{,}15$
+    en: The value $x_0 = 1{,}15$
+  correcta: true
+  porque:
+    es: Ahí la derivada es casi $0$ y la tangente manda muy lejos.
+    en: There the derivative is almost $0$ and the tangent sends us far away.
+- texto:
+    es: El valor $x_0 = 3$
+    en: The value $x_0 = 3$
+  porque:
+    es: Está cerca, y la derivada es grande.
+    en: It is close, and the derivative is large.
+- texto:
+    es: El valor $x_0 = 2{,}5$
+    en: The value $x_0 = 2{,}5$
+  porque:
+    es: Está cerca, y la derivada es grande.
+    en: It is close, and the derivative is large.
+- texto:
+    es: El valor $x_0 = 2$
+    en: The value $x_0 = 2$
+  porque:
+    es: Está muy cerca de la solución.
+    en: It is very close to the solution.
+pistas:
+- es: Mira dónde se anula $f'(x) = 3x^2 - 4$.
+  en: See where $f'(x) = 3x^2 - 4$ vanishes.
+explicacion:
+  es: $f'$ se anula en $\dfrac{2}{\sqrt{3}} \approx 1{,}155$. Cerca de ahí la tangente es casi horizontal
+    ([[metodo-de-newton|método de Newton]]).
+  en: $f'$ vanishes at $\dfrac{2}{\sqrt{3}} \approx 1{,}155$. Near there the tangent is almost horizontal
+    ([[metodo-de-newton|Newton's method]]).

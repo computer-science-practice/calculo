@@ -1,0 +1,41 @@
+tipo: test
+dificultad: alta
+conceptos:
+- limites-con-taylor
+enunciado:
+  es: ¿Qué tiene $f(x) = \operatorname{sen} x - x + \dfrac{x^3}{6}$ en $x = 0$?
+  en: What does $f(x) = \operatorname{sen} x - x + \dfrac{x^3}{6}$ have at $x = 0$?
+opciones:
+- texto:
+    es: Un punto de inflexión
+    en: An inflection point
+  correcta: true
+  porque:
+    es: El primer término es $\frac{x^5}{120}$, de grado impar.
+    en: The first term is $\frac{x^5}{120}$, of odd degree.
+- texto:
+    es: Un mínimo relativo
+    en: A relative minimum
+  porque:
+    es: Haría falta un primer término de grado par.
+    en: A first term of even degree would be needed.
+- texto:
+    es: Un corte con el eje, con tangente inclinada
+    en: A crossing with the axis, with a sloping tangent
+  porque:
+    es: '$f''(0) = 0$: la tangente es horizontal.'
+    en: '$f''(0) = 0$: the tangent is horizontal.'
+- texto:
+    es: Un máximo relativo
+    en: A relative maximum
+  porque:
+    es: Haría falta un primer término de grado par.
+    en: A first term of even degree would be needed.
+pistas:
+- es: Escribe el desarrollo del seno hasta grado $5$.
+  en: Write the expansion of the sine up to degree $5$.
+explicacion:
+  es: '$f(x) = \dfrac{x^5}{120} - \dots$ cambia de signo en $0$, igual que $f''''(x) = \dfrac{x^3}{6}
+    - \dots$: hay [[punto-de-inflexion|inflexión]] y no extremo.'
+  en: '$f(x) = \dfrac{x^5}{120} - \dots$ changes sign at $0$, and so does $f''''(x) = \dfrac{x^3}{6} -
+    \dots$: there is an [[punto-de-inflexion|inflection point]] and not an extremum.'

@@ -1,0 +1,31 @@
+tipo: test
+dificultad: media
+conceptos:
+- metodo-de-newton
+enunciado:
+  es: ¿Verdadero o falso? Si $f$ es una recta con pendiente distinta de $0$, el método de Newton llega
+    a la solución en un solo paso desde cualquier $x_0$.
+  en: True or false? If $f$ is a line with non-zero slope, Newton's method reaches the solution in a single
+    step from any $x_0$.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+pistas:
+- es: ¿Cuál es la tangente a una recta?
+  en: What is the tangent to a line?
+explicacion:
+  es: La tangente a una recta es la propia recta, y su corte con el eje es la solución ([[metodo-de-newton|método
+    de Newton]]).
+  en: The tangent to a line is the line itself, and the point where it crosses the axis is the solution
+    ([[metodo-de-newton|Newton's method]]).

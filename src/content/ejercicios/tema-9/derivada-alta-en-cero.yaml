@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- polinomio-de-maclaurin
+enunciado:
+  es: ¿Cuánto vale la derivada sexta de $f(x) = e^{x^2}$ en $0$?
+  en: What is the sixth derivative of $f(x) = e^{x^2}$ at $0$?
+respuesta:
+  valor: '120'
+pistas:
+- es: El coeficiente de $x^6$ es $\dfrac{f^{(6)}(0)}{6!}$.
+  en: The coefficient of $x^6$ is $\dfrac{f^{(6)}(0)}{6!}$.
+explicacion:
+  es: $e^{x^2} = 1 + x^2 + \dfrac{x^4}{2!} + \dfrac{x^6}{3!} + \dots$, así que $f^{(6)}(0) = \dfrac{6!}{3!}
+    = 120$ ([[polinomio-de-maclaurin|desarrollos en cero]]).
+  en: $e^{x^2} = 1 + x^2 + \dfrac{x^4}{2!} + \dfrac{x^6}{3!} + \dots$, so $f^{(6)}(0) = \dfrac{6!}{3!}
+    = 120$ ([[polinomio-de-maclaurin|expansions at zero]]).

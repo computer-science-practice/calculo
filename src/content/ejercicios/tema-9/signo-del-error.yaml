@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- resto-de-taylor
+enunciado:
+  es: ¿Cómo es la aproximación $e^x \approx 1 + x$ para $x \neq 0$?
+  en: What is the approximation $e^x \approx 1 + x$ like for $x \neq 0$?
+opciones:
+- texto:
+    es: Da menos si $x > 0$ y más si $x < 0$
+    en: It gives less if $x > 0$ and more if $x < 0$
+  porque:
+    es: En $-1$ da $0$, menos que $\frac{1}{e}$.
+    en: At $-1$ it gives $0$, less than $\frac{1}{e}$.
+- texto:
+    es: Siempre da más que $e^x$
+    en: It always gives more than $e^x$
+  porque:
+    es: En $1$ da $2$, menos que $e$.
+    en: At $1$ it gives $2$, less than $e$.
+- texto:
+    es: Es exacta
+    en: It is exact
+  porque:
+    es: Solo en $x = 0$.
+    en: Only at $x = 0$.
+- texto:
+    es: Siempre da menos que $e^x$
+    en: It always gives less than $e^x$
+  correcta: true
+  porque:
+    es: El resto es $\frac{e^c}{2}x^2 > 0$.
+    en: The remainder is $\frac{e^c}{2}x^2 > 0$.
+pistas:
+- es: Mira el signo del resto.
+  en: Look at the sign of the remainder.
+explicacion:
+  es: $e^x - (1 + x) = \dfrac{e^c}{2}x^2$, que es positivo ([[resto-de-taylor|resto de Taylor]]). La curva
+    queda por encima de su tangente.
+  en: $e^x - (1 + x) = \dfrac{e^c}{2}x^2$, which is positive ([[resto-de-taylor|Taylor remainder]]). The
+    curve lies above its tangent.

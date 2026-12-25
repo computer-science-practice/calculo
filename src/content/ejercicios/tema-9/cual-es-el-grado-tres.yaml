@@ -1,0 +1,67 @@
+tipo: test
+dificultad: media
+conceptos:
+- polinomio-de-taylor
+enunciado:
+  es: La figura tiene una función y dos de sus polinomios de Taylor en $0$, $P$ y $Q$. ¿Cuál tiene mayor
+    grado?
+  en: The figure has a function and two of its Taylor polynomials at $0$, $P$ and $Q$. Which one has the
+    higher degree?
+figura:
+  grafica:
+    descripcion:
+      es: 'El coseno con dos polinomios de Taylor: P es una parábola que se separa pronto y Q sigue a
+        la curva hasta más lejos.'
+      en: 'The cosine with two Taylor polynomials: P is a parabola that separates soon and Q follows the
+        curve for longer.'
+    x:
+    - -5
+    - 5
+    y:
+    - -3
+    - 3
+    curvas:
+    - f: cos(x)
+      etiqueta: $f$
+    - f: 1 - x^2/2
+      etiqueta: $P$
+      color: 1
+      discontinua: true
+    - f: 1 - x^2/2 + x^4/24
+      etiqueta: $Q$
+      color: 2
+      discontinua: true
+opciones:
+- texto:
+    es: El polinomio $Q$
+    en: The polynomial $Q$
+  correcta: true
+  porque:
+    es: Va pegado a la función durante más tiempo.
+    en: It stays close to the function for longer.
+- texto:
+    es: No se puede saber con la gráfica
+    en: The graph cannot tell
+  porque:
+    es: La calidad de la aproximación da la pista.
+    en: The quality of the approximation is the clue.
+- texto:
+    es: El polinomio $P$
+    en: The polynomial $P$
+  porque:
+    es: Se separa antes de la función.
+    en: It separates from the function sooner.
+- texto:
+    es: Los dos tienen el mismo grado
+    en: Both have the same degree
+  porque:
+    es: Entonces serían el mismo polinomio.
+    en: Then they would be the same polynomial.
+pistas:
+- es: Fíjate en cuál se separa antes.
+  en: See which one separates sooner.
+explicacion:
+  es: Con el mismo centro, al subir el grado mejora la aproximación cerca del punto ([[polinomio-de-taylor|polinomio
+    de Taylor]]). Aquí $f$ es el coseno, $P$ tiene grado $2$ y $Q$, grado $4$.
+  en: With the same centre, raising the degree improves the approximation near the point ([[polinomio-de-taylor|Taylor
+    polynomial]]). Here $f$ is the cosine, $P$ has degree $2$ and $Q$, degree $4$.

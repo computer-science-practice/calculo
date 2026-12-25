@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- metodo-de-newton
+enunciado:
+  es: Con $f(x) = \sqrt[3]{x}$ y $x_0 = 1$, ¿cuánto vale $x_4$ en el método de Newton?
+  en: With $f(x) = \sqrt[3]{x}$ and $x_0 = 1$, what is $x_4$ in Newton's method?
+respuesta:
+  valor: '16'
+etiqueta:
+  es: $x_4 =$
+  en: $x_4 =$
+pistas:
+- es: Simplifica $x_n - \dfrac{f(x_n)}{f'(x_n)}$.
+  en: Simplify $x_n - \dfrac{f(x_n)}{f'(x_n)}$.
+explicacion:
+  es: '$\dfrac{f(x)}{f''(x)} = 3x$, así que $x_{n+1} = -2x_n$: $1, -2, 4, -8, 16$. Se aleja de la solución,
+    que es $0$ ([[metodo-de-newton|método de Newton]]).'
+  en: '$\dfrac{f(x)}{f''(x)} = 3x$, so $x_{n+1} = -2x_n$: $1, -2, 4, -8, 16$. It moves away from the solution,
+    which is $0$ ([[metodo-de-newton|Newton''s method]]).'

@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- metodo-de-newton
+enunciado:
+  es: Da dos pasos del método de Newton para $x^2 - 7 = 0$ con $x_0 = 3$. Escribe $x_2$ con $4$ decimales.
+  en: Take two steps of Newton's method for $x^2 - 7 = 0$ with $x_0 = 3$. Write $x_2$ to $4$ decimal places.
+respuesta:
+  valor: 2,6458
+etiqueta:
+  es: $x_{2} =$
+  en: $x_{2} =$
+decimales: 4
+pistas:
+- es: Guarda todos los decimales de cada paso en la calculadora.
+  en: Keep all the decimals of each step in the calculator.
+explicacion:
+  es: $f'(x) = 2x$. $x_1 = \dfrac{8}{3} \approx 2{,}666667$ y $x_2 \approx 2{,}645833$ ([[metodo-de-newton|método
+    de Newton]]).
+  en: $f'(x) = 2x$. $x_1 = \dfrac{8}{3} \approx 2{,}666667$ and $x_2 \approx 2{,}645833$ ([[metodo-de-newton|Newton's
+    method]]).

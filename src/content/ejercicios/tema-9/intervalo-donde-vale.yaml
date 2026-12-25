@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- resto-de-taylor
+enunciado:
+  es: ¿Para qué valores positivos de $x$ asegura la cota $\dfrac{x^3}{6}$ que $\operatorname{sen} x \approx
+    x$ tiene un error menor que $0{,}036$? Escribe el intervalo $(0; h)$.
+  en: For which positive values of $x$ does the bound $\dfrac{x^3}{6}$ guarantee that $\operatorname{sen}
+    x \approx x$ has an error below $0{,}036$? Write the interval $(0; h)$.
+respuesta:
+  intervalo: (0; 0,6)
+pistas:
+- es: Resuelve $\dfrac{x^3}{6} < 0{,}036$.
+  en: Solve $\dfrac{x^3}{6} < 0{,}036$.
+explicacion:
+  es: $x^3 < 0{,}216 = 0{,}6^3$, es decir, $x < 0{,}6$ ([[resto-de-taylor|resto de Taylor]]).
+  en: $x^3 < 0{,}216 = 0{,}6^3$, that is, $x < 0{,}6$ ([[resto-de-taylor|Taylor remainder]]).

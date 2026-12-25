@@ -1,0 +1,45 @@
+tipo: test
+dificultad: alta
+conceptos:
+- limites-con-taylor
+enunciado:
+  es: Para $\displaystyle\lim_{x \to 0} \frac{\operatorname{tg} x - \operatorname{sen} x}{x^3}$ alguien
+    escribe "$\operatorname{tg} x \approx x$ y $\operatorname{sen} x \approx x$, así que arriba queda
+    $0$ y el límite es $0$". ¿Dónde está el fallo?
+  en: For $\displaystyle\lim_{x \to 0} \frac{\operatorname{tg} x - \operatorname{sen} x}{x^3}$ someone
+    writes "$\operatorname{tg} x \approx x$ and $\operatorname{sen} x \approx x$, so the top becomes $0$
+    and the limit is $0$". Where is the mistake?
+opciones:
+- texto:
+    es: La tangente de $x$ no se parece a $x$ cerca de $0$, así que no vale
+    en: The tangent of $x$ is not similar to $x$ near $0$, so it is not valid
+  porque:
+    es: 'Sí se parece: $\operatorname{tg} x = x + \frac{x^3}{3} + \dots$'
+    en: 'It is: $\operatorname{tg} x = x + \frac{x^3}{3} + \dots$'
+- texto:
+    es: No se pueden usar desarrollos con una resta
+    en: Expansions cannot be used with a subtraction
+  porque:
+    es: Se puede, si se llega al grado suficiente.
+    en: They can, if the degree is high enough.
+- texto:
+    es: 'No hay ningún fallo: el límite es $0$'
+    en: 'There is no mistake: the limit is $0$'
+  porque:
+    es: Con $x = 0{,}1$ el cociente ya da $0{,}50$.
+    en: With $x = 0{,}1$ the quotient already gives $0{,}50$.
+- texto:
+    es: 'Hay que llegar hasta $x^3$: los términos en $x$ se anulan'
+    en: 'We must go up to $x^3$: the terms in $x$ cancel out'
+  correcta: true
+  porque:
+    es: El límite es $\frac{1}{2}$.
+    en: The limit is $\frac{1}{2}$.
+pistas:
+- es: Compara el grado al que ha llegado con el del denominador.
+  en: Compare the degree reached with that of the denominator.
+explicacion:
+  es: $\operatorname{tg} x - \operatorname{sen} x = \left(x + \dfrac{x^3}{3}\right) - \left(x - \dfrac{x^3}{6}\right)
+    + \dots = \dfrac{x^3}{2} + \dots$ ([[limites-con-taylor|límites con desarrollos]]).
+  en: $\operatorname{tg} x - \operatorname{sen} x = \left(x + \dfrac{x^3}{3}\right) - \left(x - \dfrac{x^3}{6}\right)
+    + \dots = \dfrac{x^3}{2} + \dots$ ([[limites-con-taylor|limits using expansions]]).

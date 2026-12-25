@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- metodo-de-newton
+enunciado:
+  es: Da dos pasos del método de Newton para $x^3 - 2x - 5 = 0$ con $x_0 = 2$. Escribe $x_2$ con $4$ decimales.
+  en: Take two steps of Newton's method for $x^3 - 2x - 5 = 0$ with $x_0 = 2$. Write $x_2$ to $4$ decimal
+    places.
+respuesta:
+  valor: 2,0946
+etiqueta:
+  es: $x_{2} =$
+  en: $x_{2} =$
+decimales: 4
+pistas:
+- es: Guarda todos los decimales de cada paso en la calculadora.
+  en: Keep all the decimals of each step in the calculator.
+explicacion:
+  es: $f'(x) = 3x^2 - 2$. $x_1 = 2{,}1$ y $x_2 \approx 2{,}094568$ ([[metodo-de-newton|método de Newton]]).
+  en: $f'(x) = 3x^2 - 2$. $x_1 = 2{,}1$ and $x_2 \approx 2{,}094568$ ([[metodo-de-newton|Newton's method]]).

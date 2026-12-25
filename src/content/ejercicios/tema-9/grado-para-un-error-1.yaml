@@ -1,0 +1,26 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- resto-de-taylor
+enunciado:
+  es: Se quiere aproximar $e^x$ en $x = 1$ con su polinomio de Taylor en $0$. Usando que $e^c < 3$ entre
+    $0$ y $1$, ¿cuál es el menor grado que asegura un error menor que $0{,}0001$?
+  en: We want to approximate $e^x$ at $x = 1$ with its Taylor polynomial at $0$. Using that $e^c < 3$
+    between $0$ and $1$, what is the smallest degree that guarantees an error below $0{,}0001$?
+respuesta:
+  valor: '7'
+etiqueta:
+  es: $n =$
+  en: $n =$
+naturales:
+- n
+variables:
+- n
+pistas:
+- es: Prueba valores de $n$ en $\dfrac{3 \cdot 1^{n+1}}{(n + 1)!}$.
+  en: Try values of $n$ in $\dfrac{3 \cdot 1^{n+1}}{(n + 1)!}$.
+explicacion:
+  es: Con $n = 6$ la cota es $0{,}0005952$, demasiado grande; con $n = 7$ es $0{,}0000744$ ([[resto-de-taylor|resto
+    de Taylor]]).
+  en: With $n = 6$ the bound is $0{,}0005952$, too large; with $n = 7$ it is $0{,}0000744$ ([[resto-de-taylor|Taylor
+    remainder]]).

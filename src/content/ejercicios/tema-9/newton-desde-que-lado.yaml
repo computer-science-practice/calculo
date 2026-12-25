@@ -1,0 +1,72 @@
+tipo: test
+dificultad: alta
+conceptos:
+- metodo-de-newton
+enunciado:
+  es: $f$ es creciente y convexa ($\cup$), con una solución en $s$. Si se empieza en $x_0 > s$, ¿qué hacen
+    los valores $x_1, x_2, \dots$?
+  en: $f$ is increasing and convex ($\cup$), with a solution at $s$. If we start at $x_0 > s$, what do
+    the values $x_1, x_2, \dots$ do?
+figura:
+  grafica:
+    descripcion:
+      es: Curva creciente y convexa que corta al eje en s, con la tangente en un punto x₀ a la derecha
+        de s; la tangente corta al eje entre s y x₀.
+      en: Increasing convex curve crossing the axis at s, with the tangent at a point x₀ to the right
+        of s; the tangent crosses the axis between s and x₀.
+    x:
+    - 0
+    - 5
+    y:
+    - -3
+    - 8
+    curvas:
+    - f: (x^2 - 4)/2
+      desde: 0
+      hasta: 5
+    - f: 4x - 10
+      color: 1
+      discontinua: true
+    puntos:
+    - x: 2
+      y: 0
+      etiqueta: $s$
+    - x: 4
+      y: 6
+    - x: 2.5
+      y: 0
+      etiqueta: $x_1$
+opciones:
+- texto:
+    es: Se alejan de $s$ hacia la derecha
+    en: They move away from $s$ to the right
+  porque:
+    es: '$f(x_n) > 0$ y $f''(x_n) > 0$: cada paso resta.'
+    en: '$f(x_n) > 0$ and $f''(x_n) > 0$: each step subtracts.'
+- texto:
+    es: Pasan a la izquierda de $s$ en el primer paso
+    en: They go to the left of $s$ at the first step
+  porque:
+    es: Ahí la tangente ya sería negativa.
+    en: The tangent would already be negative there.
+- texto:
+    es: Bajan hacia $s$ sin pasarse nunca
+    en: They go down towards $s$ and never go past it
+  correcta: true
+  porque:
+    es: La tangente queda por debajo de la curva.
+    en: The tangent lies below the curve.
+- texto:
+    es: Saltan de un lado a otro de $s$
+    en: They jump from one side of $s$ to the other
+  porque:
+    es: La tangente corta al eje siempre a la derecha de $s$.
+    en: The tangent always crosses the axis to the right of $s$.
+pistas:
+- es: Una curva convexa queda por encima de sus tangentes.
+  en: A convex curve lies above its tangents.
+explicacion:
+  es: 'En $s$ la tangente vale menos que $f(s) = 0$, así que corta al eje después de $s$: $s \leq x_{n+1}
+    < x_n$ ([[metodo-de-newton|método de Newton]]).'
+  en: 'At $s$ the tangent is less than $f(s) = 0$, so it crosses the axis after $s$: $s \leq x_{n+1} <
+    x_n$ ([[metodo-de-newton|Newton''s method]]).'

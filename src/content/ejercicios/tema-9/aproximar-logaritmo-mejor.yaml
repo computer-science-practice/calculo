@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- polinomio-de-maclaurin
+enunciado:
+  es: Con $\ln\dfrac{1 + x}{1 - x}$ se calculan logaritmos muy bien. ¿Cuál es su desarrollo en $0$ hasta
+    $x^5$?
+  en: Logarithms can be calculated very well with $\ln\dfrac{1 + x}{1 - x}$. What is its expansion at
+    $0$ up to $x^5$?
+respuesta:
+  valor: 2x + 2x^3/3 + 2x^5/5
+variables:
+- x
+pistas:
+- es: Es $\ln(1 + x) - \ln(1 - x)$.
+  en: It is $\ln(1 + x) - \ln(1 - x)$.
+explicacion:
+  es: En $\ln(1 - x) = -x - \dfrac{x^2}{2} - \dfrac{x^3}{3} - \dots$ todos los signos son negativos. Al
+    restar, las potencias pares se anulan y las impares se suman ([[polinomio-de-maclaurin|desarrollos
+    en cero]]).
+  en: In $\ln(1 - x) = -x - \dfrac{x^2}{2} - \dfrac{x^3}{3} - \dots$ every sign is negative. When subtracting,
+    even powers cancel out and odd powers add up ([[polinomio-de-maclaurin|expansions at zero]]).

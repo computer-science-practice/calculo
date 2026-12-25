@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- polinomio-de-taylor
+enunciado:
+  es: Escribe el polinomio de Taylor de grado $2$ de $f(x) = \dfrac{1}{x^2}$ en $a = 1$.
+  en: Write the Taylor polynomial of degree $2$ of $f(x) = \dfrac{1}{x^2}$ at $a = 1$.
+respuesta:
+  valor: 1 - 2 (x - 1) + 3 (x - 1)^2
+etiqueta:
+  es: $P_{2}(x) =$
+  en: $P_{2}(x) =$
+variables:
+- x
+pistas:
+- es: Deriva y sustituye en $1$; no olvides los factoriales.
+  en: Differentiate and substitute at $1$; do not forget the factorials.
+explicacion:
+  es: Los valores de $f, f', \dots$ en $1$ son $1$, $-2$, $6$. Se dividen por los factoriales y queda
+    $1 - 2(x - 1) + 3(x - 1)^2$ ([[polinomio-de-taylor|polinomio de Taylor]]).
+  en: The values of $f, f', \dots$ at $1$ are $1$, $-2$, $6$. Dividing by the factorials gives $1 - 2(x
+    - 1) + 3(x - 1)^2$ ([[polinomio-de-taylor|Taylor polynomial]]).

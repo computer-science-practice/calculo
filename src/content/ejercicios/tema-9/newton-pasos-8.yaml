@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- metodo-de-newton
+enunciado:
+  es: Da un paso del método de Newton para $\ln x - 1 = 0$ con $x_0 = 3$. Escribe $x_1$ con $4$ decimales.
+  en: Take one step of Newton's method for $\ln x - 1 = 0$ with $x_0 = 3$. Write $x_1$ to $4$ decimal
+    places.
+respuesta:
+  valor: 2,7042
+etiqueta:
+  es: $x_{1} =$
+  en: $x_{1} =$
+decimales: 4
+pistas:
+- es: Guarda todos los decimales de cada paso en la calculadora.
+  en: Keep all the decimals of each step in the calculator.
+explicacion:
+  es: $f'(x) = \dfrac{1}{x}$. $x_1 = 3 - \dfrac{\ln 3 - 1}{1/3} \approx 2{,}704163$ ([[metodo-de-newton|método
+    de Newton]]).
+  en: $f'(x) = \dfrac{1}{x}$. $x_1 = 3 - \dfrac{\ln 3 - 1}{1/3} \approx 2{,}704163$ ([[metodo-de-newton|Newton's
+    method]]).

@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- polinomio-de-maclaurin
+enunciado:
+  es: Escribe el desarrollo de $e^x \operatorname{sen} x$ en $0$ hasta grado $3$.
+  en: Write the expansion of $e^x \operatorname{sen} x$ at $0$ up to degree $3$.
+respuesta:
+  valor: x + x^2 + (1/3) x^3
+variables:
+- x
+pistas:
+- es: 'No hace falta derivar: usa los desarrollos conocidos.'
+  en: 'There is no need to differentiate: use the known expansions.'
+explicacion:
+  es: 'Aquí se multiplican los dos y se quitan los términos de grado mayor que $3$: $x + x^2 + \dfrac{1}{3}x^3$
+    ([[polinomio-de-maclaurin|desarrollos en cero]]).'
+  en: 'Here the two are multiplied and the terms of degree higher than $3$ are dropped: $x + x^2 + \dfrac{1}{3}x^3$
+    ([[polinomio-de-maclaurin|expansions at zero]]).'

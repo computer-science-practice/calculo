@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- metodo-de-newton
+enunciado:
+  es: Da un paso del método de Newton para $f(x) = x^3 + x - 3$ con $x_0 = 1$. Escribe $x_1$ exacto.
+  en: Take one step of Newton's method for $f(x) = x^3 + x - 3$ with $x_0 = 1$. Write $x_1$ exactly.
+respuesta:
+  valor: 5/4
+etiqueta:
+  es: $x_1 =$
+  en: $x_1 =$
+pistas:
+- es: $x_1 = x_0 - \dfrac{f(x_0)}{f'(x_0)}$.
+  en: $x_1 = x_0 - \dfrac{f(x_0)}{f'(x_0)}$.
+explicacion:
+  es: $f(1) = -1$ y $f'(1) = 4$. Entonces $x_1 = 1 - \dfrac{-1}{4} = \dfrac{5}{4}$ ([[metodo-de-newton|método
+    de Newton]]).
+  en: $f(1) = -1$ and $f'(1) = 4$. So $x_1 = 1 - \dfrac{-1}{4} = \dfrac{5}{4}$ ([[metodo-de-newton|Newton's
+    method]]).

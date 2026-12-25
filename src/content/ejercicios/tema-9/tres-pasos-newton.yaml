@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- metodo-de-newton
+enunciado:
+  es: Halla la solución de $x + \ln x = 0$ con $4$ decimales, con el método de Newton desde $x_0 = 0{,}5$.
+  en: Find the solution of $x + \ln x = 0$ to $4$ decimal places, using Newton's method from $x_0 = 0{,}5$.
+respuesta:
+  valor: 0,5671
+etiqueta:
+  es: $x \approx$
+  en: $x \approx$
+decimales: 4
+pistas:
+- es: $f'(x) = 1 + \dfrac{1}{x}$. Repite hasta que los decimales no cambien.
+  en: $f'(x) = 1 + \dfrac{1}{x}$. Repeat until the decimals do not change.
+explicacion:
+  es: $x_1 = 0{,}5 - \dfrac{0{,}5 + \ln 0{,}5}{3} \approx 0{,}564382$, $x_2 \approx 0{,}567139$ y $x_3
+    \approx 0{,}567143$ ([[metodo-de-newton|método de Newton]]).
+  en: $x_1 = 0{,}5 - \dfrac{0{,}5 + \ln 0{,}5}{3} \approx 0{,}564382$, $x_2 \approx 0{,}567139$ and $x_3
+    \approx 0{,}567143$ ([[metodo-de-newton|Newton's method]]).

@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- limites-con-taylor
+enunciado:
+  es: Halla $a$ y $b$ para que $\displaystyle\lim_{x \to 0} \frac{e^x - 1 - ax - bx^2}{x^3}$ sea un número.
+  en: Find $a$ and $b$ so that $\displaystyle\lim_{x \to 0} \frac{e^x - 1 - ax - bx^2}{x^3}$ is a number.
+respuesta:
+  punto:
+  - '1'
+  - 1/2
+etiqueta:
+  es: $(a, b) =$
+  en: $(a, b) =$
+pistas:
+- es: Los términos en $x$ y en $x^2$ tienen que desaparecer.
+  en: The terms in $x$ and $x^2$ must disappear.
+explicacion:
+  es: Arriba queda $(1 - a)x + \left(\dfrac{1}{2} - b\right)x^2 + \dfrac{x^3}{6} + \dots$ Los dos primeros
+    coeficientes tienen que ser $0$, y el límite es $\dfrac{1}{6}$ ([[limites-con-taylor|límites con desarrollos]]).
+  en: The top becomes $(1 - a)x + \left(\dfrac{1}{2} - b\right)x^2 + \dfrac{x^3}{6} + \dots$ The first
+    two coefficients must be $0$, and the limit is $\dfrac{1}{6}$ ([[limites-con-taylor|limits using expansions]]).

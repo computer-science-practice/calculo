@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- metodo-de-newton
+enunciado:
+  es: Da dos pasos del método de Newton para $x^2 - 3 = 0$ con $x_0 = 2$. Escribe $x_2$ con $4$ decimales.
+  en: Take two steps of Newton's method for $x^2 - 3 = 0$ with $x_0 = 2$. Write $x_2$ to $4$ decimal places.
+respuesta:
+  valor: 1,7321
+etiqueta:
+  es: $x_{2} =$
+  en: $x_{2} =$
+decimales: 4
+pistas:
+- es: Guarda todos los decimales de cada paso en la calculadora.
+  en: Keep all the decimals of each step in the calculator.
+explicacion:
+  es: $f'(x) = 2x$. $x_1 = 1{,}75$ y $x_2 \approx 1{,}732143$ ([[metodo-de-newton|método de Newton]]).
+  en: $f'(x) = 2x$. $x_1 = 1{,}75$ and $x_2 \approx 1{,}732143$ ([[metodo-de-newton|Newton's method]]).

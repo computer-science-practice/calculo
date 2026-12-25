@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- resto-de-taylor
+enunciado:
+  es: ¿Qué es el resto de Taylor $R_n(x)$?
+  en: What is the Taylor remainder $R_n(x)$?
+opciones:
+- texto:
+    es: El valor de la derivada $f^{(n)}(a)$
+    en: The value of the derivative $f^{(n)}(a)$
+  porque:
+    es: Sirve para calcular el polinomio.
+    en: It is used to calculate the polynomial.
+- texto:
+    es: El último término del polinomio $P_n(x)$
+    en: The last term of the polynomial $P_n(x)$
+  porque:
+    es: Ese término forma parte de la aproximación.
+    en: That term is part of the approximation.
+- texto:
+    es: La diferencia $f(x) - P_n(x)$
+    en: The difference $f(x) - P_n(x)$
+  correcta: true
+  porque:
+    es: Es el error de la aproximación.
+    en: It is the error of the approximation.
+- texto:
+    es: El cociente $\dfrac{f(x)}{P_n(x)}$
+    en: The quotient $\dfrac{f(x)}{P_n(x)}$
+  porque:
+    es: El error se mide restando.
+    en: The error is measured by subtracting.
+pistas:
+- es: ¿Qué falta para llegar de $P_n(x)$ a $f(x)$?
+  en: What is missing to get from $P_n(x)$ to $f(x)$?
+explicacion:
+  es: '$f(x) = P_n(x) + R_n(x)$: el [[resto-de-taylor|resto]] es lo que se pierde al usar el polinomio.'
+  en: '$f(x) = P_n(x) + R_n(x)$: the [[resto-de-taylor|remainder]] is what is lost by using the polynomial.'

@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- polinomio-de-maclaurin
+enunciado:
+  es: Escribe el desarrollo de $\ln(1 + x^2)$ en $0$ hasta grado $4$.
+  en: Write the expansion of $\ln(1 + x^2)$ at $0$ up to degree $4$.
+respuesta:
+  valor: x^2 - (1/2) x^4
+variables:
+- x
+pistas:
+- es: 'No hace falta derivar: usa los desarrollos conocidos.'
+  en: 'There is no need to differentiate: use the known expansions.'
+explicacion:
+  es: 'Aquí se pone $x^2$ en el de $\ln(1 + x)$: $x^2 - \dfrac{1}{2}x^4$ ([[polinomio-de-maclaurin|desarrollos
+    en cero]]).'
+  en: 'Here $x^2$ is put into that of $\ln(1 + x)$: $x^2 - \dfrac{1}{2}x^4$ ([[polinomio-de-maclaurin|expansions
+    at zero]]).'

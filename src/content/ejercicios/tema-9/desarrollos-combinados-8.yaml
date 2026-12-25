@@ -1,0 +1,18 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- polinomio-de-maclaurin
+enunciado:
+  es: Escribe el desarrollo de $\cos x - e^x$ en $0$ hasta grado $3$.
+  en: Write the expansion of $\cos x - e^x$ at $0$ up to degree $3$.
+respuesta:
+  valor: -x - x^2 - (1/6) x^3
+variables:
+- x
+pistas:
+- es: 'No hace falta derivar: usa los desarrollos conocidos.'
+  en: 'There is no need to differentiate: use the known expansions.'
+explicacion:
+  es: 'Aquí se restan los dos: $-x - x^2 - \dfrac{1}{6}x^3$ ([[polinomio-de-maclaurin|desarrollos en cero]]).'
+  en: 'Here the two are subtracted: $-x - x^2 - \dfrac{1}{6}x^3$ ([[polinomio-de-maclaurin|expansions
+    at zero]]).'

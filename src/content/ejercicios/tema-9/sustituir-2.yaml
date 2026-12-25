@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- polinomio-de-maclaurin
+enunciado:
+  es: Escribe el desarrollo de $\operatorname{sen}(3x)$ en $0$ hasta el término en $x^3$.
+  en: Write the expansion of $\operatorname{sen}(3x)$ at $0$ up to the term in $x^3$.
+respuesta:
+  valor: 3 x - (9/2) x^3
+variables:
+- x
+pistas:
+- es: Parte del desarrollo de $\operatorname{sen} x$ y sustituye.
+  en: Start from the expansion of $\operatorname{sen} x$ and substitute.
+explicacion:
+  es: 'En el de $\operatorname{sen} x$ se pone $3x$ donde había $x$: queda $3x - \dfrac{9}{2}x^3$ ([[polinomio-de-maclaurin|desarrollos
+    en cero]]).'
+  en: 'In that of $\operatorname{sen} x$ we put $3x$ where $x$ was: we get $3x - \dfrac{9}{2}x^3$ ([[polinomio-de-maclaurin|expansions
+    at zero]]).'

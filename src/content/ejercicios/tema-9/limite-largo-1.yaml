@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- limites-con-taylor
+enunciado:
+  es: Calcula $\displaystyle\lim_{x \to 0} \frac{\operatorname{sen} x - x + \dfrac{x^3}{6}}{x^5}$.
+  en: Find $\displaystyle\lim_{x \to 0} \frac{\operatorname{sen} x - x + \dfrac{x^3}{6}}{x^5}$.
+respuesta:
+  valor: 1/120
+pistas:
+- es: 'Con L''Hôpital habría que derivar $5$ veces: usa desarrollos.'
+  en: 'With L''Hôpital you would differentiate $5$ times: use expansions.'
+- es: Escribe cada desarrollo hasta el término en $x^5$.
+  en: Write each expansion up to the term in $x^5$.
+explicacion:
+  es: Los términos de grado menor que $5$ se anulan y arriba queda $\dfrac{x^5}{120} + \dots$ El límite
+    es ese coeficiente ([[limites-con-taylor|límites con desarrollos]]).
+  en: The terms of degree lower than $5$ cancel out and the top becomes $\dfrac{x^5}{120} + \dots$ The
+    limit is that coefficient ([[limites-con-taylor|limits using expansions]]).

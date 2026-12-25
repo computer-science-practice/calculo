@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- resto-de-taylor
+enunciado:
+  es: Se aproxima $\cos x$ en $x = 0{,}5$ con su polinomio de Taylor de grado $3$ en $0$. ¿Qué cota del
+    error da el resto, con la menor $M$ posible en el intervalo entre $0$ y $x$? Escríbela exacta.
+  en: We approximate $\cos x$ at $x = 0{,}5$ with its Taylor polynomial of degree $3$ at $0$. Which error
+    bound does the remainder give, with the smallest possible $M$ on the interval between $0$ and $x$?
+    Write it exactly.
+respuesta:
+  valor: 1/384
+pistas:
+- es: Acota la derivada de orden $4$ entre $0$ y $x$.
+  en: Bound the derivative of order $4$ between $0$ and $x$.
+explicacion:
+  es: La derivada cuarta es $\cos x$, así que $M = 1$ y el error no pasa de $\dfrac{1 \cdot 0{,}5^4}{4!}
+    = \dfrac{1}{384}$ ([[resto-de-taylor|resto de Taylor]]).
+  en: The fourth derivative is $\cos x$, so $M = 1$ and the error does not exceed $\dfrac{1 \cdot 0{,}5^4}{4!}
+    = \dfrac{1}{384}$ ([[resto-de-taylor|Taylor remainder]]).

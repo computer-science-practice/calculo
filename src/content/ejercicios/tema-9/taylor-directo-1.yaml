@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- polinomio-de-taylor
+enunciado:
+  es: Escribe el polinomio de Taylor de grado $2$ de $f(x) = e^x$ en $a = 0$.
+  en: Write the Taylor polynomial of degree $2$ of $f(x) = e^x$ at $a = 0$.
+respuesta:
+  valor: 1 + x + (1/2) x^2
+etiqueta:
+  es: $P_{2}(x) =$
+  en: $P_{2}(x) =$
+variables:
+- x
+pistas:
+- es: Calcula las derivadas en $0$ y divide cada una por su factorial.
+  en: Find the derivatives at $0$ and divide each one by its factorial.
+explicacion:
+  es: Los valores $f(0), f'(0), \dots$ son $1$, $1$, $1$. Al dividir por $0!, 1!, \dots$ queda $P_{2}(x)
+    = 1 + x + \dfrac{1}{2}x^2$ ([[polinomio-de-taylor|polinomio de Taylor]]).
+  en: The values $f(0), f'(0), \dots$ are $1$, $1$, $1$. Dividing by $0!, 1!, \dots$ gives $P_{2}(x) =
+    1 + x + \dfrac{1}{2}x^2$ ([[polinomio-de-taylor|Taylor polynomial]]).

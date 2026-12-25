@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- limites-con-taylor
+enunciado:
+  es: ¿Cuál de estos límites se hace con desarrollos llegando solo hasta $x^2$?
+  en: Which of these limits can be done with expansions going only up to $x^2$?
+opciones:
+- texto:
+    es: El de $\dfrac{1 - \cos x}{x^2}$
+    en: That of $\dfrac{1 - \cos x}{x^2}$
+  correcta: true
+  porque:
+    es: Arriba queda ya $\frac{x^2}{2}$.
+    en: The top already leaves $\frac{x^2}{2}$.
+- texto:
+    es: El de $\dfrac{x - \operatorname{sen} x}{x^3}$
+    en: That of $\dfrac{x - \operatorname{sen} x}{x^3}$
+  porque:
+    es: Hay que llegar a $x^3$.
+    en: We must go up to $x^3$.
+- texto:
+    es: El de $\dfrac{\operatorname{tg} x - x}{x^3}$
+    en: That of $\dfrac{\operatorname{tg} x - x}{x^3}$
+  porque:
+    es: Hay que llegar a $x^3$.
+    en: We must go up to $x^3$.
+- texto:
+    es: El de $\dfrac{\cos x - 1 + \frac{x^2}{2}}{x^4}$
+    en: That of $\dfrac{\cos x - 1 + \frac{x^2}{2}}{x^4}$
+  porque:
+    es: Hay que llegar a $x^4$.
+    en: We must go up to $x^4$.
+pistas:
+- es: Mira el exponente del denominador.
+  en: Look at the exponent of the denominator.
+explicacion:
+  es: Hay que desarrollar hasta el grado del denominador; con $x^2$ basta en el primero, que tiende a
+    $\dfrac{1}{2}$ ([[limites-con-taylor|límites con desarrollos]]).
+  en: We must expand up to the degree of the denominator; $x^2$ is enough in the first one, which tends
+    to $\dfrac{1}{2}$ ([[limites-con-taylor|limits using expansions]]).

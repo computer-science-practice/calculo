@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- metodo-de-newton
+enunciado:
+  es: Da dos pasos del método de Newton para $\cos x - x = 0$ con $x_0 = 1$. Escribe $x_2$ con $4$ decimales.
+  en: Take two steps of Newton's method for $\cos x - x = 0$ with $x_0 = 1$. Write $x_2$ to $4$ decimal
+    places.
+respuesta:
+  valor: 0,7391
+etiqueta:
+  es: $x_{2} =$
+  en: $x_{2} =$
+decimales: 4
+pistas:
+- es: Guarda todos los decimales de cada paso en la calculadora.
+  en: Keep all the decimals of each step in the calculator.
+explicacion:
+  es: $f'(x) = -\operatorname{sen} x - 1$. $x_1 \approx 0{,}750364$ y $x_2 \approx 0{,}739113$ ([[metodo-de-newton|método
+    de Newton]]).
+  en: $f'(x) = -\operatorname{sen} x - 1$. $x_1 \approx 0{,}750364$ and $x_2 \approx 0{,}739113$ ([[metodo-de-newton|Newton's
+    method]]).

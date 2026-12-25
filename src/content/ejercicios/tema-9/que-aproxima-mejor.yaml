@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- polinomio-de-taylor
+enunciado:
+  es: ¿Dónde se parece más a $f$ su polinomio de Taylor en $a = 2$?
+  en: Where is its Taylor polynomial at $a = 2$ most similar to $f$?
+opciones:
+- texto:
+    es: Cerca de $x = 0$
+    en: Near $x = 0$
+  porque:
+    es: Eso pasa con el polinomio en $0$.
+    en: That happens with the polynomial at $0$.
+- texto:
+    es: Igual en todos los puntos
+    en: The same at every point
+  porque:
+    es: El error depende de $(x - 2)^{n+1}$.
+    en: The error depends on $(x - 2)^{n+1}$.
+- texto:
+    es: Cerca de $x = 2$
+    en: Near $x = 2$
+  correcta: true
+  porque:
+    es: Ahí coinciden el valor y las derivadas.
+    en: The value and the derivatives match there.
+- texto:
+    es: Cuando $x$ es muy grande
+    en: When $x$ is very large
+  porque:
+    es: Lejos del centro el error suele crecer.
+    en: Far from the centre the error usually grows.
+pistas:
+- es: Mira el factor $(x - a)^{n+1}$ del resto.
+  en: Look at the factor $(x - a)^{n+1}$ of the remainder.
+explicacion:
+  es: El resto es pequeño si $x - 2$ es pequeño ([[resto-de-taylor|resto de Taylor]]).
+  en: The remainder is small if $x - 2$ is small ([[resto-de-taylor|Taylor remainder]]).

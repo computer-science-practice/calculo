@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- limites-con-taylor
+enunciado:
+  es: Calcula $\displaystyle\lim_{x \to 0} \frac{\ln(1 + x) - xe^{-\frac{x}{2}}}{x^3}$.
+  en: Find $\displaystyle\lim_{x \to 0} \frac{\ln(1 + x) - xe^{-\frac{x}{2}}}{x^3}$.
+respuesta:
+  valor: 5/24
+pistas:
+- es: 'Con L''Hôpital habría que derivar $3$ veces: usa desarrollos.'
+  en: 'With L''Hôpital you would differentiate $3$ times: use expansions.'
+- es: Escribe cada desarrollo hasta el término en $x^3$.
+  en: Write each expansion up to the term in $x^3$.
+explicacion:
+  es: Los términos de grado menor que $3$ se anulan y arriba queda $\dfrac{5x^3}{24} + \dots$ El límite
+    es ese coeficiente ([[limites-con-taylor|límites con desarrollos]]).
+  en: The terms of degree lower than $3$ cancel out and the top becomes $\dfrac{5x^3}{24} + \dots$ The
+    limit is that coefficient ([[limites-con-taylor|limits using expansions]]).

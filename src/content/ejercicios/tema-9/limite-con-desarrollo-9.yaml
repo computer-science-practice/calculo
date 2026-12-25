@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- limites-con-taylor
+enunciado:
+  es: Calcula con desarrollos $\displaystyle\lim_{x \to 0} \frac{\cos x - 1 + \dfrac{x^2}{2}}{x^4}$.
+  en: Use expansions to find $\displaystyle\lim_{x \to 0} \frac{\cos x - 1 + \dfrac{x^2}{2}}{x^4}$.
+respuesta:
+  valor: 1/24
+pistas:
+- es: Desarrolla hasta que quede un término en $x^4$.
+  en: Expand until a term in $x^4$ is left.
+explicacion:
+  es: 'El primer término que queda arriba es $\dfrac{x^4}{24}$ y abajo, $x^4$: el límite es el cociente
+    de los coeficientes ([[limites-con-taylor|límites con desarrollos]]).'
+  en: 'The first term left at the top is $\dfrac{x^4}{24}$ and at the bottom, $x^4$: the limit is the
+    quotient of the coefficients ([[limites-con-taylor|limits using expansions]]).'

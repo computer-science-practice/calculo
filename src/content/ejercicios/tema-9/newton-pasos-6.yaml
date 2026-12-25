@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- metodo-de-newton
+enunciado:
+  es: Da dos pasos del método de Newton para $e^x + x = 0$ con $x_0 = 0$. Escribe $x_2$ con $4$ decimales.
+  en: Take two steps of Newton's method for $e^x + x = 0$ with $x_0 = 0$. Write $x_2$ to $4$ decimal places.
+respuesta:
+  valor: -0,5663
+etiqueta:
+  es: $x_{2} =$
+  en: $x_{2} =$
+decimales: 4
+pistas:
+- es: Guarda todos los decimales de cada paso en la calculadora.
+  en: Keep all the decimals of each step in the calculator.
+explicacion:
+  es: $f'(x) = e^x + 1$. $x_1 = -0{,}5$ y $x_2 \approx -0{,}566311$ ([[metodo-de-newton|método de Newton]]).
+  en: $f'(x) = e^x + 1$. $x_1 = -0{,}5$ and $x_2 \approx -0{,}566311$ ([[metodo-de-newton|Newton's method]]).

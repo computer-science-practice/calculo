@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- polinomio-de-taylor
+enunciado:
+  es: Escribe el polinomio de Taylor de grado $3$ de $f(x) = \operatorname{tg} x$ en $a = 0$.
+  en: Write the Taylor polynomial of degree $3$ of $f(x) = \operatorname{tg} x$ at $a = 0$.
+respuesta:
+  valor: x + (1/3) x^3
+etiqueta:
+  es: $P_{3}(x) =$
+  en: $P_{3}(x) =$
+variables:
+- x
+pistas:
+- es: Deriva y sustituye en $0$; no olvides los factoriales.
+  en: Differentiate and substitute at $0$; do not forget the factorials.
+explicacion:
+  es: Los valores de $f, f', \dots$ en $0$ son $0$, $1$, $0$, $2$. Se dividen por los factoriales y queda
+    $x + \dfrac{1}{3}x^3$ ([[polinomio-de-taylor|polinomio de Taylor]]).
+  en: The values of $f, f', \dots$ at $0$ are $0$, $1$, $0$, $2$. Dividing by the factorials gives $x
+    + \dfrac{1}{3}x^3$ ([[polinomio-de-taylor|Taylor polynomial]]).

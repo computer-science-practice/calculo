@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- polinomio-de-taylor
+enunciado:
+  es: El polinomio de Taylor de grado $2$ de $f$ en $0$ es $4 + x - 3x^2$. ¿Cómo es $f$ cerca de $0$?
+  en: The Taylor polynomial of degree $2$ of $f$ at $0$ is $4 + x - 3x^2$. What is $f$ like near $0$?
+opciones:
+- texto:
+    es: Creciente y convexa ($\cup$)
+    en: Increasing and convex ($\cup$)
+  porque:
+    es: $f''(0) = -6$, negativa.
+    en: $f''(0) = -6$, negative.
+- texto:
+    es: Creciente y cóncava ($\cap$)
+    en: Increasing and concave ($\cap$)
+  correcta: true
+  porque:
+    es: $f'(0) = 1$ y $f''(0) = -6$.
+    en: $f'(0) = 1$ and $f''(0) = -6$.
+- texto:
+    es: Decreciente y cóncava ($\cap$)
+    en: Decreasing and concave ($\cap$)
+  porque:
+    es: $f'(0) = 1$, positiva.
+    en: $f'(0) = 1$, positive.
+- texto:
+    es: Decreciente y convexa ($\cup$)
+    en: Decreasing and convex ($\cup$)
+  porque:
+    es: Los dos signos son los contrarios.
+    en: Both signs are the opposite.
+pistas:
+- es: Cada coeficiente da el signo de una derivada.
+  en: Each coefficient gives the sign of a derivative.
+explicacion:
+  es: El coeficiente de $x$ es $f'(0) = 1 > 0$ y el de $x^2$ es $\dfrac{f''(0)}{2} = -3 < 0$ ([[polinomio-de-taylor|polinomio
+    de Taylor]]).
+  en: The coefficient of $x$ is $f'(0) = 1 > 0$ and that of $x^2$ is $\dfrac{f''(0)}{2} = -3 < 0$ ([[polinomio-de-taylor|Taylor
+    polynomial]]).

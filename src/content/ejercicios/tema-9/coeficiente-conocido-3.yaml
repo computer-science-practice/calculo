@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- polinomio-de-maclaurin
+enunciado:
+  es: ¿Qué coeficiente tiene $x^4$ en el desarrollo de $\cos x$ en $0$?
+  en: What is the coefficient of $x^4$ in the expansion of $\cos x$ at $0$?
+respuesta:
+  valor: 1/24
+pistas:
+- es: Repasa la tabla de desarrollos en $0$.
+  en: Go over the table of expansions at $0$.
+explicacion:
+  es: 'El coseno solo tiene potencias pares, con los signos alternados y factoriales: aquí es $\dfrac{1}{24}$
+    ([[polinomio-de-maclaurin|desarrollos en cero]]).'
+  en: 'The cosine only has even powers, with alternating signs and factorials: here it is $\dfrac{1}{24}$
+    ([[polinomio-de-maclaurin|expansions at zero]]).'

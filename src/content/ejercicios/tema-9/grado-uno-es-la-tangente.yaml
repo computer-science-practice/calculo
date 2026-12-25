@@ -1,0 +1,31 @@
+tipo: test
+dificultad: baja
+conceptos:
+- polinomio-de-taylor
+enunciado:
+  es: ¿Verdadero o falso? El polinomio de Taylor de grado $1$ de $f$ en $a$ es la recta tangente a la
+    gráfica en ese punto.
+  en: True or false? The Taylor polynomial of degree $1$ of $f$ at $a$ is the tangent line to the graph
+    at that point.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+pistas:
+- es: Escribe los dos primeros términos.
+  en: Write the first two terms.
+explicacion:
+  es: $P_1(x) = f(a) + f'(a)(x - a)$, que es la ecuación de la tangente ([[polinomio-de-taylor|polinomio
+    de Taylor]]).
+  en: $P_1(x) = f(a) + f'(a)(x - a)$, which is the equation of the tangent ([[polinomio-de-taylor|Taylor
+    polynomial]]).

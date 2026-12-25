@@ -1,0 +1,40 @@
+tipo: test
+dificultad: media
+conceptos:
+- polinomio-de-maclaurin
+enunciado:
+  es: $f$ es una función impar con todas sus derivadas. ¿Qué términos tiene su desarrollo en $0$?
+  en: $f$ is an odd function with derivatives of every order. Which terms does its expansion at $0$ have?
+opciones:
+- texto:
+    es: Solo potencias impares
+    en: Only odd powers
+  correcta: true
+  porque:
+    es: Como el seno.
+    en: Like the sine.
+- texto:
+    es: Solo potencias pares
+    en: Only even powers
+  porque:
+    es: Eso pasa con las funciones pares, como el coseno.
+    en: That happens with even functions, such as the cosine.
+- texto:
+    es: 'Ninguna: el desarrollo es $0$'
+    en: 'None: the expansion is $0$'
+  porque:
+    es: El seno no es $0$.
+    en: The sine is not $0$.
+- texto:
+    es: Todas las potencias
+    en: All powers
+  porque:
+    es: Los términos pares no cambian de signo con $-x$.
+    en: Even terms do not change sign with $-x$.
+pistas:
+- es: El desarrollo también tiene que cambiar de signo al cambiar $x$ por $-x$.
+  en: The expansion must also change sign when $x$ is replaced with $-x$.
+explicacion:
+  es: Las potencias pares no cambian de signo, así que no pueden aparecer ([[polinomio-de-maclaurin|desarrollos
+    en cero]]).
+  en: Even powers do not change sign, so they cannot appear ([[polinomio-de-maclaurin|expansions at zero]]).

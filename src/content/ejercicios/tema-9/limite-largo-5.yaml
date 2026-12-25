@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- limites-con-taylor
+enunciado:
+  es: Calcula $\displaystyle\lim_{x \to 0} \frac{e^x - \dfrac{1}{1 - x}}{x^2}$.
+  en: Find $\displaystyle\lim_{x \to 0} \frac{e^x - \dfrac{1}{1 - x}}{x^2}$.
+respuesta:
+  valor: -1/2
+pistas:
+- es: 'Con L''Hôpital habría que derivar $2$ veces: usa desarrollos.'
+  en: 'With L''Hôpital you would differentiate $2$ times: use expansions.'
+- es: Escribe cada desarrollo hasta el término en $x^2$.
+  en: Write each expansion up to the term in $x^2$.
+explicacion:
+  es: Los términos de grado menor que $2$ se anulan y arriba queda $-\dfrac{x^2}{2} + \dots$ El límite
+    es ese coeficiente ([[limites-con-taylor|límites con desarrollos]]).
+  en: The terms of degree lower than $2$ cancel out and the top becomes $-\dfrac{x^2}{2} + \dots$ The
+    limit is that coefficient ([[limites-con-taylor|limits using expansions]]).

@@ -1,0 +1,26 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- resto-de-taylor
+enunciado:
+  es: Se quiere aproximar $e^{-x}$ en $x = 1$ con su polinomio de Taylor en $0$. Usando que las derivadas
+    no pasan de $1$ si $x \geq 0$, ¿cuál es el menor grado que asegura un error menor que $0{,}001$?
+  en: We want to approximate $e^{-x}$ at $x = 1$ with its Taylor polynomial at $0$. Using that the derivatives
+    do not exceed $1$ if $x \geq 0$, what is the smallest degree that guarantees an error below $0{,}001$?
+respuesta:
+  valor: '6'
+etiqueta:
+  es: $n =$
+  en: $n =$
+naturales:
+- n
+variables:
+- n
+pistas:
+- es: Prueba valores de $n$ en $\dfrac{1 \cdot 1^{n+1}}{(n + 1)!}$.
+  en: Try values of $n$ in $\dfrac{1 \cdot 1^{n+1}}{(n + 1)!}$.
+explicacion:
+  es: Con $n = 5$ la cota es $0{,}0013889$, demasiado grande; con $n = 6$ es $0{,}0001984$ ([[resto-de-taylor|resto
+    de Taylor]]).
+  en: With $n = 5$ the bound is $0{,}0013889$, too large; with $n = 6$ it is $0{,}0001984$ ([[resto-de-taylor|Taylor
+    remainder]]).

@@ -1,0 +1,19 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- polinomio-de-maclaurin
+enunciado:
+  es: Escribe el desarrollo de $e^{2x}$ en $0$ hasta el término en $x^2$.
+  en: Write the expansion of $e^{2x}$ at $0$ up to the term in $x^2$.
+respuesta:
+  valor: 1 + 2 x + 2 x^2
+variables:
+- x
+pistas:
+- es: Parte del desarrollo de $e^x$ y sustituye.
+  en: Start from the expansion of $e^x$ and substitute.
+explicacion:
+  es: 'En el de $e^x$ se pone $2x$ donde había $x$: queda $1 + 2x + 2x^2$ ([[polinomio-de-maclaurin|desarrollos
+    en cero]]).'
+  en: 'In that of $e^x$ we put $2x$ where $x$ was: we get $1 + 2x + 2x^2$ ([[polinomio-de-maclaurin|expansions
+    at zero]]).'

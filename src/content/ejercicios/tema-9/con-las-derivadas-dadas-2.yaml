@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- polinomio-de-taylor
+enunciado:
+  es: $f(1) = 2$, $f'(1) = 5$ y $f''(1) = -6$. Escribe el polinomio de Taylor de grado $2$ de $f$ en $1$.
+  en: $f(1) = 2$, $f'(1) = 5$ and $f''(1) = -6$. Write the Taylor polynomial of degree $2$ of $f$ at $1$.
+respuesta:
+  valor: -3 x^2 + 11 x - 6
+etiqueta:
+  es: $P_2(x) =$
+  en: $P_2(x) =$
+variables:
+- x
+pistas:
+- es: El coeficiente de grado $2$ lleva $2!$ debajo.
+  en: The coefficient of degree $2$ has $2!$ underneath.
+explicacion:
+  es: '$P_2(x) = 2 + 5(x - 1) - 3(x - 1)^2$: cada derivada se divide por su factorial ([[polinomio-de-taylor|polinomio
+    de Taylor]]).'
+  en: '$P_2(x) = 2 + 5(x - 1) - 3(x - 1)^2$: each derivative is divided by its factorial ([[polinomio-de-taylor|Taylor
+    polynomial]]).'

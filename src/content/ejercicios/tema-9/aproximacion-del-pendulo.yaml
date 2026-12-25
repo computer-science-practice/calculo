@@ -1,0 +1,20 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- resto-de-taylor
+enunciado:
+  es: En un péndulo se cambia $\operatorname{sen}\theta$ por $\theta$. Con $\theta = 0{,}3$ rad y sabiendo
+    que $P_1 = P_2$ en el seno, ¿qué cota del error da el resto de grado $2$? Escríbela exacta.
+  en: In a pendulum $\operatorname{sen}\theta$ is replaced with $\theta$. With $\theta = 0{,}3$ rad and
+    knowing that $P_1 = P_2$ for the sine, which error bound does the remainder of degree $2$ give? Write
+    it exactly.
+respuesta:
+  valor: 0,0045
+pistas:
+- es: La derivada tercera del seno no pasa de $1$ en valor absoluto.
+  en: The third derivative of the sine does not exceed $1$ in absolute value.
+explicacion:
+  es: $\dfrac{1 \cdot 0{,}3^3}{3!} = \dfrac{0{,}027}{6} = 0{,}0045$ ([[resto-de-taylor|resto de Taylor]]).
+    Con el resto de grado $1$ saldría $0{,}045$, una cota peor.
+  en: $\dfrac{1 \cdot 0{,}3^3}{3!} = \dfrac{0{,}027}{6} = 0{,}0045$ ([[resto-de-taylor|Taylor remainder]]).
+    With the remainder of degree $1$ we would get $0{,}045$, a worse bound.

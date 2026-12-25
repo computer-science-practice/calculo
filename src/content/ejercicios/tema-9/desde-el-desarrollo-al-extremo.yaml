@@ -1,0 +1,41 @@
+tipo: test
+dificultad: media
+conceptos:
+- limites-con-taylor
+enunciado:
+  es: El desarrollo de $f$ en $0$ empieza por $5 - 3x^4 + \dots$ ¿Qué tiene $f$ en $0$?
+  en: The expansion of $f$ at $0$ starts with $5 - 3x^4 + \dots$ What does $f$ have at $0$?
+opciones:
+- texto:
+    es: Un corte con el eje X
+    en: A crossing with the X axis
+  porque:
+    es: $f(0) = 5$.
+    en: $f(0) = 5$.
+- texto:
+    es: Un punto de inflexión
+    en: An inflection point
+  porque:
+    es: Haría falta un exponente impar.
+    en: An odd exponent would be needed.
+- texto:
+    es: Un mínimo relativo
+    en: A relative minimum
+  porque:
+    es: El coeficiente $-3$ es negativo.
+    en: The coefficient $-3$ is negative.
+- texto:
+    es: Un máximo relativo
+    en: A relative maximum
+  correcta: true
+  porque:
+    es: Cerca de $0$, $f(x) \approx 5 - 3x^4 \leq 5$.
+    en: Near $0$, $f(x) \approx 5 - 3x^4 \leq 5$.
+pistas:
+- es: Compara $f(x)$ con $f(0) = 5$.
+  en: Compare $f(x)$ with $f(0) = 5$.
+explicacion:
+  es: 'El primer término después de $f(0)$ tiene exponente par y coeficiente negativo: $f$ queda por debajo
+    de $5$ a los dos lados ([[limites-con-taylor|desarrollos]]).'
+  en: 'The first term after $f(0)$ has an even exponent and a negative coefficient: $f$ stays below $5$
+    on both sides ([[limites-con-taylor|expansions]]).'

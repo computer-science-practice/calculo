@@ -1,0 +1,21 @@
+tipo: matematica
+dificultad: media
+conceptos:
+- resto-de-taylor
+enunciado:
+  es: Se aproxima $\ln(1 + x)$ en $x = 0{,}2$ con su polinomio de Taylor de grado $2$ en $0$. ¿Qué cota
+    del error da el resto, con la menor $M$ posible en el intervalo entre $0$ y $x$? Escríbela exacta.
+  en: We approximate $\ln(1 + x)$ at $x = 0{,}2$ with its Taylor polynomial of degree $2$ at $0$. Which
+    error bound does the remainder give, with the smallest possible $M$ on the interval between $0$ and
+    $x$? Write it exactly.
+respuesta:
+  valor: 1/375
+pistas:
+- es: Acota la derivada de orden $3$ entre $0$ y $x$.
+  en: Bound the derivative of order $3$ between $0$ and $x$.
+explicacion:
+  es: La derivada tercera es $\frac{2}{(1 + x)^3}$, que no pasa de $2$ si $x \geq 0$, así que $M = 2$
+    y el error no pasa de $\dfrac{2 \cdot 0{,}2^3}{3!} = \dfrac{1}{375}$ ([[resto-de-taylor|resto de Taylor]]).
+  en: The third derivative is $\frac{2}{(1 + x)^3}$, which does not exceed $2$ if $x \geq 0$, so $M =
+    2$ and the error does not exceed $\dfrac{2 \cdot 0{,}2^3}{3!} = \dfrac{1}{375}$ ([[resto-de-taylor|Taylor
+    remainder]]).

@@ -1,0 +1,30 @@
+tipo: test
+dificultad: media
+conceptos:
+- polinomio-de-taylor
+enunciado:
+  es: ¿Verdadero o falso? El polinomio de Taylor de grado $5$ de un polinomio de grado $3$, en cualquier
+    punto, es el propio polinomio.
+  en: True or false? The Taylor polynomial of degree $5$ of a polynomial of degree $3$, at any point,
+    is the polynomial itself.
+opciones:
+- texto:
+    es: Verdadero
+    en: 'True'
+  correcta: true
+  porque:
+    es: 'Así es: lee la explicación.'
+    en: 'That is right: read the explanation.'
+- texto:
+    es: Falso
+    en: 'False'
+  porque:
+    es: 'No: lee la explicación.'
+    en: 'No: read the explanation.'
+pistas:
+- es: ¿Cuánto vale la derivada sexta?
+  en: What is the sixth derivative?
+explicacion:
+  es: 'El resto lleva la derivada sexta, que es $0$: el error es $0$ ([[resto-de-taylor|resto de Taylor]]).'
+  en: 'The remainder uses the sixth derivative, which is $0$: the error is $0$ ([[resto-de-taylor|Taylor
+    remainder]]).'

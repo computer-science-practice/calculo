@@ -1,0 +1,15 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- polinomio-de-taylor
+enunciado:
+  es: El polinomio de Taylor de grado $3$ de $f$ en $0$ es $1 + 2x - 5x^3$. ¿Cuánto vale $f^{(3)}(0)$?
+  en: The Taylor polynomial of degree $3$ of $f$ at $0$ is $1 + 2x - 5x^3$. What is $f^{(3)}(0)$?
+respuesta:
+  valor: '-30'
+pistas:
+- es: El coeficiente de $x^3$ es $\dfrac{f^{(3)}(0)}{3!}$.
+  en: The coefficient of $x^3$ is $\dfrac{f^{(3)}(0)}{3!}$.
+explicacion:
+  es: $f^{(3)}(0) = 3! \cdot (-5) = -30$ ([[polinomio-de-taylor|polinomio de Taylor]]).
+  en: $f^{(3)}(0) = 3! \cdot (-5) = -30$ ([[polinomio-de-taylor|Taylor polynomial]]).

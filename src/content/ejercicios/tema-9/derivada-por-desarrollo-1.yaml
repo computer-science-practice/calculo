@@ -1,0 +1,17 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- polinomio-de-maclaurin
+enunciado:
+  es: ¿Cuánto vale $f^{(7)}(0)$ si $f(x) = \dfrac{x}{1 + x^2}$?
+  en: What is $f^{(7)}(0)$ if $f(x) = \dfrac{x}{1 + x^2}$?
+respuesta:
+  valor: '-5040'
+pistas:
+- es: Halla el coeficiente de $x^7$ en el desarrollo.
+  en: Find the coefficient of $x^7$ in the expansion.
+explicacion:
+  es: El coeficiente de $x^7$ es $-1$, y es igual a $\dfrac{f^{(7)}(0)}{7!}$. Por tanto, $f^{(7)}(0) =
+    -5040$ ([[polinomio-de-maclaurin|desarrollos en cero]]).
+  en: The coefficient of $x^7$ is $-1$, and it equals $\dfrac{f^{(7)}(0)}{7!}$. So $f^{(7)}(0) = -5040$
+    ([[polinomio-de-maclaurin|expansions at zero]]).

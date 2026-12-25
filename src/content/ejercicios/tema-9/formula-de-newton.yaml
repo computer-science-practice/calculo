@@ -1,0 +1,39 @@
+tipo: test
+dificultad: baja
+conceptos:
+- metodo-de-newton
+enunciado:
+  es: ¿Cuál es el paso del método de Newton?
+  en: What is the step of Newton's method?
+opciones:
+- texto:
+    es: El paso $x_{n+1} = \dfrac{x_n + f(x_n)}{2}$
+    en: The step $x_{n+1} = \dfrac{x_n + f(x_n)}{2}$
+  porque:
+    es: Eso no usa la tangente.
+    en: That does not use the tangent.
+- texto:
+    es: El paso $x_{n+1} = x_n - \dfrac{f'(x_n)}{f(x_n)}$
+    en: The step $x_{n+1} = x_n - \dfrac{f'(x_n)}{f(x_n)}$
+  porque:
+    es: La derivada va en el denominador.
+    en: The derivative goes in the denominator.
+- texto:
+    es: El paso $x_{n+1} = x_n + \dfrac{f(x_n)}{f'(x_n)}$
+    en: The step $x_{n+1} = x_n + \dfrac{f(x_n)}{f'(x_n)}$
+  porque:
+    es: Con el signo cambiado se aleja de la solución.
+    en: With the opposite sign it moves away from the solution.
+- texto:
+    es: El paso $x_{n+1} = x_n - \dfrac{f(x_n)}{f'(x_n)}$
+    en: The step $x_{n+1} = x_n - \dfrac{f(x_n)}{f'(x_n)}$
+  correcta: true
+  porque:
+    es: El corte de la tangente con el eje.
+    en: Where the tangent crosses the axis.
+pistas:
+- es: Pon $y = 0$ en la ecuación de la tangente.
+  en: Set $y = 0$ in the equation of the tangent.
+explicacion:
+  es: De $0 = f(x_n) + f'(x_n)(x - x_n)$ se despeja $x$ ([[metodo-de-newton|método de Newton]]).
+  en: Solve $0 = f(x_n) + f'(x_n)(x - x_n)$ for $x$ ([[metodo-de-newton|Newton's method]]).

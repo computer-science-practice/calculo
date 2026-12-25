@@ -1,0 +1,42 @@
+tipo: test
+dificultad: alta
+conceptos:
+- metodo-de-newton
+enunciado:
+  es: Con $f(x) = x^3 - 2x + 2$ y $x_0 = 0$, ¿qué hace el método de Newton?
+  en: With $f(x) = x^3 - 2x + 2$ and $x_0 = 0$, what does Newton's method do?
+opciones:
+- texto:
+    es: Va de $0$ a $1$ y vuelve a $0$, sin parar
+    en: It goes from $0$ to $1$ and back to $0$, forever
+  correcta: true
+  porque:
+    es: $x_1 = 1$ y $x_2 = 0$.
+    en: $x_1 = 1$ and $x_2 = 0$.
+- texto:
+    es: Falla en el primer paso, porque $f'(0) = 0$
+    en: It fails at the first step, because $f'(0) = 0$
+  porque:
+    es: $f'(0) = -2$.
+    en: $f'(0) = -2$.
+- texto:
+    es: Se aleja hacia $+\infty$
+    en: It moves away towards $+\infty$
+  porque:
+    es: Los valores se repiten.
+    en: The values repeat.
+- texto:
+    es: Llega a la solución en dos pasos
+    en: It reaches the solution in two steps
+  porque:
+    es: '$f(1) = 1$ y $f(0) = 2$: ninguno es solución.'
+    en: '$f(1) = 1$ and $f(0) = 2$: neither is a solution.'
+pistas:
+- es: Da dos pasos.
+  en: Take two steps.
+explicacion:
+  es: '$x_1 = 0 - \dfrac{2}{-2} = 1$ y $x_2 = 1 - \dfrac{1}{1} = 0$: se repite. Hay que empezar en otro
+    sitio, por ejemplo entre $-2$ y $-1$, donde hay un cambio de signo ([[metodo-de-newton|método de Newton]]).'
+  en: '$x_1 = 0 - \dfrac{2}{-2} = 1$ and $x_2 = 1 - \dfrac{1}{1} = 0$: it repeats. We must start elsewhere,
+    for instance between $-2$ and $-1$, where there is a change of sign ([[metodo-de-newton|Newton''s
+    method]]).'

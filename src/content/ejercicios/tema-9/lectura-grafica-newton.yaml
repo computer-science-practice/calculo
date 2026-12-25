@@ -1,0 +1,41 @@
+tipo: matematica
+dificultad: baja
+conceptos:
+- metodo-de-newton
+enunciado:
+  es: La recta de la figura es la tangente a la curva en $x_0 = 3$. ¿Cuánto vale $x_1$ en el método de
+    Newton?
+  en: The line in the figure is the tangent to the curve at $x_0 = 3$. What is $x_1$ in Newton's method?
+figura:
+  grafica:
+    descripcion:
+      es: Una parábola y su tangente en x = 3, que corta al eje horizontal en x = 2.
+      en: A parabola and its tangent at x = 3, which crosses the horizontal axis at x = 2.
+    x:
+    - -1
+    - 5
+    y:
+    - -3
+    - 6
+    curvas:
+    - f: (x^2 - 3)/2
+    - f: 3x - 6
+      color: 1
+      discontinua: true
+    puntos:
+    - x: 3
+      y: 3
+    - x: 2
+      y: 0
+respuesta:
+  valor: '2'
+etiqueta:
+  es: $x_1 =$
+  en: $x_1 =$
+pistas:
+- es: Mira dónde corta la recta al eje horizontal.
+  en: See where the line crosses the horizontal axis.
+explicacion:
+  es: '$x_1$ es el punto donde la tangente corta al eje X: $x_1 = 2$ ([[metodo-de-newton|método de Newton]]).'
+  en: '$x_1$ is the point where the tangent crosses the X axis: $x_1 = 2$ ([[metodo-de-newton|Newton''s
+    method]]).'

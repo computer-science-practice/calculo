@@ -1,0 +1,22 @@
+tipo: matematica
+dificultad: alta
+conceptos:
+- limites-con-taylor
+enunciado:
+  es: Halla $a$ y $b$ para que $\displaystyle\lim_{x \to 0} \frac{a\cos x + b\,e^x - 1}{x} = 2$.
+  en: Find $a$ and $b$ so that $\displaystyle\lim_{x \to 0} \frac{a\cos x + b\,e^x - 1}{x} = 2$.
+respuesta:
+  punto:
+  - '-1'
+  - '2'
+etiqueta:
+  es: $(a, b) =$
+  en: $(a, b) =$
+pistas:
+- es: El término sin $x$ tiene que ser $0$.
+  en: The term without $x$ must be $0$.
+explicacion:
+  es: Arriba queda $(a + b - 1) + bx + \dots$ Tiene que ser $a + b = 1$ para que haya límite, y $b = 2$.
+    Entonces $a = -1$ ([[limites-con-taylor|límites con desarrollos]]).
+  en: The top becomes $(a + b - 1) + bx + \dots$ We need $a + b = 1$ for the limit to exist, and $b =
+    2$. So $a = -1$ ([[limites-con-taylor|limits using expansions]]).
