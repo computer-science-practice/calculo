@@ -8,7 +8,7 @@ sidebar:
 
 ## Progressions
 
-| | [[progresion-aritmetica|Arithmetic]] | [[progresion-geometrica|Geometric]] |
+| | [[progresion-aritmetica\|Arithmetic]] | [[progresion-geometrica\|Geometric]] |
 |---|---|---|
 | Rule | $a_{n+1} = a_n + d$ | $a_{n+1} = r\,a_n$ |
 | Term | $a_1 + (n - 1)d$ | $a_1 r^{n-1}$ |

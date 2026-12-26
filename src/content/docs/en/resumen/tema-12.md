@@ -12,7 +12,7 @@ sidebar:
 - [[integral-definida|Integral]]: the limit of those sums. Area above the axis minus area below it.
 - [[valor-medio-de-una-funcion|Mean value]]: $\dfrac{1}{b - a}\displaystyle\int_a^b f$. If $f$ is continuous, it is attained at some point.
 
-| [[propiedades-de-la-integral|Property]] | Formula |
+| [[propiedades-de-la-integral\|Property]] | Formula |
 |---|---|
 | Splitting | $\int_a^b f = \int_a^c f + \int_c^b f$ |
 | Reversing | $\int_b^a f = -\int_a^b f$ |

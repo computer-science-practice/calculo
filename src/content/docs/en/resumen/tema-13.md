@@ -10,11 +10,11 @@ sidebar:
 
 | What | Formula |
 |---|---|
-| [[area-entre-curvas|Area between curves]] | $\int_a^b (\text{upper} - \text{lower})\,dx$ on each piece |
-| [[volumen-por-secciones|By cross-sections]] | $\int_a^b A(x)\,dx$ |
-| [[volumen-de-revolucion|Discs, X axis]] | $\pi\int_a^b f^2\,dx$ |
-| [[volumen-de-revolucion|Washers, X axis]] | $\pi\int_a^b (f^2 - g^2)\,dx$ |
-| [[metodo-de-las-capas|Shells, Y axis]] | $2\pi\int_a^b x f(x)\,dx$ |
+| [[area-entre-curvas\|Area between curves]] | $\int_a^b (\text{upper} - \text{lower})\,dx$ on each piece |
+| [[volumen-por-secciones\|By cross-sections]] | $\int_a^b A(x)\,dx$ |
+| [[volumen-de-revolucion\|Discs, X axis]] | $\pi\int_a^b f^2\,dx$ |
+| [[volumen-de-revolucion\|Washers, X axis]] | $\pi\int_a^b (f^2 - g^2)\,dx$ |
+| [[metodo-de-las-capas\|Shells, Y axis]] | $2\pi\int_a^b x f(x)\,dx$ |
 
 ## Numerical integration
 

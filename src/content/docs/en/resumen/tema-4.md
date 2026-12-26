@@ -14,13 +14,13 @@ sidebar:
 
 ## Indeterminate forms
 
-| [[indeterminacion|Form]] | Method |
+| [[indeterminacion\|Form]] | Method |
 |---|---|
 | $\dfrac{0}{0}$ | Factorise or conjugate |
-| [[infinito-entre-infinito|$\dfrac{\infty}{\infty}$]] | Divide by the highest power; compare degrees |
-| [[infinito-menos-infinito|$\infty - \infty$]] | Subtract the fractions or conjugate |
+| [[infinito-entre-infinito\|$\dfrac{\infty}{\infty}$]] | Divide by the highest power; compare degrees |
+| [[infinito-menos-infinito\|$\infty - \infty$]] | Subtract the fractions or conjugate |
 | $0 \cdot \infty$ | Turn into a quotient |
-| [[uno-elevado-a-infinito|$1^\infty$]] | $e^\lambda$, with $\lambda = \lim g(x) (f(x) - 1)$ |
+| [[uno-elevado-a-infinito\|$1^\infty$]] | $e^\lambda$, with $\lambda = \lim g(x) (f(x) - 1)$ |
 | $0^0$, $\ \infty^0$ | Logarithms (topic 7) |
 
 ## Asymptotes

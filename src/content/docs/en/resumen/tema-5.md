@@ -13,9 +13,9 @@ sidebar:
 
 | Discontinuity | How to recognise it |
 |---|---|
-| [[discontinuidad-evitable|Removable]] | The limit is a number, different from $f(a)$ or with no $f(a)$ |
-| [[discontinuidad-de-salto|Jump]] | Finite and different one-sided limits |
-| [[discontinuidad-esencial|Essential]] | Some one-sided limit is infinite or does not exist |
+| [[discontinuidad-evitable\|Removable]] | The limit is a number, different from $f(a)$ or with no $f(a)$ |
+| [[discontinuidad-de-salto\|Jump]] | Finite and different one-sided limits |
+| [[discontinuidad-esencial\|Essential]] | Some one-sided limit is infinite or does not exist |
 
 ## Theorems on $[a, b]$ with $f$ continuous
 

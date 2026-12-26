@@ -10,11 +10,11 @@ sidebar:
 
 | Qué | Fórmula |
 |---|---|
-| [[area-entre-curvas|Área entre curvas]] | $\int_a^b (\text{arriba} - \text{abajo})\,dx$ en cada trozo |
-| [[volumen-por-secciones|Por secciones]] | $\int_a^b A(x)\,dx$ |
-| [[volumen-de-revolucion|Discos, eje X]] | $\pi\int_a^b f^2\,dx$ |
-| [[volumen-de-revolucion|Arandelas, eje X]] | $\pi\int_a^b (f^2 - g^2)\,dx$ |
-| [[metodo-de-las-capas|Capas, eje Y]] | $2\pi\int_a^b x f(x)\,dx$ |
+| [[area-entre-curvas\|Área entre curvas]] | $\int_a^b (\text{arriba} - \text{abajo})\,dx$ en cada trozo |
+| [[volumen-por-secciones\|Por secciones]] | $\int_a^b A(x)\,dx$ |
+| [[volumen-de-revolucion\|Discos, eje X]] | $\pi\int_a^b f^2\,dx$ |
+| [[volumen-de-revolucion\|Arandelas, eje X]] | $\pi\int_a^b (f^2 - g^2)\,dx$ |
+| [[metodo-de-las-capas\|Capas, eje Y]] | $2\pi\int_a^b x f(x)\,dx$ |
 
 ## Integración numérica
 

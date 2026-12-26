@@ -17,10 +17,10 @@ sidebar:
 
 | Test | When to use it |
 |---|---|
-| [[comparacion-de-series|Comparison]] | Quotients of powers of $n$, roots |
-| [[criterio-del-cociente|Ratio or root]] | Factorials and powers: $L < 1$ converges, $L > 1$ diverges |
-| [[criterio-de-la-integral|Integral]] | $f$ positive and decreasing that we can integrate |
-| [[criterio-de-leibniz|Leibniz]] | Alternating, with $b_n$ decreasing to $0$ |
+| [[comparacion-de-series\|Comparison]] | Quotients of powers of $n$, roots |
+| [[criterio-del-cociente\|Ratio or root]] | Factorials and powers: $L < 1$ converges, $L > 1$ diverges |
+| [[criterio-de-la-integral\|Integral]] | $f$ positive and decreasing that we can integrate |
+| [[criterio-de-leibniz\|Leibniz]] | Alternating, with $b_n$ decreasing to $0$ |
 
 - [[convergencia-absoluta-de-series|Absolute convergence]]: if $\sum |a_n|$ converges, so does $\sum a_n$.
 - Error in an alternating series: it does not exceed the first term left out.

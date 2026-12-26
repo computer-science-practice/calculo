@@ -15,9 +15,9 @@ With $f$ continuous on $[a, b]$ and differentiable on $(a, b)$:
 
 | Consequence | What it says |
 |---|---|
-| [[derivada-nula-en-un-intervalo|Zero derivative]] | $f' = 0$ on an interval: $f$ constant. $f' = g'$: they differ by a number |
-| [[acotar-con-la-derivada|Bound]] | $\lvert f' \rvert \leq M$ implies $\lvert f(b) - f(a) \rvert \leq M \lvert b - a \rvert$ |
-| [[numero-de-soluciones|Number of solutions]] | Between two zeros of $f$ there is one of $f'$ |
+| [[derivada-nula-en-un-intervalo\|Zero derivative]] | $f' = 0$ on an interval: $f$ constant. $f' = g'$: they differ by a number |
+| [[acotar-con-la-derivada\|Bound]] | $\lvert f' \rvert \leq M$ implies $\lvert f(b) - f(a) \rvert \leq M \lvert b - a \rvert$ |
+| [[numero-de-soluciones\|Number of solutions]] | Between two zeros of $f$ there is one of $f'$ |
 
 Exactly one solution: Bolzano (there is one) and $f' \neq 0$ (there are no more).
 
@@ -27,7 +27,7 @@ Exactly one solution: Bolzano (there is one) and $f' \neq 0$ (there are no more)
 2. [[regla-de-lhopital|Differentiate separately]] top and bottom, and look at the limit again.
 3. Repeat if the indeterminate form remains.
 
-| [[indeterminaciones-sin-cociente|Other form]] | First |
+| [[indeterminaciones-sin-cociente\|Other form]] | First |
 |---|---|
 | $0 \cdot \infty$ | Move one factor to the denominator |
 | $\infty - \infty$ | Subtract the fractions |

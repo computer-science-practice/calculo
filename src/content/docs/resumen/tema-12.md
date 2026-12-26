@@ -12,7 +12,7 @@ sidebar:
 - [[integral-definida|Integral]]: el límite de esas sumas. Área por encima del eje menos área por debajo.
 - [[valor-medio-de-una-funcion|Valor medio]]: $\dfrac{1}{b - a}\displaystyle\int_a^b f$. Si $f$ es continua, se alcanza en algún punto.
 
-| [[propiedades-de-la-integral|Propiedad]] | Fórmula |
+| [[propiedades-de-la-integral\|Propiedad]] | Fórmula |
 |---|---|
 | Partir | $\int_a^b f = \int_a^c f + \int_c^b f$ |
 | Dar la vuelta | $\int_b^a f = -\int_a^b f$ |

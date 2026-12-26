@@ -17,7 +17,7 @@ sidebar:
 
 | Técnica | Cuándo |
 |---|---|
-| [[limites-de-sucesiones|Como una función]] | $a_n = f(n)$; $\ln n \ll n^p \ll b^n \ll n! \ll n^n$ |
-| [[cociente-de-terminos|Cociente de términos]] | Factoriales, potencias y raíces $n$-ésimas |
-| [[criterio-de-stolz|Stolz]] | $\dfrac{a_n}{b_n}$ con $a_n$ una suma y $b_n \to +\infty$ creciente |
-| [[limite-de-una-recurrencia|Recurrencia]] | Acotada y monótona; después, $L = f(L)$ |
+| [[limites-de-sucesiones\|Como una función]] | $a_n = f(n)$; $\ln n \ll n^p \ll b^n \ll n! \ll n^n$ |
+| [[cociente-de-terminos\|Cociente de términos]] | Factoriales, potencias y raíces $n$-ésimas |
+| [[criterio-de-stolz\|Stolz]] | $\dfrac{a_n}{b_n}$ con $a_n$ una suma y $b_n \to +\infty$ creciente |
+| [[limite-de-una-recurrencia\|Recurrencia]] | Acotada y monótona; después, $L = f(L)$ |

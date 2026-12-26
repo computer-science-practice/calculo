@@ -21,9 +21,9 @@ $\displaystyle\int f(x)\,dx = F(x) + C$ if $F'(x) = f(x)$ ([[primitiva|antideriv
 
 | Method | When | How |
 |---|---|---|
-| [[primitivas-casi-inmediatas|Almost immediate]] | The derivative of the inside is next to it | $\int f(u)\,u'\,dx = F(u) + C$ |
-| [[integracion-por-partes|By parts]] | Product of two types; $\ln x$ or an inverse trigonometric function alone | $\int u\,dv = uv - \int v\,du$ |
-| [[cambio-de-variable|Substitution]] | A root or $e^x$ is in the way | Change $dx$ too, and undo the substitution |
-| [[integrales-trigonometricas|Sines and cosines]] | $\operatorname{sen}^m x \cos^n x$ | Odd: take out one factor. Even: double angle |
+| [[primitivas-casi-inmediatas\|Almost immediate]] | The derivative of the inside is next to it | $\int f(u)\,u'\,dx = F(u) + C$ |
+| [[integracion-por-partes\|By parts]] | Product of two types; $\ln x$ or an inverse trigonometric function alone | $\int u\,dv = uv - \int v\,du$ |
+| [[cambio-de-variable\|Substitution]] | A root or $e^x$ is in the way | Change $dx$ too, and undo the substitution |
+| [[integrales-trigonometricas\|Sines and cosines]] | $\operatorname{sen}^m x \cos^n x$ | Odd: take out one factor. Even: double angle |
 
 When finished, differentiate the result.

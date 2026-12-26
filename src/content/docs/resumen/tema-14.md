@@ -13,7 +13,7 @@ sidebar:
 
 ## Decidir si convergen
 
-| [[integrales-de-referencia|Referencia]] | Converge si |
+| [[integrales-de-referencia\|Referencia]] | Converge si |
 |---|---|
 | $\int_1^{+\infty} \frac{dx}{x^p}$ | $p > 1$ |
 | $\int_0^1 \frac{dx}{x^p}$ | $p < 1$ |

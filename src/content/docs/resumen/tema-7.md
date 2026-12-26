@@ -15,9 +15,9 @@ Con $f$ continua en $[a, b]$ y derivable en $(a, b)$:
 
 | Consecuencia | Qué dice |
 |---|---|
-| [[derivada-nula-en-un-intervalo|Derivada nula]] | $f' = 0$ en un intervalo: $f$ constante. $f' = g'$: se diferencian en un número |
-| [[acotar-con-la-derivada|Cota]] | $\lvert f' \rvert \leq M$ implica $\lvert f(b) - f(a) \rvert \leq M \lvert b - a \rvert$ |
-| [[numero-de-soluciones|Número de soluciones]] | Entre dos ceros de $f$ hay uno de $f'$ |
+| [[derivada-nula-en-un-intervalo\|Derivada nula]] | $f' = 0$ en un intervalo: $f$ constante. $f' = g'$: se diferencian en un número |
+| [[acotar-con-la-derivada\|Cota]] | $\lvert f' \rvert \leq M$ implica $\lvert f(b) - f(a) \rvert \leq M \lvert b - a \rvert$ |
+| [[numero-de-soluciones\|Número de soluciones]] | Entre dos ceros de $f$ hay uno de $f'$ |
 
 Exactamente una solución: Bolzano (hay alguna) y $f' \neq 0$ (no hay más).
 
@@ -27,7 +27,7 @@ Exactamente una solución: Bolzano (hay alguna) y $f' \neq 0$ (no hay más).
 2. [[regla-de-lhopital|Derivar por separado]] arriba y abajo, y volver a mirar el límite.
 3. Repetir si sigue la indeterminación.
 
-| [[indeterminaciones-sin-cociente|Otra forma]] | Antes |
+| [[indeterminaciones-sin-cociente\|Otra forma]] | Antes |
 |---|---|
 | $0 \cdot \infty$ | Pasar un factor al denominador |
 | $\infty - \infty$ | Restar las fracciones |

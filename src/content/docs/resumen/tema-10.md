@@ -21,9 +21,9 @@ $\displaystyle\int f(x)\,dx = F(x) + C$ si $F'(x) = f(x)$ ([[primitiva|primitiva
 
 | Método | Cuándo | Cómo |
 |---|---|---|
-| [[primitivas-casi-inmediatas|Casi inmediata]] | La derivada de lo de dentro está al lado | $\int f(u)\,u'\,dx = F(u) + C$ |
-| [[integracion-por-partes|Por partes]] | Producto de dos tipos; $\ln x$ o un arco solos | $\int u\,dv = uv - \int v\,du$ |
-| [[cambio-de-variable|Cambio]] | Estorba una raíz o $e^x$ | Cambiar también $dx$ y deshacer el cambio |
-| [[integrales-trigonometricas|Senos y cosenos]] | $\operatorname{sen}^m x \cos^n x$ | Impar: separar un factor. Pares: ángulo doble |
+| [[primitivas-casi-inmediatas\|Casi inmediata]] | La derivada de lo de dentro está al lado | $\int f(u)\,u'\,dx = F(u) + C$ |
+| [[integracion-por-partes\|Por partes]] | Producto de dos tipos; $\ln x$ o un arco solos | $\int u\,dv = uv - \int v\,du$ |
+| [[cambio-de-variable\|Cambio]] | Estorba una raíz o $e^x$ | Cambiar también $dx$ y deshacer el cambio |
+| [[integrales-trigonometricas\|Senos y cosenos]] | $\operatorname{sen}^m x \cos^n x$ | Impar: separar un factor. Pares: ángulo doble |
 
 Al terminar, derivar el resultado.

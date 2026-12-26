@@ -17,13 +17,13 @@ sidebar:
 
 | Regla | Fórmula |
 |---|---|
-| [[reglas-de-derivacion|Producto]] | $(fg)' = f'g + fg'$ |
-| [[reglas-de-derivacion|Cociente]] | $\left(\dfrac{f}{g}\right)' = \dfrac{f'g - fg'}{g^2}$ |
-| [[regla-de-la-cadena|Cadena]] | $(f(g(x)))' = f'(g(x)) \cdot g'(x)$ |
-| [[derivada-de-la-inversa|Inversa]] | $(f^{-1})'(f(a)) = \dfrac{1}{f'(a)}$ |
-| [[derivacion-logaritmica|Logarítmica]] | $f(x)^{g(x)}$: tomar logaritmos y derivar |
+| [[reglas-de-derivacion\|Producto]] | $(fg)' = f'g + fg'$ |
+| [[reglas-de-derivacion\|Cociente]] | $\left(\dfrac{f}{g}\right)' = \dfrac{f'g - fg'}{g^2}$ |
+| [[regla-de-la-cadena\|Cadena]] | $(f(g(x)))' = f'(g(x)) \cdot g'(x)$ |
+| [[derivada-de-la-inversa\|Inversa]] | $(f^{-1})'(f(a)) = \dfrac{1}{f'(a)}$ |
+| [[derivacion-logaritmica\|Logarítmica]] | $f(x)^{g(x)}$: tomar logaritmos y derivar |
 
-| [[tabla-de-derivadas|Función]] | Derivada | Función | Derivada |
+| [[tabla-de-derivadas\|Función]] | Derivada | Función | Derivada |
 |---|---|---|---|
 | $x^r$ | $r x^{r - 1}$ | $\operatorname{sen} x$ | $\cos x$ |
 | $\sqrt{x}$ | $\dfrac{1}{2\sqrt{x}}$ | $\cos x$ | $-\operatorname{sen} x$ |

@@ -14,13 +14,13 @@ sidebar:
 
 ## Indeterminaciones
 
-| [[indeterminacion|Forma]] | Método |
+| [[indeterminacion\|Forma]] | Método |
 |---|---|
 | $\dfrac{0}{0}$ | Factorizar o conjugado |
-| [[infinito-entre-infinito|$\dfrac{\infty}{\infty}$]] | Dividir por la mayor potencia; comparar grados |
-| [[infinito-menos-infinito|$\infty - \infty$]] | Restar las fracciones o conjugado |
+| [[infinito-entre-infinito\|$\dfrac{\infty}{\infty}$]] | Dividir por la mayor potencia; comparar grados |
+| [[infinito-menos-infinito\|$\infty - \infty$]] | Restar las fracciones o conjugado |
 | $0 \cdot \infty$ | Pasar a cociente |
-| [[uno-elevado-a-infinito|$1^\infty$]] | $e^\lambda$, con $\lambda = \lim g(x) (f(x) - 1)$ |
+| [[uno-elevado-a-infinito\|$1^\infty$]] | $e^\lambda$, con $\lambda = \lim g(x) (f(x) - 1)$ |
 | $0^0$, $\ \infty^0$ | Logaritmos (tema 7) |
 
 ## Asíntotas

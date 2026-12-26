@@ -17,10 +17,10 @@ sidebar:
 
 | Criterio | Cuándo usarlo |
 |---|---|
-| [[comparacion-de-series|Comparación]] | Cocientes de potencias de $n$, raíces |
-| [[criterio-del-cociente|Cociente o raíz]] | Factoriales y potencias: $L < 1$ converge, $L > 1$ diverge |
-| [[criterio-de-la-integral|Integral]] | $f$ positiva y decreciente que se sabe integrar |
-| [[criterio-de-leibniz|Leibniz]] | Alternada, con $b_n$ decreciente hacia $0$ |
+| [[comparacion-de-series\|Comparación]] | Cocientes de potencias de $n$, raíces |
+| [[criterio-del-cociente\|Cociente o raíz]] | Factoriales y potencias: $L < 1$ converge, $L > 1$ diverge |
+| [[criterio-de-la-integral\|Integral]] | $f$ positiva y decreciente que se sabe integrar |
+| [[criterio-de-leibniz\|Leibniz]] | Alternada, con $b_n$ decreciente hacia $0$ |
 
 - [[convergencia-absoluta-de-series|Convergencia absoluta]]: si $\sum |a_n|$ converge, $\sum a_n$ también.
 - Error en una alternada: no pasa del primer término que se deja.

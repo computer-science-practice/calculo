@@ -10,10 +10,10 @@ sidebar:
 
 | Signo | Qué hace $f$ |
 |---|---|
-| $f' > 0$ | [[monotonia|Crece]] |
-| $f' < 0$ | [[monotonia|Decrece]] |
-| $f'' > 0$ | [[convexidad|Convexa]] ($\cup$) |
-| $f'' < 0$ | [[convexidad|Cóncava]] ($\cap$) |
+| $f' > 0$ | [[monotonia\|Crece]] |
+| $f' < 0$ | [[monotonia\|Decrece]] |
+| $f'' > 0$ | [[convexidad\|Convexa]] ($\cup$) |
+| $f'' < 0$ | [[convexidad\|Cóncava]] ($\cap$) |
 
 ## Extremos e inflexiones
 

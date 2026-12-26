@@ -13,9 +13,9 @@ sidebar:
 
 | Discontinuidad | Cómo se reconoce |
 |---|---|
-| [[discontinuidad-evitable|Evitable]] | El límite es un número, distinto de $f(a)$ o sin $f(a)$ |
-| [[discontinuidad-de-salto|De salto]] | Laterales finitos y distintos |
-| [[discontinuidad-esencial|Esencial]] | Algún lateral es infinito o no existe |
+| [[discontinuidad-evitable\|Evitable]] | El límite es un número, distinto de $f(a)$ o sin $f(a)$ |
+| [[discontinuidad-de-salto\|De salto]] | Laterales finitos y distintos |
+| [[discontinuidad-esencial\|Esencial]] | Algún lateral es infinito o no existe |
 
 ## Teoremas en $[a, b]$ con $f$ continua
 
